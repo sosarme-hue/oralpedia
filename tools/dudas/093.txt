@@ -1,0 +1,27 @@
+Lote 093 – Datos que no pude verificar (novedades 13-14)
+Búsquedas web: 0 efectivas (cupo compartido agotado en el primer intento). Todo procede de memoria, contrastado solo con las fichas ya publicadas en el repositorio (tratamientos/02 amalgama y guias/12 OMS y Minamata). No se cita ningún DOI.
+
+13 Fin de la amalgama en la Unión Europea (2025) (ES y EN)
+- Reglamento (UE) 2024/1849 de 13-06-2024: coincide con las fichas publicadas; fechas de prohibición de exportación (1-1-2025) y de fabricación e importación (1-7-2026): de memoria (la ficha tratamientos/02 dice solo «mediados de 2026»).
+- Periodo transitorio hasta el 30-06-2026 para Estados miembros que necesitaban adaptar sus sistemas públicos: de memoria, no comprobado en el texto del reglamento.
+- Propuesta de la Comisión de julio de 2023 y cifra de «unas 40 toneladas de mercurio al año» en odontología en la UE (evaluación de impacto): de memoria.
+- COP-6 de Minamata (Ginebra, noviembre de 2025) y fecha mundial de eliminación de la amalgama en 2034: de memoria; redactado con cautela («según la información difundida») y con remisión al texto definitivo. Conviene verificarlo.
+- Tamaños y seguimientos de los ensayos NECAT (534 niños, 5 años) y Casa Pia (507 niños, 7 años): de memoria.
+- Separadores con retención ≥95 % desde 1-1-2019 y amalgama encapsulada desde 2018: tomados de la ficha publicada, no recomprobados.
+- Noruega (2008) y Suecia (2009) prohibieron casi todos los usos del mercurio: de memoria.
+- Gran Bretaña mantiene las restricciones de 2018 e Irlanda del Norte sigue la norma UE: tomado de la ficha publicada.
+- Cochrane Worthington 2021 (más fallos y más caries secundaria con composite, certeza baja): resultado cualitativo de memoria; no doy cifras de riesgo relativo.
+- «En España la amalgama ya se usaba poco antes de 2025»: afirmación general, sin fuente concreta.
+
+14 Odontología sostenible (ES y EN)
+- Public Health England 2018 «Carbon modelling within dentistry»: 675.000 t CO2e/año (2013-2014), casi dos tercios por desplazamientos, ~1/5 compras, ~1/6 energía: cifras de memoria.
+- Duane B et al., Br Dent J 2017;223:589-593 (huella de carbono de la atención primaria dental del NHS en Inglaterra): autores, volumen y páginas de memoria.
+- Duane B et al., BMC Oral Health 2020 (ACV de la endodoncia) y sus focos principales (desplazamientos, productos de un solo uso): de memoria.
+- Lyne A et al., Br Dent J 2020 (ACV del cepillo de dientes; eléctrico con mayor impacto, bambú y cabezal intercambiable menor): de memoria.
+- Mulligan S et al., Br Dent J 2018 (impacto ambiental de amalgama y composite, partículas/microplásticos): de memoria.
+- Health Care Without Harm y Arup 2019: 4,4 % de las emisiones mundiales: de memoria.
+- NHS «cero neto» 2040 (emisiones directas) y 2045 (influidas), documento de 2020 actualizado en 2022: de memoria.
+- FDI: declaración de política «Sustainability in dentistry» de 2017 y coalición con la industria (Sustainability in Dentistry Coalition): de memoria; no cito la declaración de consenso posterior por no poder fecharla con seguridad.
+- Óxido nitroso: potencial de calentamiento ~300 veces el CO2 a 100 años y vida atmosférica >100 años; pérdidas por fugas en instalaciones centralizadas de hospitales del NHS: de memoria (cualitativo, sin porcentaje).
+- Que la estrategia de la OMS 2023-2030 respalde la prevención como medida prioritaria: general; no afirmo que contenga una meta ambiental concreta.
+- Gestión de residuos sanitarios en España por normativa estatal y autonómica: general.

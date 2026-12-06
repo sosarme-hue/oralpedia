@@ -1,0 +1,34 @@
+Dudas y datos no verificados (lote 092). El cupo de búsqueda web estaba agotado al empezar: no pude hacer ninguna búsqueda, así que todo se ha escrito con conocimiento previo y conviene contrastarlo.
+
+09 Implantes cortos, estrechos y de circonio
+- Paginación y volumen exactos de las referencias del suplemento ITI 2018 (Clin Oral Implants Res 29 Suppl 16): Jung et al. 69-77; Papaspyridakos 8-20; Schiegnitz 21-40; Roehling 135-153. También Roehling 2019 (30:365-395) y Thoma 2018 (J Clin Periodontol 45:1465-1474).
+- Supervivencia de los implantes de circonio «en torno al 95 % o más a 1-5 años»: cifra resumida de memoria de Pieralli 2017 y Roehling 2018; no he comprobado los valores exactos.
+- Que la cartera común del SNS solo incluya implantes en casos concretos (oncológicos, malformaciones): comprobar el texto vigente.
+- EN: que en Gran Bretaña los productos sanitarios lleven UKCA o CE bajo la MHRA, y que los implantes del NHS se limiten a servicios hospitalarios para casos seleccionados.
+
+10 Impresión 3D y prótesis el mismo día
+- Otto y Schneider 2008: supervivencia de 88,7 % a 17 años (redondeada a «casi el 89 %»); paginación 21:53-59.
+- Sailer/Pjetursson 2015 (Dent Mater 31:603-623): solo se cita de forma cualitativa («>90 % a 5 años para la mayoría de las cerámicas»); no he comprobado las cifras por material.
+- Mörmann 2006 JADA 137 Suppl 7S-13S: título y páginas de memoria. Primera restauración chairside en 1985 (Mörmann y Brandestini, Zúrich).
+- Ender y Mehl 2013 J Prosthet Dent 109:121-128 y Tahmaseb 2018 (COIR 29 Suppl 16:416-435): paginación sin comprobar.
+- Real Decreto 192/2023, de 21 de marzo, de productos sanitarios: comprobar fecha y que mantiene la entrega de la declaración de conformidad al paciente.
+- EN: que las coronas se incluyan en la Band 3 del NHS.
+
+11 Vacunación frente al VPH y cáncer orofaríngeo
+- Calendario español: chicos a los 12 años desde 2023 (acuerdo de la Comisión de Salud Pública de 2022); no he podido comprobar si España ha adoptado ya oficialmente la pauta de una sola dosis ni en qué fecha (se redacta de forma prudente). Grupos de riesgo citados (VIH, HSH, situación de prostitución, conización): comprobar el documento vigente.
+- Que la ficha técnica europea de la nonavalente no incluya el cáncer orofaríngeo (a fecha de redacción).
+- Castellsagué 2016: fracción atribuible en orofaringe en torno al 22 % («una de cada cinco»); identificador djv403 de memoria.
+- Zhang, Fakhry, D'Souza, JAMA Oncol 2021: número de artículo e212907 sin comprobar.
+- Chaturvedi 2018 JCO 36:262-267 y Herrero 2013 PLoS One 8:e68329: paginación de memoria.
+- WHO position paper 2022, Wkly Epidemiol Rec 97:645-672: páginas sin comprobar.
+- EN: oferta de vacuna a HSH hasta 45 años en clínicas de salud sexual del Reino Unido; pauta de una dosis en Inglaterra desde septiembre de 2023.
+
+12 Periodontitis y salud general: nuevas pruebas
+- Cochrane Simpson 2022: número de ensayos (35) y cifras de HbA1c (−0,43 a 3-4 meses; −0,30 a 6 meses), citadas de memoria y redondeadas.
+- D'Aiuto 2018: 264 participantes, diferencia de 0,6 puntos a 12 meses; páginas 6:954-965.
+- Czesnikiewicz-Guzik 2019: 101 participantes, −12,95 mmHg de presión sistólica a 2 meses; páginas 40:3459-3470.
+- Herrera et al. 2023 (consenso EFP-WONCA Europa), J Clin Periodontol 50:819-841: paginación sin comprobar; el resumen de recomendaciones de la tabla es una síntesis, no una cita literal.
+- La comparación «parecido a añadir un segundo antidiabético oral» es una afirmación habitual en la literatura, sin fuente concreta citada.
+- Ensayo GAIN (atuzaginstat): no alcanzó el objetivo principal; problemas hepáticos (suspensión parcial de la FDA). Comprobar los detalles.
+- No he incluido la prevalencia española de periodontitis (Encuesta de Salud Oral 2020) porque no pude comprobar la cifra.
+- EN: el tratamiento periodontal se cubre en la Band 2 del NHS; adaptación de la S3 de la EFP por la British Society of Periodontology.

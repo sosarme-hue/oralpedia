@@ -1,0 +1,49 @@
+Lote 090 – Datos que no pude verificar (novedades 01-04)
+Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado al primer intento). Todo procede de memoria y de las fichas ya publicadas tratamientos/51 (fluoruro diamino de plata) y tratamientos/12 (endodoncia regenerativa). No se cita ningún DOI.
+
+01 Inteligencia artificial en el diagnóstico dental (ES y EN)
+- Cantu y cols. (J Dent 2020;100:103425): cifras de exactitud 80 % frente a 71 %, sensibilidad 75 % frente a 36 % y especificidad 83 % frente a 91 %, y «siete dentistas»: de memoria.
+- Mertens y cols. (J Dent 2021;115:103849): 22 dentistas; que la IA aumentó la sensibilidad (sobre todo en esmalte) sin perder especificidad y que los dentistas con IA indicaron más tratamientos, incluidos invasivos: de memoria, conviene comprobar.
+- Mohammad-Rahimi y cols. (J Dent 2022;122:104115), autores y datos bibliográficos: no comprobados.
+- Krois y cols. (Sci Rep 2019;9:8495): exactitud «en torno al 81 %»: de memoria.
+- Schwendicke y cols., checklist (J Dent 2021;107:103610): datos bibliográficos no comprobados.
+- FDA: autorizaciones 510(k) de programas de IA dental «desde 2021-2022» y uso por aseguradoras: general, sin nombrar productos; no comprobado.
+- Reglamento (UE) 2024/1689: fecha 13-06-2024, en vigor en agosto de 2024 y aplicación a productos sanitarios con IA de alto riesgo hasta agosto de 2027: de memoria.
+- EN: regulación en Reino Unido por la MHRA (UKCA o CE en régimen transitorio) y uso limitado en el NHS: general.
+- OMS, «Ethics and governance of artificial intelligence for health» (2021): título y año de memoria. URL de la lista de la FDA no comprobada.
+- Que la FDI haya publicado documentos sobre IA: general, sin referencia concreta.
+
+02 Fluoruro diamino de plata: lo que dicen los ensayos (ES y EN)
+- Chu, Lo y Lin 2002: «375 preescolares» y comparación con barniz cada 3 meses: de memoria.
+- Llodra y cols. 2005 (Cuba, 36 meses, aplicación semestral): de memoria.
+- Zhi, Lo y Lin 2012: diseño (24 meses; SDF semestral frente a anual y frente a ionómero): de memoria.
+- Fung y cols. 2018: «888 preescolares» y 30 meses: de memoria.
+- Chibinski y cols., Caries Res 2017;51:527-41: datos bibliográficos no comprobados.
+- Crystal y cols., JADA 2017;148:510-8 (aceptación de la tinción por los padres): datos bibliográficos y resultado de memoria.
+- CariedAway (Ruff y cols., JAMA Netw Open 2023): título exacto, volumen y tamaño muestral no comprobados (escrito «miles de escolares»); aplicado por enfermería e higienistas: de memoria.
+- FDA 2014 (desensibilizante) y designación «breakthrough therapy» 2016: de memoria.
+- OMS, 22.ª lista de medicamentos esenciales (2021): tomado de la ficha tratamientos/51.
+- Yoduro potásico (efecto irregular, posible menor eficacia): general.
+- Situación en España (producto sanitario CE, no en CIMA) tomada de la ficha tratamientos/51; disponibilidad por comunidades no comprobada. EN: uso fuera de indicación en el Reino Unido, general.
+
+03 Péptidos autoensamblables y regeneración del esmalte (ES y EN)
+- Diseño del P11-4 en la Universidad de Leeds y mecanismo: de memoria.
+- Brunton y cols. 2013 (15 adultos): de memoria.
+- Alkilzy y cols. 2018: tipo de superficie y seguimiento (3 y 6 meses) no comprobados.
+- Doberdoli 2020, Sedlakova Kondelova 2020 y Bröseler 2020: poblaciones, superficies y resultados resumidos de memoria; números de artículo y páginas no comprobados.
+- Vinculación de varios autores con el fabricante (financiación): de memoria, no comprobada estudio por estudio.
+- Wierichs y cols., J Dent 2021;109:103652, y su conclusión de «certeza baja»: de memoria; no comprobé si existen revisiones posteriores (2023-2026) con otra conclusión.
+- Shao y cols., Sci Adv 2019 (Zhejiang, capa de pocas micras): de memoria.
+- Comercialización como producto sanitario CE para caries inicial y para hipersensibilidad; no en CIMA; no está en la cartera pública: no comprobado. No se menciona la situación ante la FDA.
+- Nanohidroxiapatita con efecto parecido al flúor «en algunas situaciones»: general.
+- EN: que no esté en Delivering Better Oral Health como medida recomendada: de memoria.
+
+04 Regeneración pulpar y células madre dentales (ES y EN)
+- Descubrimientos de DPSC (2000), SHED (2003), PDLSC (2004), SCAP (2006-2008) y sus referencias: de memoria.
+- Nakashima 2017 (5 adultos, G-CSF, resonancia, respuesta eléctrica): tomado de la ficha tratamientos/12 y de memoria.
+- Xuan 2018: diseño aleatorizado frente a apexificación y seguimiento «de hasta dos años»: de memoria; no doy el número de niños.
+- Brizuela y cols., J Dent Res 2020;99:523-9 (Chile, cordón umbilical, dientes maduros): de memoria.
+- IADT 2020 recoge la revitalización como opción en dientes inmaduros necróticos: de memoria.
+- Reglamento (CE) 1394/2007 (terapia avanzada) y papel de la AEMPS/MHRA: general.
+- «Ninguna terapia celular dental autorizada en la UE, Reino Unido o EE. UU. a diciembre de 2026»: no comprobado con búsqueda.
+- Guías de la ISSCR (2021) y su advertencia frente a terapias no probadas: de memoria.

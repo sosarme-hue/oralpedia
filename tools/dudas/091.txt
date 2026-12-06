@@ -1,0 +1,40 @@
+Lote 091 – Datos que no pude verificar (novedades 05-08)
+Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de las fichas ya publicadas en Oralpedia (cáncer oral, citología oral, guía S3 EFP), que reutilizo para mantener coherencia. No cito ningún DOI.
+
+05 Fármacos para hacer crecer dientes: anti-USAG-1 (ES y EN)
+- Ensayo de fase 1 de TRG-035 (Toregem BioPharma, Hospital Universitario de Kioto): inicio en septiembre de 2024, unos 30 varones adultos sanos a los que falta al menos un diente, vía intravenosa, siguiente fase en niños con agenesias múltiples y horizonte de 2030: de memoria (prensa de 2024). No comprobado si ya hay resultados publicados o anunciados en 2025-2026; la ficha dice «no tenemos constancia».
+- Katsu Takahashi como investigador principal (Hospital Kitano / Universidad de Kioto): de memoria.
+- Detalles del estudio de Science Advances 2021 (anticuerpos que bloquean sobre todo BMP mejor tolerados que los que afectan a Wnt; modelo Eda en ratón; diente adicional en hurones): de memoria.
+- Prevalencia de agenesia ~6 % (Polder 2004) y oligodoncia del orden de 1/1.000 o menos: de memoria.
+- Referencia 3 (Murashima-Suginami 2007, BBRC 359:549-555) y referencia 2 (Kassai 2005, Science 309:2067-70), 5 (Ikeda 2009, PNAS 106:13475-80): volumen y páginas de memoria.
+- Que no hay ensayos abiertos en España ni en el Reino Unido: no comprobado.
+
+06 Probióticos orales (ES y EN)
+- Recomendación de la guía S3 EFP 2020 de no usar probióticos como coadyuvantes: coherente con la ficha guias/02 ya publicada; no recomprobado en el texto original.
+- Teughels 2013 (30 pacientes, 12 semanas, bolsas profundas), Näse 2001 (niños 1-6 años, 7 meses, efecto mayor en 3-4 años), Hatakka 2007 (276 mayores, 16 semanas): datos de diseño de memoria.
+- Yoo 2019 (Probiotics Antimicrob Proteins 11:150-157) y sus conclusiones (mejora organoléptica, no consistente en CSV): cita y paginación de memoria.
+- Burton 2006 J Appl Microbiol 100:754-764: paginación de memoria.
+- Que la EFSA no ha autorizado ninguna declaración de propiedades saludables para probióticos y que el Reino Unido sigue el mismo enfoque: de memoria, a fecha de mi conocimiento.
+- Ensayos de lactobacilos en mucositis oncológica: mencionados de forma genérica, sin cita.
+- «Más de 700 especies» en la boca: cifra clásica (Human Oral Microbiome Database), no recomprobada.
+
+07 Diagnóstico salival y biomarcadores (ES y EN)
+- Autotest de VIH en fluido oral aprobado por la FDA en julio de 2012: de memoria.
+- Que la DGT/policías de tráfico en España y la policía en el Reino Unido usan test salivales de drogas: conocimiento general.
+- Arias-Bujanda y cols., J Clin Periodontol 2020;47:2-18 y los marcadores que destaca (IL-1β, IL-6, MMP-8, MIP-1α): de memoria.
+- BARCODE1 (McHugh y cols., NEJM 2025): «algo más de 6.000 hombres de 55-69 años», «10 % de mayor riesgo» y «~4 de cada 10 biopsiados con cáncer»: cifras de memoria; cito sin volumen ni páginas.
+- Firma salival de microARN para la endometriosis (Bendifallah, J Clin Med 2022;11(3):612): referencia de memoria; no cito la validación posterior por no estar seguro de la revista.
+- Uso de ADN circulante de VPH-16 para seguimiento del cáncer orofaríngeo en centros de EE. UU.: general.
+- Pruebas rápidas de aMMP-8 «comercializadas en algunos países»: general, sin nombrar marcas.
+- Kaufman y Lamster 2002 (Crit Rev Oral Biol Med 13:197-212) y Nieman 2008 (JCEM 93:1526-40): paginación de memoria. Puede existir una actualización más reciente de la guía de Cushing (consenso de 2021 en Lancet Diabetes Endocrinol) que convendría citar.
+- Volumen de saliva diario 0,5-1,5 L: cifra de manual.
+
+08 Cribado del cáncer oral con nuevas tecnologías (ES y EN)
+- GLOBOCAN 2022, REDECAN 2024 (7.600 casos), Kerala 2005 (−34 % en consumidores), Cochrane 2021 (sensibilidades/especificidades), ADA 2017 y USPSTF 2014: tomados de las fichas ya publicadas enfermedades/59 y pruebas/20, no recomprobados.
+- Kerala: «cerca de 190.000 personas» y seguimiento a 15 años en Oral Oncology 2013;49:314-321: de memoria.
+- Cochrane Walsh 2013 (CD010173): sensibilidad ~85 % y especificidad ~97 % de la exploración convencional: de memoria; convendría comprobar.
+- Chan y cols. NEJM 2017;377:513-522 (EBV en plasma, >20.000 hombres en Hong Kong): de memoria.
+- Birur y cols., Scientific Reports 2022: cita sin volumen; título de memoria.
+- «Revisiones sistemáticas de 2021-2025 con sensibilidades/especificidades a menudo >85-90 %» para IA con fotos: afirmación general, sin cita concreta.
+- NICE NG12: derivación urgente por úlcera oral inexplicada >3 semanas y bulto cervical persistente: de memoria; no comprobado si NG12 se ha actualizado (edición vigente).
+- Frase de la versión inglesa sobre Cancer Research UK (aumento de la incidencia del cáncer oral en el Reino Unido en las últimas décadas): general, sin cifra.
