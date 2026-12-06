@@ -1,0 +1,51 @@
+Lote 034 – Datos que no pude verificar con fuente primaria (enfermedades 61-64: cáncer oral y patología de los maxilares)
+
+Verificado por búsqueda web (resúmenes o fichas, no texto completo):
+- GLOBOCAN 2022 (IARC, fichas de Global Cancer Observatory): orofaringe 106.400 casos, tasa ajustada 1,1/100.000; labio y cavidad oral 389.846 casos.
+- SEOM/REDECAN, Las cifras del cáncer en España 2024: 7.603 casos de cavidad oral y faringe (no encontré la cifra de la edición 2025).
+- Registro de Girona (IJERPH 2022;19(8):4802): 38,5 % p16+ en 2016-2018. No comprobé autores (se cita sin ellos).
+- Norte de España 1990-2009 (Int J Cancer 2014, PMID 23824638): 12 % p16+, 3,2 % VPH16 confirmado. No comprobé autores, volumen ni páginas (se cita sin ellos).
+- Cohorte multicéntrica española con doble positividad ADN-VPH/p16 (7,4 % y 9,7 %): no identifiqué la referencia exacta; en el texto se resume como «en torno al 7-10 %» sin citarla en Fuentes.
+- Vered y Wright, Head Neck Pathol 2022 (OMS 5.ª ed.): ameloblastoma adenoide como única entidad odontogénica nueva; quiste ciliado quirúrgico añadido. Volumen/páginas (16:63-75) de memoria.
+- Soluk-Tekkesin y Wright, Turk Patoloji Derg 2022: existencia comprobada; volumen/páginas (38:168-84) de memoria.
+- Jones AV, Craig GT, Franklin CD, J Oral Pathol Med 2006: 7.121 quistes de 55.446 muestras (12,8 %), radicular 52,3 %, dentígero 18,1 %, queratoquiste 11,6 %. Título exacto, volumen y páginas (35:500-7) de memoria.
+- Hendra FN y cols., Oral Dis 2020: 0,92 por millón de personas-año (IC 95 % 0,57-1,49), 42 artículos, 6.446 pacientes, edad media 34, 53 % varones. Coautores y páginas (26:12-21) de memoria.
+- Registro sueco de carcinoma escamoso del bermellón 2008-2022 (2.111 casos; incidencia 1,14→1,53/100.000; +34 %; 82,6 % labio inferior; 2,7 % ganglios; supervivencia relativa a 5 años 90,8 %): no identifiqué autores, revista ni año; se cita de forma descriptiva.
+- Rumgay H y cols., CA Cancer J Clin 2026 (labio ≈4,2 % de los cánceres de labio, cavidad oral y faringe en 2022): solo visto en un resumen de búsqueda; no comprobé título, volumen ni páginas (se cita de forma descriptiva).
+
+61 Cáncer de orofaringe y VPH
+- Chaturvedi, J Clin Oncol 2011;29:4294-301 (16,3 % → 71,7 % VPH+): de memoria.
+- Ang, NEJM 2010;363:24-35 (supervivencia a 3 años 82,4 % frente a 57,1 %): de memoria.
+- D'Souza, NEJM 2007;356:1944-56 (≥6 parejas de sexo oral, OR 3,4): de memoria.
+- Gillison, JAMA 2012;307:693-703 (VPH oral 6,9 %, VPH16 ~1 %): de memoria.
+- RTOG 1016 (Lancet 2019;393:40-50) y De-ESCALaTE (Lancet 2019;393:51-60): de memoria.
+- KEYNOTE-048 (Lancet 2019;394:1915-28), Lydiatt (CA 2017;67:122-37), Lewis/CAP (Arch Pathol Lab Med 2018;142:559-97), Machiels/EHNS-ESMO-ESTRO (Ann Oncol 2020;31:1462-75): de memoria.
+- Herrero, PLoS One 2013;8:e68329 (93 % menos VPH16/18 oral): de memoria.
+- «Alrededor del 85-90 % de los VPH+ son tipo 16»: dato de revisiones, sin cifra exacta comprobada.
+- Vacunación VPH en chicos de 12 años en España desde 2023 y en el Reino Unido desde 2019: de memoria (no se menciona el número de dosis a propósito).
+- NICE NG12: criterios (úlcera oral > 3 semanas, bulto cervical persistente) resumidos de memoria; no comprobé si hubo actualización reciente de la guía.
+- Extracciones «unas 2 semanas antes de la radioterapia»: práctica habitual, sin guía concreta citada.
+
+62 Cáncer de labio
+- Pottegård A, Hallas J, Olesen M y cols., J Intern Med 2017;282:322-31 (hidroclorotiazida y cáncer de labio): título y datos de memoria; no doy cifras de OR en el texto.
+- Nota de seguridad de la AEMPS (2018) sobre hidroclorotiazida y cáncer de piel no melanoma: de memoria, sin número de referencia. En la versión inglesa se menciona también la EMA y la MHRA en 2018, de memoria.
+- Krynitz B y cols., Int J Cancer 2013;132:1429-38: de memoria.
+- Afectación ganglionar del 3-7 % en T1: procede de una revisión vista en resultados de búsqueda; no comprobé la fuente original.
+- Recidiva local 5-6 %: serie serbia de 120 casos vista en resultados de búsqueda; no citada en Fuentes.
+- Cemiplimab autorizado en la UE en 2019 para el carcinoma escamoso cutáneo avanzado: de memoria.
+- Neville, 5.ª ed. 2023: de memoria.
+
+63 Quistes odontogénicos
+- Johnson NR y cols., J Investig Clin Dent 2014;5:9-14: existencia vista en búsqueda; autores y páginas de memoria.
+- Bree AF y cols., Am J Med Genet A 2011;155A:2091-7 (consenso síndrome de Gorlin): de memoria.
+- Al-Moraissi EA y cols., J Craniomaxillofac Surg 2017;45:131-44: de memoria; no doy cifras de recidiva del queratoquiste en el texto por no poder comprobarlas.
+- Duncan HF y cols., guía S3 de la ESE, Int Endod J 2023;56(Suppl 3):238-95: de memoria.
+- NICE TA1 (2000) sobre muelas del juicio: de memoria.
+- Rangos de edad por tipo de quiste y seguimiento de 5-10 años del queratoquiste: datos de manual.
+
+64 Tumores odontogénicos
+- Sweeney RT y cols., Nat Genet 2014;46:722-5 y Kurppa KJ y cols., J Pathol 2014;232:492-8: de memoria. No doy un porcentaje exacto de BRAF V600E («una gran parte»).
+- Effiom OA y cols., Oral Dis 2018;24:307-16: de memoria.
+- Márgenes de 1-1,5 cm en el ameloblastoma convencional y recidivas «más de 10 años después»: datos de manual/revisiones, sin cifra concreta comprobada.
+- Mutaciones KRAS en el tumor odontogénico adenomatoide: de memoria.
+- Uso de dabrafenib ± trametinib en ameloblastoma: casos y series pequeñas; no cito estudios concretos.

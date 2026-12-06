@@ -1,0 +1,54 @@
+Lote 038 – Datos que no pude verificar con fuente primaria (enfermedades 77-80)
+
+Verificado por búsqueda web (resúmenes, no texto completo):
+- Ensayo TOPS (Shaw W y cols., NEJM 2023): 558 lactantes, 23 centros de Europa y Sudamérica; IVF a los 5 años 8,9 % (6 meses) frente a 15,0 % (12 meses), RR 0,59. Volumen/páginas (389:795-807) de memoria.
+- Derks y Tomasi 2015 (J Clin Periodontol): 11 estudios; mucositis 43 % (32-54 %), periimplantitis 22 % (14-30 %), rango 19-65 % para mucositis. Suplemento y páginas (42 Suppl 16:S158-71) de memoria.
+- Cochrane O'Shea 2017 (CD011065.pub2): reducción del dolor del pezón a corto plazo, sin efecto consistente sobre la alimentación del bebé; evidencia de baja certeza.
+- Guía S3 EFP de enfermedades periimplantarias: Herrera y cols., J Clin Periodontol 2023;50(Suppl 26):4-76, doi 10.1111/jcpe.13823, 13 revisiones sistemáticas, GRADE.
+- Messner AH y cols., Otolaryngol Head Neck Surg 2020 (consenso de anquiloglosia), DOI 10.1177/0194599820915457. Volumen/páginas (162:597-611) de memoria.
+- IOFTN: Ireland y cols., J Orthod 2014 (no BJOMS). «En torno al 5 % de la población de Reino Unido/EE. UU. con deformidad dentofacial no tratable solo con ortodoncia»: cifra del grupo de Borzabadi-Farahani, comprobada solo en un resumen.
+- Prevalencia de anquiloglosia: revisiones dan 4-10 % (4,2-10,7 %); se escribió «aproximadamente 4-10 %».
+
+77 Deformidades dentofaciales
+- Borzabadi-Farahani A y cols., J Plast Reconstr Aesthet Surg 2016;69:796-801: existencia del artículo IOFTN en JPRAS 2016 comprobada (doi 10.1016/j.bjps.2016.03.008), pero el título exacto, la lista de autores y las páginas son de memoria.
+- Ireland AJ y cols. J Orthod 2014;41:77-83: volumen y páginas de memoria.
+- Batista KB y cols., Cochrane 2018;3:CD003452 (clase II, tratamiento precoz en dos fases reduce traumatismos incisivos): de memoria.
+- Holty y Guilleminault, Sleep Med Rev 2010;14:287-97 (avance bimaxilar en apnea): de memoria; no cité cifras de éxito/curación a propósito.
+- Obwegeser HL, Clin Plast Surg 2007;34:331-55: de memoria.
+- Frecuencia relativa de clase II y clase III por poblaciones: de manual (Proffit), sin cifra.
+- Edad de fin de crecimiento para cirugía (16-18 años mujeres, algo más en varones) y duración de fases ortodóncicas (12-18 y 6-12 meses): de manual.
+- Situación en España (cirugía ortognática funcional en el SNS; ortodoncia del adulto fuera de la cartera común) y en el NHS (reservada a IOFTN alto): no comprobado con documento oficial; redactado con prudencia.
+- Persistencia de alteración sensitiva del labio tras osteotomía sagital: no di cifra (las series varían mucho).
+- Enlace a secomcyc.org: dominio de la sociedad de memoria.
+
+78 Fisura labiopalatina
+- «1 de cada 700 nacimientos» (Mossey, Lancet 2009) y Europa «~1/1.000»: cifras clásicas, no comprobadas con el texto completo.
+- España «unos 750 casos nuevos al año»: solo en una fuente divulgativa; no obtuve la tasa del ECEMC.
+- Reino Unido «algo más de 1.000 nacimientos al año» (CRANE/CLAPA): de memoria.
+- «70 % de FL±P no sindrómicas; ~50 % de FP aisladas asociadas a síndromes» (Dixon, Nat Rev Genet 2011): de memoria.
+- Little J y cols., Bull WHO 2004 (tabaco, ~30 % más riesgo): de memoria.
+- Wilcox AJ y cols., BMJ 2007;334:464 (ácido fólico 400 µg, riesgo de FL±P ~1/3 menor): de memoria.
+- ACPA Parameters, Cleft Palate Craniofac J 2018;55:137-56: cita de memoria.
+- Reorganización británica de la atención a la fisura tras el informe CSAG de 1998 (solo en la versión inglesa): de memoria.
+- Evaluaciones estandarizadas a los 5, 10, 15 y 20 años en el modelo británico: de memoria.
+- URL de la OMS (fact sheet «birth-defects») y de CRANE (crane-database.org.uk): de memoria.
+
+79 Frenillos y anquiloglosia
+- Predominio masculino «2-3 por cada niña»: de memoria.
+- Walsh J y cols., Otolaryngol Head Neck Surg 2017;156:735-40 (aumento ~10 veces de frenotomías 1997-2012 en EE. UU.): de memoria; tendencia similar en Australia, sin cita.
+- Cochrane O'Shea 2017: «cinco ensayos y 302 lactantes» de memoria (la búsqueda confirmó 183 y 58 participantes en los análisis de dolor).
+- Informe clínico de la AAP (Thomas J y cols., Pediatrics 2024;154:e2024067605) y posicionamiento de la ABM (LeFort Y y cols., Breastfeed Med 2021;16:278-81): referencias de memoria.
+- NICE IPG149 (2005): contenido y conclusiones de memoria.
+- Ingram J y cols. (BTAT), Arch Dis Child Fetal Neonatal Ed 2015;100:F344-8, y Mills N y cols., Clin Anat 2019;32:749-61 (anatomía del frenillo como pliegue de fascia): de memoria.
+- Cierre espontáneo de la diastema con la erupción de los caninos (11-13 años) y frenectomía tras el cierre ortodóncico: de manual.
+- Sin datos españoles ni británicos poblacionales (se dice así en el texto).
+
+80 Mucositis periimplantaria
+- Rodrigo D y cols., J Clin Periodontol 2018;45:1510-20 (España: mucositis ~27 %, periimplantitis ~24 %): cifras y cita de memoria.
+- Detalle de las recomendaciones de la guía S3 de la EFP para la mucositis (antisépticos, antibióticos locales y sistémicos, láser, probióticos, intervalos de mantenimiento de 3-12 meses): de memoria; la búsqueda no devolvió el texto de las recomendaciones.
+- Salvi GE y cols., Clin Oral Implants Res 2012;23:182-90 (reversibilidad más lenta en implantes): de memoria.
+- Costa FO y cols., J Clin Periodontol 2012;39:173-81 (43,9 % frente a 18,0 % de periimplantitis a 5 años): de memoria.
+- Wilson TG, J Periodontol 2009;80:1388-92 (exceso de cemento): de memoria; no di el porcentaje.
+- Berglundh 2018 y Heitz-Mayfield y Salvi 2018 (World Workshop 2017), páginas de memoria; criterio de periimplantitis sin registro previo (≥6 mm y hueso ≥3 mm) de memoria.
+- Fuerza de sondaje 0,2-0,25 N: de manual.
+- Sin datos del Reino Unido (se dice así en el texto).

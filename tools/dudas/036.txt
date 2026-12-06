@@ -1,0 +1,44 @@
+Lote 036 – Datos que no pude verificar con fuente primaria (enfermedades 69-72: cirugía oral y patología de los maxilares)
+
+Aviso general: en este lote la búsqueda web no estuvo disponible (cupo compartido de búsquedas agotado). Todo lo siguiente procede de memoria y de manuales; no se comprobó en línea ninguna cifra, volumen, página ni DOI. No se ha citado ningún DOI.
+
+69 Osteomielitis de los maxilares
+- Baltensperger M y cols., J Craniomaxillofac Surg 2004;32:43-50 (clasificación de Zúrich) y el libro Baltensperger/Eyrich, Springer 2009: referencias de memoria (título, volumen y páginas sin comprobar).
+- Neville, Oral and Maxillofacial Pathology, 5.ª ed., Elsevier 2023: año de la 5.ª edición sin comprobar.
+- Hupp/Ellis/Tucker, Contemporary Oral and Maxillofacial Surgery 7.ª ed. 2019 (puede figurar como 2018 en algunas fichas bibliográficas).
+- Krakowiak PA, Oral Maxillofac Surg Clin North Am 2011;23:401-13 y Lew/Waldvogel, Lancet 2004;364:369-79: de memoria.
+- AAOMS 2022 (Ruggiero, J Oral Maxillofac Surg 2022;80:920-43) y ADA 2019 (Lockhart, JADA 2019;150:906-21): de memoria.
+- Noma incluido por la OMS en la lista de enfermedades tropicales desatendidas en diciembre de 2023: de memoria. URL de la nota descriptiva de la OMS sobre noma y su año (2024) no comprobados.
+- Cifra de la OMS de ~3.500 millones de personas con enfermedades orales (Global Oral Health Status Report 2022): de memoria.
+- No hay datos de incidencia poblacional en España, Europa ni Reino Unido (se dice así en el texto). Los datos de predominio mandibular y de causa odontógena se expresan de forma cualitativa, sin porcentajes.
+- Criterio de «radiografía normal durante las primeras ~2 semanas»: dato de manual.
+- Afirmación de que el oxígeno hiperbárico tiene pruebas escasas en la osteomielitis no radiológica: valoración general, sin revisión concreta citada.
+
+70 Muelas del juicio incluidas
+- Carter y Worthington, J Dent Res 2016;95:267-76: prevalencia de impactación ~24 % (24,4 % de memoria) y mesioangular ~41 % («cuatro de cada diez»); no comprobado.
+- Carter y Worthington, J Dent Res 2015;94:886-94: agenesia de al menos un tercer molar ~23 % (22,6 % de memoria); no comprobado.
+- NICE TA1 (2000) «todavía vigente»: no comprobé si sigue en vigor en 2026.
+- FDS RCS England, «Parameters of care for patients undergoing mandibular third molar surgery», año 2020 (podría ser 2021) y su recomendación sobre muelas mesioangulares/horizontales semiincluidas: de memoria.
+- Ghaeminia H y cols., Cochrane 2020;5:CD003879: número y conclusión de memoria.
+- McArdle LW, Renton T, Br Dent J 2012;213:E8: referencia y hallazgo (más caries distal del segundo molar tras NICE) de memoria.
+- Renton T y cols., Br J Oral Maxillofac Surg 2005;43:7-12 (ensayo de coronectomía): de memoria.
+- Lodi G y cols., Cochrane 2021;2:CD003811: número de número/año de memoria.
+- Erupción entre los 17 y los 21 años y frecuencias de lesión nerviosa («temporal en un pequeño porcentaje, permanente <1 %»): datos de manual, expresados sin cifras exactas.
+- Sin datos españoles poblacionales (se dice así en el texto).
+
+71 Pericoronaritis
+- Edad de pico (20-30 años) y que sea una de las causas más frecuentes de extracción de cordales: de manual/series, sin cifra concreta.
+- SDCEP «Management of Acute Dental Problems» (2013) y «Drug Prescribing for Dentistry» 3.ª ed. (2016, con actualizaciones): no comprobé si hay ediciones más recientes vigentes en 2026 ni el contenido exacto sobre pericoronaritis.
+- Indicación de antibiótico solo con afectación general/extensión (metronidazol o amoxicilina): coincide con SDCEP/ADA según memoria; no comprobado el texto exacto.
+- Recurrencia frecuente tras operculectomía: dato de manual sin cifra.
+- Sin prevalencia poblacional en España ni Reino Unido (se dice así en el texto).
+
+72 Alveolitis seca
+- Frecuencia 1-5 % en extracciones habituales y «varias veces mayor» en cordales inferiores (de pocos por ciento a cerca de un tercio en algunas series): rangos de memoria a partir de Blum 2002 y revisiones; no comprobados.
+- Blum IR, Int J Oral Maxillofac Surg 2002;31:309-17 (definición: dolor que aumenta entre el día 1 y el 3) y Birn H, Int J Oral Surg 1973;2:211-63: referencias de memoria.
+- Cochrane Daly 2022;9:CD006968 (actualización sobre tratamiento) y Daly 2012;12:CD006968 (versión anterior con estudios de prevención con clorhexidina): existencia de la actualización de 2022, autores y números de memoria. La «reducción moderada» con clorhexidina se dice sin cifra (recordaba RR ~0,58, no comprobado).
+- Lodi 2021 (Cochrane): «reducción modesta» de alveolitis con antibiótico preventivo; no puse RR ni NNT porque no pude verificarlos.
+- Fibrina rica en plaquetas: «resultados prometedores, evidencia limitada»; valoración general sin estudio concreto citado.
+- Recomendación de programar la extracción según el ciclo en mujeres con anticonceptivos: consejo clásico, evidencia débil; sin referencia concreta.
+
+Extensión: las fichas 69 y 70 (≈3.070 y ≈2.920 palabras de texto en castellano) superan el máximo de 2.500 de la guía; la 72 (≈2.590) lo supera ligeramente y la 71 (≈2.380) queda dentro. Enlaces internos limitados a 18 por ficha.

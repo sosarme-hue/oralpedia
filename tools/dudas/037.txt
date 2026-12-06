@@ -1,0 +1,45 @@
+Lote 037 – Datos que no pude verificar con fuente primaria (enfermedades 73-76: cirugía oral y maxilofacial)
+
+Verificado por búsqueda web (resúmenes, no texto completo):
+- Robertson DP, Smith AJ. J Infect 2021;83(4), doi 10.1016/j.jinf.2021.07.009: aumento >3,5 veces de los ingresos por infección dental grave en Inglaterra 2000-2020 y 5.629 estancias-día en 2019-2020. Las páginas difieren entre fuentes (499-501 frente a 496-522): se cita sin páginas.
+- Fraser D, Robertson DP, Smith AJ. Br Dent J 2025: caída de los ingresos con la pandemia sin volver a niveles previos. No comprobé el título exacto: en Fuentes se describe el estudio en lugar de dar el título.
+- Estudio con Hospital Episode Statistics (incidencia 4,51/100.000 personas-año de drenaje de abscesos dentales 2018-2021; +209 % en los más desfavorecidos): no comprobé autores ni revista; en el texto solo se dice que las zonas desfavorecidas están sobrerrepresentadas.
+- Craig JR y cols. Diagnosing odontogenic sinusitis: an international multidisciplinary consensus statement. Int Forum Allergy Rhinol 2021;11(8):1235-48.
+- Frecuencia de comunicación oroantral 0,31-4,7/4,8 % tras extracción de dientes superiores y primer molar en torno al 45 %: de revisiones narrativas y series retrospectivas (no de una revisión sistemática).
+- EURMAT (Boffano y cols., J Craniomaxillofac Surg 2015;43:62-70): 3.396 pacientes, 4.155 fracturas, 2.655 hombres, 1.743 fracturas mandibulares, cóndilo la más frecuente, 1.309 agresiones, edad media 29,9-43,9 años; EURMAT en niños (OOOO 2015;119:499-504): 114 niños (3,3 %).
+- Sarikov R, Juodzbalys G. J Oral Maxillofac Res 2014;5(4):e1: lesión del dentario inferior 0,35-8,4 % tras extracción del tercer molar; riesgo mayor >24 años, inclusión horizontal, cirujanos en formación.
+- Nervio lingual: lesión transitoria 1,9-3,0 % y permanente 0,1-0,5 % (revisión en PMC8630958; no comprobé autores ni revista, no se cita en Fuentes).
+- Kang F, Sah MK, Fei G. J Oral Maxillofac Surg 2019 (23 estudios, 26.427 pacientes): volumen y páginas no comprobados.
+
+73 Infecciones odontógenas y celulitis facial
+- «Más del 70 % de las anginas de Ludwig tienen origen dental»: dato de revisiones clínicas, sin fuente concreta comprobada.
+- Microbiología (estreptococos del grupo anginosus, Prevotella, Fusobacterium, Parvimonas) y relación de espacios con dientes (línea milohioidea): de manual (Ogle 2017; Flynn), no comprobado en texto completo.
+- OMS 2022: 3.500 millones con enfermedades orales y ~2.000 millones con caries no tratada en dientes permanentes: de memoria (cifras ampliamente citadas del informe).
+- Cope AL y cols. Cochrane 2024 (CD010136) y Lockhart y cols. JADA 2019;150:906-21: referencias de memoria (ya usadas en otras fichas del proyecto).
+- Ogle OE. Dent Clin North Am 2017;61:235-52; FGDP 3.ª ed. 2020; Encuesta de Salud Oral en España 2020, RCOE 2020;25(4): de memoria.
+- Que la clindamicina haya perdido protagonismo por C. difficile (ADA 2019 y guías posteriores): de memoria; no se dan alternativas concretas para alérgicos.
+
+74 Comunicación oroantral y sinusitis odontógena
+- Umbrales de tamaño (≤2 mm cierre espontáneo; ≥3-5 mm cierre quirúrgico) y plazo de 24-72 h: de revisiones narrativas y manuales; varían entre autores.
+- Proporción de sinusitis odontógena (10-12 % en estudios clásicos; mucho mayor en series con TC y en sinusitis unilaterales): no comprobé la cifra exacta del consenso, por eso no se da un porcentaje.
+- Consenso de tratamiento (Management of odontogenic sinusitis: multidisciplinary consensus statement, Int Forum Allergy Rhinol): existe, pero no comprobé año, autores completos ni páginas; se cita sin año.
+- Revisión Cochrane 2018 (CD011784) sobre comunicaciones y fístulas oroantrales: «evidencia insuficiente» comprobado por resumen secundario; no comprobé autores.
+- Parvini P y cols. Int J Implant Dent 2018;4:40; Visscher SH y cols. J Oral Maxillofac Surg 2010;68:1384-91; Egyedi P. J Maxillofac Surg 1977;5:241-4; Little RE y cols. Laryngoscope Investig Otolaryngol 2018;3:110-4; EPOS 2020 (Rhinology 2020;58 Suppl S29:1-464): referencias de memoria.
+- «Curación alta con tratamiento combinado»: sin cifra (no comprobada).
+- URL de la SECIB (secibonline.com) y NICE NG79: de memoria.
+
+75 Lesiones del nervio dentario inferior y del lingual
+- Plazos de Renton: retirar el implante en las primeras 24-36 h (Renton recomienda «en 30 h») y el material de endodoncia en 48 h: de memoria.
+- Renton T y cols. BJOMS 2005;43:7-12 (ensayo de coronectomía) y Leung YY, Cheung LK. OOOOE 2009;108:821-7: referencias y resultados de memoria; en el texto no se dan cifras.
+- Rood JP, Shehab BA. BJOMS 1990;28:20-5; Renton T, Yilmaz Z. IJOMS 2012;41:629-37; ICOP, Cephalalgia 2020;40:129-221: de memoria.
+- Frecuencia de lesiones por anestesia local («casos por decenas o cientos de miles de bloqueos», más con soluciones al 4 % en algunos registros): de memoria, dada sin cifra exacta.
+- Nervio lingual a la altura de la cresta o por encima «en una minoría»: de memoria (estudios anatómicos), sin cifra.
+- RCS England FDS, Parameters of care for mandibular third molar surgery (2020): no comprobé el año exacto de la edición vigente.
+- NICE TA1 (2000) y CG173: de memoria.
+
+76 Fracturas de mandíbula y del tercio medio facial
+- «Las series españolas describen un perfil parecido al europeo»: afirmación general, sin estudio español concreto comprobado. Lo mismo para las unidades del Reino Unido (versión inglesa).
+- Champy M y cols. J Maxillofac Surg 1978;6:14-21; Al-Moraissi EA, Ellis E. J Oral Maxillofac Surg 2015;73:482-93; Mundinger GS y cols. Craniomaxillofac Trauma Reconstr 2015;8:64-78; Le Fort R. Rev Chir Paris 1901: referencias de memoria.
+- «No hay beneficio en prolongar el antibiótico tras la cirugía»: de revisiones sistemáticas citadas de memoria.
+- Bloqueo intermaxilar 2-6 semanas; consolidación en ~6 semanas: datos de manual.
+- Teléfono 016 (España) y National Domestic Abuse Helpline 0808 2000 247 (Reino Unido); NICE NG232 (2023) y página NHS «Broken or dislocated jaw»: de memoria; URL de SECOM (secom.org) de memoria.

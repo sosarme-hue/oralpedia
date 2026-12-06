@@ -1,0 +1,47 @@
+Lote 031 – Datos que no pude verificar con fuente primaria (enfermedades 49-52: mucosa oral)
+
+Verificado por búsqueda web (resúmenes o resultados de búsqueda, no texto completo):
+- ONUSIDA, hoja informativa 2025 (datos de 2024): 40,8 millones de personas con VIH, 1,3 millones de nuevas infecciones, 630.000 muertes, 77 % en tratamiento. Existe una hoja de 2026 con datos preliminares de 2025 (40,9 millones); no se usó por ser preliminar.
+- Ministerio de Sanidad/CNE, informe de vigilancia VIH-sida (noviembre de 2025): 3.340 nuevos diagnósticos en 2024, 6,95/100.000, 51,1 % diagnóstico tardío.
+- Metanálisis de 2017 (PubMed 28684301) sobre lesiones orales con y sin TARGA: menos candidiasis, queilitis angular, herpes, leucoplasia vellosa y Kaposi; más hiperpigmentación. No comprobé autores ni revista (se cita sin ellos).
+- Pecci-Lloret MP y cols., J Clin Med 2023;12(20):6450 (Crohn): 19 artículos; úlceras, queilitis angular y gingivitis como hallazgos más frecuentes. Intervalo 0,5-37 % tomado de la literatura citada en resultados de búsqueda.
+- Granulomatosis orofacial infantil: ~40 % (40,4 %) desarrolla Crohn, según una revisión sistemática pediátrica (PMC4064096); no se cita en Fuentes por no haber comprobado autores y año.
+- Nieri M y cols., J Dent 2017 (PubMed 28688949): OR 5,69 defectos del esmalte y 3,79 aftas en celiaquía; volumen y páginas no comprobados.
+- OMS, WHO global anaemia estimates: key findings 2025: 30,7 % de mujeres de 15-49 años con anemia en 2023 (35,5 % embarazadas).
+- Melanoma oral: ~1-2 % de los melanomas y ~0,5 % de los cánceres orales; RARECARE supervivencia relativa a 5 años 40,6 % para melanomas de mucosas; series orales 12-15 %. Cifras de resúmenes y revisiones, no del texto original.
+
+49 Manifestaciones orales del VIH
+- Clasificación EC-Clearinghouse 1993 (J Oral Pathol Med 22:289-91): contenido de los grupos y referencia de memoria.
+- Tappuni AR, Oral Dis 2020;26 Suppl 1:22-7: referencia de memoria.
+- Herrera D y cols., J Clin Periodontol 2018;45 Suppl 20:S78-94: de memoria.
+- Guía de diagnóstico precoz del VIH del Ministerio de Sanidad (2014) y guías BHIVA/BASHH/BIA 2020 con la candidiasis oral y la leucoplasia vellosa como condiciones indicadoras: de memoria.
+- Guías consolidadas de la OMS 2021 sobre VIH: no comprobé la URL (se cita sin enlace).
+- Aumento de verrugas orales por VPH en la era del TAR y resultados de implantes similares a la población general en VIH controlado: de revisiones, sin cifra.
+- Sin cifra del Reino Unido (solo se menciona que UKHSA publica datos anuales).
+
+50 Manifestaciones orales de enfermedades digestivas
+- Singh P y cols., Clin Gastroenterol Hepatol 2018;16:823-36 (seroprevalencia 1,4 %, biopsia 0,7 %): de memoria.
+- Guía ESsCD 2019 (Al-Toma, UEG J 7:583-613) y ESPGHAN 2020 (Husby, JPGN 70:141-56): de memoria.
+- Pace F y cols., Aliment Pharmacol Ther 2008;27:1179-86 (reflujo y lesiones dentales): de memoria.
+- Lodi G y cols., Oral Dis 2010;16:601-12 (VHC y liquen plano): de memoria.
+- Guía ESGE de síndromes polipósicos (van Leerdam, Endoscopy 2019;51:877-95): de memoria.
+- Clasificación de Aine (grados I-IV) de los defectos del esmalte en la celiaquía: de manual.
+- Pioestomatitis vegetante, dieta sin cinamaldehído y benzoatos en la granulomatosis orofacial: de revisiones, sin cifras.
+- NICE NG20 (celiaquía): enlace no comprobado que siga activo.
+
+51 Manifestaciones orales de las carencias nutricionales
+- Devalia V y cols., Br J Haematol 2014;166:496-513 (guía BSH de cobalamina y folato): de memoria; no comprobé si hay una actualización posterior.
+- NICE NG239 (déficit de vitamina B12, 2024): número y URL de memoria.
+- Volkert D y cols., ESPEN geriatría, Clin Nutr 2019;38:10-47: de memoria.
+- Inclusión del noma en la lista de enfermedades tropicales desatendidas de la OMS en diciembre de 2023: de memoria, sin URL.
+- Signos orales por carencia (glositis de Hunter, lengua magenta en déficit de B2, escorbuto, cinc y gusto): de manual (Burket, Neville, Scully).
+- No hay cifras de déficit de B12 en España o el Reino Unido (se habla de forma cualitativa).
+
+52 Pigmentaciones de la mucosa oral
+- Meleti M y cols., OOOOE 2008;105:606-16; Kauzman A y cols., J Can Dent Assoc 2004;70:682-3: de memoria.
+- Mallone S y cols., Eur J Cancer 2012;48:1167-75 (RARECARE): referencia de memoria; la cifra de 40,6 % aparece en los resultados de búsqueda.
+- Bornstein SR y cols., guía de la Endocrine Society sobre insuficiencia suprarrenal primaria, JCEM 2016;101:364-89: de memoria.
+- Melanoma de mucosas de cabeza y cuello como T3 mínimo en AJCC 8.ª ed.: de memoria.
+- Melanosis del fumador: no encontré el estudio clásico de Axéll y Hedin; la relación con el número de cigarrillos y la regresión tras dejar de fumar se dan sin cifras.
+- Tatuaje de amalgama y mácula melanótica como lesiones focales más frecuentes en series de biopsias: de revisiones; una serie (Eur J Dent 2022) en mayores de 65 años situó la mácula melanótica en primer lugar.
+- Edad de diagnóstico del melanoma oral (50-70 años) y localización en paladar y encía superior: de manual.

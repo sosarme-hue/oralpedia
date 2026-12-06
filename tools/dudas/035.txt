@@ -1,0 +1,46 @@
+Lote 035 – Datos que no pude verificar con fuente primaria (enfermedades 65-68: patología de los maxilares y oncología)
+
+Nota general: el cupo compartido de búsquedas web se agotó tras la primera búsqueda. Solo se verificó por web la existencia del posicionamiento AAOMS 2022 (Ruggiero SL y cols., J Oral Maxillofac Surg 2022;80(5):920-943, doi 10.1016/j.joms.2022.02.008) y del suplemento SDCEP de marzo de 2024 sobre MRONJ (URL citada). Todo lo demás está escrito de memoria y debería comprobarse.
+
+65 Lesiones fibroóseas de los maxilares
+- Clasificación OMS 2022 (5.ª ed., vol. 9, IARC): lista de entidades de la tabla tal como la recuerdo; no comprobé el año de impresión (beta online 2022, libro quizá 2023-2024).
+- Vered M, Wright JM, Head Neck Pathol 2022;16:63-75: volumen y páginas de memoria.
+- Nelson BL, Phillips BJ, Head Neck Pathol 2019;13:466-75: de memoria.
+- Javaid MK y cols., Orphanet J Rare Dis 2019;14:139: de memoria. Datos atribuidos al consenso: afectación craneofacial en la «gran mayoría» de las formas poliostóticas (recuerdo ~90 %, no lo puse como cifra), transformación maligna < 1 %, no descompresión preventiva del nervio óptico.
+- Boyce AM, Collins MT, Endocr Rev 2020;41:345-70: de memoria.
+- MacDonald-Jankowski DS, Dentomaxillofac Radiol 2003;32:141-9 (florida) y 2008;37:350-60 (focal): referencias y la cifra «más del 80-90 % mujeres» de memoria.
+- «Displasia fibrosa = 5-7 % de los tumores óseos benignos»: cifra de manual, sin fuente primaria comprobada.
+- Neville: citado sin número de edición (no sé con seguridad si la 5.ª ed. es de 2023/2024).
+- Asociación del fibroma osificante con CDC73 (síndrome hiperparatiroidismo-tumor mandibular): conocimiento de manual.
+
+66 Osteonecrosis de los maxilares por medicamentos
+- Cifras de AAOMS 2022 para osteoporosis («por debajo del 0,05 % con bisfosfonatos y del 0,3 % con denosumab»): de memoria, no comprobadas en el texto del artículo.
+- Khan AA y cols., J Bone Miner Res 2015;30:3-23: incidencia 0,001-0,01 % (osteoporosis) y 1-15 % (oncología) de memoria.
+- «1-5 % en la mayoría de series oncológicas», «más de la mitad de los casos tras extracción», «mandíbula el doble que el maxilar»: estimaciones de revisiones, sin cifra exacta comprobada.
+- Yarom N y cols., J Clin Oncol 2019;37:2270-90 (MASCC/ISOO/ASCO): de memoria.
+- Beth-Tasdogan NH y cols., Cochrane 2022;7:CD012432: año y número de la actualización de memoria.
+- Hellstein JW y cols., JADA 2011;142:1243-51: de memoria.
+- Bedogni A y cols., posicionamiento italiano SIPMO-SICMF, Oral Dis 2024: citado sin volumen ni páginas (no comprobados).
+- Notas de seguridad de la AEMPS sobre bisfosfonatos y denosumab: existen según recuerdo; no las cité con fecha ni URL concreta (solo CIMA).
+- Recomendación de programar la cirugía al final del intervalo de denosumab: atribuida a AAOMS 2022 de memoria.
+
+67 Osteorradionecrosis
+- Incidencia «en torno al 2-8 %» con IMRT y «5-15 % o más» histórica: rangos aproximados de la literatura, no comprobados con una fuente concreta.
+- Nabil S, Samman N, Int J Oral Maxillofac Surg 2011;40:229-43 (incidencia ~7 % tras extracción en hueso irradiado): de memoria.
+- Peterson DE y cols., guía ISOO-MASCC-ASCO, J Clin Oncol 2024;42:1975-96: existencia, año y páginas de memoria; tampoco comprobé su postura exacta sobre PENTO («opción en casos seleccionados») ni sobre el oxígeno hiperbárico.
+- Watson E y cols., clasificación ClinRad, J Clin Oncol 2024;42:1922-33: de memoria.
+- HOPON (Shaw RJ y cols., Int J Radiat Oncol Biol Phys 2019;104:530-9) y ORN96 (Annane D y cols., J Clin Oncol 2004;22:4893-900): resultados y referencias de memoria.
+- Notani K y cols., Head Neck 2003;25:181-6; Marx 1983; Delanian y Lefaix 2004: de memoria.
+- Umbral de riesgo «por encima de unos 60 Gy» y «al menos 2 semanas» entre extracción y radioterapia: cifras de consenso habituales, no comprobadas en la guía vigente.
+- «Hasta un tercio o más de los casos espontáneos»: estimación aproximada.
+- Guía RCS England/BSDH 2018 sobre manejo oral del paciente oncológico: año de la última actualización de memoria.
+
+68 Mucositis oral por tratamiento oncológico
+- Elad S y cols., Cancer 2020;126:4423-31 (MASCC/ISOO 2020): recomendaciones resumidas de memoria (crioterapia en 5-FU en bolo y melfalán; fotobiomodulación en TPH y RT de cabeza y cuello; bencidamina en RT a dosis moderadas; palifermina en TPH autólogo con ICT; en contra de clorhexidina para prevención en RT de cabeza y cuello y de glutamina IV en TPH; morfina 0,2 % y doxepina para el dolor). No comprobé si existe una actualización posterior a 2020.
+- Zadik Y y cols. 2019 y Hong CHL y cols. 2019 (Support Care Cancer 27): páginas de memoria.
+- Peterson DE y cols., ESMO, Ann Oncol 2015;26(supl 5):v139-51: de memoria; cifra «20-40 % con quimioterapia convencional» atribuida a esta guía sin comprobar.
+- Proporción de mucositis grave en RT de cabeza y cuello («más de la mitad con quimiorradioterapia»): estimación aproximada de revisiones.
+- SWISH (Rugo HS y cols., Lancet Oncol 2017;18:654-62): 2 % frente a 33 % histórico, de memoria.
+- Sonis ST, Nat Rev Cancer 2004;4:277-84: de memoria.
+- Escala OMS (WHO handbook 1979) y CTCAE v5.0 (2017): de memoria.
+- Guías UKOMiC (mencionadas sin edición ni año en el texto, no citadas en fuentes).

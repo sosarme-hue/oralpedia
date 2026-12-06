@@ -1,0 +1,36 @@
+Dudas y datos no verificados del lote 032 (fichas 53-56 de enfermedades, glándulas salivales)
+Verificado por búsqueda web: prevalencia de boca seca 22 % (Agostini 2018); EPISER 2016 Sjögren 0,33 % / 0,25 % primaria / ~125.000 casos / 50 % sin diagnosticar (Narváez, Sci Rep 2020, DOI 10.1038/s41598-020-67462-z); ianalumab: designación Breakthrough FDA 16-01-2026 y solicitudes previstas desde 2026 (no se encontró aprobación); parotiditis España 2022 = 2.132 casos (4,50/100.000), pico 2013 = 13.944 (29,93/100.000), informe CNE dic. 2024 (2005-2023); sialolitiasis sintomática 30-60/millón/año, 80-90 % submandibular.
+
+53 Xerostomía e hiposalivación
+- Cifras del ensayo PARSPORT (xerostomía grado ≥2 a 12 meses: 74 % vs 38 %): de memoria, no comprobadas en el artículo.
+- "Más de 50 principios activos" en Wolff et al. 2017 (Drugs R D): cifra aproximada de memoria; volumen/páginas 17(1):1-28 no comprobados.
+- Paginación de Mercadante 2021 (J Clin Oncol 39(25):2825-43), Furness 2011/2013 y Davies 2015 (números CD) citados de memoria.
+- Thomson 1999 Community Dent Health 16(1):12-7: de memoria.
+- Que la pilocarpina oral esté autorizada en España para Sjögren además de para xerostomía posradioterapia (ficha técnica de Salagen): no comprobado en CIMA. Cevimelina no comercializada en España/UK: de memoria.
+- Burket's Oral Medicine 13.ª ed. 2021: edición/año no comprobados.
+- No se encontró una cifra española específica de prevalencia de xerostomía; se omitió.
+
+54 Enfermedad de Sjögren
+- Recomendación de la nomenclatura "enfermedad de Sjögren": no se localizó el documento de consenso concreto; se redactó de forma genérica.
+- Metaanálisis Qin 2015 (61/100.000; razón M/H ~10:1) y riesgo relativo de linfoma ~19 (Zintzaras 2005: 18,8): de memoria.
+- Riesgo de bloqueo cardiaco congénito 1-2 % con anti-Ro: cifra habitual, no comprobada en fuente concreta.
+- Resultados de NEPTUNUS-1/2 en detalle (magnitud del efecto) no comprobados; solo se afirma mejoría frente a placebo. Estado regulatorio en EMA/AEMPS a dic. 2026 desconocido.
+- Zero DT et al. JADA 2016;147(4):295-305 y Seror 2010: referencias de memoria.
+- Afirmación sobre éxito aceptable de implantes en Sjögren: genérica, sin cifra.
+
+55 Cálculos salivales
+- Dato de Iro et al. 2009 de conservación glandular >95 %: de memoria, no comprobado en el artículo.
+- Tamaños máximos para extracción endoscópica (4-5 mm submandibular, 3 mm parótida): cifras orientativas de la literatura de sialoendoscopia, no comprobadas en una fuente concreta.
+- Atienza y López-Cedrún 2015 (Br J Oral Maxillofac Surg 53(6):507-19): referencia de memoria.
+- Proporción parotídea 5-20 % y asociación con tabaco/gota: rangos generales de revisiones, no verificados uno a uno.
+- Neville, Oral and Maxillofacial Pathology, 5.ª ed., 2023: año de edición no comprobado.
+- Se encontró una revisión sistemática de 2023 (Egypt J Otolaryngol) con éxito ~95,5 % de la cirugía asistida por sialoendoscopia, pero no se citó por no poder verificar autores.
+
+56 Sialoadenitis y parotiditis
+- Datos nacionales de paperas de 2023 y 2024 no localizados (solo 2022); no se citan.
+- Uso de la cepa Rubini en algunas comunidades 1993-1999: de memoria.
+- Efectividad de dos dosis 88 % (32-95 %) según CDC: de memoria, no comprobado en la página de los CDC.
+- Exclusión de 5 días tras el inicio de la hinchazón: según protocolos de vigilancia (RENAVE/CDC), no comprobado en el protocolo español vigente.
+- Calendario: triple vírica a los 12 meses y 3-4 años en España (no comprobada la edición vigente 2026). En la versión inglesa se evitó detallar el calendario del Reino Unido por posibles cambios (MMRV) en 2026.
+- Garavello 2018 (Int J Pediatr Otorhinolaryngol 112:151-7), Brook 2003 y Hviid 2008 (Lancet 371:932-44): referencias de memoria.
+- Parotiditis recurrente juvenil como segunda causa de inflamación parotídea infantil: afirmación habitual en revisiones, sin fuente concreta.
