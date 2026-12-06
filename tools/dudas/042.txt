@@ -1,0 +1,54 @@
+Lote 042 – Datos que no pude verificar con fuente primaria (enfermedades 93-96: ortodoncia y desarrollo, odontopediatría)
+Búsquedas web: 0 realizadas con éxito. El cupo compartido de búsquedas ya estaba agotado al empezar el lote, así que todo lo siguiente procede de memoria (o de cifras ya usadas en otras fichas de Oralpedia) y conviene comprobarlo.
+
+Datos tomados de otras fichas ya publicadas de Oralpedia (no verificados de nuevo aquí):
+- OMS, Global Oral Health Status Report 2022: 514 millones de niños con caries en dientes temporales.
+- Encuesta de Salud Oral en España 2020 (Bravo Pérez y cols., RCOE 2020;25(4):12-69): caries en uno de cada tres niños de 5-6 años, estable respecto a 2015, unos 3 de cada 10 dientes temporales cariados tratados.
+- OHID, encuesta de salud oral de niños de 5 años 2024 (Inglaterra): 22,4 % con caries en dentina.
+- Pautas de pasta fluorada (1.000 ppm hasta 6 años, grano de arroz <3, guisante 3-6; 1.450 ppm después).
+
+93 Anomalías de forma y tamaño de los dientes
+- Hua F y cols., Am J Orthod Dentofacial Orthop 2013;144:97-109: prevalencia del lateral conoide 1,8 %, mayor en mujeres y en poblaciones asiáticas. De memoria.
+- Alani y Bishop, Int Endod J 2008;41:1123-36: dens invaginatus 0,3-10 %. De memoria (volumen y páginas incluidos).
+- Levitan y Himel, J Endod 2006;32:1-9: dens evaginatus hasta 1-4 % en poblaciones asiáticas. De memoria.
+- Fusión/geminación 0,5-2,5 % en temporales y 0,1-0,2 % en permanentes: cifra clásica de tratados, sin fuente primaria concreta.
+- Jafarzadeh y cols., Int Endod J 2008;41:375-88 (taurodontismo): cita de memoria; no di cifra.
+- Oehlers 1957 (Oral Surg Oral Med Oral Pathol 10:1204-18) y Brook 2009 (Arch Oral Biol 54 Suppl 1:S3-17): referencias de memoria.
+- Neville, Oral and Maxillofacial Pathology, 5.ª ed. 2023, y McDonald and Avery's, 11.ª ed. 2022: no comprobé el año exacto de estas ediciones.
+- Asociación de taurodontismo con Klinefelter, amelogénesis imperfecta y síndrome tricodento-óseo; genes MSX1, PAX9 y WNT10A: conocimiento general, sin fuente concreta.
+
+94 Hábitos orales
+- Doğramacı y Rossi-Fedele, JADA 2016;147:926-34: asociación de la succión no nutritiva con mordida abierta, mordida cruzada posterior, resalte aumentado y clase II. Citado de forma cualitativa, de memoria.
+- Warren y Bishara, AJO-DO 2002;121:347-56 (cohorte de Iowa): efecto de los hábitos más allá de 3-4 años; cualitativo, de memoria.
+- Borrie y cols., Cochrane 2015 CD008694: aparatos e intervenciones psicológicas más eficaces que nada, evidencia de baja calidad. De memoria; no comprobé si hay actualización posterior.
+- Marcus y cols., Pediatrics 2012;130:576-84 (guía AAP de apnea del sueño infantil): prevalencia 1-5 % y adenoamigdalectomía como primera línea. De memoria.
+- Moon y cols., Pediatrics 2022;150:e2022057990 (AAP sueño seguro): chupete para dormir, retrasarlo en lactancia materna hasta que esté establecida. De memoria.
+- Jaafar y cols., Cochrane 2016 CD007202 (chupete y lactancia): citado sin cifras.
+- «Muchas recomendaciones pediátricas aconsejan reducir el chupete a partir del año y retirarlo antes de los 2-3 años»: formulación genérica; no verifiqué el documento concreto de la AEP.
+- Evidencia limitada de la terapia miofuncional y ausencia de pruebas del «mouth taping» en niños: valoración general, sin fuente citada.
+- AAPD, documento de manejo de la dentición en desarrollo: título de memoria; citado como «edición vigente».
+
+95 Recidiva tras la ortodoncia
+- Little, Wallen y Riedel, Am J Orthod 1981;80:349-65: a 10 años sin retención, alineación insatisfactoria en >70 % (satisfactoria <30 %). De memoria.
+- Little, Riedel y Årtun, AJO-DO 1988;93:423-8: el apiñamiento sigue aumentando de 10 a 20 años. De memoria.
+- Little 1975 (índice de irregularidad, Am J Orthod 68:554-63): de memoria.
+- Reitan 1967 (Am J Orthod 53:721-45) y tiempos de reorganización (ligamento 3-4 meses, fibras gingivales 4-6 meses, supracrestales >1 año): de memoria y de Proffit.
+- Littlewood y cols., Cochrane 2016 CD002283: no comprobé si existe una actualización posterior (creo que podría haber una de 2023); conviene revisarlo y, si existe, citarla.
+- Rowland y cols., AJO-DO 2007;132:730-7 (termoformado frente a Hawley): de memoria.
+- Edwards 1988 (AJO-DO 93:380-7), fibrotomía: de memoria.
+- Harradine y cols., Br J Orthod 1998;25:117-22 y Zawawi y Melis 2014 (ScientificWorldJournal 2014:615429): de memoria.
+- Eficacia similar del uso nocturno frente al uso a tiempo completo del retenedor removible: descrito sin cita concreta.
+- Recomendación de retención a largo plazo o indefinida de la British Orthodontic Society: no verificada en un documento concreto.
+
+96 La dentición temporal y sus problemas
+- Petti, Glendor y Andersson, Dent Traumatol 2018;34:71-86: prevalencia de traumatismos en dentición temporal 22,7 %. De memoria.
+- Hipomineralización de segundos molares temporales en torno al 7 % (revisión sistemática de 2022; creo que McCarra y cols., Int J Paediatr Dent): no la cité en la lista de fuentes por no estar seguro de la referencia.
+- Agenesias en dentición temporal <1 %: cifra clásica de tratados, sin fuente primaria.
+- Tabla de edades de erupción y exfoliación: rangos orientativos de memoria (tipo ADA/tratados); conviene cotejarla con la ficha «calendario de erupción dental».
+- Massignan y cols., Pediatrics 2016;137:e20153501 (síntomas de la erupción): de memoria.
+- Innes y cols., Cochrane 2015 CD005512 (coronas preformadas): conclusiones de memoria; no comprobé si hay actualización.
+- Day y cols., guía IADT 2020 de dentición temporal, Dent Traumatol 2020;36:343-59: páginas de memoria.
+- Toumba y cols., EAPD 2019 (Eur Arch Paediatr Dent 20:507-16): páginas de memoria.
+- Advertencia de la FDA (diciembre de 2018) sobre collares de dentición y no uso de benzocaína en menores de 2 años: de memoria, sin URL.
+- «Sin azúcar en los dos primeros años, en línea con la OMS»: formulación general; no comprobé el documento concreto de la OMS.
+- Título exacto de la política de la AAPD sobre caries de la primera infancia: de memoria.

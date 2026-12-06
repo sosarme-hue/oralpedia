@@ -1,0 +1,50 @@
+Lote 041 – Datos que no pude verificar con fuente primaria (enfermedades 89-92: ortodoncia y desarrollo)
+Búsquedas web: 0 realizadas. El cupo compartido de búsquedas estaba agotado desde la primera consulta, así que ningún dato se comprobó en la web en este lote.
+
+Reutilizado de fichas o lotes anteriores en los que sí se verificó por búsqueda web (resúmenes):
+- Alhammadi MS y cols., Dental Press J Orthod 2018: clase III 5,93 % en dentición permanente y 3,98 % en mixta; rango 1-20 % (lote 039). Páginas de memoria.
+- Khalaf K y cols., J Orthod 2014;41:299-316 (PubMed 25404667): 6,4 %, más en mujeres, 81,6 % leves, dientes más afectados (lote anterior).
+- Benson PE y cols., Cochrane 2021;12:CD012851: extracción del canino de leche, evidencia de certeza baja (ficha de síntomas 23).
+- RCS England, guía del canino palatino ectópico, revisión 2022 con correcciones de 2023, prevalencia ~1,5 % (ficha de síntomas 23). URL tomada de esa ficha.
+- ISO 10394:2023 (lote anterior).
+
+89 Prognatismo y clase III
+- Mandall N y cols. 2010 (J Orthod 37:149-61) y 2016 (J Orthod 43(3):164-75): autores, volumen y páginas de memoria. La cifra «aproximadamente un tercio frente a dos tercios» de necesidad de cirugía a 6 años es de memoria (recuerdo ~36 % frente a ~66 %); no verificada.
+- Watkinson S y cols., Cochrane 2013 CD003451: conclusiones resumidas de memoria; no comprobé si existe una actualización posterior.
+- De Clerck H y cols., AJODO 2010;138:577-81 (anclaje óseo): de memoria.
+- Vilas R y cols., Ann Hum Biol 2019;46(7):553-61 («mandíbula de los Habsburgo» y consanguinidad): de memoria.
+- Mayor frecuencia en el este de Asia: de manual (Proffit), sin cifra.
+- Edad habitual de la cirugía ortognática (17-18 años en mujeres, algo más tarde en varones) y eficacia de la mentonera: de manual, no verificadas.
+- Brook y Shaw 1989 (IOTN) y Angle 1899: datos bibliográficos tomados de la ficha 84.
+- URL de SECOM CyC (secomcyc.org): tomada de otras fichas, no comprobada.
+
+90 Caninos incluidos y dientes retenidos
+- «Aproximadamente el doble de frecuente en mujeres» y predominio palatino en europeos/vestibular en asiáticos: de memoria, sin cifra.
+- Ericson y Kurol 1988 (Eur J Orthod 10:283-95): se dice «la mayoría» de los caninos se normalizaron (recuerdo ~78 %), sin cifra; condición «no supera la mitad de la raíz del lateral»: de memoria.
+- Ericson y Kurol 2000 (38 % de laterales con reabsorción): de lote anterior, referencia de memoria.
+- Becker 1981 (Angle Orthod 51:24-9), Peck 1994 (Angle Orthod 64:249-56), Becker, Orthodontic Treatment of Impacted Teeth 3.ª ed. 2012: de memoria.
+- Parkin N y cols., Cochrane 2017 CD006966 (exposición abierta frente a cerrada): autores, año y conclusión de memoria. Se eliminó la mención a un ensayo multicéntrico británico por no poder comprobarla.
+- Revaluar a los 12 meses tras la extracción del canino de leche; duración de la ortodoncia de 1,5 a 3 años: de memoria (guía RCS y manuales).
+- SEDENTEXCT, Radiation Protection 172 (2012): de memoria.
+- PTH1R en el fallo primario de erupción: de memoria.
+
+91 Agenesias dentales
+- Polder BJ y cols. 2004: rango europeo «4,5-6,5 %» con más en mujeres; recuerdo ~4,6 % en hombres y ~6,3 % en mujeres; no verificado.
+- Oligodoncia «1-2 por mil» (recuerdo 0,14 % de Polder): no verificado.
+- Agenesia de terceros molares «una de cada cinco personas» (Carter y Worthington, J Dent Res 2015;94(7):886-94, ~22 %): de memoria.
+- Agenesias en dentición temporal «≈0,5 % o menos»: de memoria.
+- Genes (MSX1, PAX9, WNT10A, AXIN2, EDA/EDAR) y Lammi 2004 (Am J Hum Genet 74:1043-50): de memoria.
+- Bjerklin y Bennett 2000 (Eur J Orthod 22:245-55): de memoria; se describe sin cifras.
+- Kern M y cols., J Dent 2017;65:51-5 (puentes adhesivos de circonio a 10 años): de memoria; se dice «buena supervivencia» sin cifra.
+- Hobkirk JA y cols., Hypodontia: A Team Approach to Management (año 2011 de memoria; puede ser 2010).
+- Ensayo de fase 1 del anticuerpo anti-USAG-1 iniciado en Japón en 2024: de memoria (recuerdo Hospital Universitario de Kioto, septiembre de 2024); no verificado.
+- Prótesis desde los 3-5 años en displasia ectodérmica; implantes no antes de los 18-20 años: de manual.
+- Cobertura pública en España «limitada y variable por comunidades» y servicios hospitalarios de hipodoncia del NHS: formulación general, no verificada.
+- McDonald and Avery 11.ª ed.: otras fichas la datan en 2021 y otras en 2022; aquí se usa 2021.
+
+92 Dientes supernumerarios
+- Prevalencias 0,1-3,8 % (permanente) y 0,3-0,8 % (temporal), razón varones/mujeres ~2:1, ~90 % en el maxilar: rangos clásicos de las revisiones citadas, de memoria.
+- Rajab y Hamdan 2002 (Int J Paediatr Dent 12:244-54), Anthonappa y cols. 2013 (Eur Arch Paediatr Dent 14:279-88), Garvey y cols. 1999 (J Can Dent Assoc 65:612-6): datos bibliográficos de memoria.
+- Guía RCS «Management of unerupted maxillary incisors» (Yaqoob y cols.): se cita sin año ni URL por no haber podido comprobar la edición vigente (recuerdo 2010, actualizada hacia 2016).
+- «Más de la mitad de los incisivos salen solos en 6-18 meses tras la extracción» y momento quirúrgico (6-9 años): formulación prudente de memoria; las series dan cifras muy variables.
+- Síndromes asociados (tricorrinofalángico, Ehlers-Danlos, Nance-Horan): de memoria.

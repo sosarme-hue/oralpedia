@@ -1,0 +1,42 @@
+Lote 046 – Datos que no pude verificar con fuente primaria (enfermedades 109-112: ATM y dolor orofacial)
+Búsquedas web: 0 realizadas con éxito. El cupo compartido de búsquedas ya estaba agotado al empezar este lote, así que todas las cifras, referencias bibliográficas (autores, revista, año, volumen, páginas) y URL proceden de memoria. No se ha incluido ningún DOI. Se ha preferido redactar de forma cualitativa cuando no había seguridad.
+
+Comunes a las cuatro fichas
+- Schiffman E y cols., DC/TMD, J Oral Facial Pain Headache 2014;28:6-27: datos de validez citados de memoria (mialgia S 0,90/E 0,99; desplazamiento con reducción S 0,34/E 0,92; sin reducción con limitación S 0,80/E 0,97; enfermedad articular degenerativa S 0,55/E 0,61; subluxación S 0,98/E 1,00). Presión de palpación «alrededor de 1 kg».
+- Manfredini D y cols., OOOOE 2011;112:453-62: grupo I ~45 % pacientes / ~10 % población (9,7 %); grupo II ~41 % / ~11 %; grupo III ~30 % / ~3 % (2,6 %). De memoria.
+- Valesan LF y cols., Clin Oral Investig 2021;25:441-53: TTM 31 % adultos y 11 % niños-adolescentes; desplazamiento del disco con reducción como TTM más prevalente en adultos. De memoria.
+- ICOP 1.ª ed., Cephalalgia 2020;40:129-221: volumen y páginas de memoria; corte agudo/crónico en 3 meses de memoria.
+- Busse JW y cols., BMJ 2023;383:e076227: no pude leer las recomendaciones. Se describe de forma genérica que las recomendaciones más favorables fueron para TCC con relajación/biorretroalimentación, movilización por terapeuta, terapia manual de puntos gatillo y ejercicio supervisado; no se detalla la fuerza exacta de cada recomendación ni lo que se desaconseja.
+- Durham J y cols., BMJ 2015;350:h1154; Okeson 8.ª ed. 2019; ICOP; NIDCR (URL https://www.nidcr.nih.gov/health-info/tmd) y NICE CKS (URL https://cks.nice.org.uk/topics/temporomandibular-disorders-tmds/): URL no comprobadas.
+- Cifra del NIDCR de dolor por TTM «5-12 %» de la población: de memoria.
+- No hay datos de prevalencia específicos de España ni del Reino Unido; se indica así en las fichas. SEDCYDO citada como sociedad española de referencia (nombre completo de memoria).
+
+109 Dolor miofascial masticatorio
+- Slade GD y cols., J Pain 2013;14(12 Suppl):T20-32 (OPPERA): incidencia ~4 % al año (3,9 %). De memoria.
+- Hallazgos de OPPERA sobre factores predictores (sensibilidad al dolor, síntomas somáticos, estrés, parafunciones): descritos cualitativamente.
+- Riley P y cols., Health Technol Assess 2020;24(7):1-224 (férulas, evidencia de baja calidad): referencia y conclusión de memoria.
+- Koh H, Robinson PG, Cochrane 2003, CD003812 (ajuste oclusal sin beneficio): de memoria.
+- Lobbezoo F y cols., J Oral Rehabil 2018;45:837-44: de memoria.
+- Toxina botulínica: «no tiene esta indicación en ficha técnica» en España (y «not licensed» en la versión inglesa) y pérdida ósea condilar en estudios de imagen: de memoria, no comprobado en CIMA.
+- Predominio femenino «unas dos veces»: aproximación habitual de la literatura, sin fuente concreta.
+
+110 Desplazamiento del disco de la ATM
+- Katzberg RW y cols., J Oral Maxillofac Surg 1996;54:147-53: «alrededor de un tercio» de asintomáticos con disco desplazado (33 %). De memoria.
+- Schiffman EL y cols., J Dent Res 2007;86:58-63: cuatro estrategias en bloqueo cerrado sin diferencias; seguimiento a 18 meses citado de memoria.
+- Nitzan DW y cols., J Oral Maxillofac Surg 1991;49:1163-7 (artrocentesis): de memoria.
+- Utilidad de la ecografía y de la maniobra de reducción manual del disco: descritas cualitativamente.
+
+111 Artrosis y artritis de la ATM
+- Afectación de la ATM en la AIJ «desde alrededor del 40 % hasta más del 70 %» según técnica y población: rango aproximado de memoria; las series publicadas varían mucho.
+- Afectación frecuente en la artritis reumatoide: descrita sin cifras.
+- Stoustrup P y cols., J Rheumatol 2017;44:326-33 (recomendaciones de exploración orofacial en AIJ): autores, volumen y páginas de memoria.
+- Curso autolimitado («fase de quemado») de la artrosis: descrito cualitativamente sin cita específica.
+- Resultados de la prótesis total de ATM: descritos cualitativamente («mejoras importantes en las series»).
+- Neville BW y cols., Oral and Maxillofacial Pathology, 4.ª ed., 2016: de memoria.
+
+112 Luxación y bloqueo mandibular
+- Prechel U, Ottl P, Ahlers OM, Neff A. Dtsch Arztebl Int 2018;115:59-64: referencia y conclusión (reducción manual primero, cirugía para recidiva/crónica, evidencia baja) de memoria.
+- Lowery LE y cols., J Emerg Med 2004;27:167-70 (técnica de pivote de muñeca): de memoria.
+- Inyección de sangre autóloga, toxina botulínica en pterigoideo lateral, esclerosantes, eminectomía, técnica de Dautrey: eficacia descrita cualitativamente, sin cifras.
+- Predominio en mujeres y en personas con enfermedad neurológica: descrito cualitativamente; no hay datos de incidencia fiables.
+- SECOM CyC, URL https://secom.org/ tomada de la ficha 76 ya publicada.

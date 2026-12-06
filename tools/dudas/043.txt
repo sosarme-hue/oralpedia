@@ -1,0 +1,38 @@
+Lote 043 - datos que no se pudieron verificar (la búsqueda web no estuvo disponible en esta sesión: cupo agotado; todo se redactó con conocimiento previo y se citó de forma prudente)
+
+97 erupcion-dental-sintomas-y-mitos / teething-symptoms-and-myths
+- Massignan 2016 (Pediatrics 137(3):e20153501): prevalencia global de signos/síntomas «alrededor del 70 %»; no se comprobaron las cifras exactas por síntoma (por eso no se dan).
+- Macknin 2000: ventana de síntomas «unos 4 días antes y 3 después» de la erupción y n = 125; páginas 747-52.
+- Wake, Hesketh y Lucas 2000 (Pediatrics 106:1374-9): referencia bibliográfica exacta.
+- Avisos FDA: benzocaína (mayo 2018), collares de dentición (diciembre 2018), lidocaína viscosa (2014), homeopáticos con belladona (2016-2017): títulos literales de los comunicados no verificados; no se pusieron URL.
+- MHRA 2009 sobre salicilato de colina en menores de 16 años: año no verificado.
+- URL NHS «baby-teething-symptoms»: ruta no comprobada.
+- Calendario de erupción (rangos de meses): valores orientativos de manual (AAPD/ADA), no contrastados con una tabla concreta.
+- McDonald and Avery, 11.ª ed., año 2022 (podría ser 2021).
+
+98 caries-en-dientes-temporales-tratamiento / treating-decay-in-baby-teeth
+- ESO España 2020: «1 de cada 3 niños de 5-6 años con caries» y «3 de cada 10 dientes temporales cariados tratados» (tomado de la ficha 02 ya publicada, sin reverificar).
+- Inglaterra 22,4 % de niños de 5 años con caries (NDEP 2024), tomado de la ficha 02.
+- FiCTION (Innes 2020, J Dent Res 99:36-43): >1.100 niños, 72 consultas, «alrededor de 4 de cada 10» con dolor o infección en los tres grupos; seguimiento ~3 años.
+- Innes 2011 (coronas Hall, 5 años): resultado cualitativo; no se dieron porcentajes.
+- Santamaría 2014: que las coronas Hall tuvieran menos fracasos que el control no restaurador y el convencional (resultado a 1 año).
+- Fung 2018: mejor detención con SDF 38 % semestral.
+- Cochrane Smaïl-Faugeron 2018 (MTA probablemente el mejor material de pulpotomía) y Cochrane Innes 2015 (coronas preformadas): conclusiones resumidas de memoria.
+- Qué tratamientos de dientes temporales cubre la ampliación de la cartera de 2022 en cada comunidad: no verificado (se dejó genérico).
+- Amalgama: prohibición en dientes temporales desde julio de 2018 (Reglamento 2017/852) en la UE y en el Reino Unido; prohibición general UE desde 1-1-2025 con excepciones (Reglamento 2024/1849).
+- Barniz de flúor «al menos dos veces al año desde los 3 años» en Delivering Better Oral Health.
+
+99 traumatismos-en-dientes-temporales / injuries-to-baby-teeth
+- Petti 2018: 22,7 % en dentición temporal y «más de 1.000 millones» de personas; páginas 71-86.
+- Pico de edad 1-3 años y predominio de luxaciones: según guía IADT 2020 (parte 3), de memoria.
+- Detalles de tratamiento por lesión (IADT 2020 parte 3), incluidos clorhexidina con gasa una semana y férula de 4 semanas en fractura alveolar: resumidos de memoria.
+- Calendario de revisiones (1 semana, 6-8 semanas, 1 año): orientativo.
+- Referencia AAPD combinada (trauma / maltrato): títulos exactos de los capítulos no verificados.
+- Andreasen 5.ª ed., año 2019 (podría figurar como 2018).
+
+100 traumatismos-en-dientes-permanentes-jovenes / injuries-to-young-permanent-teeth
+- Petti 2018: ~15 % en dentición permanente y ~18 % a los 12 años.
+- Rango de edad de máxima frecuencia (7-12 años) y predominio masculino: aproximados.
+- Pautas IADT 2020 (partes 1 y 2): tiempos de férula (2 semanas avulsión, subluxación y extrusión; 4 semanas luxación lateral, fractura radicular y alveolar; hasta 4 meses fractura cervical), manejo de la intrusión por grados y endodoncia en 2 semanas en dientes maduros reimplantados: de memoria.
+- Calendario de revisiones (2 y 4 semanas, 3 y 6 meses, 1 año, anual 5 años): orientativo, varía según la lesión.
+- Umbral de resalte «más de 3-4 mm» como factor de riesgo.

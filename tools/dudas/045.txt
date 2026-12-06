@@ -1,0 +1,45 @@
+Lote 045 – Datos que no pude verificar con fuente primaria (enfermedades 105-108: prótesis, hueso maxilar y ATM)
+Búsquedas web: 0 realizadas. El cupo compartido de búsquedas estaba agotado al empezar (límite de la sesión alcanzado), así que no pude comprobar nada en la web. Todo lo siguiente procede de mi memoria o de datos ya citados en otras fichas de Oralpedia (que tampoco he podido contrastar). Conviene verificarlo antes de publicar.
+
+General (todas las fichas)
+- OMS, Global Oral Health Status Report 2022: unos 350 millones de desdentados totales, 7 % de los mayores de 20 años y 23 % de los mayores de 60 (cifra que ya usa boca-y-salud/la-salud-oral-en-el-mundo). URL de la OMS de memoria.
+- Encuesta de Salud Oral en España 2020 (Bravo Pérez y cols., RCOE 2020;25(4):12-69): no di la cifra de edentulismo en 65-74 años porque no la recuerdo con seguridad; solo se afirma de forma cualitativa que ha bajado y que muchos mayores llevan prótesis removible.
+- Adult Dental Health Survey 2009 (Reino Unido): edentulismo 37 % en 1968 y 6 % en 2009 (fichas EN 106 y 107), de memoria.
+- URL del NHS (Dentures; TMD) y de NICE CKS (temporomandibular-disorders-tmds) y NIDCR (health-info/tmd): rutas de memoria.
+
+105 Estomatitis protésica
+- Gendreau y Loewy, J Prosthodont 2011;20:251-60: prevalencia 15-70 % (coincide con otras fichas), páginas de memoria.
+- Newton AV, Br Dent J 1962;112:357-60 (clasificación de Newton): referencia de memoria.
+- Felton D y cols., guía ACP de cuidado de prótesis completas, J Am Dent Assoc 2011;142(Suppl 1):1S-20S: de memoria (también publicada en J Prosthodont 2011).
+- Yarborough A y cols., J Prosthodont 2016;25:288-301 (tratamiento de la estomatitis protésica): de memoria.
+- Iinuma T y cols., J Dent Res 2015;94(3 Suppl):28S-36S (dormir con la prótesis y neumonía): de memoria.
+- MHRA Drug Safety Update sobre miconazol gel oral y warfarina: año 2016 de memoria (ficha EN).
+- Más frecuencia en mujeres y en residencias: descrito de forma cualitativa.
+- Microondas para desinfectar prótesis y clorhexidina: descritos sin cifras.
+
+106 Problemas con la dentadura postiza
+- Consensos de McGill (Feine y cols., Gerodontology 2002;19:3-4) y de York (Thomason y cols., Br Dent J 2009;207:185-6): de memoria.
+- Duración orientativa de una prótesis completa «5-10 años»: dato orientativo de la literatura de prótesis, sin fuente concreta comprobada.
+- Úlceras por prótesis que curan en 7-10 días tras el retoque: orientativo.
+- Cremas adhesivas con zinc y neuropatía por déficit de cobre; comunicación de la FDA de 2011 y retirada del zinc por los fabricantes: de memoria; se cita la FDA sin URL concreta.
+- Cobertura en España (cartera común sin prótesis en adultos; ayudas autonómicas) y en Reino Unido (prótesis en la banda de copago del NHS): de forma general, sin comprobar cambios recientes.
+
+107 Reabsorción del hueso maxilar tras perder dientes
+- Tan WL y cols. 2012: 3,79 mm horizontal (29-63 %) y 1,24 mm vertical (11-22 %) a 6 meses; porcentajes de memoria (la cifra en mm coincide con boca-y-salud/el-periodonto).
+- Schropp y cols. 2003 (IJPRD 23:313-23): 50 % de la anchura en 12 meses, dos tercios en 3 meses: de memoria.
+- Araújo y Lindhe 2005 (J Clin Periodontol 32:212-8), Atwood 1971 (J Prosthet Dent 26:266-79), Tallgren 1972 (J Prosthet Dent 27:120-32; mandíbula anterior ≈ 4 veces más pérdida que el maxilar), Cawood y Howell 1988 (Int J Oral Maxillofac Surg 17:232-6): de memoria.
+- Avila-Ortiz y cols., J Clin Periodontol 2019;46(Suppl 21):195-223 y Cochrane de Atieh y cols. 2021 (CD010176; año, número 4 y certeza baja/muy baja): de memoria.
+- Asociación de tabaco, osteoporosis y diabetes con más reabsorción: descrita como de calidad variable, sin cifras.
+- Lindhe's, 7.ª ed. 2021: de memoria.
+
+108 Trastornos temporomandibulares
+- Valesan y cols. 2021 (31 % adultos, 11 % niños y adolescentes; desplazamiento del disco con reducción ≈ 19 %): coincide con sintomas/dolor-o-chasquido-en-la-mandibula, sin verificar.
+- Zieliński y cols., J Clin Med 2024;13:1365: prevalencia global ≈ 34 % y Europa 29 %; la cifra global y el número de artículo son de memoria.
+- OPPERA (Slade y cols. 2016): incidencia de TTM doloroso ≈ 4 % al año, de memoria.
+- Busse JW y cols., BMJ 2023;383:e076227: se resume de forma general (prioriza TCC, ejercicio supervisado y terapia manual; desaconseja intervenciones irreversibles). No pude comprobar el detalle de qué recomendaciones son fuertes o condicionales ni la lista exacta de intervenciones desaconsejadas.
+- Riley P y cols., Br Dent J 2020;228:191-7 (férulas): de memoria.
+- Koh H, Robinson PG, Cochrane 2003, CD003812 (ajuste oclusal sin pruebas de beneficio): de memoria.
+- ICOP 2020, Cephalalgia 40:129-221: de memoria.
+- Apertura normal «por encima de unos 40 mm» y validez de DC/TMD (buena para TTM dolorosos, peor para desplazamientos del disco): descritos sin cifras de sensibilidad y especificidad.
+- No hay dato nacional de TTM en España ni en Reino Unido: afirmado de forma prudente.
+- SEDCYDO: citada sin URL porque no recuerdo con seguridad su dominio.
