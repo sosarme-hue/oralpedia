@@ -1,0 +1,46 @@
+Lote 023 – Datos que no pude verificar con fuente primaria (enfermedades 17-20: pulpa y periápice)
+
+Verificado por búsqueda web (resúmenes/registros bibliográficos, no texto completo):
+- Tibúrcio-Machado 2021 (Int Endod J 54(5):712-35): 52 % de personas (IC 42-56 %), 5 % de dientes, 39 % de dientes endodonciados con PA; 114 estudios, 34.668 personas. Los autores 2.º y 3.º (Michelon C, Zanatta FB) se citan de memoria.
+- Jiménez-Pinzón 2004 (Int Endod J 37:167-73): 180 adultos de Sevilla; 61,1 % con PA; 4,2 % de dientes; 2,1 % de dientes endodonciados, 64,5 % de ellos con PA.
+- Shah 2013 (J Endod 39:1104-10): 61.439 hospitalizaciones por absceso periapical 2000-2008 en EE. UU.; de 5.757 a 8.141/año (+41,4 %); estancia media 2,96 días; 66 muertes.
+- Cochrane CD010136 (Cope AL et al.): existe actualización de 2024 (pub4); NO pude leer sus conclusiones. En las fichas 17 y 18 se dice que «no encontró pruebas de que añadir antibióticos mejore el dolor o la hinchazón»: coincide con las versiones de 2014 y 2018, pero no lo comprobé en la de 2024. Lista de autores de 2024 (Cope, Francis, Wood, Thompson, Chestnutt) abreviada con «et al.».
+- Patel 2022 (Int Endod J 55 Suppl 4:892-921) y posicionamiento ESE sobre reabsorción radicular 2023 (Int Endod J 56:792-801): existencia y datos bibliográficos verificados; la lista de autores del de 2023 no la comprobé (se cita «Patel S, et al.»). La tabla de tipos de reabsorción de la ficha 20 se basa en mi conocimiento de esa clasificación, no en el texto del documento.
+- Series de quistes: serie chilena de 4.777 quistes y tumores odontogénicos con criterios OMS 2022 (radicular 58,6 %, dentígero 17,9 %, queratoquiste 13,3 %), publicada según el buscador en 2025; no conseguí autores ni revista, por eso se cita solo por el título. Rango del 35-60 % en otras series: resumen de varias series del buscador.
+
+17 Periodontitis apical / Apical periodontitis
+- Nair 1996 (256 lesiones: 50 % granulomas, 35 % abscesos, 15 % quistes, 9 % verdaderos y 6 % en bolsa): de memoria.
+- Kakehashi 1965 (ratas libres de gérmenes), Ørstavik 1986 (PAI), Nair 2004 (Crit Rev Oral Biol Med 15:348-81), Glickman 2009 (J Endod 35:1619-20): referencias de memoria.
+- Ng 2011 (Int Endod J 44:583-609): «~83 % de raíces con curación periapical completa» y «supervivencia del diente ~95 %» de memoria (la supervivencia procede de la parte 2 del mismo estudio, que no cito aparte).
+- Guía S3 de la ESE 2023 (Duncan et al., Int Endod J 56 Suppl 3:238-95): referencia de memoria; afirmaciones resumidas (una o varias sesiones con resultados comparables; control al año y hasta 4 años; opción de vigilar lesiones estables) no transcritas del texto.
+- Posicionamiento ESE sobre CBCT 2019 (Int Endod J 52:1675-8) y sobre antibióticos 2018 (Int Endod J 51:20-5): de memoria.
+- Guía ADA 2019 (Lockhart et al., JADA 150:906-21): referencia de memoria; «revisión a los 3 días» en la ficha 18 de memoria.
+- Segura-Egea 2015 «Endodontic medicine» (Int Endod J 48:933-51): título y páginas de memoria.
+- Cirugía apical «éxito alto en casos seleccionados»: formulado sin cifra a propósito.
+- Cohen's Pathways of the Pulp, 12.ª ed. (Berman y Hargreaves, 2021): edición y año de memoria (citado también en 18 y 19).
+
+18 Absceso dental / Dental abscess
+- SDCEP Drug Prescribing for Dentistry «3.ª ed. y actualizaciones» y la URL de su web: de memoria, sin comprobar la edición vigente.
+- FGDP Antimicrobial Prescribing in Dentistry, 3.ª ed. 2020: de memoria (se cita sin URL).
+- Ogle OE. Odontogenic infections. Dent Clin North Am 2017;61:235-52: referencia de memoria.
+- PRAN: se enlaza la web general; no comprobé el contenido concreto sobre odontología.
+- Afirmación de que la clindamicina se usa cada vez menos por el riesgo de C. difficile: consenso de guías recientes, sin cita concreta.
+- «El dolor mejora en 24-72 h tras el drenaje»: dato clínico general, sin fuente concreta.
+- No hay cifra española ni británica de frecuencia del absceso dental ni del porcentaje de antibióticos que prescriben los dentistas (se omitió a propósito).
+
+19 Quiste radicular / Radicular cyst
+- Jones AV, Craig GT, Franklin CD 2006 (J Oral Pathol Med 35:500-7; 52,3 % radiculares): cifra y referencia de memoria.
+- Soluk-Tekkesin y Wright 2022 (Turk Patoloji Derg 38:168-84) y clasificación OMS 5.ª ed. (2022; quistes inflamatorios: radicular y colaterales inflamatorios): de memoria.
+- Nair 1998 «New perspectives on radicular cysts: do they heal?» (Int Endod J 31:155-60) y Lin 2007 (J Endod 33:908-16): de memoria.
+- Edad (3.ª-6.ª décadas), ligero predominio masculino, localización anterior superior: datos de manual, sin cifra concreta.
+- Neville, Oral and Maxillofacial Pathology, 5.ª ed. (2024): año de la edición sin comprobar (podría figurar como 2023).
+- Reparación completa de lesiones grandes en 2-4 años: formulación general.
+
+20 Reabsorción radicular / Root resorption
+- Ericson y Kurol 2000 (Angle Orthod 70:415-23; 38 % laterales, 9 % centrales): cifras y referencia de memoria.
+- Weltman 2010 (Am J Orthod Dentofacial Orthop 137:462-76): referencia de memoria; la definición de reabsorción grave (>4 mm o >1/3 de la raíz) es la clásica de la literatura y se presenta sin porcentaje (no lo verifiqué).
+- Patel 2018 (clasificación 3D, Int Endod J 51:206-14), posicionamiento ESE sobre reabsorción cervical externa 2018 (Int Endod J 51:1323-6) y Heithersay 1999 (Quintessence Int 30:83-95): de memoria.
+- IADT 2020 avulsión (Fouad et al., Dent Traumatol 36:331-42): referencia de memoria; «iniciar la endodoncia en las dos semanas siguientes al reimplante en ápice cerrado» de memoria.
+- Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth, 5.ª ed. (2019): de memoria.
+- Radiografía de control a los 6-12 meses de ortodoncia en pacientes de riesgo y pausa de unos meses si se detecta reabsorción: recomendaciones habituales, sin cita concreta.
+- Palpación del canino hacia los 10 años: práctica clínica habitual, sin cita concreta.

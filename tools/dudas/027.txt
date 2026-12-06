@@ -1,0 +1,47 @@
+Lote 027 – Datos que no pude verificar con fuente primaria (enfermedades 33-36)
+
+Verificado por búsqueda web (resúmenes o registros bibliográficos, no texto completo):
+- Sanz M, et al. Periodontitis and cardiovascular diseases: consensus report. J Clin Periodontol 2020;47(3):268-88, doi 10.1111/jcpe.13189; publicado también en Global Heart 2020;15(1):1. Taller Perio-Cardio, Madrid, febrero de 2019. Cifra de 11,2 % de periodontitis grave (sexta enfermedad más común) citada en el consenso.
+- Ye Z, et al. Cochrane 2022;10:CD009197 (doi .pub5): referencia confirmada; la conclusión («evidencia insuficiente, un solo ensayo pequeño, certeza muy baja») la resumo de memoria, no leí el resumen.
+- Leite FRM, et al. Am J Prev Med 2018;54(6):831-41, RR 1,85 (IC 95 % 1,5-2,2), 14 estudios en el metaanálisis.
+- INE, Encuesta de Salud de España 2023 (nota de prensa 27-5-2025): 16,6 % fuma a diario (20,2 % hombres, 13,3 % mujeres).
+- OMS 2015 (Looker 2015): 3.700 millones < 50 años con VHS-1 (67 %); 140 millones con VHS-1 genital (15-49 años).
+
+33 Periodontitis y enfermedad cardiovascular
+- OMS GOHSR 2022: periodontitis grave ~19 % de adultos, >1.000 millones de casos: de memoria.
+- Superficie de epitelio ulcerado de las bolsas «8-20 cm²»: cifra clásica de la literatura, sin fuente concreta comprobada.
+- Muñoz Aguilera 2020 (Cardiovasc Res 116:28-39): OR aproximadas (~20 % más en moderada-grave, ~50 % en grave) de memoria; autores y páginas de memoria.
+- Czesnikiewicz-Guzik 2019 (Eur Heart J 40:3459-70): no doy cifra del descenso de presión sistólica; volumen y páginas de memoria.
+- Tonetti 2007 (NEJM 356:911-20): resultados (inflamación a las 24 h, mejora de la función endotelial a 60 y 180 días) de memoria.
+- Lockhart 2012 (Circulation 125:2520-44) y Visseren 2021 (ESC, Eur Heart J 42:3227-337): referencias de memoria.
+- España: no di cifra de prevalencia de periodontitis (no la pude comprobar en la Encuesta de Salud Oral 2020); formulación genérica.
+- Reino Unido: Adult Dental Health Survey 2009 citado de forma genérica, sin cifras (no verificadas).
+- NICE CG64 (2008, actualizada 2016) y guía SDCEP de anticoagulantes (2015, con actualizaciones): años de memoria.
+
+34 Tabaco y periodontitis
+- Grado B (<10 cigarrillos/día) y C (≥10/día) según Tonetti, Greenwell y Kornman 2018: de memoria (criterio bien conocido).
+- Tomar y Asma 2000 (J Periodontol 71:743-51): «alrededor de la mitad de los casos atribuibles al tabaco actual o pasado» de memoria.
+- Leite 2019 (Nicotine Tob Res 21:1600-8), efecto de dejar de fumar: conclusión y páginas de memoria.
+- Holliday 2021 Cochrane CD005084 (intervenciones de profesionales dentales aumentan el abandono): conclusión resumida de memoria.
+- Chrcanovic 2015 (J Dent 43:487-98): más fracaso de implantes en fumadores, sin cifra; páginas de memoria.
+- Holliday 2021 (J Dent Res 100:906-13), cigarrillo electrónico: referencia de memoria.
+- Reino Unido: ONS «Adult smoking habits in the UK: 2023», ~12 % (11,9 %) de adultos fumadores: de memoria, no verificado en esta sesión.
+- Fármacos para dejar de fumar disponibles en España (citisina/citisiniclina, vareniclina): no comprobé su situación actual de comercialización y financiación; remito a CIMA.
+- Lindhe 7.ª ed. 2021: edición y año de memoria.
+
+35 Aftas y estomatitis aftosa recurrente
+- Prevalencia ~20 % (rango 5-50 %+): cifra clásica de revisiones (Jurge 2006, Scully 2008); una búsqueda solo encontró citas secundarias del 20 % y un rango 0,5-75 %. No hay metaanálisis poblacional general reciente comprobado.
+- Proporciones de los tipos (menor ~80 %, mayor ~10-15 %, herpetiforme ~5-10 %): valores de manual, de memoria.
+- Efecto del laurilsulfato sódico, aftas tras dejar de fumar: de memoria (ensayos pequeños).
+- Brocklehurst 2012 (CD005411), Taylor 2014 (CD011018), ICBD 2014 (JEADV 28:338-47), EULAR 2018 (Ann Rheum Dis 77:808-18), RELIEF 2019 (NEJM 381:1918-28), Edgar 2017: referencias y conclusiones de memoria.
+- Apremilast «aprobado para las úlceras orales de Behçet»: aprobación FDA (2019) y UE de memoria; no comprobé fecha exacta ni financiación en España.
+- Disponibilidad en farmacia de comprimidos de hidrocortisona oromucosa en el Reino Unido (ficha inglesa): de memoria.
+- Se eliminó una fila sobre prevalencia en estudiantes (metaanálisis 2026 en Caspian J Intern Med) porque no pude identificar los autores.
+
+36 Herpes labial y gingivoestomatitis herpética
+- James C, et al. Bull WHO 2020;98:315-29 (estimaciones 2016): «cifras de magnitud similar»; no comprobé la cifra exacta (~3.700 millones, ~66-67 %). No usé la cifra «3.800 millones» porque no la pude confirmar.
+- Proporción de infectados con brotes recurrentes: formulación genérica (no doy porcentaje; las cifras de 20-40 % que circulan no las comprobé).
+- Pico de la gingivoestomatitis entre 6 meses y 5 años; duración 10-14 días: de manual.
+- Amir 1997 (BMJ 314:1800-3), Nasser 2008 (Cochrane CD006700), Chi 2015 (Cochrane CD010095), Spruance 2003 (Antimicrob Agents Chemother 47:1072-80): resultados resumidos de memoria; reducción de duración «medio día a un día» con cremas y «alrededor de un día» con orales: aproximaciones de memoria.
+- Arduino y Porter 2008 (J Oral Pathol Med 37:107-21): referencia de memoria.
+- URL de las notas de la OMS y del NHS/NICE CKS: patrón de URL habitual, no abiertas en esta sesión.

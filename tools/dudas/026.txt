@@ -1,0 +1,43 @@
+Lote 026 – Datos que no pude verificar con fuente primaria (enfermedades 29-32: encías y periodonto)
+
+Verificado por búsqueda web (resúmenes, no texto completo):
+- Romandini 2020 (J Clin Periodontol 47(10):1180-90, doi 10.1111/jcpe.13353), NHANES 2009-2014: 91,6 % con recesión vestibular ≥1 mm; 70,7 % en zona estética.
+- Albandar y Kingman 1999 (NHANES III, J Periodontol 70:30-43): 22,5 % con ≥1 superficie con recesión ≥3 mm (autores y título exacto de memoria; volumen/páginas deducidos del resultado de búsqueda).
+- Simpson 2022 Cochrane CD004714: −0,43 % HbA1c a 3-4 meses (30 ensayos, 2.443 participantes), −0,30 % a 6 meses, certeza moderada.
+- Atlas FID 11.ª ed. 2025, España: 4,7 millones (20-79 años), prevalencia ajustada 9,7 %, 35,5 % sin diagnosticar.
+- Granuloma piógeno del embarazo: rango 0,2-9,6 % en revisiones; estudio de Teherán con 923 embarazadas y 0,22 %.
+- Prevalencias de agrandamiento gingival por fármacos (fenitoína ~50 %, ciclosporina 25-50 %, nifedipino 6-15 %, amlodipino muy variable): confirmadas en revisiones de forma aproximada; las cifras varían mucho entre estudios.
+
+29 Recesión gingival / Gingival recession
+- Estudio de Turín (57,2 % con recesión ≥1 mm): la cifra procede del resumen; no comprobé autores ni año exacto (se cita como J Clin Periodontol 2022 sin autores).
+- Cairo 2011 (J Clin Periodontol 38:661-6), Cairo 2014 (41 Suppl 15:S44-62), Jepsen 2018, Cortellini y Bissada 2018: referencias de memoria.
+- Chambrone 2018 Cochrane CD007161 (lista de autores, número de la revista) y Chambrone y Tatakis 2016 (J Periodontol 87:796-808): de memoria; la conclusión de que las recesiones no tratadas tienden a progresar se ha formulado de forma cualitativa, sin cifra.
+- Afirmación de que la cirugía mucogingival no está en la cartera común del SNS para adultos: deducción, no comprobada en el texto normativo.
+- Versión inglesa: mención a que la Adult Dental Health Survey 2009 (Reino Unido) informó de pérdida de inserción y bolsas más que de recesión: de memoria; «provisión NHS limitada, por derivación a especialista»: formulación general.
+
+30 Agrandamiento gingival y fármacos / Gingival enlargement and medicines
+- Ellis 1999 (J Periodontol 70:63-7): resultados descritos de forma cualitativa; cifras concretas no comprobadas.
+- Seymour 1996 (J Clin Periodontol 23:165-75): coautores de memoria. Brown y Arany 2015 (Oral Dis 21:e51-61) y Agrawal 2015 (World J Clin Cases 3:779-88): de memoria.
+- Azitromicina en el agrandamiento por ciclosporina «con resultados variables»: resumen de memoria.
+- Tabla de gradación (leve/moderado/grave por fracción de corona cubierta): orientativa, no transcrita de un índice concreto.
+- No hay datos de prevalencia específicos para España: no encontrados (búsqueda limitada).
+
+31 Gingivitis del embarazo y épulis / Pregnancy gingivitis and epulis
+- Prevalencia de gingivitis en el embarazo «30-100 %» y periodontitis «~40 %»: cifras de revisiones secundarias y de una hoja informativa australiana; no comprobadas en estudio primario.
+- Löe y Silness 1963 (Acta Odontol Scand 21:533-51): referencia y patrón temporal (aumento desde el 2.º mes, máximo hacia el 8.º) de memoria.
+- Ensayo OPT (Michalowicz 2006, NEJM 355:1885-94, 823 embarazadas) e Iheozor-Ejiofor 2017 Cochrane CD005297 (conclusiones): de memoria.
+- Sanz y Kornman 2013 (J Clin Periodontol 40 Suppl 14:S164-9), ACOG Committee Opinion 569 (2013) y Jafarzadeh 2006 (J Oral Sci 48:167-75): referencias de memoria.
+- Contenido exacto de la ampliación de la cartera común de salud bucodental para embarazadas (exploración, limpieza) desde 2022: formulado de forma general; no comprobé la orden ni el calendario por comunidades.
+- AINE a partir de la semana 20 (advertencia FDA 2020) y paracetamol de elección: de memoria.
+- Versión inglesa: gratuidad de la atención dental NHS en Inglaterra durante el embarazo y 12 meses después (certificado MatEx): de memoria.
+
+32 Periodontitis y diabetes / Periodontitis and diabetes
+- Cifra mundial del Atlas FID 2025 (589 millones de adultos, uno de cada nueve): no confirmada en la búsqueda.
+- Di@bet.es (13,8 %, casi la mitad sin diagnosticar; Soriguer 2012, Diabetologia 55:88-93): de memoria.
+- OMS GOHSR 2022: periodontitis grave ~19 % de adultos, >1.000 millones de casos: de memoria.
+- Riesgo 2-3 veces mayor de periodontitis con diabetes atribuido al consenso FID-EFP 2018: cifra aproximada, no transcrita.
+- Saremi 2005 (Diabetes Care 28:27-32; mortalidad cardiorrenal ~3 veces mayor) y Löe 1993 (Diabetes Care 16:329-34): de memoria.
+- D'Aiuto 2018 (TASTE; Lancet Diabetes Endocrinol 6:954-65; diferencia de ~0,6 % de HbA1c a 12 meses, 264 participantes): de memoria (el nº de participantes coincide con el estudio a 12 meses citado por la Cochrane).
+- Herrera 2023 consenso EFP-WONCA Europa (J Clin Periodontol 50:819-41): páginas de memoria.
+- Equivalencia «0,4-0,6 puntos ≈ añadir un segundo antidiabético oral»: comparación habitual en la literatura, sin fuente concreta.
+- Versión inglesa: «Diabetes UK estima más de 4 millones de personas con diagnóstico»: de memoria, sin año concreto.

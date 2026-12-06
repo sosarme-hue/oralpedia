@@ -1,0 +1,51 @@
+Lote 028 – Datos que no pude verificar con fuente primaria (enfermedades 37-40: mucosa oral)
+
+Verificado por búsqueda web (resúmenes, registros bibliográficos o notas; no texto completo):
+- González-Moles 2021 (Oral Dis 27:813-28): prevalencia mundial de liquen plano oral 1,01 %; Europa 1,43 %; India 0,49 %; más frecuente >40 años.
+- Li 2020 (JAMA Dermatol): 0,89 % en población general.
+- González-Moles y Ramos-García 2024 (Cancers 16:608): transformación maligna del liquen 1,43 %; 5,13 % con displasia; 101 estudios, 38.083 pacientes.
+- Warnakulasuriya, Ramos-García, González-Moles 2023 (revista Oral): revisión paraguas, 1,1-1,4 %.
+- Mello 2018 (J Oral Pathol Med): TOPM 4,47 %; leucoplasia 4,11 %; eritroplasia 0,17 % (esta última confirmada solo a través de resúmenes secundarios).
+- Aguirre-Urizar 2021 (Oral Dis 27:1881-95): 24 estudios, 16.604 pacientes, 9,8 % (rango 1,1-40,8 %); factores: sexo femenino, tipo no homogéneo, displasia.
+- Pimenta-Barros et al. (Oral Dis, 2024-2025): 55 estudios, 41.231 pacientes, 6,64 %.
+- Ramos-García 2021 (Oral Dis): leucoplasia verrugosa proliferativa, 17 estudios, 474 pacientes, 43,7 % (cifra tomada de un resumen secundario).
+- Lorenzo-Pouso 2022 (J Oral Pathol Med): eritroplasia, 10 estudios, 441 pacientes; 42,8 % carcinoma en la primera biopsia; transformación 12,7 % / 19,9 % según el análisis (el resumen da las dos cifras); seguimiento medio de 6,66 años; todas las que progresaron tenían displasia.
+- MHRA (Drug Safety Update, 2016): miconazol gel oral y warfarina.
+
+37 Candidiasis oral / Oral candidiasis
+- Portadores sanos de Candida «entre un tercio y la mitad»: cifra de manual (Akpan y Morgan 2002; Burket), no comprobada.
+- Estomatitis protésica 15-70 % (Gendreau y Loewy, J Prosthodont 2011;20:251-60): rango y referencia de memoria.
+- IDSA 2016 (Pappas, CID 62:e1-50): recomendaciones resumidas de memoria.
+- Revisiones Cochrane de Worthington 2010 (CD001972 y CD003807): conclusiones y autores de memoria.
+- Felton 2011 (JADA 142 Suppl 1): referencia de memoria.
+- No comprobé qué dice exactamente la ficha técnica española del miconazol gel oral respecto a la warfarina (contraindicación o advertencia) ni la edad mínima en lactantes; se redactó de forma genérica.
+- Comercialización de clotrimazol en pastillas para la boca en España: no comprobada (se dice «donde esté comercializado»).
+- Asociación de inhibidores de IL-17 con candidiasis oral: conocimiento general, sin cita.
+- Inactivación de la nistatina por clorhexidina: de memoria.
+- URL del NHS (oral thrush) no comprobada.
+
+38 Liquen plano oral / Oral lichen planus
+- Proporción mujer:hombre (1,5-2:1) y «en torno al 15 %» con lesiones cutáneas: cifras de manual, no comprobadas.
+- Asociación con hepatitis C en el sur de Europa y Japón: de memoria (metaanálisis de Lodi y otros, no citado).
+- Criterios de van der Meij y van der Waal 2003 (J Oral Pathol Med 32:507-12) y AAOMP (Cheng 2016, OOOO 122:332-54): referencias de memoria.
+- Cochrane Lodi 2020 (CD001168): conclusiones resumidas de memoria.
+- Carrozzo 2019 (Periodontol 2000; 80:105-25): referencia de memoria.
+- Frecuencia de revisiones (anual / 3-6 meses): práctica habitual, no tomada de una guía concreta.
+- Uso en el Reino Unido de betametasona soluble como enjuague y de corticoides inhalados aplicados en la boca: de memoria.
+- Volumen/páginas de la revisión paraguas en Oral (2023) no confirmados; se cita sin páginas.
+
+39 Leucoplasia oral / Oral leukoplakia
+- Lista de autores de Pimenta-Barros et al. y de Ramos-García 2021 (PVL): de memoria; se citan sin páginas.
+- Sistema LP de van der Waal (cortes de tamaño 2 y 4 cm; P0-P2) y referencia Med Oral 2015;20:e685-92: de memoria.
+- Cochrane Lodi 2016 (CD001829) y Walsh 2021 (CD010276): títulos y conclusiones de memoria.
+- GLOBOCAN 2022 (Bray, CA Cancer J Clin 2024;74:229-63): «unos 390.000 casos y 188.000 muertes» por cáncer de labio y cavidad oral, de memoria.
+- WHO Classification of Head and Neck Tumours, 5.ª ed.: año de la edición impresa (2024) no comprobado (versión en línea desde 2022).
+- Mayor riesgo de las leucoplasias idiopáticas de no fumadores: conocimiento de manual, sin cita concreta.
+- No hay cifra española de prevalencia de leucoplasia (no se buscó).
+
+40 Eritroplasia / Erythroplakia
+- Reichart y Philipsen 2005 (Oral Oncol 41:551-61; rango 0,02-0,83 %): de memoria.
+- Shafer y Waldron 1975 (Cancer 36:1021-8; 58 casos): datos y páginas de memoria.
+- Autores de Lorenzo-Pouso 2022 más allá del primero: de memoria; se cita sin volumen ni páginas.
+- Edad típica 50-70 años y ausencia de predominio de sexo: de manual.
+- Recomendación de NICE NG12 para dentistas (derivación urgente ante mancha roja o roja y blanca compatible con eritroplasia/eritroleucoplasia): de memoria; no comprobé la redacción de la versión vigente.

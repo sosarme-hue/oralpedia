@@ -1,0 +1,53 @@
+Lote 024 – Datos que no pude verificar con fuente primaria (enfermedades 21-24: pulpa/periápice y periodonto)
+
+Verificado por búsqueda web (resúmenes, notas o PubMed; no texto completo):
+- GBD 2021 Oral Disorders (Lancet 2025): periodontitis grave, prevalencia estandarizada ~12.500/100.000 (≈12,5 %) en 2021, sin cambios desde 1990; casos absolutos casi duplicados. No confirmé volumen ni páginas (se cita sin ellas). El «pico entre 50 y 65 años» procede de un resumen secundario.
+- Encuesta de Salud Oral en España 2020 (RCOE 2020;25(4):12-69): bolsas periodontales en el 25-34 % de adultos (50-56 % en 1993); bolsas profundas en el 8 % de «adultos jóvenes» y el 12 % de «mayores». Verificado a través de nota de prensa (Redacción Médica); no comprobé que «adultos jóvenes/mayores» correspondan a 35-44 y 65-74 años.
+- Adult Dental Health Survey 2009 (Reino Unido): ~45 % de adultos con dientes con bolsas ≥ 4 mm; ~8 % con ≥ 6 mm (este último dato procede de un artículo del BDJ, no del informe oficial).
+- Nixdorf 2010 (J Endod 36:224-30): dolor persistente ≥ 6 meses 5,3 % (IC 3,5-7,2), 26 estudios, 5.777 dientes; > 7 % en estudios de mejor calidad.
+
+21 Lesiones endoperiodontales / Endodontic-periodontal lesions
+- Herrera 2018 (J Clin Periodontol 45 Suppl 20:S78-S94): clasificación (con/sin daño radicular; grados 1-3 en pacientes con y sin periodontitis) resumida de memoria; la columna de «pronóstico orientativo» es una síntesis propia, no una tabla del artículo.
+- Simon, Glick y Frank 1972 (J Periodontol 43:202-8): referencia de memoria.
+- Rotstein y Simon 2004 (Periodontol 2000 34:165-203): páginas de memoria.
+- Duncan 2023 (guía S3 de la ESE, Int Endod J 56 Suppl 3:238-95): páginas de memoria; el «principio general» (decidir conservabilidad, endodoncia primero, revalorar periodonto) es una síntesis de la literatura, no una recomendación literal de la guía.
+- ESE 2006 (control radiográfico al año y hasta 4 años): de memoria.
+- Tibúrcio-Machado 2021 («alrededor de la mitad de los adultos con al menos un diente con periodontitis apical»; Int Endod J 54:712-35): cifra y páginas de memoria.
+- Patel 2019 (posicionamiento ESE sobre CBCT, Int Endod J 52:1675-8): de memoria.
+- Lockhart 2019 (JADA 150:906-21): de memoria (ya usado en lotes anteriores).
+- Que la lesión de grado 1 de origen pulpar «suele curar con la endodoncia» y que la bolsa «se cierra en semanas»: afirmación de manual, sin cifra.
+
+22 Diente endodonciado que vuelve a doler / Pain in a root-filled tooth
+- Pak y White 2011 (J Endod 37:429-38): ~40 % de dolor a las 24 h y ~11 % a los 7 días, de memoria.
+- Nixdorf 2010b (dolor no odontogénico tras endodoncia, J Endod 36:1494-8): referencia de memoria; no se cita cifra en el texto.
+- Ng 2010 (supervivencia del diente 86-93 % a 2-10 años, Int Endod J 43:171-89): rango aproximado de memoria.
+- Ng 2008 (retratamiento, curación completa «en torno a tres de cada cuatro», Int Endod J 41:1026-46): cifra aproximada (~77 %) de memoria.
+- Setzer 2010 (microcirugía endodóntica > 90 % frente a técnica tradicional, J Endod 36:1757-65): de memoria.
+- Nair 2006 (causas de periodontitis apical persistente, Int Endod J 39:249-81): de memoria.
+- Cohen's Pathways of the Pulp 12.ª ed. (2021), editores Berman y Hargreaves: no comprobé si hay una edición posterior.
+- Que la CBCT detecta peor las fracturas junto a postes metálicos: afirmación general de la literatura, sin cita concreta.
+
+23 Gingivitis / Gingivitis
+- No encontré una cifra fiable y reciente de prevalencia de gingivitis en España ni en el Reino Unido; el texto la describe de forma cualitativa («muy frecuente», «la mayoría de las personas la tendrá en algún momento»).
+- Chapple 2018 y Trombelli 2018 (definición de caso: sangrado ≥ 10 % de puntos; localizada 10-30 %, generalizada > 30 %; profundidad ≤ 3 mm): de memoria.
+- Löe 1965 (gingivitis en 10-21 días y resolución en ~1 semana; J Periodontol 36:177-87): de memoria.
+- Chapple 2015 (J Clin Periodontol 42 Suppl 16:S71-S76): páginas de memoria.
+- Yaacob 2014 (Cochrane, cepillo eléctrico: 11 % menos de gingivitis a > 3 meses): cifra de memoria.
+- Worthington 2019 (Cochrane CD012018, limpieza interdental con certeza baja): de memoria.
+- James 2017 (Cochrane CD008676, clorhexidina): conclusión resumida de memoria.
+- «Normalización de la encía en 2-3 semanas» tras retirar la placa: estimación de manual.
+- Delivering Better Oral Health 4.ª ed. 2021 (citada en la versión inglesa): no comprobé la fecha de la última actualización.
+
+24 Periodontitis / Periodontitis
+- OMS GOHSR 2022: «~19 % de los mayores de 15 años y más de 1.000 millones de casos» de enfermedad periodontal grave: de memoria.
+- Eke 2018 (NHANES 2009-2014: ~42 % con periodontitis y ~8 % grave en ≥ 30 años; JADA 149:576-88): cifras, revista y páginas de memoria.
+- Tabla de estadios y grados (Tonetti 2018): resumida de memoria; umbrales (pérdida de inserción 1-2/3-4/≥ 5 mm; pérdida ósea < 15 %, 15-33 %; ≤ 4 / ≥ 5 dientes perdidos; ratio pérdida ósea/edad < 0,25, 0,25-1,0, > 1,0; tabaco < 10 / ≥ 10 cigarrillos; HbA1c < 7 / ≥ 7 %).
+- Sanz 2020 (S3 EFP estadios I-III) y Herrera 2022 (S3 EFP estadio IV, J Clin Periodontol 49 Suppl 24:4-71): recomendaciones resumidas de memoria (cirugía en bolsas residuales ≥ 6 mm, regeneración en defectos intraóseos ≥ 3 mm, antibióticos no rutinarios, láser/fotodinámica no recomendados).
+- Simpson 2022 (Cochrane CD004714: reducción de HbA1c ~0,43 puntos a 3-4 meses): cifra de memoria (redondeada a «alrededor de 0,4»).
+- Sanz 2020 (consenso EFP-World Heart Federation, J Clin Periodontol 47:268-88): de memoria.
+- Hirschfeld y Wasserman 1978 (600 pacientes, media 22 años; J Periodontol 49:225-37): de memoria.
+- Hajishengallis 2015 (Nat Rev Immunol 15:30-44): de memoria.
+- British Society of Periodontology, BPE (2019): año aproximado; citado sin URL porque el dominio no está en la lista de fuentes de la guía.
+- Que la periodontitis sea, junto a la caries, la principal causa de pérdida de dientes en adultos: afirmación ampliamente aceptada, sin cita concreta.
+
+Nota editorial: los enlaces internos se han limitado a 18 por ficha (guía: 8-18). Los recuentos de check.py (2.630-3.010 «palabras») incluyen fuentes y marcas; el texto sin fuentes está entre ~2.270 y ~2.730 palabras.

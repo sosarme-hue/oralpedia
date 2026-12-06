@@ -1,0 +1,53 @@
+Lote 022 – Datos que no pude verificar con fuente primaria (enfermedades 13-16: diente fisurado, tinciones, pulpitis, necrosis pulpar)
+
+Verificado por búsqueda web (resúmenes/registros, no texto completo):
+- Registro de dientes fisurados de la National Dental PBRN: casi 3.000 dientes; ~45 % con algún síntoma; frío 37 %, morder 16 %, espontáneo 11 % (Hilton 2018, J Dent, PMC5939962). Seguimiento a 3 años (Ferracane, Clin Oral Investig 2021, PMC8898304; Funkhouser, J Dent 2022, PMC8988449). No comprobé volumen ni páginas (se citan sin ellas) ni los títulos exactos de Ferracane y Funkhouser (redactados a partir de la descripción del resumen).
+- Mainkar y Kim, J Endod 2018;44(5):694-702: prueba de frío especificidad 0,84 y sensibilidad 0,87; pulsioximetría y láser Doppler, las más exactas. No obtuve las cifras de la prueba eléctrica (no se citan).
+- Tibúrcio-Machado 2021, Int Endod J 54(5):712-35: «la mitad de los adultos» con al menos un diente con periodontitis apical; 39 % de dientes endodonciados y 3 % de no tratados; 57 % servicios dentales, 51 % hospitales, 40 % población general. No vi la cifra exacta por persona (se cita «alrededor de la mitad»). Hay una carta al editor con corrección de subgrupos (48 %/61 %), no recogida.
+- ESE 2019 (Duncan, Int Endod J 52:923-34): cita verificada; las recomendaciones concretas se resumen de memoria.
+- Cochrane CD004969.pub5 (Agnihotry 2019): un solo ensayo, 40 personas, penicilina frente a placebo sin efecto sobre el dolor; certeza baja.
+- AAE position statement on vital pulp therapy, J Endod 2021;47(9):1340-4: cita verificada; contenido concreto sobre pulpotomía en pulpitis irreversible no comprobado en el texto completo.
+- Li Y et al., J Dent 2024;144:104923: 15 ECA + 8 ensayos de un solo grupo; éxito clínico 92,9 % y radiográfico 78,5 % a >24 meses; sin diferencias frente a la endodoncia.
+- Watts y Addy, Br Dent J 2001;190(6):309-16: cita verificada.
+
+13 Diente fisurado / Cracked tooth
+- Clasificación AAE en cinco tipos («Cracking the Cracked Tooth Code», Colleagues for Excellence, 2008): de memoria; no comprobé la URL, por eso se cita sin enlace.
+- Cameron 1964 (JADA 68:405-11), Banerji 2010 (Br Dent J 208:459-63 y 503-14): volumen y páginas de memoria.
+- Krell y Rivera 2007 (J Endod 33:1405-7): «alrededor del 20 % necesitó endodoncia a los 6 meses» tras corona en dientes fisurados con pulpitis reversible: de memoria.
+- Kang 2016 (J Endod 42:557-62, retrospectivo) y Davis y Shariff 2019 (J Endod 45:848-55, prospectivo): supervivencia 85-90 % a 2-4 años, de memoria (cifra aproximada).
+- Dientes más afectados (molares inferiores, mayores de 40 años): de manuales y revisiones, no de un estudio concreto.
+- No hay cifras poblacionales de España ni del Reino Unido (no encontradas).
+- Bandas NHS (Inglaterra) para coronas (Band 3): de memoria.
+
+14 Tinciones dentales / Tooth staining
+- Nathoo 1997 (JADA 128 Suppl:6S-10S), clasificación N1/N2/N3: de memoria; la búsqueda no devolvió la descripción de N2 y N3.
+- Alkhatib, Holt y Bedi 2004 (J Dent 32:561-6): «alrededor de la mitad de los adultos británicos percibía tener los dientes descoloridos»: cifra de memoria, no comprobada.
+- Prevalencia de la tinción negra en niños «2-18 %»: rango de memoria procedente de revisiones; sin referencia concreta (citada de forma genérica).
+- Asociación de la tinción negra con menos caries: de memoria (varios estudios observacionales).
+- James 2017 Cochrane CD008676 (clorhexidina y tinción): de memoria.
+- Sulieman 2005 (Dent Update 32:463-71), Hattab 1999 (J Esthet Dent 11:291-310), Carey 2014 (J Evid Based Dent Pract 14 Suppl:70-6), Brooks 2017 (JADA 148:661-70), Todd 2015 (J Pediatr 166:1246-51): volumen y páginas de memoria.
+- Directiva 2011/84/UE (0,1 % libre; 0,1-6 % solo dentistas, primer uso en consulta, no menores de 18): de memoria; aplicación equivalente en el Reino Unido de memoria.
+- Ventana de riesgo de las tetraciclinas (segunda mitad del embarazo hasta ~8 años) y menor riesgo de la doxiciclina en ciclos cortos: de memoria.
+- Riesgo de reabsorción cervical externa con el blanqueamiento interno: de memoria (literatura clásica), sin cifra.
+
+15 Pulpitis reversible e irreversible
+- Glickman 2009 (J Endod 35:1619-20) y AAE Glossary 10.ª ed. 2020: de memoria; URL del glosario no comprobada.
+- Ricucci 2014 (J Endod 40:1932-9): se cita solo «concordancia alta pero no perfecta» (no recuerdo con seguridad los porcentajes).
+- Wolters 2017 (Int Endod J 50:825-9): grados inicial, leve, moderada, grave: de memoria.
+- Guía S3 de la ESE 2023 (Duncan, Int Endod J 56 Suppl 3:238-95): existencia y recomendación contra los antibióticos en pulpitis de memoria; volumen y páginas de memoria.
+- Moore 2018 (JADA 149:256-65): ibuprofeno + paracetamol entre lo más eficaz: de memoria.
+- Schwendicke 2021 Cochrane CD013039: de memoria.
+- Ng 2010 (Int Endod J 43:171-89): supervivencia 86-93 % entre 2 y 10 años: cifras de memoria.
+- Encuesta de Salud Oral en España 2020 (7 y 15 dientes afectados de media): tomadas del lote 019; autores de memoria.
+- GBD 2021 Oral Disorders (Lancet 2025): sin volumen ni páginas.
+- SDCEP Management of Acute Dental Problems 2013: URL no comprobada; no comprobé si hay una edición posterior.
+- Cobertura pública española (endodoncia en adultos, generalmente privada) y NHS (endodoncia en Band 2): formulación general, sin comprobar la norma concreta.
+
+16 Necrosis pulpar / Pulp necrosis
+- Jiménez-Pinzón 2004 (Int Endod J 37:167-73): se cita «más de la mitad de las personas» (recuerdo ~61 % de personas y ~4 % de dientes); no comprobado; autores y páginas de memoria.
+- Ng 2011 partes 1 y 2 (Int Endod J 44:583-609 y 610-25): «8 de cada 10 lesiones curaron» y «supervivencia ~95 % a 2-4 años»: de memoria.
+- Patel 2019, posición de la ESE sobre CBCT (Int Endod J 52:1675-8): de memoria.
+- Guías IADT 2020 (Bourguignon, Dent Traumatol 36:314-30; Fouad, 36:331-42): recomendación de no tratar solo por falta de respuesta o color y de endodoncia preventiva tras intrusión o reimplante de dientes maduros, resumida de memoria.
+- ESE 2006 (Int Endod J 39:921-30): control radiográfico al año y hasta 4 años: de memoria.
+- Siqueira y Rôças 2022 (Int Endod J 55 Suppl 3:512-30): de memoria.
+- Asociación periodontitis apical–diabetes/cardiovascular: formulación general, sin referencia concreta.

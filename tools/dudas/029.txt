@@ -1,0 +1,43 @@
+Lote 029 – Datos que no pude verificar con fuente primaria (enfermedades 41-44: mucosa oral)
+
+Verificado por búsqueda web (resúmenes, no texto completo):
+- Kridin K, Schmidt E. Epidemiology of pemphigus. JID Innov 2021;1(1):100004, doi:10.1016/j.xjidi.2021.100004 (existencia, revista y DOI). No obtuve la cifra agregada de incidencia, por eso el texto dice solo «pocos casos por millón y año en Europa».
+- Guía S3 de la EADV sobre penfigoide de mucosas, partes I (Rashid y cols.) y II (Schmidt y cols.), JEADV 2021; incidencia de ~1,1-2 por millón y año en Europa central/Alemania (citada en revisiones). Volúmenes/páginas (35:1750-64 y 35:1926-48) de memoria.
+- González-Álvarez L y cols. 2019, J Oral Pathol Med (doi 10.1111/jop.12840): 11 estudios de casos y controles, OR 3,53 (2,56-4,86), prevalencia media 10,13 % frente a 5,2 %. Volumen y páginas no comprobados (se cita sin ellos).
+- Rodríguez-Archilla y El-Ouastani 2021 (Dentistry and Medical Research): 24 estudios, OR 3,61 (lengua geográfica) y 2,84 (lengua fisurada). No comprobé el título exacto del artículo (se cita de forma descriptiva).
+- Schofield JK y cols. (serie de 65 pacientes con eritema multiforme recurrente: 69 % afectación oral, 71 % herpes previo, aciclovir útil en el 55 %); año 1993, revista (Br J Dermatol 128:542-5) y autores de memoria (el resultado de búsqueda la situaba en 1994).
+- Wetter DA, Davis MDP (Clínica Mayo, 48 pacientes 2000-2007: herpes 23 %, causa desconocida 58 %, 16 de 33 con supresión parcial o completa con antiviral continuo); J Am Acad Dermatol 2010;62:45-53 de memoria.
+- Caso de lengua vellosa negra por linezolid: J Med Case Rep 2013;7:46 (no comprobé los autores; se cita sin ellos).
+
+41 Pénfigo vulgar y penfigoide de mucosas
+- Ritux 3 (Joly, Lancet 2017;389:2031-40): 89 % frente a 34 % de remisión completa sin tratamiento a los 24 meses; de memoria.
+- PEMPHIX (Werth, NEJM 2021;384:2295-305): 40 % frente a 10 % de remisión completa mantenida a las 52 semanas; de memoria.
+- Guía S2k de la EADV (Joly, JEADV 2020;34:1900-13) y consenso internacional (Murrell, JAAD 2020;82:575-85): referencias de memoria.
+- «La boca es el primer lugar afectado en más de la mitad de los casos»: dato de manual, sin cifra exacta comprobada.
+- Alelos HLA-DRB1*04:02 y DQB1*05:03: de memoria (literatura clásica).
+- Edad de inicio 40-60 años del pénfigo vulgar: de manual.
+- Arduino PG y cols., Int J Dent Hyg 2012;10:138-41 (higiene en penfigoide de mucosas): referencia de memoria.
+- Chan LS y cols., Arch Dermatol 2002;138:370-9; Schmidt E y cols., Lancet 2019;394:882-94: de memoria.
+- Sin datos españoles poblacionales (se dice así en el texto).
+
+42 Eritema multiforme oral
+- «Menos del 1 % de la población» y edad 20-40 años: de revisiones (Trayes, Am Fam Physician 2019;100:82-8; Samim, Dent Clin North Am 2013;57:583-96), referencias de memoria.
+- «Fármacos en menos del 10 % de los casos de EM»: cifra de revisiones, no comprobada.
+- Bastuji-Garin 1993 (Arch Dermatol 129:92-6) y Canavan 2015 (JAAD 72:239-45, MIRM): de memoria.
+- Farthing, Bagan, Scully 2005 (Oral Dis 11:261-7): de memoria.
+- Apremilast, JAK y biológicos en EM recurrente: solo series de casos; se comprobó que existe un ensayo registrado con apremilast (NCT05875714), no citado.
+- Sin datos poblacionales de España ni del Reino Unido.
+
+43 Lengua geográfica
+- Prevalencia 1-3 % en población general: cifra ampliamente citada (Assimakopoulos, Am J Med 2002;113:751-5), no comprobada en el texto original.
+- González-Álvarez 2018 (Rev Clin Esp 218:481-8): título, volumen y páginas de memoria.
+- Asociación con HLA-Cw6, atopia, menor frecuencia en fumadores y variaciones hormonales: de revisiones, sin cifras.
+- Picciani 2016 (An Bras Dermatol 91:410-21): de memoria.
+- Enlace NHS https://www.nhs.uk/conditions/geographic-tongue/: no comprobado que siga activo.
+
+44 Lengua vellosa negra
+- Prevalencia «de menos del 1 % a más del 10 %»: recuerdo el intervalo 0,6-11,3 % de Gurvits y Tan (World J Gastroenterol 2014;20:10845-50), pero la búsqueda no lo confirmó; por eso se expresa de forma aproximada.
+- Schlager y cols., Am J Clin Dermatol 2017;18:563-9: de memoria.
+- Longitud normal de las papilas filiformes (~1 mm) y alargamiento a varios mm: dato de manual.
+- Lista de fármacos asociados (antipsicóticos, antidepresivos, oncológicos, antirretrovirales): de revisiones, sin comprobar caso por caso.
+- Queratolíticos/retinoides tópicos y recorte con láser: descritos en revisiones, evidencia escasa.

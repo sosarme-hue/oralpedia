@@ -1,0 +1,42 @@
+Dudas y datos no verificados (lote 021) — 6 de diciembre de 2026
+Fichas: enfermedades 09-12 (HIM, fluorosis dental, amelogénesis imperfecta, dentinogénesis imperfecta), ES y EN.
+
+General
+- Neville's Oral and Maxillofacial Pathology citado como 5.ª ed., Elsevier, 2023 (fichas 11 y 12): edición y año no comprobados.
+- Fejerskov 3.ª ed. 2015 y Delivering Better Oral Health 4.ª ed. 2021 «con actualizaciones»: no comprobado si hay ediciones posteriores.
+- Paginación de casi todas las referencias citada de memoria (salvo las indicadas como verificadas).
+
+09 Hipomineralización incisivo-molar
+- Verificado (búsqueda): EAPD 2022 (Lygidakis et al., Eur Arch Paediatr Dent 23:3-21, doi 10.1007/s40368-021-00668-5); Ammar et al. 2025 (Clin Oral Investig): prevalencia 15,5 %, 135 estudios, 53 países, rango 0,6-46,6 %, estable 2000-2020. Primer autor «Ammar N» e iniciales no comprobados.
+- Schwendicke 2018 (J Dent 68:10-8): la cifra de prevalencia (~13,1 %) y los «878 millones» de afectados son de memoria; la búsqueda no los confirmó.
+- García-Margarit 2014 (Int J Paediatr Dent 24:14-22): 21,8 % en niños de 8 años de Valencia, de memoria.
+- Weerheijm 2001 y 2003, Silva 2016, Fatturi 2019, Steffen 2017 (MIH-TNI), Elhennawy y Schwendicke 2016: referencias de memoria.
+- Momento ideal de extracción del primer molar (calcificación de la furca del segundo molar, «a menudo 8-10 años»): dato docente, no comprobado en la guía EAPD 2022.
+- Restricción europea del blanqueamiento en menores de 18 años (Directiva 2011/84/UE): no verificada en el texto legal.
+
+10 Fluorosis dental
+- Verificado (búsqueda): Wiener et al. 2018 (J Dent Hyg 92:23-29): 61,3 % (muy leve o más) en 16-17 años en 2011-2012 frente a 29,7 % en 2001-2002. No se comprobó qué proporción eran grados muy leves/leves ni las advertencias posteriores sobre la fiabilidad de los datos NHANES 2011-2016.
+- No se encontró cifra nacional de fluorosis de la Encuesta de Salud Oral en España 2020; se omitió. La frase «los estudios locales encuentran sobre todo formas leves» es genérica.
+- Flúor natural elevado en el agua de algunos municipios de Tenerife (Canarias) con recomendaciones de las autoridades sanitarias: de memoria, no comprobado (municipios, cifras ni fechas).
+- «Una minoría de la población española recibe agua fluorada» y (solo EN) «alrededor de uno de cada diez habitantes de Inglaterra»: no comprobados.
+- Cochrane 2015 (Iheozor-Ejiofor, CD010856): 40 % con cualquier fluorosis y 12 % con fluorosis de preocupación estética a 0,7 mg/L, de memoria; no comprobado si la actualización de 2024 mantiene esas cifras.
+- Beltrán-Aguilar 2010 (NCHS Data Brief 53): 41 % en 12-15 años, 1999-2004, de memoria.
+- Evans y Stamm 1991 (ventana de 15-30 meses), Dean 1942, Thylstrup-Fejerskov 1978: de memoria.
+- NTP 2024 (asociación con menor CI por encima de 1,5 mg/L, confianza moderada): de memoria.
+- Guía OMS de calidad del agua (4.ª ed. con adendas, 2022) y valor guía de 1,5 mg/L: de memoria.
+- Descripción de los grados del índice de Dean (porcentajes de superficie): docente, no comprobada en la fuente original.
+
+11 Amelogénesis imperfecta
+- Prevalencia 1:700 (Suecia) a 1:14.000 (EE. UU.): la búsqueda no la confirmó; atribuida a la revisión de Crawford 2007, de memoria.
+- Verificado parcialmente (búsqueda): implicación de AMELX, ENAM, MMP20, KLK4, FAM83H; FAM83H como causa frecuente de AI dominante. «Más de 20 genes» (Smith 2017) no comprobado exactamente.
+- Witkop 1988, Aldred 2003, Smith 2017, Coffield 2005, Wright 2015: referencias de memoria.
+- Dashash et al. Cochrane 2013 (CD007157), sin ensayos aleatorizados: de memoria.
+- Pousette Lundgren y Dahllöf 2014 (J Dent 42:1382-9), mejor supervivencia de coronas frente a composites: de memoria.
+- Síndromes asociados (FAM20A, CNNM4, DLX3, LAMB3/COL17A1, ROGDI): de memoria (textos de referencia).
+
+12 Dentinogénesis imperfecta
+- Verificado (búsqueda): prevalencia 1:6.000-8.000 (Witkop; año 1957 o 1975 según la fuente, sin datos de EE. UU. posteriores); displasia dentinaria 1:100.000 (de La Dure-Molla 2015); OI 1:15.000-20.000; Simmer et al. 2022, Genes 13:858, doi 10.3390/genes13050858 (clasificación de Shields modificada según la localización de la mutación).
+- Proporción de DI dentro de la OI por tipos: se dejó sin cifras (la fuente encontrada era Wikipedia).
+- Shields 1973 (Arch Oral Biol 18:543-53), Barron 2008, Kim y Simmer 2007, Marini 2017 (Nat Rev Dis Primers 3:17052): de memoria.
+- «En las series pediátricas el riesgo de osteonecrosis de los maxilares con bisfosfonatos en la OI parece muy bajo»: afirmación general, sin estudio concreto comprobado.
+- Implantes en DI «descritos en series de casos»: no comprobado con referencia concreta.

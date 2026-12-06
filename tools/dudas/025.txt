@@ -1,0 +1,45 @@
+Lote 025 – Datos que no pude verificar con fuente primaria (enfermedades 25-28: periodonto)
+
+Verificado por búsqueda web (resúmenes y notas secundarias, no texto completo):
+- GBD 2021 (Lancet 2025): periodontitis grave, prevalencia estandarizada ~12.500/100.000 (12,5 %), >1.000 millones de personas, sin cambios desde 1990. No confirmé volumen ni páginas (se cita sin ellas).
+- Encuesta de Salud Oral en España 2020: bolsas periodontales en el 25-34 % de los adultos (50-56 % en 1993); bolsas profundas en el 8 % (35-44 años) y el 12 % (65-74). Verificado a través de Redacción Médica, no del informe; coautores (Almerich Silla, Canorea Díaz) y paginación (RCOE 25(4):12-69) de memoria.
+- Metaanálisis J Clin Periodontol 2020 sobre prevalencia mundial de la periodontitis agresiva: 33 estudios; 4,2 % África, 4,0 % Sudamérica, 0,1 % Europa. Verificado por el resumen; NO conseguí los autores, volumen ni páginas (se cita sin autores). PubMed no era accesible desde la sesión.
+- OMS: noma reconocido como enfermedad tropical desatendida el 15-12-2023; ~140.000 casos/año (estimación de 1998); mortalidad ~90 %; niños de 2-6 años. Verificado en notas de prensa secundarias que recogen el comunicado de la OMS.
+
+25 Periodontitis: estadios y grados / staging and grading
+- Umbrales de la tabla de estadios y grados (Tonetti, Greenwell y Kornman 2018): transcritos de memoria; conviene cotejar con la tabla original (sobre todo «estadio IV: <20 dientes / <10 pares»; HbA1c 7,0 %; <10 / ≥10 cigarrillos).
+- Definición de caso de periodontitis 2017 y criterios de «estable / remisión / inestable» (Chapple 2018): de memoria.
+- Suvan 2020: reducción media de bolsa ~1,4 mm a 6-8 meses y cierre de bolsas ~74 %: cifras de memoria.
+- Eke 2018 (NHANES 2009-2014): 42 % periodontitis y ~8 % grave en ≥30 años; volumen y páginas (JADA 149:576-588) de memoria.
+- Adult Dental Health Survey 2009 (Reino Unido): ~45 % con bolsas ≥4 mm, de memoria.
+- Tabaco «multiplica el riesgo entre 2 y 7 veces»: rango aproximado de la literatura, sin referencia concreta.
+- Herrera 2022 (S3 estadio IV, J Clin Periodontol 49 Suppl 24:4-71), Tonetti y Sanz 2019 (46:398-405), Caton 2018, Papapanou 2018, Chapple 2018: volúmenes y páginas de memoria.
+- Afirmación (versión inglesa) de que la British Society of Periodontology publicó un diagrama de implementación ligado al BPE: de memoria.
+- Lindhe, 7.ª ed. (2021), editores: de memoria.
+
+26 Periodontitis en jóvenes / in young people
+- Fine, Patil y Loos 2018 (S95-S111), Albandar, Susin y Hughes 2018 (S171-S189), Susin, Haas y Albandar 2014 (Periodontol 2000 65:27-45): páginas de memoria.
+- Haubek 2008 (Lancet 371:237-42): diseño y conclusión de memoria; no doy el riesgo relativo exacto.
+- Guerrero 2005 (J Clin Periodontol 32:1096-107) y Teughels 2020 (47 Suppl 22:257-81): resultados resumidos de memoria.
+- Recomendación de la guía S3 de «considerar» antibióticos en periodontitis generalizada estadio III en adultos jóvenes: de memoria (formulación resumida).
+- Guía BSP/BSPD sobre cribado periodontal en menores de 18 años (BPE simplificado 7-17 años): año 2021 y nombre exacto de la sociedad (British Society of Periodontology and Implant Dentistry) no comprobados.
+- Distancia unión amelocementaria-cresta >2 mm como signo de sospecha en aletas de mordida: criterio de manual.
+- Lista de síndromes (Papillon-Lefèvre/catepsina C, LAD, neutropenias, Chediak-Higashi, Down, Ehlers-Danlos periodontal, hipofosfatasia): de manual.
+- Mayor riesgo de periimplantitis en antecedentes de periodontitis «agresiva»: formulado con prudencia («algunos estudios»), sin referencia concreta.
+- No encontré cifra poblacional española específica.
+
+27 Enfermedades periodontales necrosantes / Necrotising periodontal diseases
+- Prevalencia <1 % en estudiantes y reclutas de países ricos: de memoria (resumido de Herrera 2014); sin cifra concreta por estudio.
+- Herrera 2018 (S78-S94) y Herrera 2014 (Periodontol 2000 65:149-77): páginas de memoria; la tabla de situaciones del paciente está resumida.
+- Recomendación de ofrecer la prueba del VIH en toda enfermedad periodontal necrosante sin otra causa: práctica clínica ampliamente aceptada, no comprobé una guía concreta que lo formule así.
+- Concentraciones de clorhexidina (0,12-0,2 %) y uso de agua oxigenada diluida: de manual.
+- Burket's Oral Medicine 13.ª ed. (2021), editor Glick: de memoria.
+- No hay cifras españolas ni británicas.
+
+28 Absceso periodontal / Periodontal abscess
+- «6-14 % de las urgencias dentales»: rango de memoria atribuido a las series recogidas por Herrera (2000/2014); no verificado.
+- El absceso como causa importante de extracción en mantenimiento (estudios de McLeod y otros): formulado sin cifras, de memoria.
+- Herrera, Roldán y Sanz 2000 (J Clin Periodontol 27:377-86) y Herrera, Roldán, O'Connor y Sanz 2000 (27:395-404, dos pautas antibióticas): autores y páginas de memoria.
+- SDCEP Drug Prescribing for Dentistry, 3.ª ed. 2016: edición vigente no comprobada.
+- Lockhart 2019 (JADA 150:906-21): se cita como marco general de uso prudente de antibióticos (es sobre dolor pulpar/periapical, no periodontal).
+- NHS 111 para atención dental urgente (versión inglesa): de memoria.
