@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Oculopedia (parte 2 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote3/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/10-el-desarrollo-de-la-vision-en-la-infancia.md  → ref `ojo-y-vision/el-desarrollo-de-la-vision-en-la-infancia/`  → cat `ojo-vision-optometria`  (El desarrollo de la visión en la infancia)
+- src/es/optometria/08-cicloplejia-y-refraccion-en-ninos.md  → ref `optometria/cicloplejia-y-refraccion-en-ninos/`  → cat `ojo-vision-optometria`  (Cicloplejia y refracción en niños)
+- src/es/optometria/28-ayudas-electronicas-y-tecnologia-asistiva.md  → ref `optometria/ayudas-electronicas-y-tecnologia-asistiva/`  → cat `ojo-vision-optometria`  (Ayudas electrónicas y tecnología asistiva)
+- src/es/sintomas/14-bulto-en-el-parpado.md  → ref `sintomas/bulto-en-el-parpado/`  → cat `urgencias`  (Bulto en el párpado)
+- src/es/enfermedades/12-deficiencia-de-celulas-madre-limbares.md  → ref `enfermedades/deficiencia-de-celulas-madre-limbares/`  → cat `cornea-superficie`  (Deficiencia de células madre limbares)
+- src/es/enfermedades/32-complicaciones-de-las-lentes-intraoculares.md  → ref `enfermedades/complicaciones-de-las-lentes-intraoculares/`  → cat `cristalino-glaucoma`  (Complicaciones de las lentes intraoculares)
+- src/es/enfermedades/52-miopia-magna-y-maculopatia-miopica.md  → ref `enfermedades/miopia-magna-y-maculopatia-miopica/`  → cat `retina-macula`  (Miopía magna y maculopatía miópica)
+- src/es/enfermedades/72-uveitis-anterior-y-hla-b27.md  → ref `enfermedades/uveitis-anterior-y-hla-b27/`  → cat `uveitis-neuro`  (Uveítis anterior y HLA-B27)
+- src/es/enfermedades/92-miastenia-gravis-ocular.md  → ref `enfermedades/miastenia-gravis-ocular/`  → cat `uveitis-neuro`  (Miastenia gravis ocular)
+- src/es/enfermedades/112-sindrome-de-brown.md  → ref `enfermedades/sindrome-de-brown/`  → cat `pediatrica-estrabismo`  (Síndrome de Brown)
+- src/es/enfermedades/132-melanoma-de-uvea.md  → ref `enfermedades/melanoma-de-uvea/`  → cat `uveitis-neuro`  (Melanoma de úvea)
+- src/es/urgencias/04-traumatismo-ocular-contuso.md  → ref `urgencias/traumatismo-ocular-contuso/`  → cat `urgencias`  (Traumatismo ocular contuso)
+- src/es/pruebas/08-angio-oct.md  → ref `pruebas/angio-oct/`  → cat `pruebas-tratamientos-farmacos`  (Angio-OCT)
+- src/es/tratamientos/03-capsulotomia-con-laser-yag.md  → ref `tratamientos/capsulotomia-con-laser-yag/`  → cat `pruebas-tratamientos-farmacos`  (Capsulotomía con láser YAG)
+- src/es/tratamientos/23-terapia-genica-ocular.md  → ref `tratamientos/terapia-genica-ocular/`  → cat `pruebas-tratamientos-farmacos`  (Terapia génica ocular)
+- src/es/farmacos/17-implantes-intravitreos-de-corticoide.md  → ref `farmacos/implantes-intravitreos-de-corticoide/`  → cat `pruebas-tratamientos-farmacos`  (Implantes intravítreos de corticoide)
+- src/es/novedades/03-biosimilares-anti-vegf.md  → ref `novedades/biosimilares-anti-vegf/`  → cat `guias-historia`  (Biosimilares anti-VEGF)
+- src/es/historia/09-la-lente-intraocular-de-ridley.md  → ref `historia/la-lente-intraocular-de-ridley/`  → cat `guias-historia`  (La lente intraocular de Ridley)
+- src/es/personajes/14-ramon-castroviejo.md  → ref `personajes/ramon-castroviejo/`  → cat `guias-historia`  (Ramón Castroviejo)
+- src/es/preguntas-frecuentes/08-la-conjuntivitis-es-contagiosa.md  → ref `preguntas-frecuentes/la-conjuntivitis-es-contagiosa/`  → cat `guias-historia`  (¿La conjuntivitis es contagiosa?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Oculopedia (parte 2 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote4/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/14-alimentacion-y-salud-ocular.md  → ref `ojo-y-vision/alimentacion-y-salud-ocular/`  → cat `ojo-vision-optometria`  (Alimentación y salud ocular)
+- src/es/optometria/12-lentes-rigidas-permeables-al-gas.md  → ref `optometria/lentes-rigidas-permeables-al-gas/`  → cat `ojo-vision-optometria`  (Lentes rígidas permeables al gas)
+- src/es/optometria/32-la-optometria-profesion-y-competencias.md  → ref `optometria/la-optometria-profesion-y-competencias/`  → cat `ojo-vision-optometria`  (La optometría: profesión y competencias)
+- src/es/sintomas/18-pupilas-de-distinto-tamano.md  → ref `sintomas/pupilas-de-distinto-tamano/`  → cat `urgencias`  (Pupilas de distinto tamaño (anisocoria))
+- src/es/enfermedades/16-conjuntivitis-bacteriana.md  → ref `enfermedades/conjuntivitis-bacteriana/`  → cat `cornea-superficie`  (Conjuntivitis bacteriana)
+- src/es/enfermedades/36-glaucoma-agudo-de-angulo-cerrado.md  → ref `enfermedades/glaucoma-agudo-de-angulo-cerrado/`  → cat `cristalino-glaucoma`  (Glaucoma agudo de ángulo cerrado)
+- src/es/enfermedades/56-edema-macular-diabetico.md  → ref `enfermedades/edema-macular-diabetico/`  → cat `retina-macula`  (Edema macular diabético)
+- src/es/enfermedades/76-toxoplasmosis-ocular.md  → ref `enfermedades/toxoplasmosis-ocular/`  → cat `uveitis-neuro`  (Toxoplasmosis ocular)
+- src/es/enfermedades/96-retinopatia-del-prematuro.md  → ref `enfermedades/retinopatia-del-prematuro/`  → cat `pediatrica-estrabismo`  (Retinopatía del prematuro)
+- src/es/enfermedades/116-chalazion.md  → ref `enfermedades/chalazion/`  → cat `cornea-superficie`  (Chalazión)
+- src/es/enfermedades/136-metastasis-oculares.md  → ref `enfermedades/metastasis-oculares/`  → cat `uveitis-neuro`  (Metástasis oculares)
+- src/es/urgencias/08-abrasion-corneal.md  → ref `urgencias/abrasion-corneal/`  → cat `urgencias`  (Abrasión corneal)
+- src/es/pruebas/12-paquimetria.md  → ref `pruebas/paquimetria/`  → cat `pruebas-tratamientos-farmacos`  (Paquimetría)
+- src/es/tratamientos/07-inyecciones-intravitreas.md  → ref `tratamientos/inyecciones-intravitreas/`  → cat `pruebas-tratamientos-farmacos`  (Inyecciones intravítreas)
+- src/es/farmacos/01-colirios-como-ponerlos-bien.md  → ref `farmacos/colirios-como-ponerlos-bien/`  → cat `pruebas-tratamientos-farmacos`  (Colirios: cómo ponerlos bien)
+- src/es/farmacos/21-suplementos-areds-para-la-dmae.md  → ref `farmacos/suplementos-areds-para-la-dmae/`  → cat `pruebas-tratamientos-farmacos`  (Suplementos AREDS para la DMAE)
+- src/es/novedades/07-colirios-para-la-presbicia.md  → ref `novedades/colirios-para-la-presbicia/`  → cat `guias-historia`  (Colirios para la presbicia)
+- src/es/historia/13-del-braille-a-la-once-historia-de-la-ceguera.md  → ref `historia/del-braille-a-la-once-historia-de-la-ceguera/`  → cat `guias-historia`  (Del braille a la ONCE: historia de la ceguera)
+- src/es/personajes/18-gerd-meyer-schwickerath.md  → ref `personajes/gerd-meyer-schwickerath/`  → cat `guias-historia`  (Gerd Meyer-Schwickerath)
+- src/es/preguntas-frecuentes/12-mi-hijo-necesita-gafas.md  → ref `preguntas-frecuentes/mi-hijo-necesita-gafas/`  → cat `guias-historia`  (¿Mi hijo necesita gafas?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

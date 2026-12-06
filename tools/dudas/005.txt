@@ -1,0 +1,40 @@
+Lote 005 — datos no verificados o verificados solo parcialmente (búsqueda web limitada; cochranelibrary.com, eurekalert.org y knowledge.lancashire.ac.uk no eran accesibles desde la sesión)
+
+== 17 azucares-libres-dieta-y-dientes / free-sugars-diet-and-teeth ==
+- Rogers NT et al. 2023 (BMJ Nutr Prev Health 6(2):243-52): volumen/páginas y lista de autores no comprobados; la magnitud de la reducción de extracciones (en torno al 12 %) no se cita en el texto por no haberla podido confirmar.
+- Bernabé et al. 2016 (J Dent Res 95(2):167-72) y Gustafsson et al. 1954 (Acta Odontol Scand 11:232-364): referencias de memoria, sin comprobar páginas.
+- EFSA 2022 (EFSA Journal 20(2):7074): número de artículo no comprobado.
+- Encuesta de Salud Oral en España 2020: solo se pudo confirmar (prensa especializada) que la situación está «estabilizada» respecto a 2015 y que hay más caries en niveles socioeconómicos bajos; no se dan cifras de CAOD/prevalencia por edades por no haberlas podido verificar.
+- EN: «la caries es la causa más frecuente de ingreso hospitalario en niños de 6 a 10 años en Inglaterra» (dato habitual de PHE/OHID, sin año concreto verificado).
+- IVA del 21 % para bebidas azucaradas/edulcoradas desde enero de 2021 e impuesto catalán de 2017: de memoria, no verificados en BOE/DOGC en esta sesión.
+
+== 18 el-fluor-beneficios-y-seguridad / fluoride-benefits-and-safety ==
+- Porcentajes de las revisiones Cochrane (dentífrico ~24 %, barniz ~43 %/37 %, geles ~28 %, colutorios ~27 %): de memoria, coherentes con la literatura, no reverificados en el texto completo.
+- Taylor KW et al. JAMA Pediatr 2025;179(3):282-92: volumen/páginas no comprobados.
+- FDA 2025: verificado (mayo de 2025 anuncio; 31 de octubre de 2025 aviso de acción contra suplementos para menores de 3 años o sin limitación a alto riesgo). Prohibiciones de Utah y Florida en 2025: de memoria, no reverificadas.
+- Dosis probablemente tóxica 5 mg F/kg (Whitford) y «~100 mg de fluoruro en un tubo de 75 ml de 1.450 ppm» (cálculo aproximado propio).
+- Ventana de mayor riesgo de fluorosis en incisivos superiores (segundo-tercer año): dato aproximado.
+- EN: se citan NHS 111 / National Poisons Information Service como vía de contacto en el Reino Unido (no comprobado el circuito exacto).
+
+== 19 fluoracion-del-agua-y-sal-fluorada / water-fluoridation-and-fluoridated-salt ==
+- Cochrane 2024 (Iheozor-Ejiofor, CD010856.pub3): verificada la publicación y que las conclusiones cambiaron; NO se pudieron obtener las cifras del efecto en estudios contemporáneos, por lo que se describen cualitativamente («beneficio mucho menor, certeza baja o muy baja»). Las cifras 1,81 dmft (35 %), 1,16 DMFT (26 %) y +15 % libres de caries corresponden a la revisión de 2015 (comprobadas en búsqueda).
+- Estudio CATFISH (Cumbria, 2022): mencionado sin cita completa; no verificada la revista.
+- McLaren L et al. 2022 (Calgary/Edmonton): título exacto, volumen y páginas no verificados (se cita de forma genérica). Fecha del voto de Calgary (2021) de memoria; no se afirma la fecha de reanudación.
+- McDonagh 2000 (York): ~12 % de fluorosis de importancia estética a 1 mg/l, de memoria.
+- Irlanda: reducción a 0,6-0,8 mg/l en 2007 y fluoración obligatoria desde los años sesenta: de memoria.
+- Inglaterra: ~10 % de la población (~6 millones; West Midlands y noreste) y Health and Care Act 2022: de memoria. EN cita «OHID Water fluoridation: health monitoring report for England, 2022» sin comprobar título exacto.
+- EE. UU.: «algo más del 60 %» de la población con agua de red recibe agua fluorada (CDC 2022, ~63 %): de memoria.
+- España: «~10 % de la población a finales de los noventa» (fuente de 1999 hallada en búsqueda, dato antiguo); Ley vasca 10/1988 (número y fecha de memoria); programas en Andalucía, Murcia y Extremadura, algunos interrumpidos (fuentes divulgativas contradictorias sobre Andalucía). Uso de sal fluorada en España «apenas se usa»: no verificado; no se afirma su regulación concreta.
+- Fechas de inicio de la sal fluorada (Suiza 1955, Francia 1986, Alemania 1991) y «gran parte de la sal doméstica en Alemania y Suiza»: de memoria.
+- Nuffield Council on Bioethics 2007 y Marthaler & Petersen 2005 (Int Dent J 55(6):351-8): de memoria.
+
+== 20 tabaco-vapeo-y-boca / tobacco-vaping-and-the-mouth ==
+- ESTUDES 2023 (54,6 % alguna vez; 44,3 % en 2021; 26,3 % último mes): verificado en fuentes divulgativas (UNIR, Consumer, Funcas), no en el informe original del OEDA.
+- INE EESE 2020: 19,8 % fumadores diarios (23,3 % H / 16,4 % M): de memoria.
+- OMS: 1.200 millones de consumidores (2022) y >8 millones de muertes/año: de memoria.
+- GLOBOCAN 2022: ~390.000 casos y ~188.000 muertes de cáncer de labio y cavidad oral: de memoria.
+- Leite et al. 2018 (RR 1,85) y Tomar & Asma 2000 (>40 % atribuible): de memoria.
+- Reino Unido (solo EN): 11,9 % de fumadores adultos en 2023 (ONS) y prohibición de vapeadores desechables desde junio de 2025: de memoria.
+- Plan Integral de Prevención y Control del Tabaquismo 2024-2027: existencia y año de memoria; contenido resumido de forma general.
+- Holliday et al. Cochrane 2021 (CD005084) y revisión viva Cochrane de cigarrillos electrónicos (Lindson et al.): referencias de memoria; la conclusión de «certeza alta» frente a TSN es la de las actualizaciones de 2024-2025 según recuerdo.
+- Citisina como fármaco disponible en España/Reino Unido: se menciona «según disponibilidad», sin verificar financiación.

@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Oculopedia (parte 1 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote3/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/09-campo-visual.md  → ref `ojo-y-vision/campo-visual/`  → cat `ojo-vision-optometria`  (Campo visual)
+- src/es/optometria/07-refraccion-objetiva-y-subjetiva.md  → ref `optometria/refraccion-objetiva-y-subjetiva/`  → cat `ojo-vision-optometria`  (Refracción objetiva y subjetiva)
+- src/es/optometria/27-magnificacion-optica-lupas-y-telescopios.md  → ref `optometria/magnificacion-optica-lupas-y-telescopios/`  → cat `ojo-vision-optometria`  (Magnificación óptica: lupas y telescopios)
+- src/es/sintomas/13-tic-o-temblor-del-parpado.md  → ref `sintomas/tic-o-temblor-del-parpado/`  → cat `urgencias`  (Tic o temblor del párpado)
+- src/es/enfermedades/11-queratitis-neurotrofica.md  → ref `enfermedades/queratitis-neurotrofica/`  → cat `cornea-superficie`  (Queratitis neurotrófica)
+- src/es/enfermedades/31-opacificacion-de-la-capsula-posterior.md  → ref `enfermedades/opacificacion-de-la-capsula-posterior/`  → cat `cristalino-glaucoma`  (Opacificación de la cápsula posterior)
+- src/es/enfermedades/51-edema-macular-quistico.md  → ref `enfermedades/edema-macular-quistico/`  → cat `retina-macula`  (Edema macular quístico)
+- src/es/enfermedades/71-uveitis-vision-general.md  → ref `enfermedades/uveitis-vision-general/`  → cat `uveitis-neuro`  (Uveítis: visión general)
+- src/es/enfermedades/91-sindrome-de-horner.md  → ref `enfermedades/sindrome-de-horner/`  → cat `uveitis-neuro`  (Síndrome de Horner)
+- src/es/enfermedades/111-sindrome-de-duane.md  → ref `enfermedades/sindrome-de-duane/`  → cat `pediatrica-estrabismo`  (Síndrome de Duane)
+- src/es/enfermedades/131-malformaciones-vasculares-orbitarias.md  → ref `enfermedades/malformaciones-vasculares-orbitarias/`  → cat `uveitis-neuro`  (Malformaciones vasculares orbitarias)
+- src/es/urgencias/03-quemadura-quimica-ocular.md  → ref `urgencias/quemadura-quimica-ocular/`  → cat `urgencias`  (Quemadura química ocular)
+- src/es/pruebas/07-tomografia-de-coherencia-optica.md  → ref `pruebas/tomografia-de-coherencia-optica/`  → cat `pruebas-tratamientos-farmacos`  (Tomografía de coherencia óptica (OCT))
+- src/es/tratamientos/02-lentes-intraoculares.md  → ref `tratamientos/lentes-intraoculares/`  → cat `pruebas-tratamientos-farmacos`  (Lentes intraoculares)
+- src/es/tratamientos/22-tratamiento-de-la-ambliopia-oclusion-y-atropina.md  → ref `tratamientos/tratamiento-de-la-ambliopia-oclusion-y-atropina/`  → cat `pruebas-tratamientos-farmacos`  (Tratamiento de la ambliopía: oclusión y atropina)
+- src/es/farmacos/16-inhibidores-del-complemento-en-atrofia-geografica.md  → ref `farmacos/inhibidores-del-complemento-en-atrofia-geografica/`  → cat `pruebas-tratamientos-farmacos`  (Inhibidores del complemento en atrofia geográfica)
+- src/es/novedades/02-pegcetacoplan-y-avacincaptad-pegol-en-atrofia-geografica.md  → ref `novedades/pegcetacoplan-y-avacincaptad-pegol-en-atrofia-geografica/`  → cat `guias-historia`  (Pegcetacoplán y avacincaptad pegol en atrofia geográfica)
+- src/es/historia/08-historia-del-trasplante-de-cornea.md  → ref `historia/historia-del-trasplante-de-cornea/`  → cat `guias-historia`  (Historia del trasplante de córnea)
+- src/es/personajes/13-jules-gonin.md  → ref `personajes/jules-gonin/`  → cat `guias-historia`  (Jules Gonin)
+- src/es/preguntas-frecuentes/07-el-glaucoma-deja-ciego.md  → ref `preguntas-frecuentes/el-glaucoma-deja-ciego/`  → cat `guias-historia`  (¿El glaucoma deja ciego?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

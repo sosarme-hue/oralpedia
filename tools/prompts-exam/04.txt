@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Oculopedia (parte 4 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote1/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/04-el-cristalino.md  → ref `ojo-y-vision/el-cristalino/`  → cat `ojo-vision-optometria`  (El cristalino)
+- src/es/optometria/02-miopia-infantil-y-su-control.md  → ref `optometria/miopia-infantil-y-su-control/`  → cat `ojo-vision-optometria`  (Miopía infantil y su control)
+- src/es/optometria/22-estereopsis-y-vision-3d.md  → ref `optometria/estereopsis-y-vision-3d/`  → cat `ojo-vision-optometria`  (Estereopsis y visión 3D)
+- src/es/sintomas/08-lagrimeo.md  → ref `sintomas/lagrimeo/`  → cat `urgencias`  (Lagrimeo)
+- src/es/enfermedades/06-queratitis-por-acanthamoeba.md  → ref `enfermedades/queratitis-por-acanthamoeba/`  → cat `cornea-superficie`  (Queratitis por Acanthamoeba)
+- src/es/enfermedades/26-catarata-relacionada-con-la-edad.md  → ref `enfermedades/catarata-relacionada-con-la-edad/`  → cat `cristalino-glaucoma`  (Catarata relacionada con la edad)
+- src/es/enfermedades/46-dmae-neovascular.md  → ref `enfermedades/dmae-neovascular/`  → cat `retina-macula`  (DMAE neovascular (húmeda))
+- src/es/enfermedades/66-desprendimiento-de-retina-traccional-y-exudativo.md  → ref `enfermedades/desprendimiento-de-retina-traccional-y-exudativo/`  → cat `retina-macula`  (Desprendimiento de retina traccional y exudativo)
+- src/es/enfermedades/86-papiledema-e-hipertension-intracraneal-idiopatica.md  → ref `enfermedades/papiledema-e-hipertension-intracraneal-idiopatica/`  → cat `uveitis-neuro`  (Papiledema e hipertensión intracraneal idiopática)
+- src/es/enfermedades/106-endotropia-acomodativa.md  → ref `enfermedades/endotropia-acomodativa/`  → cat `pediatrica-estrabismo`  (Endotropía acomodativa)
+- src/es/enfermedades/126-celulitis-preseptal.md  → ref `enfermedades/celulitis-preseptal/`  → cat `uveitis-neuro`  (Celulitis preseptal)
+- src/es/enfermedades/146-sindrome-de-marfan-y-el-ojo.md  → ref `enfermedades/sindrome-de-marfan-y-el-ojo/`  → cat `uveitis-neuro`  (Síndrome de Marfan y el ojo)
+- src/es/pruebas/02-refraccion-y-graduacion-de-la-vista.md  → ref `pruebas/refraccion-y-graduacion-de-la-vista/`  → cat `pruebas-tratamientos-farmacos`  (Refracción y graduación de la vista)
+- src/es/pruebas/22-electrorretinograma-y-potenciales-evocados-visuales.md  → ref `pruebas/electrorretinograma-y-potenciales-evocados-visuales/`  → cat `pruebas-tratamientos-farmacos`  (Electrorretinograma y potenciales evocados visuales)
+- src/es/tratamientos/17-cirugia-del-estrabismo.md  → ref `tratamientos/cirugia-del-estrabismo/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía del estrabismo)
+- src/es/farmacos/11-inhibidores-de-la-anhidrasa-carbonica.md  → ref `farmacos/inhibidores-de-la-anhidrasa-carbonica/`  → cat `pruebas-tratamientos-farmacos`  (Inhibidores de la anhidrasa carbónica)
+- src/es/guias/09-oms-informe-mundial-sobre-la-vision.md  → ref `guias/oms-informe-mundial-sobre-la-vision/`  → cat `guias-historia`  (OMS: Informe mundial sobre la visión)
+- src/es/historia/03-la-invencion-de-las-gafas.md  → ref `historia/la-invencion-de-las-gafas/`  → cat `guias-historia`  (La invención de las gafas)
+- src/es/personajes/08-frans-cornelis-donders.md  → ref `personajes/frans-cornelis-donders/`  → cat `guias-historia`  (Frans Cornelis Donders)
+- src/es/preguntas-frecuentes/02-oftalmologo-optico-optometrista-o-medico-de-familia.md  → ref `preguntas-frecuentes/oftalmologo-optico-optometrista-o-medico-de-familia/`  → cat `guias-historia`  (¿Oftalmólogo, óptico-optometrista o médico de familia?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

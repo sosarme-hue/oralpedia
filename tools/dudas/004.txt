@@ -1,0 +1,30 @@
+Dudas del lote 004 (datos que no pude verificar con búsqueda web; citados de memoria o de forma prudente)
+
+13 · La articulación temporomandibular / The temporomandibular joint
+- Prevalencia de TTM 34 % mundial y 29 % en Europa (Zieliński et al., J Clin Med 2024): verificada en búsqueda; no comprobados volumen/número de artículo (13:1365) ni la lista de autores.
+- Rangos de movimiento (apertura 40-55 mm, lateralidad 8-12 mm, protrusión 8-10 mm, rotación en los primeros 20-25 mm): valores orientativos de manuales; no verificados con fuente concreta.
+- Referencias no comprobadas en línea: Slade 2016 J Dent Res 95:1084-92; Okeson 8.ª ed. 2020; Manfredini 2012 J Oral Rehabil 39:463-71; Busse 2023 BMJ 383:e076227; ICOP Cephalalgia 2020;40:129-221.
+- No usé las cifras de Valesan et al. 2021 (31 % adultos / 11 % niños) porque no pude confirmarlas.
+
+14 · Los nervios de la boca: el trigémino / The nerves of the mouth: the trigeminal nerve
+- Incidencia de neuralgia del trigémino 4-13/100.000/año atribuida a la guía EAN 2019 (Bendtsen et al., Eur J Neurol 2019;26:831-49): no verificada en línea.
+- No di cifras de lesión del nervio alveolar inferior o lingual tras cordales ni de fracaso del bloqueo anestésico por falta de verificación (texto cualitativo: «la mayoría temporales; una pequeña parte permanente»).
+- Recomendación de avisar en 24-48 h ante parestesia tras implante: práctica clínica habitual, sin cita concreta.
+- Referencias no comprobadas: Gray's Anatomy 42.ª ed. 2020; ICHD-3 Cephalalgia 2018;38:1-211; Cohen's Pathways of the Pulp 12.ª ed. 2021; Brännström J Endod 1986;12:453-7; Bell's Orofacial Pains 7.ª ed. 2014; URL de NINDS.
+
+15 · Microbioma oral y biofilm / The oral microbiome and biofilm
+- eHOMD versión 4 (julio 2025) con 834 taxones: verificado en búsqueda (nota de prensa del Instituto Forsyth).
+- «Unos cien millones de bacterias por mL de saliva»: orden de magnitud habitual en la literatura, no verificado con fuente concreta.
+- Kapil 2013 (colutorio y presión arterial): resultado y cita bibliográfica de memoria.
+- Afirmación de que un fármaco frente a gingipaínas de P. gingivalis (atuzaginstat, ensayo GAIN) no alcanzó su objetivo principal: de memoria; no nombré el fármaco.
+- Referencias no comprobadas: Marsh 1994; Sanz 2017 (consenso EFP/ORCA); Lamont 2018; Löe 1965; Socransky 1998; Hajishengallis 2012; Kilian 2016 BDJ; HMP Nature 2012.
+
+16 · Revisiones dentales a lo largo de la vida / Dental check-ups throughout life
+- NICE CG19: verificado que la última revisión fue en 2020 y no se actualizó; intervalos 3-24 meses adultos y 3-12 meses menores de 18: de memoria (coinciden con el texto conocido de la guía).
+- Resultados de INTERVAL (Clarkson HTA 2020;24(60)) e IQuaD (HTA 2018;22(38)), Cochrane Fee 2020 CD004346 y Lamont 2018 CD004625: de memoria, sin verificar.
+- Frecuencias de aletas de mordida de la FGDP (Selection Criteria for Dental Radiography, 3.ª ed. 2018): 6 / 12 / 12-24 meses según riesgo; no verificadas.
+- Ampliación de la cartera de salud bucodental del SNS (2022) y sus grupos prioritarios (infantojuvenil, embarazadas, discapacidad, cáncer de cabeza y cuello): de memoria; no verifiqué el detalle ni el grado de implantación por CCAA. URL del Ministerio genérica (portada).
+- Cifra OMS de ~3.500 millones de personas con enfermedades orales (GOHSR 2022): de memoria.
+- Primera visita con el primer diente o antes del año (SEOP, EAPD, AAPD): de memoria; fuente AAPD citada como «edición vigente» sin año.
+- No encontré cifras fiables de frecuentación dental en España (INE, Encuesta Europea de Salud 2020): ine.es no accesible desde esta sesión; omitidas.
+- Reino Unido: exención de copago NHS para niños, embarazadas y madres recientes: de memoria; URL de NHS «How often should I go to the dentist?» no comprobada.

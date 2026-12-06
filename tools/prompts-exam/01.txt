@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Oculopedia (parte 1 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote1/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/01-anatomia-del-ojo.md  → ref `ojo-y-vision/anatomia-del-ojo/`  → cat `ojo-vision-optometria`  (Anatomía del ojo)
+- src/es/ojo-y-vision/21-ceguera-y-discapacidad-visual-en-el-mundo.md  → ref `ojo-y-vision/ceguera-y-discapacidad-visual-en-el-mundo/`  → cat `ojo-vision-optometria`  (Ceguera y discapacidad visual en el mundo)
+- src/es/optometria/19-convergencia-y-vergencias.md  → ref `optometria/convergencia-y-vergencias/`  → cat `ojo-vision-optometria`  (Convergencia y vergencias)
+- src/es/sintomas/05-vision-doble.md  → ref `sintomas/vision-doble/`  → cat `urgencias`  (Visión doble (diplopía))
+- src/es/enfermedades/03-queratitis-bacteriana.md  → ref `enfermedades/queratitis-bacteriana/`  → cat `cornea-superficie`  (Queratitis bacteriana)
+- src/es/enfermedades/23-hiposfagma.md  → ref `enfermedades/hiposfagma/`  → cat `cornea-superficie`  (Hiposfagma (hemorragia subconjuntival))
+- src/es/enfermedades/43-glaucoma-inducido-por-corticoides.md  → ref `enfermedades/glaucoma-inducido-por-corticoides/`  → cat `cristalino-glaucoma`  (Glaucoma inducido por corticoides)
+- src/es/enfermedades/63-desprendimiento-de-vitreo-posterior.md  → ref `enfermedades/desprendimiento-de-vitreo-posterior/`  → cat `retina-macula`  (Desprendimiento de vítreo posterior)
+- src/es/enfermedades/83-neuritis-optica.md  → ref `enfermedades/neuritis-optica/`  → cat `uveitis-neuro`  (Neuritis óptica)
+- src/es/enfermedades/103-deficiencia-visual-cerebral.md  → ref `enfermedades/deficiencia-visual-cerebral/`  → cat `pediatrica-estrabismo`  (Deficiencia visual cerebral)
+- src/es/enfermedades/123-dacriocistitis.md  → ref `enfermedades/dacriocistitis/`  → cat `cornea-superficie`  (Dacriocistitis)
+- src/es/enfermedades/143-ictus-y-vision.md  → ref `enfermedades/ictus-y-vision/`  → cat `uveitis-neuro`  (Ictus y visión)
+- src/es/urgencias/15-complicaciones-urgentes-tras-cirugia-ocular.md  → ref `urgencias/complicaciones-urgentes-tras-cirugia-ocular/`  → cat `urgencias`  (Complicaciones urgentes tras cirugía ocular)
+- src/es/pruebas/19-tincion-con-fluoresceina.md  → ref `pruebas/tincion-con-fluoresceina/`  → cat `pruebas-tratamientos-farmacos`  (Tinción con fluoresceína)
+- src/es/tratamientos/14-cirugia-minimamente-invasiva-del-glaucoma.md  → ref `tratamientos/cirugia-minimamente-invasiva-del-glaucoma/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía mínimamente invasiva del glaucoma (MIGS))
+- src/es/farmacos/08-ciclosporina-y-otros-inmunomoduladores-topicos.md  → ref `farmacos/ciclosporina-y-otros-inmunomoduladores-topicos/`  → cat `pruebas-tratamientos-farmacos`  (Ciclosporina y otros inmunomoduladores tópicos)
+- src/es/guias/06-nice-y-royal-college-of-ophthalmologists.md  → ref `guias/nice-y-royal-college-of-ophthalmologists/`  → cat `guias-historia`  (NICE y Royal College of Ophthalmologists)
+- src/es/novedades/14-lentes-intraoculares-de-rango-extendido-y-ajustables-por-luz.md  → ref `novedades/lentes-intraoculares-de-rango-extendido-y-ajustables-por-luz/`  → cat `guias-historia`  (Lentes intraoculares de rango extendido y ajustables por luz)
+- src/es/personajes/05-thomas-young.md  → ref `personajes/thomas-young/`  → cat `guias-historia`  (Thomas Young)
+- src/es/personajes/25-judah-folkman-y-napoleone-ferrara.md  → ref `personajes/judah-folkman-y-napoleone-ferrara/`  → cat `guias-historia`  (Judah Folkman y Napoleone Ferrara)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

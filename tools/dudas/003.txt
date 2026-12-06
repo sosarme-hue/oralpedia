@@ -1,0 +1,33 @@
+Dudas y datos no verificados — lote 003 (boca-y-salud 09-12). Fecha: 6 de diciembre de 2026.
+Verificado con búsqueda web: Agostini 2018 (xerostomía 22 %, IC 17-26 %); GLOBOCAN 2022 labio y cavidad oral (389.846 casos, 188.438 muertes; ~2/3 en Asia); Alhammadi 2018 (clases I/II/III 74,7/19,56/5,93 %); Liu 2016 BMJ Open (17,3 % alteración del gusto ≥40 años, NHANES 2013-2014); SEOM/REDECAN 2024 (7.603 casos cavidad oral y faringe).
+
+09 La saliva y las glándulas salivales
+- Cifras de flujo (reposo 0,3-0,4 mL/min; hiposalivación <0,1 y <0,5-0,7 mL/min; 0,5-1,5 L/día) y aporte por glándula: de memoria (Dawes 2015, Humphrey 2001); no comprobadas en el texto original.
+- Número de glándulas menores (600-1.000): dato de manual, no verificado.
+- Pedersen AML et al. J Oral Rehabil 2018;45:730-46: autores, volumen y páginas no comprobados.
+- Villa A et al. Oral Dis 2016;22:365-82 (WWOM VI, fármacos e hiposalivación): páginas no comprobadas.
+- Navazesh 1993, Thomson 1999 (Xerostomia Inventory), Shiboski 2017: citas de memoria, sin DOI.
+- pH crítico ~5,5 y recuperación en 30-60 min (curva de Stephan): valores de manual.
+
+10 La lengua y el gusto
+- Número de botones gustativos («varios miles»), células por botón (50-100) y vida media de las células (~10 días): de manual, no verificados.
+- Fechas del receptor ácido OTOP1 (2018-2019) y cita Teng B et al. Curr Biol 2019;29:3647-56: de memoria.
+- Hannum ME et al. Chem Senses 2020;45:865-74: páginas no comprobadas.
+- Prevalencia de lengua geográfica 1-3 %: cifra habitual en manuales, no verificada.
+- Neville, 5.ª ed. (Elsevier, 2023): año de la edición no comprobado (si no existe, citar 4.ª ed., 2016). Mismo punto en la ficha 11.
+- Origen del «mapa de la lengua» (Hänig 1901, Boring 1942): de memoria.
+
+11 La mucosa oral
+- Proporciones 25/60/15 % (Squier y Kremer 2001) y renovación del epitelio de la mejilla «en torno a dos semanas»: de memoria.
+- Prevalencia de aftas «una de cada cinco personas»: cifra orientativa, no verificada con una revisión concreta.
+- Liquen plano oral ~1 % (González-Moles 2021) y TOPM ~4,5 % (Mello 2018): de memoria; páginas de las citas no comprobadas.
+- Aguirre-Urizar 2021 (transformación de la leucoplasia): cita de memoria; en el texto no se da cifra concreta por la gran variación entre estudios.
+- Ficha inglesa: frase sobre Cancer Research UK («several thousand new head and neck cancers a year») deliberadamente vaga; no verificada la cifra británica exacta.
+- Cifra española 2024 (SEOM/REDECAN): no localizada la cifra de 2025.
+
+12 Oclusión y masticación
+- Valores de resalte y sobremordida (2-3 mm), espacio libre (2-4 mm), ritmo masticatorio (1-2 ciclos/s): de manual.
+- Koh y Robinson, Cochrane 2003 (CD003812): no comprobado si la revisión sigue vigente o ha sido retirada/actualizada.
+- Manfredini 2012 (J Oral Rehabil 39:463-71) y Brook y Shaw 1989 (Eur J Orthod 11:309-20): citas de memoria.
+- Objetivo OMS de conservar 20 dientes funcionales: dato clásico (OMS, años ochenta-noventa), sin cita concreta en la ficha.
+- Ficha inglesa: «IOTN determina la elegibilidad para ortodoncia del NHS en menores de 18 años»: de memoria, no verificado.

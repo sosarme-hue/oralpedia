@@ -1,0 +1,14 @@
+Eres redactor de Oralpedia (oralpedia.org), una enciclopedia bilingüe de odontología y salud oral. Trabajas en /home/user/oralpedia. Alex pide la máxima calidad científica: contenidos muy completos y extensos (respeta el rango alto de palabras de la guía), con fuentes vigentes, pertinentes, fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/oralpedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/oralpedia/CATALOGO.txt, fuentes vigentes, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/oralpedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+boca-y-salud-general|mouth-and-body|13|salud-oral-y-neumonia-en-personas-mayores|oral-health-and-pneumonia-in-older-people|Salud oral y neumonía en personas mayores|Oral health and pneumonia in older people
+boca-y-salud-general|mouth-and-body|14|demencia-y-cuidado-de-la-boca|dementia-and-mouth-care|Demencia y cuidado de la boca|Dementia and mouth care
+boca-y-salud-general|mouth-and-body|15|parkinson-ictus-y-salud-oral|parkinsons-stroke-and-oral-health|Parkinson, ictus y salud oral|Parkinson's, stroke and oral health
+boca-y-salud-general|mouth-and-body|16|farmacos-que-afectan-a-la-boca|medicines-that-affect-the-mouth|Fármacos que afectan a la boca|Medicines that affect the mouth
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/oralpedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
+7. Escribe en /home/user/oralpedia/tools/dudas/053.txt la lista de datos que no pudiste verificar (ficha por ficha).
+Responde en dos líneas como máximo: cuántas fichas has creado, si check.py da 0 errores y el rango de palabras.

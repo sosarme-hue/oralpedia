@@ -1,0 +1,40 @@
+Lote 009 – Datos que no pude verificar con fuente primaria (higiene-bucodental 05-08)
+
+05 Irrigadores bucales / Water flossers
+- Frecuencia de pulsos «entre unos 1.000 y 1.600 por minuto»: dato de fabricantes, no verificado en fuente independiente.
+- Guía S3 de la EFP 2020: la redacción exacta sobre irrigadores («pueden considerarse si los cepillos interdentales no son viables») está resumida de memoria; conviene cotejarla con la recomendación literal.
+- Delivering Better Oral Health 2021: resumen general sobre limpieza interdental; no comprobé el texto literal del capítulo de periodoncia.
+- Sharma 2008 y Magnuson 2013: autores, revista y resultados citados de memoria (sin cifras concretas en el texto); no verificados en PubMed.
+- Mensaje de SEPA («la mayoría de los adultos españoles mayores de 35 años tienen algún problema de encías»): procede de campañas de SEPA; no localicé la fuente exacta ni el año.
+- EN: mención al Adult Dental Health Survey 2009 (enfermedad de las encías en una gran proporción de adultos) sin cifra; referencia bibliográfica (NHS Digital/HSCIC 2011) no comprobada.
+- Cochrane 2019 (Worthington): resultados verificados en el resumen vía búsqueda; nº de ensayos (35) de memoria.
+
+06 Colutorios / Mouthwashes
+- Marinho 2016: «37 ensayos, más de 15.000 niños» y reducción del 27 % de memoria (la cifra del 27 % es ampliamente citada); no reverificado.
+- James 2017: «51 ensayos» de memoria.
+- Figuero 2019 (J Clin Periodontol 46:723-39): volumen y páginas de memoria.
+- DBOH: colutorio fluorado diario (0,05 % NaF) a partir de 8 años y en momento distinto al cepillado: de memoria.
+- Concentraciones habituales de CPC (0,05-0,07 %) y de clorhexidina de uso prolongado (0,05-0,06 %): orientativas.
+- Separar clorhexidina y dentífrico con laurilsulfato «al menos 30 minutos»: recomendación habitual, sin fuente única.
+- Aviso de la FDA (2017) sobre anafilaxia por clorhexidina: año de memoria.
+- Kapil 2013 (Free Radic Biol Med 55:93-100): referencia de memoria.
+- «No hay pruebas de beneficio clínico frente a la COVID-19»: afirmación general sin fuente citada.
+
+07 Limpieza de la lengua / Tongue cleaning
+- Quirynen 2009: 76 % causa oral, 43 % saburra, 16 % pseudohalitosis verificados en el resumen (vía búsqueda); autores secundarios de memoria.
+- Silva 2018 (Clin Oral Investig 22:47-55), prevalencia global de halitosis «en torno al 32 %»: de memoria.
+- Quirynen 2004 (impacto de los limpiadores linguales en el gusto) y Yoneyama 2002 (JAGS 50:430-3): referencias de memoria.
+- Van der Sleen 2010 y Outhouse 2006: conclusiones resumidas de memoria.
+
+08 Chicle sin azúcar y xilitol / Sugar-free gum and xylitol
+- Newton 2020: fracción prevenida 28 % (IC 7-48 %) y 33 % con xilitol verificados vía búsqueda; la fecha varía según la fuente (publicación en línea 2019, número 2020).
+- Reglamento (UE) 432/2012: las tres declaraciones autorizadas para el chicle sin azúcar y la condición de masticar unos 20 minutos tras comer o beber no pude verificarlas en el texto del anexo; referencia DO L136:1-40 de memoria. En EN afirmo que el Reino Unido conservó estas declaraciones tras el Brexit (legislación retenida): no verificado.
+- Advertencia «un consumo excesivo puede producir efectos laxantes» para >10 % de polioles (Reglamento 1169/2011): de memoria.
+- Riley 2015 (Cochrane): 10 ensayos, ~5.900 participantes, 13 % con dentífrico con 10 % de xilitol: de memoria.
+- X-ACT (Bader 2013): 691 adultos, 5 g/día: de memoria.
+- Witkowski 2024 (Eur Heart J 45:2439-52): volumen y páginas de memoria; dosis de 30 g en bebida de memoria.
+- Contenido de xilitol por chicle «1 a 2 g aproximadamente»: orientativo, varía según el producto.
+- Nasseripour 2022 (Front Oral Health 3:845921): título y DOI (10.3389/froh.2022.845921) vistos en la búsqueda; volumen y lista de autores no comprobados.
+- Söderling 2000 (J Dent Res 79:882-7): referencia de memoria.
+- AAPD «Policy on the use of xylitol»: no comprobé la última revisión ni su redacción exacta.
+- Dawes y Macpherson 1992 (Caries Res 26:176-82): referencia de memoria.

@@ -1,0 +1,33 @@
+Lote 001 · datos no verificados con búsqueda web (citados de memoria de textos de referencia; conviene revisarlos)
+
+General (las 4 fichas)
+- Encuesta de Salud Oral en España 2020 (RCOE 2020;25(4):12-69): verificada la referencia; primer autor «Bravo Pérez M» no comprobado. Las cifras periodontales (bolsas en 25-34 % de adultos frente a 50-56 % en 1993; bolsas profundas 8 % adultos jóvenes y 12 % mayores) proceden de una nota de prensa (Redacción Médica, enero 2021); no se confirmó que los grupos sean exactamente 35-44 y 65-74 años.
+- Ediciones de libros: Wheeler's 11.ª ed. 2020; Ten Cate 9.ª ed. 2018; Berkovitz 5.ª ed. 2018; Cohen's Pathways of the Pulp 12.ª ed. 2020; Lindhe 7.ª ed. 2021; Fejerskov 3.ª ed. 2015. No comprobado si hay ediciones posteriores.
+- Delivering Better Oral Health 4.ª ed. 2021 «con actualizaciones»: no comprobadas las fechas de actualización.
+
+01 Anatomía del diente
+- Vertucci 1984 (Oral Surg Oral Med Oral Pathol 58:589-99): paginación de memoria.
+- Frecuencia del segundo conducto mesiovestibular del primer molar superior: descrita como «muy frecuente», sin cifra.
+- ADHS 2009: 45 % con bolsas ≥4 mm y 17 % de adultos dentados con periodonto muy sano (verificado en resumen UK Data Service); la cita bibliográfica exacta del informe (NHS Digital/HSCIC 2011) no comprobada.
+
+02 Esmalte, dentina y cemento
+- Composición (~96 % / ~70 % / ~45-50 % mineral) y grosor del esmalte en cúspides (2-2,5 mm): de textos de histología, no comprobados en la edición vigente.
+- pH crítico de la dentina/raíz (6-6,5) y de la fluorapatita (~4,5): cifras docentes habituales, no verificadas en una fuente concreta.
+- Garberoglio y Brännström 1976 (Arch Oral Biol 21:355-62) y Brännström y Åström 1972 (Int Dent J 22:219-27): referencias de memoria.
+- Bosshardt y Selvig 1997 (Periodontol 2000;13:41-75): de memoria.
+- Walsh et al. Cochrane 2019 CD007868: de memoria.
+
+03 La pulpa dental
+- Mainkar y Kim 2018: cifras verificadas (búsqueda web).
+- Terminología AAE 2009 (J Endod 35:1634) y Wolters et al. 2017 (Int Endod J 50:825-9): referencias de memoria.
+- ESE 2019 (Int Endod J 52:923-34) y ESE S3 2023 (Int Endod J 56 Suppl 3:238-95): paginación de memoria.
+- Gronthos et al. 2000 (PNAS 97:13625-30): de memoria.
+- Lockhart et al. ADA 2019 (JADA 150:906-21): de memoria.
+- SDCEP Management of Acute Dental Problems 2013 (solo en la versión inglesa): no comprobado si hay edición más reciente.
+
+04 El periodonto
+- Anchura del ligamento periodontal (0,15-0,4 mm) y distancia cresta-unión amelocementaria (1,5-2 mm): valores docentes, no verificados.
+- Tan et al. 2012 (Clin Oral Implants Res 23 Suppl 5:1-21): cifras de 3,8 mm de anchura y 1,2 mm de altura a 6 meses citadas de memoria.
+- Gargiulo 1961, Löe 1965, Kassebaum 2014 (≈11 % periodontitis grave), Sanz et al. IDF-EFP 2018 (J Clin Periodontol 45:138-49): de memoria.
+- Intervalo de mantenimiento 3-12 meses según la guía S3 de la EFP 2020: de memoria.
+- ADHS 2009: 8 % con bolsas ≥6 mm (verificado vía BDJ en búsqueda web).

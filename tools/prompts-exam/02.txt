@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Oculopedia (parte 2 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote1/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/02-como-vemos-de-la-luz-al-cerebro.md  → ref `ojo-y-vision/como-vemos-de-la-luz-al-cerebro/`  → cat `ojo-vision-optometria`  (Cómo vemos: de la luz al cerebro)
+- src/es/ojo-y-vision/22-oftalmologia-optometria-y-atencion-primaria-quien-hace-que.md  → ref `ojo-y-vision/oftalmologia-optometria-y-atencion-primaria-quien-hace-que/`  → cat `ojo-vision-optometria`  (Oftalmología, optometría y atención primaria: quién hace qué)
+- src/es/optometria/20-insuficiencia-de-convergencia.md  → ref `optometria/insuficiencia-de-convergencia/`  → cat `ojo-vision-optometria`  (Insuficiencia de convergencia)
+- src/es/sintomas/06-dolor-ocular.md  → ref `sintomas/dolor-ocular/`  → cat `urgencias`  (Dolor ocular)
+- src/es/enfermedades/04-queratitis-herpetica.md  → ref `enfermedades/queratitis-herpetica/`  → cat `cornea-superficie`  (Queratitis herpética)
+- src/es/enfermedades/24-penfigoide-ocular-de-membranas-mucosas.md  → ref `enfermedades/penfigoide-ocular-de-membranas-mucosas/`  → cat `cornea-superficie`  (Penfigoide ocular de membranas mucosas)
+- src/es/enfermedades/44-degeneracion-macular-asociada-a-la-edad.md  → ref `enfermedades/degeneracion-macular-asociada-a-la-edad/`  → cat `retina-macula`  (Degeneración macular asociada a la edad)
+- src/es/enfermedades/64-desgarro-de-retina.md  → ref `enfermedades/desgarro-de-retina/`  → cat `retina-macula`  (Desgarro de retina)
+- src/es/enfermedades/84-neuropatia-optica-isquemica.md  → ref `enfermedades/neuropatia-optica-isquemica/`  → cat `uveitis-neuro`  (Neuropatía óptica isquémica)
+- src/es/enfermedades/104-daltonismo.md  → ref `enfermedades/daltonismo/`  → cat `pediatrica-estrabismo`  (Daltonismo)
+- src/es/enfermedades/124-obstruccion-de-la-via-lagrimal-del-adulto.md  → ref `enfermedades/obstruccion-de-la-via-lagrimal-del-adulto/`  → cat `cornea-superficie`  (Obstrucción de la vía lagrimal del adulto)
+- src/es/enfermedades/144-infecciones-de-transmision-sexual-y-el-ojo.md  → ref `enfermedades/infecciones-de-transmision-sexual-y-el-ojo/`  → cat `uveitis-neuro`  (Infecciones de transmisión sexual y el ojo)
+- src/es/urgencias/16-ojos-y-eclipse-solar.md  → ref `urgencias/ojos-y-eclipse-solar/`  → cat `urgencias`  (Ojos y eclipse solar (retinopatía solar))
+- src/es/pruebas/20-exploracion-de-la-motilidad-ocular-y-cover-test.md  → ref `pruebas/exploracion-de-la-motilidad-ocular-y-cover-test/`  → cat `pruebas-tratamientos-farmacos`  (Exploración de la motilidad ocular y cover test)
+- src/es/tratamientos/15-cross-linking-corneal.md  → ref `tratamientos/cross-linking-corneal/`  → cat `pruebas-tratamientos-farmacos`  (Cross-linking corneal)
+- src/es/farmacos/09-analogos-de-prostaglandinas.md  → ref `farmacos/analogos-de-prostaglandinas/`  → cat `pruebas-tratamientos-farmacos`  (Análogos de prostaglandinas)
+- src/es/guias/07-clasificaciones-de-retinopatia-diabetica.md  → ref `guias/clasificaciones-de-retinopatia-diabetica/`  → cat `guias-historia`  (Clasificaciones de retinopatía diabética)
+- src/es/historia/01-la-oftalmologia-en-la-antiguedad.md  → ref `historia/la-oftalmologia-en-la-antiguedad/`  → cat `guias-historia`  (La oftalmología en la Antigüedad)
+- src/es/personajes/06-hermann-von-helmholtz.md  → ref `personajes/hermann-von-helmholtz/`  → cat `guias-historia`  (Hermann von Helmholtz)
+- src/es/personajes/26-svyatoslav-fyodorov.md  → ref `personajes/svyatoslav-fyodorov/`  → cat `guias-historia`  (Svyatoslav Fyodorov)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

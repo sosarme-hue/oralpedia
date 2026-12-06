@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Oculopedia (parte 4 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote5/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/20-higiene-ocular-y-maquillaje.md  → ref `ojo-y-vision/higiene-ocular-y-maquillaje/`  → cat `ojo-vision-optometria`  (Higiene ocular y maquillaje)
+- src/es/optometria/18-acomodacion-y-sus-trastornos.md  → ref `optometria/acomodacion-y-sus-trastornos/`  → cat `ojo-vision-optometria`  (Acomodación y sus trastornos)
+- src/es/sintomas/04-moscas-volantes-y-destellos.md  → ref `sintomas/moscas-volantes-y-destellos/`  → cat `urgencias`  (Moscas volantes y destellos)
+- src/es/enfermedades/02-ectasia-corneal-tras-cirugia-refractiva.md  → ref `enfermedades/ectasia-corneal-tras-cirugia-refractiva/`  → cat `cornea-superficie`  (Ectasia corneal tras cirugía refractiva)
+- src/es/enfermedades/22-pinguecula.md  → ref `enfermedades/pinguecula/`  → cat `cornea-superficie`  (Pinguécula)
+- src/es/enfermedades/42-glaucoma-congenito.md  → ref `enfermedades/glaucoma-congenito/`  → cat `cristalino-glaucoma`  (Glaucoma congénito)
+- src/es/enfermedades/62-retinopatia-por-hidroxicloroquina.md  → ref `enfermedades/retinopatia-por-hidroxicloroquina/`  → cat `retina-macula`  (Retinopatía por hidroxicloroquina)
+- src/es/enfermedades/82-epiescleritis.md  → ref `enfermedades/epiescleritis/`  → cat `uveitis-neuro`  (Epiescleritis)
+- src/es/enfermedades/102-amaurosis-congenita-de-leber-y-otras-distrofias-hereditarias-de-retina.md  → ref `enfermedades/amaurosis-congenita-de-leber-y-otras-distrofias-hereditarias-de-retina/`  → cat `pediatrica-estrabismo`  (Amaurosis congénita de Leber y otras distrofias hereditarias de retina)
+- src/es/enfermedades/122-blefaroespasmo-y-espasmo-hemifacial.md  → ref `enfermedades/blefaroespasmo-y-espasmo-hemifacial/`  → cat `cornea-superficie`  (Blefaroespasmo y espasmo hemifacial)
+- src/es/enfermedades/142-esclerosis-multiple-y-vision.md  → ref `enfermedades/esclerosis-multiple-y-vision/`  → cat `uveitis-neuro`  (Esclerosis múltiple y visión)
+- src/es/urgencias/14-vision-doble-de-comienzo-subito.md  → ref `urgencias/vision-doble-de-comienzo-subito/`  → cat `urgencias`  (Visión doble de comienzo súbito)
+- src/es/pruebas/18-test-de-schirmer-y-pruebas-de-ojo-seco.md  → ref `pruebas/test-de-schirmer-y-pruebas-de-ojo-seco/`  → cat `pruebas-tratamientos-farmacos`  (Test de Schirmer y pruebas de ojo seco)
+- src/es/tratamientos/13-cirugia-del-glaucoma-trabeculectomia-y-dispositivos.md  → ref `tratamientos/cirugia-del-glaucoma-trabeculectomia-y-dispositivos/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía del glaucoma: trabeculectomía y dispositivos)
+- src/es/farmacos/07-antiinflamatorios-no-esteroideos-oculares.md  → ref `farmacos/antiinflamatorios-no-esteroideos-oculares/`  → cat `pruebas-tratamientos-farmacos`  (Antiinflamatorios no esteroideos oculares)
+- src/es/guias/05-euretina-guias-de-retina.md  → ref `guias/euretina-guias-de-retina/`  → cat `guias-historia`  (EURETINA: guías de retina)
+- src/es/novedades/13-tratamientos-del-demodex-en-blefaritis.md  → ref `novedades/tratamientos-del-demodex-en-blefaritis/`  → cat `guias-historia`  (Tratamientos del Demodex en blefaritis)
+- src/es/personajes/04-jacques-daviel.md  → ref `personajes/jacques-daviel/`  → cat `guias-historia`  (Jacques Daviel)
+- src/es/personajes/24-santiago-ramon-y-cajal-y-la-retina.md  → ref `personajes/santiago-ramon-y-cajal-y-la-retina/`  → cat `guias-historia`  (Santiago Ramón y Cajal y la retina)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,22 @@
+Dudas de verificación – lote 007 (6 de diciembre de 2026)
+
+== 25 desigualdades-y-acceso-a-la-atencion-dental / inequalities-and-access-to-dental-care ==
+- Eurostat EU-SILC 2024: 4,6 % de necesidad no cubierta de atención dental en la UE (verificado en buscador; no se pudo abrir ec.europa.eu). No se obtuvo la cifra de España ni el desglose por quintiles; por eso no se cita.
+- OCDE Health at a Glance: Europe 2024: coste y listas de espera como principales motivos (resumen del buscador); la afirmación de que la brecha por renta es mayor que en atención médica está citada de memoria.
+- OMS GOHSR 2022: «unos 390.000 millones de dólares en 2019» de gasto directo y «unos 2.000 millones» con caries no tratada en dientes permanentes, de memoria (no comprobado en esta sesión).
+- Declaración de Bangkok (primera reunión mundial de la OMS sobre salud bucodental, noviembre de 2024): fecha y lema de memoria.
+- Plan de ampliación de la cartera bucodental: aprobación por el CISNS el 15/06/2022, más de 7 millones de beneficiarios y 68 M€ autorizados en octubre de 2023, verificados en buscador (no se pudo abrir sanidad.gob.es). Una nota posterior del Ministerio habla de 60 M€, con un 10 % para mayores de 65 años, y de coberturas del 30,4 % (infantojuvenil) y del 25 % (embarazadas); no se pudo comprobar la fecha ni el contexto, así que solo se dice «fondos que incluyen también a las personas mayores».
+- Encuesta de Salud Oral en España 2020: el gradiente por clase social se describe sin cifras; referencia RCOE 2020;25(4) de memoria (sin páginas).
+- Inglaterra (OHID): caries en niños de 5 años «entre dos y tres veces» más frecuente en las zonas más desfavorecidas y extracción bajo anestesia general como causa principal de ingreso programado infantil: de memoria y en términos aproximados.
+- PADI del País Vasco desde 1990: de memoria.
+- Referencias bibliográficas (Sabbah 2007, Hart 1971, Conway 2008, Watt y Sheiham 2012, Peres 2019, Lockhart 2019): volumen y páginas de memoria, sin DOI.
+- EN: exenciones de pago del NHS dental (niños, embarazadas y madres recientes, ciertas prestaciones): de memoria, válidas para Inglaterra.
+
+== 26 odontologia-higiene-dental-y-atencion-primaria-quien-hace-que / dentistry-dental-hygiene-and-primary-care-who-does-what ==
+- INE 2024: 42.860 dentistas colegiados (verificado en buscador mediante una tabla autonómica con datos del INE; no se abrió la nota del INE).
+- GDC: nueva guía de scope of practice publicada en septiembre de 2025 y en vigor desde el 1/11/2025, con acceso directo mantenido (verificado en buscador, prensa profesional). Los siete grupos de registro y el acceso directo desde 2013 se citan de memoria.
+- Funciones del higienista según el RD 1594/1994: enumeradas de memoria, sin número de artículo. Los títulos de FP (Técnico Superior en Higiene Bucodental y en Prótesis Dentales) se citan sin su número de real decreto.
+- Especialidad de Cirugía Oral y Maxilofacial (MIR de 5 años) y ausencia de especialidades odontológicas oficiales en España: de memoria.
+- USPSTF 2021 (barniz de flúor en atención primaria hasta los 5 años), JAMA 2021;326:2172-8: de memoria.
+- Glick 2016 (JADA 147:915-7), Sanz 2018 (J Clin Periodontol 45:138-49) y NICE NG48 (2016): datos bibliográficos de memoria, sin DOI.
+- Funciones del dental therapist (empastes, pulpotomías, extracción de dientes temporales) y del clinical dental technician (prótesis completas directamente al paciente): de memoria.

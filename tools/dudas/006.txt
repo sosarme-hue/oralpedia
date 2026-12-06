@@ -1,0 +1,41 @@
+Dudas y datos no verificados del todo — lote 006 (boca-y-salud 21-24)
+Nota: en esta sesión solo se pudo usar el buscador; la mayoría de webs (consejodentistas.es, rcoe.es, sespo.es, lamoncloa.gob.es, revistas) no eran accesibles para leer el texto completo. Sí se leyó el texto de las Órdenes SND/606/2024 y SND/454/2025 (PDF del BOE).
+
+21 · Alcohol y salud oral / Alcohol and oral health
+- Cifras de riesgo de Bagnardi 2015 (RR ≈1,13 ligero, ≈1,83 moderado, ≈5,1 elevado para cavidad oral y faringe) y páginas (Br J Cancer 2015;112:580-93): citadas de memoria, no comprobadas en el artículo.
+- INHANCE (Hashibe 2009): 72 % de cánceres de cabeza y cuello atribuibles a tabaco+alcohol; volumen/páginas sin comprobar.
+- Rumgay 2021 (741.300 casos, 4,1 %) y páginas (Lancet Oncol 22:1071-80): de memoria.
+- Meta-análisis de periodontitis (Wang J et al., J Clin Periodontol 2016;43:572-83): autor, revista y páginas sin verificar; no se dio cifra.
+- Gandini 2012 (colutorios con alcohol, Ann Agric Environ Med 19:173-80): referencia de memoria.
+- Kaner 2018 Cochrane: reducción media ≈20 g/semana, de memoria.
+- Anderson BO et al. Lancet Public Health 2023;8:e6-7 («no safe level»): referencia de memoria.
+- Límites del Ministerio de Sanidad 2020 (20 g hombres / 10 g mujeres) y CMO 2016 (14 unidades): de memoria, muy probables.
+- EDADES 2024 (76,5 %, 63,5 %, 10,5 % diario, 14,7 % borracheras, n=26.878): verificado en el resumen del buscador, no en el PDF.
+- Advertencia de la ficha técnica del metronidazol sobre el alcohol: genérico, no comprobado en CIMA.
+
+22 · Piercings orales / Oral piercings
+- Prevalencia 5,2 % (mujeres 5,6 % vs hombres 1,6 %) y complicaciones (recesión 50 % labio / 44 % lengua; daño dental 26 % / hasta 37 %): verificado vía resúmenes de las revisiones de Hennequin-Hoenderdos; volumen y páginas (Int J Dent Hyg 2012;10:223-8 y 2016;14:62-73) no comprobados (algunas bases dan 2015 para la segunda).
+- Postura de ADA y AAPD contraria a los piercings intraorales: conocida, no comprobada la edición vigente de la política de la AAPD.
+- ESC 2023: que desaconseje expresamente piercings y tatuajes en pacientes de alto riesgo, de memoria.
+- Normativa autonómica española y edades de consentimiento de menores, y regulación en las naciones del Reino Unido: descrita de forma genérica a propósito.
+- Tiempos de cicatrización (lengua: varias semanas) y la sugerencia de bolas de polímero: recomendaciones habituales, sin fuente concreta.
+
+23 · La salud oral en el mundo / Oral health worldwide
+- Cifras del Global Oral Health Status Report 2022 (3.500 millones; +1.000 millones 1990-2019; 2.000 millones caries no tratada permanentes; 514 millones niños; ~1.000 millones/19 % periodontal grave; ~350 millones edéntulos, 7 % >20 años y 23 % ≥60; 377.713 casos y 177.757 muertes de cáncer de labio y cavidad oral en 2020; gasto directo 387.000 millones USD en 2019; «más que las cinco grandes ENT juntas»; 3 de cada 4 en países de ingresos medios): de memoria, no se pudo abrir el informe.
+- GBD 2021 Oral Disorders (Lancet 2025;405:897-910): referencia verificada en buscador; no se incluyeron cifras porque no se pudieron comprobar.
+- Metas del plan de acción 2023-2030 (75 % cobertura; reducción relativa del 10 %) y fecha 2024 del documento combinado «Global strategy and action plan on oral health 2023-2030»: de memoria.
+- Inclusión en 2021 de dentífrico fluorado, SDF e ionómero de vidrio en la Lista Modelo de Medicamentos Esenciales: de memoria.
+- Declaración de Bangkok (noviembre de 2024) y noma en la lista de ETD (diciembre de 2023): de memoria, muy probables.
+- Impuestos a bebidas azucaradas (Reino Unido 2018, Cataluña 2017): de memoria.
+- Petti 2018 (>1.000 millones con traumatismo dental) y páginas (Dent Traumatol 34:71-86): de memoria.
+- CAOD 4,2 «a mediados de los ochenta» (encuesta de 1984 según resumen de la ESO 2020).
+- Encuesta de 5 años de Inglaterra 2024 (22,4 %; 32,2 % vs 13,6 %): verificado vía resumen del buscador.
+
+24 · Salud oral en España / Oral health in Spain
+- ESO 2020: CAOD 12 años 0,58 e IR 70 %; CAOD 0,71 en 2015; 1 de cada 3 niños de 5-6 años con caries; 3 de cada 10 dientes temporales cariados tratados; 12 % de mayores con bolsas profundas; 2 de cada 10 dientes cariados restaurados en mayores: tomados de notas de prensa y resúmenes, no del informe original. No se incluyeron por inseguras otras cifras halladas (40,1 % de 65-74 con caries no tratada; 7,3 % edéntulos, grupo de edad no aclarado).
+- Autoría completa y páginas de la ESO 2020 (RCOE 2020;25(4)): solo primer autor.
+- No se pudo comprobar si existe ya una Encuesta de Salud Oral 2025 publicada; la ficha dice que la de 2020 es la última verificada.
+- Contenido de la Orden SND/606/2024 y de la Orden SND/454/2025: verificado en el texto del BOE. No se encontró plazo de implantación para la parte bucodental.
+- Inicio del PADI en el País Vasco «a comienzos de los noventa»: de memoria.
+- Plan de ampliación de la cartera (Ministerio de Sanidad, 2022) como documento citado: existe según el buscador, título exacto no comprobado.
+- Reino Unido: tarifas NHS de abril de 2025 (£27,40 / £75,30 / £326,70) verificadas; es posible que haya subido en abril de 2026 (el buscador mostró £27,90 y £332,10 en una página del NHS, sin confirmar). ADHS 2009: 6 % de adultos edéntulos y autoría Steele y O'Sullivan, de memoria.

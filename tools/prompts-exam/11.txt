@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Oculopedia (parte 3 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote3/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/11-revisiones-oculares-a-lo-largo-de-la-vida.md  → ref `ojo-y-vision/revisiones-oculares-a-lo-largo-de-la-vida/`  → cat `ojo-vision-optometria`  (Revisiones oculares a lo largo de la vida)
+- src/es/optometria/09-gafas-lentes-monofocales-bifocales-y-progresivas.md  → ref `optometria/gafas-lentes-monofocales-bifocales-y-progresivas/`  → cat `ojo-vision-optometria`  (Gafas: lentes monofocales, bifocales y progresivas)
+- src/es/optometria/29-contraste-iluminacion-y-adaptacion-del-hogar.md  → ref `optometria/contraste-iluminacion-y-adaptacion-del-hogar/`  → cat `ojo-vision-optometria`  (Contraste, iluminación y adaptación del hogar)
+- src/es/sintomas/15-halos-alrededor-de-las-luces.md  → ref `sintomas/halos-alrededor-de-las-luces/`  → cat `urgencias`  (Halos alrededor de las luces)
+- src/es/enfermedades/13-ojo-seco.md  → ref `enfermedades/ojo-seco/`  → cat `cornea-superficie`  (Ojo seco)
+- src/es/enfermedades/33-glaucoma-vision-general.md  → ref `enfermedades/glaucoma-vision-general/`  → cat `cristalino-glaucoma`  (Glaucoma: visión general)
+- src/es/enfermedades/53-distrofias-maculares-y-enfermedad-de-stargardt.md  → ref `enfermedades/distrofias-maculares-y-enfermedad-de-stargardt/`  → cat `retina-macula`  (Distrofias maculares y enfermedad de Stargardt)
+- src/es/enfermedades/73-uveitis-intermedia.md  → ref `enfermedades/uveitis-intermedia/`  → cat `uveitis-neuro`  (Uveítis intermedia)
+- src/es/enfermedades/93-defectos-del-campo-visual-por-lesion-cerebral.md  → ref `enfermedades/defectos-del-campo-visual-por-lesion-cerebral/`  → cat `uveitis-neuro`  (Defectos del campo visual por lesión cerebral)
+- src/es/enfermedades/113-nistagmo.md  → ref `enfermedades/nistagmo/`  → cat `pediatrica-estrabismo`  (Nistagmo)
+- src/es/enfermedades/133-nevus-coroideo.md  → ref `enfermedades/nevus-coroideo/`  → cat `uveitis-neuro`  (Nevus coroideo)
+- src/es/urgencias/05-herida-perforante-del-ojo.md  → ref `urgencias/herida-perforante-del-ojo/`  → cat `urgencias`  (Herida perforante del ojo)
+- src/es/pruebas/09-angiografia-con-fluoresceina-y-verde-de-indocianina.md  → ref `pruebas/angiografia-con-fluoresceina-y-verde-de-indocianina/`  → cat `pruebas-tratamientos-farmacos`  (Angiografía con fluoresceína y verde de indocianina)
+- src/es/tratamientos/04-cirugia-refractiva-lasik-prk-y-smile.md  → ref `tratamientos/cirugia-refractiva-lasik-prk-y-smile/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía refractiva: LASIK, PRK y SMILE)
+- src/es/tratamientos/24-protesis-de-retina-y-vision-artificial.md  → ref `tratamientos/protesis-de-retina-y-vision-artificial/`  → cat `pruebas-tratamientos-farmacos`  (Prótesis de retina y visión artificial)
+- src/es/farmacos/18-atropina-en-baja-dosis-para-la-miopia.md  → ref `farmacos/atropina-en-baja-dosis-para-la-miopia/`  → cat `pruebas-tratamientos-farmacos`  (Atropina en baja dosis para la miopía)
+- src/es/novedades/04-voretigen-neparvovec-y-terapias-genicas-de-retina.md  → ref `novedades/voretigen-neparvovec-y-terapias-genicas-de-retina/`  → cat `guias-historia`  (Voretigén neparvovec y terapias génicas de retina)
+- src/es/historia/10-la-facoemulsificacion.md  → ref `historia/la-facoemulsificacion/`  → cat `guias-historia`  (La facoemulsificación)
+- src/es/personajes/15-ignacio-barraquer-y-joaquin-barraquer.md  → ref `personajes/ignacio-barraquer-y-joaquin-barraquer/`  → cat `guias-historia`  (Ignacio Barraquer y Joaquín Barraquer)
+- src/es/preguntas-frecuentes/09-puedo-dormir-o-banarme-con-lentillas.md  → ref `preguntas-frecuentes/puedo-dormir-o-banarme-con-lentillas/`  → cat `guias-historia`  (¿Puedo dormir o bañarme con lentillas?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Oculopedia (parte 2 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote2/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/06-el-nervio-optico-y-la-via-visual.md  → ref `ojo-y-vision/el-nervio-optico-y-la-via-visual/`  → cat `ojo-vision-optometria`  (El nervio óptico y la vía visual)
+- src/es/optometria/04-astigmatismo.md  → ref `optometria/astigmatismo/`  → cat `ojo-vision-optometria`  (Astigmatismo)
+- src/es/optometria/24-vision-y-aprendizaje-escolar.md  → ref `optometria/vision-y-aprendizaje-escolar/`  → cat `ojo-vision-optometria`  (Visión y aprendizaje escolar)
+- src/es/sintomas/10-leganas-y-secrecion-ocular.md  → ref `sintomas/leganas-y-secrecion-ocular/`  → cat `urgencias`  (Legañas y secreción ocular)
+- src/es/enfermedades/08-distrofia-endotelial-de-fuchs.md  → ref `enfermedades/distrofia-endotelial-de-fuchs/`  → cat `cornea-superficie`  (Distrofia endotelial de Fuchs)
+- src/es/enfermedades/28-catarata-traumatica.md  → ref `enfermedades/catarata-traumatica/`  → cat `cristalino-glaucoma`  (Catarata traumática)
+- src/es/enfermedades/48-agujero-macular.md  → ref `enfermedades/agujero-macular/`  → cat `retina-macula`  (Agujero macular)
+- src/es/enfermedades/68-retinosquisis.md  → ref `enfermedades/retinosquisis/`  → cat `retina-macula`  (Retinosquisis)
+- src/es/enfermedades/88-paralisis-del-iii-par-craneal.md  → ref `enfermedades/paralisis-del-iii-par-craneal/`  → cat `uveitis-neuro`  (Parálisis del III par craneal)
+- src/es/enfermedades/108-exotropia-intermitente.md  → ref `enfermedades/exotropia-intermitente/`  → cat `pediatrica-estrabismo`  (Exotropía intermitente)
+- src/es/enfermedades/128-inflamacion-orbitaria-idiopatica.md  → ref `enfermedades/inflamacion-orbitaria-idiopatica/`  → cat `uveitis-neuro`  (Inflamación orbitaria idiopática)
+- src/es/enfermedades/148-sindrome-de-charles-bonnet.md  → ref `enfermedades/sindrome-de-charles-bonnet/`  → cat `uveitis-neuro`  (Síndrome de Charles Bonnet)
+- src/es/pruebas/04-fondo-de-ojo-y-dilatacion-de-la-pupila.md  → ref `pruebas/fondo-de-ojo-y-dilatacion-de-la-pupila/`  → cat `pruebas-tratamientos-farmacos`  (Fondo de ojo y dilatación de la pupila)
+- src/es/pruebas/24-resonancia-y-tac-de-orbita.md  → ref `pruebas/resonancia-y-tac-de-orbita/`  → cat `pruebas-tratamientos-farmacos`  (Resonancia y TAC de órbita)
+- src/es/tratamientos/19-cirugia-de-parpados.md  → ref `tratamientos/cirugia-de-parpados/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de párpados (blefaroplastia))
+- src/es/farmacos/13-midriaticos-y-cicloplejicos.md  → ref `farmacos/midriaticos-y-cicloplejicos/`  → cat `pruebas-tratamientos-farmacos`  (Midriáticos y ciclopléjicos)
+- src/es/guias/11-cribado-de-retinopatia-diabetica-en-espana.md  → ref `guias/cribado-de-retinopatia-diabetica-en-espana/`  → cat `guias-historia`  (Cribado de retinopatía diabética en España)
+- src/es/historia/05-el-oftalmoscopio-y-el-nacimiento-de-la-oftalmologia-moderna.md  → ref `historia/el-oftalmoscopio-y-el-nacimiento-de-la-oftalmologia-moderna/`  → cat `guias-historia`  (El oftalmoscopio y el nacimiento de la oftalmología moderna)
+- src/es/personajes/10-carl-koller.md  → ref `personajes/carl-koller/`  → cat `guias-historia`  (Carl Koller)
+- src/es/preguntas-frecuentes/04-leer-con-poca-luz-es-malo-para-los-ojos.md  → ref `preguntas-frecuentes/leer-con-poca-luz-es-malo-para-los-ojos/`  → cat `guias-historia`  (¿Leer con poca luz es malo para los ojos?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

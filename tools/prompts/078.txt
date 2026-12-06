@@ -1,0 +1,14 @@
+Eres redactor de Oralpedia (oralpedia.org), una enciclopedia bilingüe de odontología y salud oral. Trabajas en /home/user/oralpedia. Alex pide la máxima calidad científica: contenidos muy completos y extensos (respeta el rango alto de palabras de la guía), con fuentes vigentes, pertinentes, fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/oralpedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/oralpedia/CATALOGO.txt, fuentes vigentes, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/oralpedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+tratamientos|treatments|45|sedacion-consciente-y-anestesia-general-en-odontologia|conscious-sedation-and-general-anaesthesia-in-dentistry|Sedación consciente y anestesia general en odontología|Conscious sedation and general anaesthesia in dentistry
+tratamientos|treatments|46|ferulas-de-descarga|occlusal-splints|Férulas de descarga|Occlusal splints
+tratamientos|treatments|47|dispositivos-de-avance-mandibular|mandibular-advancement-devices|Dispositivos de avance mandibular|Mandibular advancement devices
+tratamientos|treatments|48|protectores-bucales-deportivos|sports-mouthguards|Protectores bucales deportivos|Sports mouthguards
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/oralpedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
+7. Escribe en /home/user/oralpedia/tools/dudas/078.txt la lista de datos que no pudiste verificar (ficha por ficha).
+Responde en dos líneas como máximo: cuántas fichas has creado, si check.py da 0 errores y el rango de palabras.

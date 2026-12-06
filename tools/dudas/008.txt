@@ -1,0 +1,51 @@
+Encargo 008 - Higiene bucodental 01-04 (ES y EN)
+Datos que no he podido verificar con una fuente consultada en esta sesión (se citan de memoria, con prudencia, o de forma poco detallada). gov.uk no era accesible desde el entorno, así que no pude abrir Delivering Better Oral Health directamente.
+
+01 Cepillado dental: técnica y frecuencia
+- Slot DE et al. 2012 (Int J Dent Hyg 10:187-97): cifra media de eliminación de placa ~42 % por cepillado manual; comprobar cifra y paginación.
+- Creeth JE et al. 2009 (J Dent Hyg 83:111-6): solo se describe cualitativamente (2 min frente a 45 s); comprobar paginación.
+- Kumar S et al. 2016 (J Dent Res 95:1230-6): paginación sin verificar.
+- Mazhari F et al. 2018 (J Periodontol 89:824-32): paginación sin verificar.
+- Delivering Better Oral Health (4.ª ed., 2021, con actualizaciones): no pude abrir gov.uk; la supervisión «hasta al menos los 7 años» y la preferencia por cepillos oscilantes-rotatorios se citan de memoria (la búsqueda sí confirmó las concentraciones por edad).
+- Encuesta de Salud Oral en España 2020 (RCOE 2020;25 supl 1): no encontré la cifra de cepillado dos veces al día; solo se menciona en términos generales. Autores y referencia sin verificar en el original.
+- ADA: cambiar el cepillo cada 3-4 meses (de memoria; URL de ADA Oral Health Topics no comprobada).
+- Consejo de esperar tras ácidos/vómitos: se presenta como de evidencia limitada, sin cifra.
+- SEOP 2019: supervisión hasta al menos los 8 años (confirmado en el resultado de búsqueda); título exacto del documento no verificado.
+
+02 Cepillo manual o eléctrico
+- Cochrane Yaacob 2014: 56 ensayos y ~5.000 participantes (cifra de memoria; el metaanálisis incluyó ~51 ensayos y 4.624 participantes). Los porcentajes 11/21 % (placa) y 6/11 % (gingivitis) son de memoria; la búsqueda confirmó solo la versión (2014, pub3) y la ausencia de actualización posterior.
+- Deacon SA et al. 2010 (Cochrane CD004971): conclusión y número citados de memoria.
+- Elkerbout TA et al. 2020 (Int J Dent Hyg 18:17-26): paginación sin verificar.
+- Pitchika V et al. 2019 (SHIP-Trend, J Clin Periodontol 46:713-22): unos 2.800 participantes y 11 años de memoria; los resultados se dan sin cifras.
+- Van der Weijden FA et al. 2011 (J Periodontol 82:5-24, seguridad): paginación sin verificar.
+- Ortodoncia: «los estudios no muestran diferencias claras» entre cepillos (sin referencia concreta).
+- Advertencia sobre marcapasos/desfibriladores: recomendación prudente genérica, sin fuente.
+
+03 Dentífricos: cuánto flúor y cuál elegir
+- SEOP 2019: confirmado 1.000 ppm de 3 a 6 años y 1.450 ppm a partir de 6; la recomendación de 1.000 ppm con «grano de arroz» en menores de 3 años está tomada de EAPD 2019 y del uso habitual, no verificada en el documento SEOP.
+- EAPD 2019 (Toumba et al.): cortes por edad y cantidades de memoria.
+- Marinho 2003: «más de 70 ensayos» y fracción prevenida del 24 % de memoria.
+- Walsh 2019: la relación dosis-respuesta y la falta de beneficio demostrado por debajo de 1.000 ppm se describen de forma general.
+- Pastas de 5.000 ppm y caries radicular: «varios ensayos y revisiones», sin referencia concreta.
+- Wong 2010 (Cochrane, fluorosis): conclusiones resumidas de memoria.
+- Equivalencias (NaF 0,32 % ≈ 1.450 ppm; MFP 1,1 % ≈ 1.450 ppm; SnF2 0,454 % ≈ 1.100 ppm): calculadas, no verificadas en ficha técnica.
+- Límite de 1.500 ppm (0,15 %) en cosméticos (Reglamento 1223/2009, anexo III) y peróxido de venta libre ≤ 0,1 % (Directiva 2011/84/UE): de memoria.
+- Pastas de 5.000 ppm como medicamento con receta en España: de memoria (no consulté CIMA).
+- Pastas de 2.800 ppm a partir de los 10 años (Reino Unido): de memoria.
+- Riley y Lamont 2013 (triclosán, Cochrane CD010514): reducción del 22 % de placa y gingivitis de memoria; la retirada del triclosán por los fabricantes se menciona sin detalle normativo.
+- Pastas sin SLS y aftas: «algunas revisiones», sin referencia concreta (posible Alli et al., Oral Dis 2019, sin verificar).
+- Hidroxiapatita: «ensayos prometedores», sin referencia concreta.
+- Fluoruro estannoso y gingivitis/sensibilidad: sin referencia concreta.
+- Norma ISO 11609 (abrasividad): citada sin cifra.
+- Teléfono del Servicio de Información Toxicológica (91 562 04 20): figura en GUIA.md; atención 24 horas de memoria. «Dar leche» se eliminó en la versión inglesa; en la española queda como «puede ser una de las medidas que te indiquen» (revisar si se prefiere quitarlo).
+- PrevInfad: URL general, no la de la recomendación concreta.
+
+04 Limpieza interdental
+- Worthington 2019 (Cochrane CD012018): 35 ensayos y ~3.900 participantes de memoria; las conclusiones por dispositivo y momento (1 y 3 meses) se resumen de memoria.
+- Kotsakis 2018: el orden de eficacia se cita de memoria.
+- Sälzer 2015 (meta-review): conclusión citada de memoria.
+- Hujoel 2006: reducción de ~40 % con hilo pasado por un profesional, de memoria.
+- Marchesan 2018 (NHANES): solo se resume cualitativamente.
+- Recomendación de SEPA: formulada de forma genérica; URL de SEPA no comprobada.
+- Clasificación de troneras tipo I-III y norma ISO 16409: de memoria.
+- Noticia de prensa de 2016 sobre el hilo dental: se menciona sin fuente concreta.

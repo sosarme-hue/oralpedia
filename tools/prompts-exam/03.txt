@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Oculopedia (parte 3 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/03-la-cornea-y-la-superficie-ocular.md  → ref `ojo-y-vision/la-cornea-y-la-superficie-ocular/`  → cat `ojo-vision-optometria`  (La córnea y la superficie ocular)
+- src/es/optometria/01-miopia.md  → ref `optometria/miopia/`  → cat `ojo-vision-optometria`  (Miopía)
+- src/es/optometria/21-forias-y-reservas-fusionales.md  → ref `optometria/forias-y-reservas-fusionales/`  → cat `ojo-vision-optometria`  (Forias y reservas fusionales)
+- src/es/sintomas/07-ojo-seco-y-sensacion-de-arenilla.md  → ref `sintomas/ojo-seco-y-sensacion-de-arenilla/`  → cat `urgencias`  (Ojo seco y sensación de arenilla)
+- src/es/enfermedades/05-herpes-zoster-oftalmico.md  → ref `enfermedades/herpes-zoster-oftalmico/`  → cat `cornea-superficie`  (Herpes zóster oftálmico)
+- src/es/enfermedades/25-sindrome-de-sjogren-y-el-ojo.md  → ref `enfermedades/sindrome-de-sjogren-y-el-ojo/`  → cat `cornea-superficie`  (Síndrome de Sjögren y el ojo)
+- src/es/enfermedades/45-dmae-no-neovascular.md  → ref `enfermedades/dmae-no-neovascular/`  → cat `retina-macula`  (DMAE no neovascular (seca))
+- src/es/enfermedades/65-desprendimiento-de-retina-regmatogeno.md  → ref `enfermedades/desprendimiento-de-retina-regmatogeno/`  → cat `retina-macula`  (Desprendimiento de retina regmatógeno)
+- src/es/enfermedades/85-arteritis-de-celulas-gigantes-y-el-ojo.md  → ref `enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/`  → cat `uveitis-neuro`  (Arteritis de células gigantes y el ojo)
+- src/es/enfermedades/105-estrabismo-infantil.md  → ref `enfermedades/estrabismo-infantil/`  → cat `pediatrica-estrabismo`  (Estrabismo infantil)
+- src/es/enfermedades/125-orbitopatia-tiroidea.md  → ref `enfermedades/orbitopatia-tiroidea/`  → cat `uveitis-neuro`  (Orbitopatía tiroidea)
+- src/es/enfermedades/145-farmacos-que-danan-el-ojo.md  → ref `enfermedades/farmacos-que-danan-el-ojo/`  → cat `uveitis-neuro`  (Fármacos que dañan el ojo)
+- src/es/pruebas/01-agudeza-visual-y-optotipos.md  → ref `pruebas/agudeza-visual-y-optotipos/`  → cat `pruebas-tratamientos-farmacos`  (Agudeza visual y optotipos)
+- src/es/pruebas/21-reflejo-rojo.md  → ref `pruebas/reflejo-rojo/`  → cat `pruebas-tratamientos-farmacos`  (Reflejo rojo)
+- src/es/tratamientos/16-trasplante-de-cornea.md  → ref `tratamientos/trasplante-de-cornea/`  → cat `pruebas-tratamientos-farmacos`  (Trasplante de córnea)
+- src/es/farmacos/10-betabloqueantes-topicos.md  → ref `farmacos/betabloqueantes-topicos/`  → cat `pruebas-tratamientos-farmacos`  (Betabloqueantes tópicos)
+- src/es/guias/08-tfos-dews-iii-ojo-seco.md  → ref `guias/tfos-dews-iii-ojo-seco/`  → cat `guias-historia`  (TFOS DEWS III: ojo seco)
+- src/es/historia/02-oftalmologia-arabe-medieval.md  → ref `historia/oftalmologia-arabe-medieval/`  → cat `guias-historia`  (Oftalmología árabe medieval)
+- src/es/personajes/07-albrecht-von-graefe.md  → ref `personajes/albrecht-von-graefe/`  → cat `guias-historia`  (Albrecht von Graefe)
+- src/es/preguntas-frecuentes/01-cada-cuanto-hay-que-revisarse-la-vista.md  → ref `preguntas-frecuentes/cada-cuanto-hay-que-revisarse-la-vista/`  → cat `guias-historia`  (¿Cada cuánto hay que revisarse la vista?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

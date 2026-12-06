@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Oculopedia (parte 1 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote2/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/05-la-retina-y-la-macula.md  → ref `ojo-y-vision/la-retina-y-la-macula/`  → cat `ojo-vision-optometria`  (La retina y la mácula)
+- src/es/optometria/03-hipermetropia.md  → ref `optometria/hipermetropia/`  → cat `ojo-vision-optometria`  (Hipermetropía)
+- src/es/optometria/23-fatiga-visual-digital.md  → ref `optometria/fatiga-visual-digital/`  → cat `ojo-vision-optometria`  (Fatiga visual digital)
+- src/es/sintomas/09-picor-de-ojos.md  → ref `sintomas/picor-de-ojos/`  → cat `urgencias`  (Picor de ojos)
+- src/es/enfermedades/07-queratitis-fungica.md  → ref `enfermedades/queratitis-fungica/`  → cat `cornea-superficie`  (Queratitis fúngica)
+- src/es/enfermedades/27-catarata-congenita-e-infantil.md  → ref `enfermedades/catarata-congenita-e-infantil/`  → cat `cristalino-glaucoma`  (Catarata congénita e infantil)
+- src/es/enfermedades/47-atrofia-geografica.md  → ref `enfermedades/atrofia-geografica/`  → cat `retina-macula`  (Atrofia geográfica)
+- src/es/enfermedades/67-hemorragia-vitrea.md  → ref `enfermedades/hemorragia-vitrea/`  → cat `retina-macula`  (Hemorragia vítrea)
+- src/es/enfermedades/87-neuropatias-opticas-hereditarias.md  → ref `enfermedades/neuropatias-opticas-hereditarias/`  → cat `uveitis-neuro`  (Neuropatías ópticas hereditarias)
+- src/es/enfermedades/107-endotropia-infantil.md  → ref `enfermedades/endotropia-infantil/`  → cat `pediatrica-estrabismo`  (Endotropía infantil)
+- src/es/enfermedades/127-celulitis-orbitaria.md  → ref `enfermedades/celulitis-orbitaria/`  → cat `uveitis-neuro`  (Celulitis orbitaria)
+- src/es/enfermedades/147-demencia-parkinson-y-vision.md  → ref `enfermedades/demencia-parkinson-y-vision/`  → cat `uveitis-neuro`  (Demencia, Parkinson y visión)
+- src/es/pruebas/03-exploracion-con-lampara-de-hendidura.md  → ref `pruebas/exploracion-con-lampara-de-hendidura/`  → cat `pruebas-tratamientos-farmacos`  (Exploración con lámpara de hendidura)
+- src/es/pruebas/23-pruebas-geneticas-en-oftalmologia.md  → ref `pruebas/pruebas-geneticas-en-oftalmologia/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas genéticas en oftalmología)
+- src/es/tratamientos/18-toxina-botulinica-en-oftalmologia.md  → ref `tratamientos/toxina-botulinica-en-oftalmologia/`  → cat `pruebas-tratamientos-farmacos`  (Toxina botulínica en oftalmología)
+- src/es/farmacos/12-agonistas-alfa-adrenergicos-e-inhibidores-de-la-rho-quinasa.md  → ref `farmacos/agonistas-alfa-adrenergicos-e-inhibidores-de-la-rho-quinasa/`  → cat `pruebas-tratamientos-farmacos`  (Agonistas alfa-adrenérgicos e inhibidores de la Rho-quinasa)
+- src/es/guias/10-oftalmologia-en-atencion-primaria-criterios-de-derivacion.md  → ref `guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/`  → cat `guias-historia`  (Oftalmología en atención primaria: criterios de derivación)
+- src/es/historia/04-el-abatimiento-de-la-catarata.md  → ref `historia/el-abatimiento-de-la-catarata/`  → cat `guias-historia`  (El abatimiento de la catarata)
+- src/es/personajes/09-herman-snellen.md  → ref `personajes/herman-snellen/`  → cat `guias-historia`  (Herman Snellen)
+- src/es/preguntas-frecuentes/03-las-pantallas-estropean-la-vista.md  → ref `preguntas-frecuentes/las-pantallas-estropean-la-vista/`  → cat `guias-historia`  (¿Las pantallas estropean la vista?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

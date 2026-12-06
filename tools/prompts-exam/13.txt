@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Oculopedia (parte 1 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote4/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/13-proteccion-solar-ocular-y-gafas-de-sol.md  → ref `ojo-y-vision/proteccion-solar-ocular-y-gafas-de-sol/`  → cat `ojo-vision-optometria`  (Protección solar ocular y gafas de sol)
+- src/es/optometria/11-lentes-de-contacto-blandas.md  → ref `optometria/lentes-de-contacto-blandas/`  → cat `ojo-vision-optometria`  (Lentes de contacto blandas)
+- src/es/optometria/31-orientacion-movilidad-y-perro-guia.md  → ref `optometria/orientacion-movilidad-y-perro-guia/`  → cat `ojo-vision-optometria`  (Orientación, movilidad y perro guía)
+- src/es/sintomas/17-mala-vision-nocturna.md  → ref `sintomas/mala-vision-nocturna/`  → cat `urgencias`  (Mala visión nocturna)
+- src/es/enfermedades/15-conjuntivitis-virica.md  → ref `enfermedades/conjuntivitis-virica/`  → cat `cornea-superficie`  (Conjuntivitis vírica)
+- src/es/enfermedades/35-cierre-angular-primario.md  → ref `enfermedades/cierre-angular-primario/`  → cat `cristalino-glaucoma`  (Cierre angular primario)
+- src/es/enfermedades/55-retinopatia-diabetica-proliferativa.md  → ref `enfermedades/retinopatia-diabetica-proliferativa/`  → cat `retina-macula`  (Retinopatía diabética proliferativa)
+- src/es/enfermedades/75-uveitis-asociada-a-artritis-idiopatica-juvenil.md  → ref `enfermedades/uveitis-asociada-a-artritis-idiopatica-juvenil/`  → cat `uveitis-neuro`  (Uveítis asociada a artritis idiopática juvenil)
+- src/es/enfermedades/95-ambliopia-u-ojo-vago.md  → ref `enfermedades/ambliopia-u-ojo-vago/`  → cat `pediatrica-estrabismo`  (Ambliopía u ojo vago)
+- src/es/enfermedades/115-orzuelo.md  → ref `enfermedades/orzuelo/`  → cat `cornea-superficie`  (Orzuelo)
+- src/es/enfermedades/135-linfoma-intraocular.md  → ref `enfermedades/linfoma-intraocular/`  → cat `uveitis-neuro`  (Linfoma intraocular)
+- src/es/urgencias/07-fractura-de-la-orbita.md  → ref `urgencias/fractura-de-la-orbita/`  → cat `urgencias`  (Fractura de la órbita)
+- src/es/pruebas/11-topografia-y-tomografia-corneal.md  → ref `pruebas/topografia-y-tomografia-corneal/`  → cat `pruebas-tratamientos-farmacos`  (Topografía y tomografía corneal)
+- src/es/tratamientos/06-cirugia-de-la-presbicia.md  → ref `tratamientos/cirugia-de-la-presbicia/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de la presbicia)
+- src/es/tratamientos/26-cirugia-de-la-orbita-y-descompresion-orbitaria.md  → ref `tratamientos/cirugia-de-la-orbita-y-descompresion-orbitaria/`  → cat `pruebas-tratamientos-farmacos`  (Cirugía de la órbita y descompresión orbitaria)
+- src/es/farmacos/20-farmacos-biologicos-en-uveitis-y-orbitopatia-tiroidea.md  → ref `farmacos/farmacos-biologicos-en-uveitis-y-orbitopatia-tiroidea/`  → cat `pruebas-tratamientos-farmacos`  (Fármacos biológicos en uveítis y orbitopatía tiroidea)
+- src/es/novedades/06-control-de-la-miopia-lentes-dims-atropina-y-luz-roja.md  → ref `novedades/control-de-la-miopia-lentes-dims-atropina-y-luz-roja/`  → cat `guias-historia`  (Control de la miopía: lentes DIMS, atropina y luz roja)
+- src/es/historia/12-la-lucha-contra-el-tracoma-y-la-oncocercosis.md  → ref `historia/la-lucha-contra-el-tracoma-y-la-oncocercosis/`  → cat `guias-historia`  (La lucha contra el tracoma y la oncocercosis)
+- src/es/personajes/17-harold-ridley.md  → ref `personajes/harold-ridley/`  → cat `guias-historia`  (Harold Ridley)
+- src/es/preguntas-frecuentes/11-las-zanahorias-mejoran-la-vista.md  → ref `preguntas-frecuentes/las-zanahorias-mejoran-la-vista/`  → cat `guias-historia`  (¿Las zanahorias mejoran la vista?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

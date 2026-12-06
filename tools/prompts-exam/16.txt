@@ -1,0 +1,29 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Oculopedia (parte 4 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote4/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/ojo-y-vision/16-proteccion-ocular-en-el-trabajo-y-el-deporte.md  → ref `ojo-y-vision/proteccion-ocular-en-el-trabajo-y-el-deporte/`  → cat `ojo-vision-optometria`  (Protección ocular en el trabajo y el deporte)
+- src/es/optometria/14-ortoqueratologia.md  → ref `optometria/ortoqueratologia/`  → cat `ojo-vision-optometria`  (Ortoqueratología)
+- src/es/optometria/34-vision-deportiva-y-ocupacional.md  → ref `optometria/vision-deportiva-y-ocupacional/`  → cat `ojo-vision-optometria`  (Visión deportiva y ocupacional)
+- src/es/sintomas/20-derrame-en-el-ojo.md  → ref `sintomas/derrame-en-el-ojo/`  → cat `urgencias`  (Derrame en el ojo (hiposfagma))
+- src/es/enfermedades/18-queratoconjuntivitis-vernal-y-atopica.md  → ref `enfermedades/queratoconjuntivitis-vernal-y-atopica/`  → cat `cornea-superficie`  (Queratoconjuntivitis vernal y atópica)
+- src/es/enfermedades/38-glaucoma-de-tension-normal.md  → ref `enfermedades/glaucoma-de-tension-normal/`  → cat `cristalino-glaucoma`  (Glaucoma de tensión normal)
+- src/es/enfermedades/58-oclusion-de-rama-venosa-retiniana.md  → ref `enfermedades/oclusion-de-rama-venosa-retiniana/`  → cat `retina-macula`  (Oclusión de rama venosa retiniana)
+- src/es/enfermedades/78-enfermedad-de-vogt-koyanagi-harada.md  → ref `enfermedades/enfermedad-de-vogt-koyanagi-harada/`  → cat `uveitis-neuro`  (Enfermedad de Vogt-Koyanagi-Harada)
+- src/es/enfermedades/98-aniridia.md  → ref `enfermedades/aniridia/`  → cat `pediatrica-estrabismo`  (Aniridia)
+- src/es/enfermedades/118-ectropion.md  → ref `enfermedades/ectropion/`  → cat `cornea-superficie`  (Ectropión)
+- src/es/enfermedades/138-tumores-de-la-conjuntiva.md  → ref `enfermedades/tumores-de-la-conjuntiva/`  → cat `uveitis-neuro`  (Tumores de la conjuntiva)
+- src/es/urgencias/10-lesiones-oculares-por-laser-y-punteros.md  → ref `urgencias/lesiones-oculares-por-laser-y-punteros/`  → cat `urgencias`  (Lesiones oculares por láser y punteros)
+- src/es/pruebas/14-gonioscopia.md  → ref `pruebas/gonioscopia/`  → cat `pruebas-tratamientos-farmacos`  (Gonioscopia)
+- src/es/tratamientos/09-vitrectomia.md  → ref `tratamientos/vitrectomia/`  → cat `pruebas-tratamientos-farmacos`  (Vitrectomía)
+- src/es/farmacos/03-antibioticos-oculares.md  → ref `farmacos/antibioticos-oculares/`  → cat `pruebas-tratamientos-farmacos`  (Antibióticos oculares)
+- src/es/guias/01-sociedad-espanola-de-oftalmologia.md  → ref `guias/sociedad-espanola-de-oftalmologia/`  → cat `guias-historia`  (Sociedad Española de Oftalmología (SEO))
+- src/es/novedades/09-terapia-celular-en-cornea-y-retina.md  → ref `novedades/terapia-celular-en-cornea-y-retina/`  → cat `guias-historia`  (Terapia celular en córnea y retina)
+- src/es/historia/15-el-anti-vegf-y-la-revolucion-de-la-dmae.md  → ref `historia/el-anti-vegf-y-la-revolucion-de-la-dmae/`  → cat `guias-historia`  (El anti-VEGF y la revolución de la DMAE)
+- src/es/personajes/20-fred-hollows.md  → ref `personajes/fred-hollows/`  → cat `guias-historia`  (Fred Hollows)
+- src/es/preguntas-frecuentes/14-las-moscas-volantes-son-peligrosas.md  → ref `preguntas-frecuentes/las-moscas-volantes-son-peligrosas/`  → cat `guias-historia`  (¿Las moscas volantes son peligrosas?)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.
