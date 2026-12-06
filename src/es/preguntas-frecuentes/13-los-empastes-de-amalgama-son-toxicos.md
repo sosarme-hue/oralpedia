@@ -43,7 +43,7 @@ Por **el medio ambiente**. Los restos de amalgama que salen de las clínicas, lo
 | Año | Medida |
 |---|---|
 | **2018** | Reglamento (UE) 2017/852: no usar amalgama en dientes de leche, menores de 15 años ni embarazadas o mujeres lactantes, salvo necesidad médica; solo en cápsulas y con separadores de amalgama en las clínicas |
-| **2025** | Reglamento (UE) 2024/1849: prohibición general desde el 1 de enero de 2025, con una excepción cuando el dentista la considere estrictamente necesaria por las necesidades médicas concretas del paciente |
+| **2025** | Reglamento (UE) 2024/1849: prohibición general desde el 1 de enero de 2025, con una excepción cuando el dentista la considere estrictamente necesaria por las necesidades médicas concretas del paciente; los países donde la amalgama era el único material financiado públicamente pudieron prorrogar su uso hasta el 30 de junio de 2026, y la fabricación e importación quedan prohibidas desde el 1 de julio de 2026 |
 
 La **FDA** estadounidense publicó en 2020 una recomendación de precaución: evitar, cuando sea posible, poner **nuevos** empastes de amalgama en personas de mayor riesgo (embarazo, lactancia, niños pequeños, personas con enfermedades neurológicas o renales o con alergia al mercurio), y a la vez **desaconsejó quitar los empastes que estén en buen estado**. Más detalles en [fin de la amalgama en la Unión Europea](../../novedades/fin-de-la-amalgama-en-la-union-europea-2025/) y en la ficha de la [OMS y el Convenio de Minamata](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/).
 

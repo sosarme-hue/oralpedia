@@ -72,7 +72,7 @@ Por eso, como orientación, se suele esperar **6-8 semanas** en zonas posteriore
 ## Eficacia y resultados
 
 - No hay grandes ensayos que comparen el alargamiento con no hacerlo, porque la alternativa a menudo es perder el diente. La evidencia procede de **series de casos y estudios clínicos de cicatrización** y de revisiones narrativas y sistemáticas, que coinciden en que el procedimiento logra exponer estructura dental suficiente cuando se respeta la cantidad de hueso a retirar.
-- Una **revisión sistemática de Pilalas y colaboradores** (*Journal of Clinical Periodontology*, 2016) concluyó que la evidencia sobre la estabilidad del margen gingival es limitada y heterogénea, y que el rebote es más probable si la distancia hasta el hueso queda escasa.
+- Una **revisión sistemática de Pilalas y colaboradores** (*Journal of Clinical Periodontology*, 2016; seis estudios, con heterogeneidad y alto riesgo de sesgo) encontró una ganancia media de longitud coronaria de unos 1,4-3,3 mm a los 6 meses, con un rebote del margen gingival que ocurre sobre todo en los 3 primeros meses; la técnica (posición del colgajo, resección ósea) y el biotipo periodontal influyen en el resultado, y el rebote es más probable si la distancia hasta el hueso queda escasa.
 - La supervivencia a largo plazo del diente depende sobre todo de la **calidad de la restauración**, del efecto férula logrado, de la proporción corona-raíz final y del control de la placa. En dientes endodonciados muy destruidos, la supervivencia es menor que en dientes vitales.
 
 **Importante:** antes de un alargamiento conviene preguntar «¿merece la pena este diente?». A veces la suma de alargamiento, endodoncia, perno y corona tiene peor pronóstico y más coste que una extracción con implante o puente; la decisión es individual y compartida.
@@ -124,7 +124,7 @@ El alargamiento coronario **no forma parte de la cartera común de servicios** d
 3. Sorensen JA, Engelman MJ. Ferrule design and fracture resistance of endodontically treated teeth. *J Prosthet Dent*. 1990;63:529-36.
 4. Pontoriero R, Carnevale G. Surgical crown lengthening: a 12-month clinical wound healing study. *J Periodontol*. 2001;72:841-8.
 5. Deas DE, Moritz AJ, McDonnell HT, Powell CA, Mealey BL. Osseous surgery for crown lengthening: a 6-month clinical study. *J Periodontol*. 2004;75:1288-94.
-6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43:1094-1108.
+6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43(12):1094-1108.
 7. Coslet JG, Vanarsdall R, Weisgold A. Diagnosis and classification of delayed passive eruption of the dentogingival junction in the adult. *Alpha Omegan*. 1977;70:24-8.
 8. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
 9. American Academy of Periodontology. [Crown lengthening: patient information](https://www.perio.org/).

@@ -157,7 +157,7 @@ In Spain, the **common portfolio** of oral health services of the National Healt
 
 1. World Health Organization. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 2. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/). Clinical guidance.
+3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2nd ed. Dundee: SDCEP; 2022.
 4. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
 5. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
 6. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.

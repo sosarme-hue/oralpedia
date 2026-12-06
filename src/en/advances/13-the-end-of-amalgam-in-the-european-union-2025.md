@@ -33,12 +33,12 @@ The reason for the phase-out is **not that existing fillings poison** the people
 | **1 January 2025** | **Use banned** except where strictly medically necessary; **export** banned |
 | **1 July 2026** | **Manufacture** and **import** banned, with limited exemptions |
 
-Worldwide, the **sixth Conference of the Parties to the Minamata Convention (COP-6, Geneva, November 2025)** agreed, according to reports after the meeting, to set **2034** as the date to end amalgam use in all countries, with exemptions; check the final text of the decision (see [WHO and the Minamata Convention](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
+Worldwide, the **sixth Conference of the Parties to the Minamata Convention (COP-6, Geneva, 3–7 November 2025)** adopted an amendment to Annex A of the Convention setting **2034** as the date to end the use of dental amalgam in all countries, with a limited exemption and phase-down measures until then, according to the UNEP press release (see [WHO and the Minamata Convention](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
 
 ## What the regulation says
 
 1. **Use**: from 1 January 2025 amalgam **shall not be used** for dental treatment, **except** where the practitioner considers it **strictly necessary** on the basis of the **patient's specific medical needs**.
-2. **Export**: banned from 1 January 2025. **Manufacture and import**: banned from 1 July 2026. The text included a **transitional period**, until 30 June 2026, for Member States that needed time to adapt their public systems.
+2. **Export**: banned from 1 January 2025. **Manufacture and import**: banned from 1 July 2026. The text included a **transitional derogation**, until 30 June 2026, only for Member States where amalgam was the only publicly funded material (reimbursed at 90% or more) and mercury-free alternatives could not yet be funded.
 3. **Previous obligations remain**: encapsulated form, separators and management of the waste as **hazardous waste**.
 
 It is a **regulation**, not a directive: it applies directly without national legislation. It does **not** give a closed list of when amalgam is "strictly necessary"; the dentist decides and must be able to justify it (for example, proven allergy to composite).
@@ -103,7 +103,7 @@ Asked "should I have my fillings out?", GPs, practice nurses and **dental hygien
 1. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [EUR-Lex](https://eur-lex.europa.eu/)
 2. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury.
 3. European Commission. Proposal for a revision of the Mercury Regulation and accompanying impact assessment. July 2023.
-4. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/): decisions of the Conference of the Parties (COP-4, 2022; COP-6, 2025).
+4. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/): decisions of the Conference of the Parties (COP-4, 2022; COP-6, 2025). UNEP press release: [Minamata Convention COP-6 agrees end to use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034) (7 November 2025).
 5. SCENIHR. *Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users*. European Commission, 2015.
 6. U.S. Food and Drug Administration. *Recommendations about the use of dental amalgam in certain high-risk populations*. 2020.
 7. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83.

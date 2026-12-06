@@ -11,7 +11,7 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/agenesias-dentales, enfermed
 **En resumen**
 
 - **Qué es:** Una malformación congénita en la que el labio superior, el reborde de la encía (alveolo) y/o el paladar no se cierran por completo durante las primeras semanas del embarazo, dejando una hendidura que puede comunicar la boca con la nariz.
-- **Cuánto afecta:** En torno a **1 de cada 700 nacimientos** en el mundo (Mossey y colaboradores, *Lancet*, 2009); en España se estiman unos 750 casos nuevos al año en publicaciones divulgativas, y en el Reino Unido algo más de 1.000 bebés al año.
+- **Cuánto afecta:** En torno a **1 de cada 700 nacimientos** en el mundo (Mossey y colaboradores, *Lancet*, 2009); en el Reino Unido nacen alrededor de 1.200 bebés con fisura al año, según la asociación de pacientes CLAPA.
 - **Síntomas o cómo se detecta:** La fisura del labio suele verse en la **ecografía de la semana 20**; la del paladar aislada casi nunca se ve antes del nacimiento y debe buscarse en la **exploración del recién nacido** mirando y palpando el paladar. Da problemas de alimentación, de oído, de habla y de dientes.
 - **Tratamiento y seguimiento:** En una **unidad multidisciplinar de fisuras**: cierre del labio hacia los 3-6 meses, del paladar hacia los 6-12 meses (el ensayo TOPS, 2023, favorece los 6 meses), injerto de hueso en la encía entre los 8 y los 11 años, logopedia, control del oído, ortodoncia y, en algunos casos, cirugía de los maxilares al terminar el crecimiento.
 - **Cuándo consultar o ir a urgencias:** Consulta pronto si el bebé no gana peso, se atraganta o le sale leche por la nariz con frecuencia; acude a urgencias si tiene dificultad para respirar, se pone azulado al comer o, tras una cirugía, sangra de forma persistente, tiene fiebre alta o deja de beber.
@@ -33,8 +33,8 @@ La fisura afecta a estructuras clave: el **músculo orbicular** del labio, la **
 
 - **Mundo**: la fisura orofacial es la malformación congénita craneofacial más frecuente, con una prevalencia global en torno a **1 de cada 700 nacidos**, muy variable según el origen: más alta en poblaciones asiáticas y amerindias y más baja en las de origen africano (Mossey y colaboradores, *Lancet*, 2009).
 - **Europa**: los registros europeos sitúan la prevalencia en torno a 1 por 1.000 nacimientos o algo más.
-- **España**: el Estudio Colaborativo Español de Malformaciones Congénitas (ECEMC) vigila esta malformación desde 1976; las publicaciones divulgativas estiman unos **750 casos nuevos al año**. La prevalencia al nacimiento ha disminuido en las últimas décadas en parte por el diagnóstico prenatal y las interrupciones voluntarias del embarazo en casos asociados a otras malformaciones.
-- **Reino Unido**: la base de datos nacional CRANE registra cada año algo más de **1.000 nacimientos** con fisura en Inglaterra, Gales e Irlanda del Norte, lo que equivale a cerca de 1 de cada 700.
+- **España**: el Estudio Colaborativo Español de Malformaciones Congénitas (ECEMC) vigila esta malformación desde 1976; no hemos encontrado una cifra anual oficial reciente de casos nuevos, por lo que no la damos. La prevalencia al nacimiento ha disminuido en las últimas décadas en parte por el diagnóstico prenatal y las interrupciones voluntarias del embarazo en casos asociados a otras malformaciones.
+- **Reino Unido**: la base de datos nacional CRANE registra cada año algo más de **1.000 nacimientos** con fisura en Inglaterra, Gales e Irlanda del Norte, lo que equivale a cerca de 1 de cada 700; con Escocia, la asociación CLAPA calcula unos **1.200 al año** en todo el Reino Unido.
 - Aproximadamente la mitad de los casos son FL±P y algo menos FP aislada; alrededor del **70 % de las FL±P** son «no sindrómicas», mientras que cerca de la **mitad de las FP aisladas** se asocian a síndromes u otras malformaciones (Dixon y colaboradores, *Nature Reviews Genetics*, 2011).
 
 ## Causas y factores de riesgo

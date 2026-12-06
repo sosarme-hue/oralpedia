@@ -181,7 +181,7 @@ La mayoría de las lesiones del **dentario inferior** tras extracciones se recup
 4. Leung YY, Cheung LK. Safety of coronectomy versus excision of wisdom teeth: a randomized controlled trial. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2009;108:821-7.
 5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28:20-5.
 6. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-7. Kang F, Sah MK, Fei G. Determining the risk relationship associated with inferior alveolar nerve injury following removal of mandibular third molar teeth: a systematic review. *J Oral Maxillofac Surg*. 2019.
+7. Kang F, Sah MK, Fei G. Determining the risk relationship associated with inferior alveolar nerve injury following removal of mandibular third molar teeth: a systematic review. *J Stomatol Oral Maxillofac Surg*. 2020;121(1):63-9.
 8. Royal College of Surgeons of England, Faculty of Dental Surgery. *Parameters of care for patients undergoing mandibular third molar surgery*. 2020.
 9. NICE. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 10. NICE. [Neuropathic pain in adults: pharmacological management in non-specialist settings (CG173)](https://www.nice.org.uk/guidance/cg173).

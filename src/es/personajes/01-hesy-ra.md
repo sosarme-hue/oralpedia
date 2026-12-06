@@ -23,13 +23,13 @@ rel: historia/la-odontologia-en-la-antiguedad, historia/el-gusano-dental-y-otras
 
 No conocemos su fecha de nacimiento ni de muerte, ni su familia. Lo que conocemos procede de **su tumba**, una gran *mastaba* de adobe en la necrópolis de **Saqqara**, al sur de El Cairo, y sobre todo de los **paneles de madera tallada** que decoraban los nichos de su capilla funeraria. En ellos aparece representado de pie o sentado ante una mesa de ofrendas, con el material de escriba (paleta, cálamos y bolsa de pigmentos) colgado del hombro, y acompañado de una lista de sus títulos.
 
-La tumba la exploró el egiptólogo francés **Auguste Mariette** en el siglo XIX, que rescató varios paneles, y la excavó de forma más sistemática el británico **James E. Quibell** en 1911-1912. Los paneles que se conservan se exhiben en el **Museo Egipcio de El Cairo**.
+La tumba la exploró el egiptólogo francés **Auguste Mariette** en la década de 1860, que rescató varios paneles, y la excavó de forma más sistemática el británico **James E. Quibell** en dos campañas entre 1910 y 1912. Los paneles que se conservan se exhiben en el **Museo Egipcio de El Cairo** (catálogo CG 1426-1428).
 
 ## Su gran aportación: un nombre para el oficio
 
 ### El título que lo hizo famoso
 
-Entre los títulos de Hesy-Ra figuran el de **«jefe de los escribas reales»** y otro que los egiptólogos han traducido como **«el más grande de los que tratan los dientes»** o **«jefe de los dentistas y de los médicos»** (en transcripción, algo como *wr ibḥy swnw*). *Ibḥ* se relaciona con «diente» y *swnw* significaba «médico».
+Entre los títulos de Hesy-Ra figuran el de **«jefe de los escribas reales»** y otro que los egiptólogos han traducido como **«el más grande de los que tratan los dientes»** o **«jefe de los dentistas y de los médicos»** (en transcripción, algo como *wr ibḥy swnw*). *Ibḥ* se relaciona con «diente» y *swnw* significaba «médico»; algunos autores proponen leer el título como «el más grande de los tallistas de marfil», de ahí el debate.
 
 Por ese título, Hesy-Ra se cita en casi todos los manuales de historia de la odontología como **el primer dentista conocido por su nombre**,. Demuestra que, ya en el tercer milenio antes de Cristo, la corte **distinguía a un grupo de personas dedicadas a los problemas de la boca** dentro de la medicina de palacio.
 

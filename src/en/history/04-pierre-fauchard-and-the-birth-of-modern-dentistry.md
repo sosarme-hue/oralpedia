@@ -11,7 +11,7 @@ rel: personajes/pierre-fauchard, historia/barberos-y-sacamuelas, historia/histor
 
 - **What happened:** In 1728 the French surgeon **Pierre Fauchard** published *Le Chirurgien Dentiste, ou Traité des Dents* ("The Surgeon Dentist, or Treatise on the Teeth"), the first book to bring together systematically the anatomy, diseases and treatment of the mouth: fillings, rudimentary root canal treatment, periodontics, orthodontics and prosthetics.
 - **When and where:** In Paris, at the height of the Enlightenment, after a 1699 edict required "experts for the teeth" to pass an examination. A second edition followed in 1746 and a third, posthumous, in 1786.
-- **Who:** Fauchard (1678-1761), his teacher Alexandre Poteleret, a naval surgeon, and the generation of French dentists who followed him (Bourdet, Mouton, Lécluse, Jourdain).
+- **Who:** Fauchard (1679-1761; many older sources give 1678), his teacher Alexandre Poteleret, a naval surgeon, and the generation of French dentists who followed him (Bourdet, Mouton, Lécluse, Jourdain).
 - **What changed:** The dentist stopped being a tooth-puller and became a **specialised surgeon** who tried to **save** teeth, rejected secret and magical remedies and shared his techniques. That is why he is called the **father of modern dentistry**.
 
 ## Background: France, surgery and the "experts for the teeth"
@@ -24,7 +24,7 @@ Medicine at the time was still dominated by humoral theory and by beliefs such a
 
 | Date | Event |
 |---|---|
-| 1678 | Pierre Fauchard is born in western France (traditionally said to be Brittany; later research points to Saint-Denis-de-Gastines, in Mayenne) |
+| 1679 | Pierre Fauchard is born in western France, according to most current sources at Saint-Denis-de-Gastines (Mayenne), early in 1679 (tradition said Brittany and 1678) |
 | Around 1693 | Joins the French royal navy as a young apprentice to the surgeon-major Alexandre Poteleret, who took an interest in sailors' mouth diseases such as scurvy |
 | Around 1696-1718 | Practises as a surgeon-dentist in towns in western France, such as Angers, Nantes, Rennes and Tours |
 | 1699 | Edict requiring an examination for "experts for the teeth" in France |
@@ -45,7 +45,7 @@ Medicine at the time was still dominated by humoral theory and by beliefs such a
 
 Little is known about the childhood of **[Pierre Fauchard](../../personajes/pierre-fauchard/)**. As a teenager he joined the French royal navy, where he trained under **Alexandre Poteleret**, surgeon-major. On board ship, **scurvy** (from lack of vitamin C) made gums swell and bleed until teeth loosened, and Poteleret paid particular attention to the mouth. Fauchard later wrote that it was there he discovered how little surgeons knew about teeth and how much was left to ignorant practitioners.
 
-For more than twenty years he practised in towns in western France before settling in Paris in 1719. There he became a renowned dentist, with patients from the nobility and the bourgeoisie. Towards the end of his life he bought an estate at Grand-Mesnil and added the name to his own. He died in Paris in March 1761.
+For more than twenty years he practised in towns in western France before settling in Paris in 1719. There he became a renowned dentist, with patients from the nobility and the bourgeoisie. Towards the end of his life he bought an estate at Grand-Mesnil and added the name to his own. He died in Paris on 21 March 1761.
 
 ### A book written to be shared
 

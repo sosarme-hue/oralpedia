@@ -130,8 +130,8 @@ In **Spain**, midazolam and other benzodiazepines are prescription medicines aut
 ## Sources
 
 1. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.
-2. Scottish Dental Clinical Effectiveness Programme. [Conscious sedation in dentistry. Dental clinical guidance](https://www.sdcep.org.uk/). 3rd ed. 2017.
-3. Intercollegiate Advisory Committee for Sedation in Dentistry. [Standards for conscious sedation in the provision of dental care](https://www.rcseng.ac.uk/). Current edition.
+2. Scottish Dental Clinical Effectiveness Programme. [Conscious sedation in dentistry. Dental clinical guidance](https://www.sdcep.org.uk/published-guidance/sedation/). 3rd ed. 2017.
+3. Intercollegiate Advisory Committee for Sedation in Dentistry. [Standards for conscious sedation in the provision of dental care](https://www.rcseng.ac.uk/dental-faculties/fds/publications-guidelines/standards-for-conscious-sedation-in-the-provision-of-dental-care-and-accreditation/). London: Royal College of Surgeons of England; 2015 (updated 2020).
 4. American Academy of Pediatric Dentistry. Use of nitrous oxide for pediatric dental patients. *The Reference Manual of Pediatric Dentistry*. Current edition.
 5. Silveira ER, Cademartori MG, Schuch HS, Armfield JA, Demarco FF. Estimated prevalence of dental fear in adults: a systematic review and meta-analysis. *J Dent*. 2021;108:103632.
 6. Grisolia BM, dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83.

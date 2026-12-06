@@ -19,7 +19,7 @@ rel: boca-y-salud/el-periodonto-encia-ligamento-y-hueso-alveolar, enfermedades/p
 
 ## Quién fue
 
-**Bernhard Gottlieb** nació en **1885** en Galitzia o Bucovina, en el extremo oriental del Imperio austrohúngaro (hoy territorio de Ucrania), en una familia judía. Estudió **medicina en Viena** y después se formó en odontología, el camino habitual en el mundo germánico de la época, donde la estomatología era una rama de la medicina.
+**Bernhard Gottlieb** nació en **1885** (algunas fuentes dan 1886) en **Kuty**, en el antiguo Imperio austrohúngaro, en una familia judía. Estudió **medicina en Viena** y después se formó en odontología, el camino habitual en el mundo germánico de la época, donde la estomatología era una rama de la medicina.
 
 En el **Instituto Odontológico de la Universidad de Viena** encontró su vocación: la **histología**. Durante las décadas de 1920 y 1930 su laboratorio se convirtió en un centro de referencia mundial. A su alrededor trabajaron, como alumnos o colaboradores, **Balint Orban**, **Joseph Weinmann**, **Harry Sicher** y **Rudolf Kronfeld**, nombres que hoy aparecen en cualquier manual de anatomía e histología dental. Juntos formaron lo que se conoce como la **escuela vienesa** de patología oral.
 

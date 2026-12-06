@@ -1,4 +1,14 @@
-Lote 108 – Datos que no pude verificar (preguntas frecuentes 13-15)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 13 Amalgama (ES/EN): añadida la excepción transitoria hasta el 30-6-2026 para países donde la amalgama era el único material financiado (≥90 %) y la prohibición de fabricación e importación desde el 1-7-2026. EN: el Reglamento 2024/1849 sí se aplica a Irlanda del Norte (Marco de Windsor); corregido «UK» por «Great Britain».
+
+CONFIRMADO
+- Reglamento (UE) 2024/1849 (DO 10-7-2024): prohibición desde 1-1-2025 salvo necesidad médica específica: confirmado; URL ELI confirmada.
+- Guía IADT 2020 de avulsión (Fouad AF y cols., Dent Traumatol 2020;36(4):331-42): umbral de 60 min en seco y férula flexible hasta 2 semanas: confirmado.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria; no se cita ningún DOI. Recuento de check.py incluye tablas y fuentes (texto corrido aprox. 900-1.150 palabras por ficha).
 
 13 ¿Los empastes de amalgama son tóxicos? (ES y EN)

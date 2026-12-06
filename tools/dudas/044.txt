@@ -1,44 +1,17 @@
-Lote 044 – Datos que no pude verificar con fuente primaria (enfermedades 101-104: odontopediatría y pérdida dental)
-Búsquedas web: 0 realizadas. El cupo compartido de búsquedas web ya estaba agotado al empezar (el sistema rechazó la primera consulta), así que todo lo que sigue procede de memoria o de datos ya presentes en otras fichas de Oralpedia (OMS 2022: 7 % / 23 % de edentulismo y 514 millones de niños con caries en dientes temporales; ESO 2020; ADHS 2009 6 %; Órdenes SND/606/2024 y SND/454/2025; GBD 2021 Lancet 2025), que no he podido volver a comprobar.
+Verificado con búsqueda el 6-12-2026
+Lote 044 (enfermedades 101-104). Búsquedas: 3 (Grisolia 2021, Ahmad 2018, Cochrane de sedación infantil).
 
-General (todas las fichas)
-- Ediciones «vigentes» del Reference Manual de la AAPD (Management of the developing dentition; Special health care needs; Behavior guidance): citadas sin año.
-- McDonald and Avery's Dentistry for the Child and Adolescent, 11.ª ed. 2022 (editor Dean JA): edición y año de memoria.
-- URL de la SEOP (odontologiapediatrica.com): de memoria.
+Corregido
+- 101 (ES/EN): la «revisión Cochrane 2018» de Ahmad, Parekh y Ashley no es Cochrane: es una revisión publicada en Eur Arch Paediatr Dent 2018;19:311-320 (20 estudios, 2.265 mantenedores, la mayoría de calidad baja o muy baja; sin pruebas sólidas a favor de un tipo). Texto y referencia corregidos.
+- 103 (ES/EN): la revisión Cochrane de sedación citada (Lourenço-Matharu 2012) estaba superada por Ashley PF, Chaudhary M, Lourenço-Matharu L, Cochrane 2018;(12):CD003877 (50 ensayos, 3.704 niños): certeza MODERADA a favor del midazolam oral frente a placebo y pruebas insuficientes sobre el óxido nitroso (la ficha decía «baja calidad a favor del midazolam y del óxido nitroso»). Texto y referencia actualizados.
+- 103 (ES/EN): tabla de prevalencia completada con datos verificados de Grisolia 2021 (23,9 %; 50 estudios; ≈37 % preescolares, ≈26 % escolares, ≈13 % adolescentes).
 
-101 Pérdida prematura de dientes temporales
-- Ahmad AJ, Parekh S, Ashley PF, Cochrane 2018 sobre métodos de mantenimiento de espacio: autores, año y conclusión («muy pocos ensayos de calidad / sin ensayos») de memoria; citada sin número CD ni DOI.
-- Northway WM y cols., Angle Orthod 1984;54:295-329: volumen y páginas de memoria.
-- Whyte MP, Nat Rev Endocrinol 2016;12:233-46 (hipofosfatasia): de memoria.
-- Day PF y cols., IADT 2020 parte 3 (dentición temporal), Dent Traumatol 2020;36:343-59: páginas de memoria.
-- Edad de corte «antes de los 4-5 años» para considerar anormal la exfoliación espontánea: criterio de manual; las fuentes varían (4 o 5 años).
-- «La caries es la causa más frecuente de ingreso hospitalario en niños de 6 a 10 años en Inglaterra» (OHID): de memoria, sin año concreto (EN).
-- No se da cifra de prevalencia de pérdida prematura (los estudios son muy heterogéneos).
+Confirmado
+- Grisolia BM y cols., Int J Paediatr Dent 2021;31(2):168-183; prevalencia agrupada 23,9 % (IC 95 % 20,4-27,3).
 
-102 Niños con necesidades especiales y salud oral
-- UNICEF 2021 «Seen, Counted, Included»: casi 240 millones de niños con discapacidad (1 de cada 10); URL de data.unicef.org de memoria.
-- Afirmaciones cualitativas (más caries sin tratar y gingivitis en niños con discapacidad; periodontitis precoz en síndrome de Down sin más caries; traumatismos y erosión en parálisis cerebral): de manual y revisiones, sin referencia concreta (se retiraron dos referencias dudosas: Morgan JADA 2012 y Ferreira PLoS One 2016).
-- Delivering Better Oral Health: 2.800 ppm desde los 10 años y 5.000 ppm desde los 16 en alto riesgo; barniz 2 o más veces/año: de memoria.
-- Frecuencia de barniz «2 a 4 veces al año» y de revisiones «cada 3-6 meses»: rangos orientativos de memoria.
-
-103 Ansiedad dental infantil
-- Grisolia BM y cols., Int J Paediatr Dent 2021;31:168-83: prevalencia agrupada ~23,9 % (redondeada a «en torno al 24 %»): de memoria.
-- Klingberg y Broberg 2007, Int J Paediatr Dent 17:391-406: rango «6-20 %» de memoria (la revisión daba ~9 % como estimación central).
-- Themessl-Huber M y cols. 2010, Int J Paediatr Dent 20:83-101: autores y páginas de memoria.
-- Armfield JM y cols., BMC Oral Health 2007;7:1: de memoria.
-- Lourenço-Matharu L y cols., Cochrane 2012;(3):CD003877: conclusión («baja calidad» a favor de midazolam oral y óxido nitroso) de memoria; puede haber actualización posterior.
-- Porritt J y cols., JDR Clin Trans Res 2017;2:23-37 (recurso de TCC): volumen y páginas de memoria.
-- SDCEP Conscious Sedation in Dentistry 3.ª ed. 2017 y NICE CG112 (2010): de memoria; comprobar si hay actualización.
-- Children's Dental Health Survey 2013 con preguntas sobre ansiedad dental (solo EN): de memoria.
-- Innes 2011 (técnica de Hall, 5 años): mejor aceptación y mayor duración que los empastes: de memoria (también citado en otra ficha).
-
-104 Pérdida de dientes y edentulismo
-- ADHS 2009: 37 % de edéntulos en 1968: de memoria (el 6 % de 2009 figura en otra ficha). URL de NHS Digital de memoria.
-- Kassebaum NJ y cols., J Dent Res 2014;93(7 Suppl):20S-28S: citado sin cifras.
-- Käyser AF, J Oral Rehabil 1981;8:457-62: páginas de memoria.
-- Consenso de McGill (Feine y cols., Gerodontology 2002;19:3-4) y Consenso de York (Thomason y cols., Br Dent J 2009;207:185-6): de memoria.
-- Howe MS y cols., J Dent 2019;84:9-21: supervivencia de implantes «en torno al 95 % o más a 10 años» (recuerdo ~96 %): de memoria.
-- Cobertura en España: «prótesis e implantes no incluidos con carácter general en la cartera común para adultos, salvo situaciones específicas»: interpretación de memoria del RD 1030/2006 y sus modificaciones.
-- Reino Unido (solo EN): dentaduras, puentes y coronas en la banda 3 del NHS en Inglaterra; implantes casi siempre privados: de memoria.
-- NICE CG19 (2004) sobre intervalos de revisión (solo EN): año de memoria.
-- Lindhe's 7.ª ed. 2021: de memoria.
+Sigue sin confirmar
+- Ediciones del Reference Manual AAPD; McDonald and Avery 11.ª ed.; URL de SEOP.
+- 101: Northway 1984, Whyte 2016, Day 2020 (IADT parte 3, páginas), corte de 4-5 años, dato OHID de ingresos hospitalarios.
+- 102: UNICEF 2021 (casi 240 millones), cifras de Delivering Better Oral Health, frecuencias de barniz y revisiones.
+- 103: Klingberg y Broberg 2007 (6-20 %), Themessl-Huber 2010, Armfield 2007, Porritt 2017, SDCEP sedación 2017, NICE CG112, Innes 2011.
+- 104: ADHS 1968 (37 %), Käyser 1981, consensos de McGill y York, Howe 2019 (~95 % a 10 años), cobertura SNS/NHS, NICE CG19, Lindhe 7.ª ed.

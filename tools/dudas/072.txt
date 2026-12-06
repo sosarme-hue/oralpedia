@@ -1,4 +1,14 @@
-Lote 072 – Datos que no pude verificar (tratamientos 21-24, cirugía oral e implantes)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 23 Elevación de seno (ES/EN): el 98,3 % de Pjetursson 2008 corresponde a superficies rugosas CON membrana sobre la ventana (precisado); añadido que el 16,6 % de los pacientes perdió algún implante a 3 años; la perforación «en torno al 19,5 %», no confirmada, pasa a «alrededor de una de cada cinco».
+
+CONFIRMADO
+- Pjetursson 2008: 90,1 % a 3 años (48 estudios, 12.020 implantes) y 98,3 %: confirmado.
+- Tahmaseb 2018 (Clin Oral Implants Res 29 Suppl 16): 1,2 mm entrada, 1,4 mm ápice, 3,5° (20 estudios clínicos), margen de seguridad de al menos 2 mm y mejor exactitud en desdentados parciales: confirmado (respalda también el margen de ~2 mm).
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria (algunas coinciden con las ya citadas en las fichas publicadas de fracaso de implantes, mucositis y periimplantitis) y deben contrastarse con la fuente primaria. No se cita ningún DOI.
 
 21 Implantes dentales (ES y EN)

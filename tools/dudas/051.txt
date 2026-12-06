@@ -1,45 +1,19 @@
-Lote 051 – Datos que no pude verificar (boca y salud general 05-08)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las cifras y referencias proceden de memoria y deben comprobarse con la fuente primaria.
+Verificado con búsqueda el 6-12-2026
+Lote 051 (boca y salud general 05-08). Búsquedas usadas en este lote: 3. PubMed, Cochrane Library y gov.uk no eran accesibles con WebFetch.
 
-05 Salud oral en el embarazo (ES y EN)
-- ACOG Committee Opinion No. 569 (Obstet Gynecol 2013;122:417-22): gingivitis del embarazo en el 60-75 % y estado «reafirmada». Páginas y año de reafirmación de memoria.
-- Épulis/granuloma del embarazo «hasta un 5 %»: cifra aproximada de series clínicas, sin referencia concreta.
-- Sanz M, Kornman K, J Clin Periodontol 2013;40(Suppl 14):S164-9: páginas de memoria.
-- Ensayo OPT, Michalowicz BS y cols., N Engl J Med 2006;355:1885-94: «más de 800 embarazadas» (823 aleatorizadas, de memoria).
-- Cochrane Iheozor-Ejiofor Z y cols. 2017, CD005297: número de número (issue 6) y conclusiones resumidas de memoria.
-- Cartera común de servicios de salud bucodental: que la ampliación de 2022 incluya flúor tópico y tartrectomía en embarazadas y su implantación progresiva; no comprobado el texto normativo exacto.
-- Reino Unido: tratamiento dental NHS gratuito en el embarazo y 12 meses tras el parto con MatEx: de memoria (URL NHS genérica).
-- URL de la ADA (ada.org/resources/ada-library/oral-health-topics/pregnancy): de memoria; las URL de EFP, SEPA y Ministerio se dan como portada.
-- Newman and Carranza's Clinical Periodontology 13.ª ed. 2019: de memoria.
-- AINE: evitar desde la semana 20 (comunicaciones FDA 2020 y AEMPS) y contraindicados en el tercer trimestre: criterio general, no se cita documento concreto.
+CORREGIDO (ES y EN)
+- 07 Trasplantes: «más de 5.800 trasplantes en 2023» era inexacto (2023 fueron 5.961). Se actualiza a la cifra de la ONT de 2024: 6.464 trasplantes de órganos, récord histórico (132,8 por millón; nota de prensa del Ministerio de Sanidad, 16-1-2025). No se buscó el balance de 2025.
+- 06 Cáncer: referencia de la guía de osteorradionecrosis completada: Peterson DE, Koyfman SA, Yarom N, et al. J Clin Oncol 2024;42(16):1975-96 (DOI 10.1200/JCO.23.02750).
+- 05 Embarazo: la ampliación de la cartera común de salud bucodental se describe como «acordada en 2022 y recogida en la Orden SND/606/2024» (BOE 18-6-2024, modifica el anexo II del RD 1030/2006); la fuente 8 enlaza ahora a la orden en el BOE (https://www.boe.es/eli/es/o/2024/06/13/snd606).
 
-06 Cáncer, quimioterapia y radioterapia (ES y EN)
-- SEOM/REDECAN, «Las cifras del cáncer en España 2025»: «cerca de 300.000 casos nuevos al año» (recuerdo unos 296.000); comprobar la cifra exacta y la URL.
-- Elad S y cols., MASCC/ISOO, Cancer 2020;126:4423-31: páginas de memoria; frecuencia de mucositis ~80 % en radioterapia de cabeza y cuello, de memoria. Recomendaciones (fotobiomodulación, crioterapia, bencidamina, palifermina, desaconsejar clorhexidina) resumidas de memoria; no comprobé si hay actualización posterior a 2020.
-- Peterson DE y cols., ESMO, Ann Oncol 2015;26(Suppl 5):v139-51: páginas de memoria; comprobar si ESMO tiene versión más reciente.
-- Guía ISOO-MASCC-ASCO de osteorradionecrosis, J Clin Oncol 2024: se cita sin volumen ni páginas; autoría (Peterson DE y cols.) de memoria.
-- Ruggiero SL y cols., AAOMS 2022, J Oral Maxillofac Surg 2022;80:920-43: páginas de memoria; «alrededor del 1 %» de ONM con dosis oncológicas, aproximado.
-- PARSPORT (Lancet Oncol 2011;12:127-36), SWISH (Lancet Oncol 2017;18:654-62), HOPON (Int J Radiat Oncol Biol Phys 2019;104:530-9): volúmenes y páginas de memoria.
-- Guía RCS England/BSDH «The oral management of oncology patients…»: año de actualización (2018) de memoria.
-- Extracciones «al menos 2-3 semanas antes de la radioterapia»: criterio habitual de las guías, de memoria.
-- Osteorradionecrosis con IMRT: se dejó cualitativo («un pequeño porcentaje») por no poder verificar la cifra.
-- NICE NG36 (2016, actualizada): fecha de la última actualización no comprobada.
+CONFIRMADO
+- Existencia y fecha de la Orden SND/606/2024 (13 de junio, BOE 18-6-2024) y que amplía la salud bucodental con enfoque preventivo para infancia, embarazadas y otros grupos.
+- Guía ISOO-MASCC-ASCO de osteorradionecrosis (Peterson y cols., JCO 2024).
 
-07 Trasplantes, inmunosupresión y boca (ES y EN)
-- ONT: «más de 5.800 trasplantes de órganos en 2023» (recuerdo 5.861); no comprobé la memoria de 2024 ni la de 2025, que podrían dar una cifra más reciente.
-- Agrandamiento gingival con ciclosporina «en torno a una cuarta parte»: cifra aproximada de series clásicas (Seymour y cols.); Seymour RA, Thomason JM, Ellis JS, J Clin Periodontol 1996;23:165-75: referencia de memoria.
-- Guggenheimer J y cols., Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2003;95:383-9: referencia de memoria.
-- Little and Falace's Dental Management of the Medically Compromised Patient, 10.ª ed. 2023: edición y año de memoria.
-- Wilson WR y cols., AHA 2021, Circulation 2021;143:e963-78: páginas de memoria; inclusión del trasplante cardiaco con valvulopatía, de memoria.
-- Jagasia MH y cols., NIH cGVHD 2014, Biol Blood Marrow Transplant 2015;21:389-401: páginas de memoria.
-- Interacciones (claritromicina, azoles incluido miconazol gel oral, AINE, metronidazol, rifampicina, hierba de San Juan) con tacrolimus/ciclosporina: conocimiento general de fichas técnicas, no comprobado en CIMA.
-- No recomendar suplemento rutinario de corticoides en procedimientos dentales con anestesia local: criterio general, sin referencia concreta.
-- NHS Blood and Transplant: se cita solo la existencia del informe anual (EN), sin cifras del Reino Unido.
-
-08 Enfermedades autoinmunes y boca (ES y EN)
-- Conrad N y cols., Lancet 2023;401:1878-90: 22 millones de personas, 19 enfermedades, ~10 % con al menos una (recuerdo 10,2 %); páginas de memoria.
-- Shiboski CH y cols., ACR/EULAR 2016 Sjögren, Ann Rheum Dis 2017;76:9-16; Aringer M y cols., EULAR/ACR 2019 LES, Ann Rheum Dis 2019;78:1151-9; International Study Group for Behçet's Disease, Lancet 1990;335:1078-80; de Pablo P y cols., Nat Rev Rheumatol 2009;5:218-24; Al-Toma A y cols., ESsCD 2019, United European Gastroenterol J 2019;7:583-613: volúmenes y páginas de memoria.
-- Neville's Oral and Maxillofacial Pathology 5.ª ed. 2023 y Burket's Oral Medicine 13.ª ed. 2021: ediciones y años de memoria.
-- Relación P. gingivalis-citrulinación y efecto del tratamiento periodontal en la actividad de la artritis: se expresa de forma cualitativa (evidencia limitada), sin cifras.
-- Riesgo aumentado de linfoma en Sjögren: se da sin cifra.
-- No se aporta cifra española de prevalencia de enfermedades autoinmunes ni cifra específica del Reino Unido distinta de Conrad 2023.
+SIGUE SIN CONFIRMAR
+- Detalle exacto de las prestaciones a embarazadas en la orden (flúor tópico, tartrectomía): la búsqueda no devolvió el anexo.
+- SEOM/REDECAN 2025 «cerca de 300.000 casos» (se mantiene la formulación aproximada).
+- ACOG 569 (60-75 %), épulis «hasta 5 %», Sanz y Kornman 2013, OPT 2006, Cochrane Iheozor-Ejiofor 2017, URL de la ADA, NHS MatEx, Carranza 13.ª ed., AINE desde la semana 20.
+- Elad 2020 (MASCC/ISOO) y recomendaciones, ESMO 2015, Ruggiero 2022, PARSPORT, SWISH, HOPON, guía RCS/BSDH, NICE NG36.
+- Seymour 1996, Guggenheimer 2003, Little and Falace 10.ª ed., Wilson 2021 (AHA), Jagasia 2015, interacciones de tacrolimus/ciclosporina en CIMA.
+- Conrad 2023 (Lancet; 10,2 %, 22 millones, 19 enfermedades), Shiboski 2017, Aringer 2019, ISG Behçet 1990, de Pablo 2009, Al-Toma 2019, ediciones de Neville y Burket.

@@ -146,6 +146,6 @@ La cartera común del Sistema Nacional de Salud **no cubre, con carácter genera
 8. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
 9. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
 10. Zarb GA, Hobkirk JA, Eckert SE, Jacob RF, eds. *Prosthodontic Treatment for Edentulous Patients*. 13.ª ed. St. Louis: Elsevier Mosby; 2013.
-11. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006 y ampliación de 2022.
+11. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
 
 *Fuentes revisadas en diciembre de 2026.*

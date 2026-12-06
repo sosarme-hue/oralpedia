@@ -75,7 +75,7 @@ Interactions with other everyday medicines are covered in [drug interactions in 
 
 ### Pregnancy and breastfeeding
 
-Paracetamol is the **painkiller of choice in pregnancy**, at the lowest effective dose for the shortest time. In September 2025 the US administration publicly linked it to autism; the **European Medicines Agency** and the UK **MHRA** replied that the available data **do not justify changing the advice**. The sibling study by **Ahlqvist and colleagues (*JAMA*, 2024)**, of about 2.4 million children born in Sweden, found no association with autism, ADHD or intellectual disability when siblings were compared. Untreated dental pain or infection during pregnancy carries risks too. It is compatible with **breastfeeding**.
+Paracetamol is the **painkiller of choice in pregnancy**, at the lowest effective dose for the shortest time. In September 2025 the US administration publicly linked it to autism; the **European Medicines Agency** and the UK **MHRA** replied that the available data **do not justify changing the advice**. The sibling study by **Ahlqvist and colleagues (*JAMA*, 2024)**, of almost 2.5 million children born in Sweden, found no association with autism, ADHD or intellectual disability when siblings were compared. Untreated dental pain or infection during pregnancy carries risks too. It is compatible with **breastfeeding**.
 
 ### Children
 

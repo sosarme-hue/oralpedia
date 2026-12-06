@@ -49,10 +49,12 @@ La indicación mejor definida es la prevención de la [endocarditis](../../boca-
 | **Prótesis valvular** quirúrgica o percutánea (incluida la TAVI) y material usado para reparar una válvula | Recomendada |
 | **Cardiopatía congénita cianótica** no corregida | Recomendada |
 | Cardiopatía congénita corregida con **material protésico**: los **6 meses** siguientes, o de por vida si queda un cortocircuito o insuficiencia residual | Recomendada |
-| **Dispositivo de asistencia ventricular** | Puede considerarse (riesgo alto según la ESC 2023) |
+| **Dispositivo de asistencia ventricular** | Debe considerarse de forma individual (ESC 2023) |
+| **Reparación percutánea de la válvula mitral o tricúspide** | Debe considerarse (ESC 2023) |
+| **Trasplante cardiaco** | Puede considerarse (ESC 2023) |
 | Otras valvulopatías, prolapso mitral, soplos funcionales, marcapasos, desfibriladores, stents coronarios, bypass, cardiopatía isquémica | **No** se recomienda de forma sistemática |
 
-La AHA 2021 coincide en lo esencial y añade el **trasplante cardiaco** con valvulopatía. Ante la duda deciden el cardiólogo y el dentista; conviene llevar un informe que lo indique.
+La AHA 2021 coincide en lo esencial e incluye también el **trasplante cardiaco** con valvulopatía. Ante la duda deciden el cardiólogo y el dentista; conviene llevar un informe que lo indique.
 
 ### Qué procedimientos la requieren
 

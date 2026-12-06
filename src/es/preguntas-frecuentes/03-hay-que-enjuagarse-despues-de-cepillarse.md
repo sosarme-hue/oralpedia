@@ -27,6 +27,7 @@ El fluoruro actúa sobre todo de forma **tópica**, en la superficie del diente.
 
 - Los estudios de **Sjögren y Birkhed** (*Caries Research*, años noventa) mostraron que enjuagarse con mucha agua tras el cepillado reduce la cantidad de fluoruro que queda en la saliva, y que una técnica con poca agua la aumenta.
 - En un ensayo clínico escocés analizado por **Chestnutt y colaboradores** (*Community Dentistry and Oral Epidemiology*, 1998), los niños que se enjuagaban con un vaso de agua tras cepillarse tenían más caries que los que no lo hacían, aunque se trata de una asociación observacional.
+- En cambio, un estudio prospectivo en escolares lituanos (**Machiulskiene y colaboradores**, *Caries Research*, 2002) no encontró que enjuagarse con agua redujera de forma significativa el efecto de la pasta fluorada en las condiciones del estudio, de modo que las pruebas no son del todo uniformes.
 - Una revisión narrativa de **Pitts y colaboradores** (*British Dental Journal*, 2012) concluyó que las pruebas, aunque no son de máxima calidad, apoyan aconsejar **no enjuagar o enjuagar lo mínimo**.
 - La revisión **Cochrane de Walsh y colaboradores (2019)** confirmó que el efecto anticaries depende de la concentración de flúor de la pasta; aprovecharlo al máximo exige no eliminarlo enseguida.
 
@@ -67,3 +68,4 @@ Los bebés y niños pequeños **no saben escupir**: por eso la cantidad de pasta
 6. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
 7. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284.
 8. Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019.
+9. Machiulskiene V, Richards A, Nyvad B, Baelum V. Prospective study of the effect of post-brushing rinsing behaviour on dental caries. *Caries Res*. 2002;36(5):301-7.

@@ -19,7 +19,7 @@ rel: enfermedades/frenillos-y-anquiloglosia, enfermedades/recesion-gingival, tra
 
 **Frena** (singular: frenum, also called frenulum) are normal folds of mucosa and connective tissue, sometimes with a few muscle fibres. Everyone has a **lingual frenum** under the tongue, an **upper labial frenum** between the lip and the gum above the upper front teeth, a **lower** one and lateral frena near the premolars. Their shape varies greatly between people and with age: a baby's upper labial frenum is thick and often reaches the edge of the gum, and with growth it usually ends up higher.
 
-**Ankyloglossia** means that a short, thick or tight lingual frenum **restricts tongue movement** ([frena and tongue-tie](../../enfermedades/frenillos-y-anquiloglosia/)). It is estimated to affect between 4% and 10% of newborns, depending on the definition and tool used, more often boys. Most have no functional problems.
+**Ankyloglossia** means that a short, thick or tight lingual frenum **restricts tongue movement** ([frena and tongue-tie](../../enfermedades/frenillos-y-anquiloglosia/)). It is estimated to affect between 4% and 11% of newborns, depending on the definition and tool used, more often boys. Most have no functional problems.
 
 Three terms worth distinguishing:
 
@@ -60,7 +60,7 @@ After a frenectomy, the wound is covered for a few days by a **whitish or yellow
 ## Effectiveness and outcomes
 
 - The **Cochrane review** by O'Shea and colleagues (2017), with five trials and about 300 babies, found that frenotomy **reduced maternal nipple pain** in the short term, without a consistent effect on objective measures of the baby's breastfeeding. The evidence was of low quality and follow-up was short.
-- **NICE IPG149** (2005) concluded that division of tongue-tie for breastfeeding is **safe** and that the evidence supports its efficacy in selected cases.
+- **NICE IPG149** (2005) concluded that there are **no major safety concerns** about division of tongue-tie for breastfeeding and that limited evidence suggests it can improve breastfeeding; it should be done by properly trained registered healthcare professionals. NICE has since moved it, unchanged, to HealthTech guidance HTG95.
 - The clinical consensus statement of the **American Academy of Otolaryngology-Head and Neck Surgery** (Messner and colleagues, 2020) warned against **over-diagnosis**: the concepts of "posterior tongue-tie" and lip-tie release lack adequate definition and evidence.
 - That concern is well founded: in the United States, Walsh and colleagues (*JAMA Otolaryngol Head Neck Surg*, 2017) reported that diagnoses of ankyloglossia and frenotomies had **multiplied several-fold** between 1997 and 2012, with no change in the true frequency of the condition.
 - For the **gums**, lower labial frenectomy removes the pull on the margin, but covering an established recession requires grafting.
@@ -113,7 +113,7 @@ In Spain's National Health System, frenotomy in babies and frenectomy with a **f
 ## Sources
 
 1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065.
-2. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding. Interventional procedures guidance IPG149](https://www.nice.org.uk/guidance/ipg149). 2005.
+2. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding. Interventional procedures guidance IPG149](https://www.nice.org.uk/guidance/ipg149). 2005 (now HTG95, recommendations unchanged).
 3. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611.
 4. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *JAMA Otolaryngol Head Neck Surg*. 2017;143:1032-9.
 5. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81.

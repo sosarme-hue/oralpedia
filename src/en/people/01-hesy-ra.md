@@ -23,13 +23,13 @@ rel: historia/la-odontologia-en-la-antiguedad, historia/el-gusano-dental-y-otras
 
 We do not know when he was born or died, or anything about his family. What we know comes from **his tomb**, a large mud-brick *mastaba* in the **Saqqara** necropolis, south of Cairo, and above all from the **carved wooden panels** that lined the niches of his funerary chapel. They show him standing or seated before an offering table, with his scribe's kit (palette, reed pens and pigment bag) over his shoulder, alongside a list of his titles.
 
-The tomb was explored in the 19th century by the French Egyptologist **Auguste Mariette**, who recovered several panels, and excavated more systematically by the British archaeologist **James E. Quibell** in 1911-1912. The surviving panels are displayed in the **Egyptian Museum in Cairo**.
+The tomb was explored in the 1860s by the French Egyptologist **Auguste Mariette**, who recovered several panels, and excavated more systematically by the British archaeologist **James E. Quibell** in two seasons between 1910 and 1912. The surviving panels are displayed in the **Egyptian Museum in Cairo** (catalogue CG 1426-1428).
 
 ## His great contribution: a name for the profession
 
 ### The title that made him famous
 
-Hesy-Ra's titles include **"chief of the royal scribes"** and another that Egyptologists have rendered as **"greatest of those who deal with teeth"** or **"chief of dentists and physicians"** (transliterated roughly as *wr ibḥy swnw*). *Ibḥ* is related to "tooth" and *swnw* meant "physician".
+Hesy-Ra's titles include **"chief of the royal scribes"** and another that Egyptologists have rendered as **"greatest of those who deal with teeth"** or **"chief of dentists and physicians"** (transliterated roughly as *wr ibḥy swnw*). *Ibḥ* is related to "tooth" and *swnw* meant "physician"; some authors suggest reading the title as "greatest of the ivory carvers", hence the debate.
 
 Because of this title, Hesy-Ra appears in almost every history of dentistry as **the first dentist known by name**. It shows that, as early as the third millennium BC, the court **recognised a group of people devoted to problems of the mouth** within palace medicine.
 

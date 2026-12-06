@@ -62,7 +62,7 @@ La cantidad que se usa es mínima: una gota permite tratar varios dientes y qued
 | Urquhart y colaboradores, *J Dent Res*, 2019 (metaanálisis en red) | Tratamientos no restauradores | El SDF al 38 % fue de los más eficaces para detener caries cavitadas en dientes temporales y caries radicular |
 | Oliveira y colaboradores, *Caries Res*, 2019 (revisión sistemática) | Prevención en dentición temporal | El SDF también **previene** nuevas caries en los dientes tratados y en otros |
 | Li y colaboradores, *J Dent*, 2016 (ensayo) | Personas mayores que viven en la comunidad | Detiene la **caries radicular** mejor que el placebo |
-| Ensayo escolar *CariedAway* (Ruff y colaboradores, 2023) | Escolares de Nueva York | El SDF aplicado en la escuela no fue inferior a los selladores con restauración atraumática para prevenir caries |
+| Ensayo escolar *CariedAway* (Ruff y colaboradores, 2023) | Unos 3.000 escolares de 47 colegios de Nueva York (2 años) | El SDF aplicado en la escuela no fue inferior a los selladores de ionómero de vidrio con restauración atraumática para detener y prevenir caries |
 
 En conjunto, el SDF es uno de los tratamientos con **mejor relación coste-eficacia** en caries. La **Organización Mundial de la Salud** lo incluyó en su **Lista Modelo de Medicamentos Esenciales en 2021**. Más detalle en [fluoruro diamino de plata: lo que dicen los ensayos](../../novedades/fluoruro-diamino-de-plata-lo-que-dicen-los-ensayos/).
 
@@ -119,7 +119,7 @@ En España y en la Unión Europea, los productos de fluoruro diamino de plata se
 5. Fung MHT, Duangthip D, Wong MCM, Lo ECM, Chu CH. Randomized clinical trial of 12% and 38% silver diamine fluoride treatment. *Journal of Dental Research*. 2018;97:171-8.
 6. Oliveira BH, Rajendra A, Veitz-Keenan A, Niederman R. The effect of silver diamine fluoride in preventing caries in the primary dentition: a systematic review and meta-analysis. *Caries Research*. 2019;53:24-32.
 7. Li R, Lo ECM, Liu BY, Wong MCM, Chu CH. Randomized clinical trial on arresting dental root caries through silver diammine fluoride applications in community-dwelling elders. *Journal of Dentistry*. 2016;51:15-20.
-8. Ruff RR, Barry-Godín T, Niederman R. Effect of silver diamine fluoride on caries prevention in a school-based program (CariedAway). *JAMA Network Open*. 2023.
+8. Ruff RR, Barry-Godín T, Niederman R. Effect of silver diamine fluoride on caries arrest and prevention: the CariedAway school-based randomized clinical trial. *JAMA Netw Open*. 2023;6(2):e2255458.
 9. World Health Organization. [WHO Model List of Essential Medicines, 22nd list](https://www.who.int/groups/expert-committee-on-selection-and-use-of-essential-medicines/essential-medicines-lists). 2021.
 10. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
 

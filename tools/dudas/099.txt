@@ -1,4 +1,14 @@
-Lote 099 – Datos que no pude verificar (personajes 05-08)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 05 Fauchard (ES/EN): fecha de muerte 22-3-1761 discutida (otras fuentes: 21 de marzo); ahora «marzo de 1761 (21 o 22)». Año de nacimiento: añadido que algunas fuentes dan 1678.
+
+CONFIRMADO
+- Wells: nacimiento 21-1-1815 en Hartford (Vermont), muerte 24-1-1848 en Nueva York (Tombs, cloroformo), demostración de Colton 10-12-1844 y extracción por Riggs al día siguiente, reconocimientos de 1864 y 1870: confirmado.
+- Fauchard: Le Chirurgien Dentiste 1728 confirmado; nacimiento en Saint-Denis-de-Gastines (Maine/Mayenne) según Wikipedia, coherente con la ficha.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de obras de referencia generales; no se cita ningún DOI. Las URL citadas son portadas de dominio o páginas de biografía de Britannica cuyo formato exacto no comprobé.
 
 05 Pierre Fauchard (ES y EN)

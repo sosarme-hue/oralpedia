@@ -17,7 +17,7 @@ rel: enfermedades/agrandamiento-gingival-y-farmacos, farmacos/interacciones-de-f
 
 ## How they are linked
 
-Spain has led the world in organ donation and transplantation for more than three decades: according to the Spanish National Transplant Organisation (ONT), **more than 5,800 organ transplants** were performed in 2023 (kidney, liver, heart, lung, pancreas and intestine), plus several thousand haematopoietic stem cell ("bone marrow") transplants a year. More and more people live for many years with a functioning graft and immunosuppressive medication. In the UK, NHS Blood and Transplant publishes equivalent annual activity reports.
+Spain has led the world in organ donation and transplantation for more than three decades: according to the Spanish National Transplant Organisation (ONT), a record **6,464 organ transplants** were performed in 2024 (kidney, liver, heart, lung, pancreas and intestine), plus several thousand haematopoietic stem cell ("bone marrow") transplants a year. More and more people live for many years with a functioning graft and immunosuppressive medication. In the UK, NHS Blood and Transplant publishes equivalent annual activity reports.
 
 There are two main situations:
 

@@ -1,43 +1,16 @@
-Lote 073 – Datos que no pude verificar (tratamientos 25-28)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 073 (tratamientos 25-28). Búsquedas usadas en este lote: 2. WebFetch no disponible.
 
-25 Cirugía ortognática (ES y EN)
-- Trauner R, Obwegeser H, Oral Surg Oral Med Oral Pathol 1957;10:677-89: volumen y páginas de memoria (el artículo tuvo partes I y II).
-- Ireland AJ y cols., IOFTN, J Orthod 2014;41:77-83: páginas de memoria.
-- Holty JE, Guilleminault C, Sleep Med Rev 2010;14:287-97: citado sin cifras (recuerdo éxito quirúrgico ~86 % y curación ~43 %).
-- Agbaje JO y cols., Int J Oral Maxillofac Surg 2015;44:447-51: referencia de memoria; la horquilla «entre 1 de cada 10 y 1 de cada 3» de alteración sensitiva persistente al año es una aproximación de la literatura, no una cifra de un estudio concreto.
-- Duraciones (ortodoncia prequirúrgica 12-18 meses, posquirúrgica 6-12 meses, ingreso 1-3 noches, vuelta al trabajo 2-4 semanas, dieta blanda ~6 semanas): cifras habituales de la práctica, no extraídas de una fuente concreta.
-- Proffit, Contemporary Orthodontics 6.ª ed. 2019: edición y año de memoria.
-- Situación en España (cirugía con indicación funcional en hospitales públicos del SNS; ortodoncia no cubierta en adultos) y en Reino Unido (NHS según IOFTN, ortodoncia hospitalaria incluida): afirmaciones generales no comprobadas.
-- URL de SECOM (secom.org) no comprobada; la página del NHS se cita sin URL.
+CORREGIDO
+- 26 (ES y EN): prevalencia de anquiloglosia 4-11 % de recién nacidos (cifra de la revisión Cochrane O'Shea 2017), en lugar de 4-10 %.
+- 26 (ES y EN): NICE IPG149 (14-12-2005) no dice que la evidencia «apoye su eficacia»: dice que no hay problemas de seguridad importantes y que una evidencia limitada sugiere que puede mejorar la lactancia, y que debe hacerla personal sanitario con formación. Corregido. Se añade que la guía se ha trasladado sin cambios a la HealthTech guidance HTG95.
 
-26 Frenectomía (ES y EN)
-- Prevalencia de anquiloglosia 4-10 % de recién nacidos: horquilla de memoria.
-- O'Shea JE y cols., Cochrane 2017;3:CD011065 (5 ensayos, ~300 lactantes): de memoria.
-- NICE IPG149 (diciembre de 2005) y su URL (nice.org.uk/guidance/ipg149): de memoria, no comprobadas.
-- Messner AH y cols., Otolaryngol Head Neck Surg 2020;162:597-611: páginas de memoria.
-- Walsh J y cols., JAMA Otolaryngol Head Neck Surg 2017;143:1032-9: páginas de memoria; citado sin cifras (recuerdo aumentos de ~834 % en diagnósticos y ~866 % en frenotomías).
-- LeFort Y y cols., ABM position statement, Breastfeed Med 2021;16:278-81: autores, año y páginas de memoria.
-- Lindhe's Clinical Periodontology and Implant Dentistry 7.ª ed. 2021 (Berglundh, Giannobile, Lang, Sanz): de memoria.
-- Afirmación de que el láser se asocia a menos dolor y sangrado precoz con resultados similares a medio plazo: síntesis general, sin estudio concreto citado.
-- Situación en España (frenotomía en hospital: cirugía pediátrica, ORL, maxilofacial; variación por comunidad) y Reino Unido (clínicas de frenillo del NHS): no comprobadas.
+CONFIRMADO
+- 26: O'Shea JE y cols., Cochrane 2017, número 3, CD011065 (editada en 2021 sin cambiar las conclusiones).
+- 28: Tan K, Pjetursson BE, Lang NP, Chan ES. Clin Oral Implants Res 2004;15:654-66: supervivencia a 10 años 89,1 % y éxito (sin complicaciones) 71,1 %.
 
-27 Coronas dentales (ES y EN)
-- Sailer I y cols., Dent Mater 2015;31:603-23: supervivencias a 5 años (~95 % metal-cerámica y disilicato/leucita; ~91-92 % circonio estratificado) de memoria.
-- Pjetursson BE y cols., Clin Oral Implants Res 2007;18 Suppl 3:97-113: «~90 % a 10 años» para coronas metal-cerámicas, de memoria.
-- Edelhoff y Sorensen 2002: «en torno a dos tercios» del tejido coronal eliminado en el tallado completo, de memoria.
-- Efecto férula de 1,5-2 mm: cifra habitual de la literatura, sin fuente concreta citada.
-- Innes NP y cols., BMC Oral Health 2007;7:18, y Cochrane 2015;(12):CD005512: de memoria.
-- Shillingburg, Fundamentals of Fixed Prosthodontics 4.ª ed. 2012: de memoria.
-- «Pérdida de vitalidad en una minoría a largo plazo»: sin cifra (recuerdo ~10-15 % en series largas).
-- Condición de producto sanitario a medida y derecho a información sobre el material (normativa de productos sanitarios, RD 192/2023 / Reglamento UE 2017/745): no se cita la norma por no haberla comprobado.
-- Cobertura NHS en Band 3 (Inglaterra): afirmación general; no se dan importes.
-
-28 Puentes fijos (ES y EN)
-- Tan K y cols., Clin Oral Implants Res 2004;15:654-66: 89,1 % a 10 años y 71,1 % sin complicaciones, de memoria (redondeados a 89 % y 71 %).
-- Pjetursson BE y cols., Dent Mater 2015;31:624-39: ~94 % a 5 años metal-cerámica, de memoria.
-- Pjetursson BE y cols., Clin Oral Implants Res 2004;15:625-42: supervivencia inferior de los puentes en extensión, citada sin cifra (recuerdo ~80 % a 10 años).
-- Thoma DS y cols., Clin Oral Implants Res 2017;28:1421-32: ~90 % a 5 años en puentes adhesivos, de memoria.
-- Kern M y cols., J Dent 2017;65:51-5 (puentes adhesivos de circonio de un ala, 10 años): referencia de memoria; citado sin cifra.
-- Käyser AF, J Oral Rehabil 1981;8:457-62: de memoria.
-- Programas municipales o autonómicos para colectivos concretos en España: afirmación general no comprobada.
+SIGUE SIN CONFIRMAR
+- 25: Trauner y Obwegeser 1957, IOFTN 2014 (páginas), Holty y Guilleminault 2010, Agbaje 2015, duraciones del tratamiento, Proffit 6.ª ed., URL SECOM.
+- 26: número exacto de ensayos de O'Shea 2017 (5, ~300 lactantes), Messner 2020, Walsh 2017, ABM 2021, Lindhe 7.ª ed.
+- 27: Sailer 2015, Pjetursson 2007, Edelhoff y Sorensen 2002, Innes 2007 y Cochrane 2015, Shillingburg 4.ª ed.
+- 28: Pjetursson 2015 y 2004 (extensión), Thoma 2017, Kern 2017, Käyser 1981.

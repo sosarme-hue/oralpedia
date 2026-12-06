@@ -137,6 +137,6 @@ Dental anaesthetics are **medicines authorised by the Spanish Medicines Agency (
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for articaine, lidocaine, mepivacaine and prilocaine](https://cima.aemps.es/).
 7. General Dental Council. [Scope of Practice](https://www.gdc-uk.org/). 2013 (current).
 8. Real Decreto 1594/1994, de 15 de julio (Spanish regulations for dentists, dental technicians and dental hygienists). *BOE*. 1994.
-9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/). 2nd ed., 2022.
+9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2nd ed., 2022.
 
 *Sources reviewed in December 2026.*

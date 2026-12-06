@@ -19,7 +19,7 @@ rel: enfermedades/frenillos-y-anquiloglosia, enfermedades/recesion-gingival, tra
 
 Los **frenillos** son pliegues normales de mucosa y tejido conjuntivo, a veces con algunas fibras musculares. Todos tenemos un **frenillo lingual** bajo la lengua, un **frenillo labial superior** entre el labio y la encía de los incisivos superiores, uno **inferior** y frenillos laterales junto a premolares. Su forma varía mucho entre personas y con la edad: el frenillo labial superior de un bebé es grueso y llega a menudo hasta el borde de la encía, y con el crecimiento suele quedar más arriba.
 
-Se habla de **anquiloglosia** cuando un frenillo lingual corto, grueso o tenso **limita la movilidad de la lengua** ([frenillos y anquiloglosia](../../enfermedades/frenillos-y-anquiloglosia/)). Se estima que la presentan entre el 4 % y el 10 % de los recién nacidos, según la definición y la herramienta usadas, más en varones. La mayoría no tiene problemas funcionales.
+Se habla de **anquiloglosia** cuando un frenillo lingual corto, grueso o tenso **limita la movilidad de la lengua** ([frenillos y anquiloglosia](../../enfermedades/frenillos-y-anquiloglosia/)). Se estima que la presentan entre el 4 % y el 11 % de los recién nacidos, según la definición y la herramienta usadas, más en varones. La mayoría no tiene problemas funcionales.
 
 Tres términos que conviene distinguir:
 
@@ -60,7 +60,7 @@ Tras la frenectomía, la herida se cubre durante unos días de una capa **blanqu
 ## Eficacia y resultados
 
 - La **revisión Cochrane** de O'Shea y colaboradores (2017), con cinco ensayos y unos 300 lactantes, encontró que la frenotomía **reducía el dolor del pezón materno** a corto plazo, sin un efecto consistente en las medidas objetivas de lactancia del bebé. La calidad de la evidencia fue baja y los seguimientos, cortos.
-- La guía **NICE IPG149** (2005) concluyó que la división del frenillo lingual para la lactancia es **segura** y que la evidencia apoya su eficacia en los casos seleccionados.
+- La guía **NICE IPG149** (2005) concluyó que la división del frenillo lingual para la lactancia **no plantea problemas de seguridad importantes** y que una evidencia limitada sugiere que puede mejorar la lactancia; debe hacerla personal sanitario con formación adecuada. Posteriormente NICE la trasladó, sin cambios, a su guía de tecnologías sanitarias HTG95.
 - La declaración de consenso de la **Academia Americana de Otorrinolaringología** (Messner y colaboradores, 2020) alertó contra el **sobrediagnóstico**: el concepto de «frenillo lingual posterior» y la frenotomía del frenillo labial carecen de definición y evidencia suficientes.
 - Ese temor tiene base: en Estados Unidos, un estudio de Walsh y colaboradores (*JAMA Otolaryngol Head Neck Surg*, 2017) describió que los diagnósticos de anquiloglosia y las frenotomías se habían multiplicado **varias veces** entre 1997 y 2012, sin que hubiera cambiado la frecuencia real del problema.
 - En la **encía**, la frenectomía labial inferior elimina la tracción del margen, pero la cobertura de una recesión ya establecida requiere técnicas de injerto.
@@ -113,7 +113,7 @@ En el Sistema Nacional de Salud, la frenotomía del lactante y la frenectomía c
 ## Fuentes
 
 1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065.
-2. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding. Interventional procedures guidance IPG149](https://www.nice.org.uk/guidance/ipg149). 2005.
+2. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding. Interventional procedures guidance IPG149](https://www.nice.org.uk/guidance/ipg149). 2005 (actualmente HTG95, sin cambios en las recomendaciones).
 3. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611.
 4. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *JAMA Otolaryngol Head Neck Surg*. 2017;143:1032-9.
 5. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81.

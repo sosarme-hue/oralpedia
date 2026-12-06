@@ -1,4 +1,15 @@
-Lote 054 – Datos que no pude verificar (boca-y-salud-general 17-20)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 17 Drogas (ES/EN): Shetty 2015 – el 31 % con seis o más dientes perdidos no se pudo confirmar; sustituido por el dato confirmado: solo el 23 % conservaba todos sus dientes (frente al 48 % de la población general de EE. UU.).
+
+CONFIRMADO
+- OMS, informe de progreso 2024 (Implementing the global health sector strategies on HIV, viral hepatitis and STIs 2022-2030, 21-5-2024): >1 millón de ITS curables al día y 8 millones de casos nuevos de sífilis en adultos de 15-49 años en 2022: confirmado.
+- Shetty 2015 (JADA): 571 consumidores, 96 % caries, 58 % caries sin tratar: confirmado.
+- UNODC World Drug Report 2024: 292 millones en 2022, +20 % en 10 años, 228 millones de cannabis: confirmado.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que las cifras y referencias proceden de memoria (o de fichas hermanas ya publicadas en Oralpedia) y deben comprobarse con la fuente primaria.
 
 17 Drogas y salud oral (ES y EN)

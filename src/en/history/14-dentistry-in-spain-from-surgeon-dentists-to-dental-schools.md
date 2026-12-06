@@ -76,7 +76,7 @@ The first public faculties and schools began training dentists in the late 1980s
 | Before | After |
 |---|---|
 | Extractions by barbers and tooth-pullers | Dentists with regulated university training |
-| Few dentists, concentrated in cities | More than 40,000 registered dentists and surgeries in almost every medium-sized town |
+| Few dentists, concentrated in cities | About 43,000 registered dentists (42,860 in 2024, according to INE) and surgeries in almost every medium-sized town |
 | No organised prevention | Children's dental programmes (the Basque PADI, from the early 1990s, was a pioneer) |
 | Only extractions in public health care | Common package expanded in 2024 (children, pregnant women, people with disabilities and head and neck cancer patients) |
 | The "all-rounder" dentist | A team with hygienists, dental technicians and dental nurses |

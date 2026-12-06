@@ -124,7 +124,7 @@ El **dentista** decide si necesita datos y qué medidas locales usar, y en casos
 
 ## Fuentes
 
-1. Scottish Dental Clinical Effectiveness Programme (SDCEP). *Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs*. 2.ª ed. Dundee: SDCEP; 2022. [sdcep.org.uk](https://www.sdcep.org.uk/)
+1. Scottish Dental Clinical Effectiveness Programme (SDCEP). *Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs*. 2.ª ed. Dundee: SDCEP; 2022. [sdcep.org.uk](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/)
 2. National Institute for Health and Care Excellence. [Routine preoperative tests for elective surgery (NG45)](https://www.nice.org.uk/guidance/ng45). Londres: NICE; 2016.
 3. Steffel J, Collins R, Antz M, et al. 2021 European Heart Rhythm Association Practical Guide on the Use of Non-Vitamin K Antagonist Oral Anticoagulants in Patients with Atrial Fibrillation. *Europace*. 2021;23(10):1612-1676.
 4. Douketis JD, Spyropoulos AC, Murad MH, et al. Perioperative Management of Antithrombotic Therapy: An American College of Chest Physicians Clinical Practice Guideline. *Chest*. 2022;162(5):e207-e243.

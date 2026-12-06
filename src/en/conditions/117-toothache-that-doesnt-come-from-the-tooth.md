@@ -30,7 +30,7 @@ The **International Classification of Orofacial Pain (ICOP)**, published in 2020
 
 - **Worldwide**, oral diseases affect around **3.5 billion people** (WHO, 2022), and toothache is the most common reason for urgent dental care.
 - The systematic review by **Nixdorf and colleagues** (*Journal of Endodontics*, 2010) estimated that about **3%** of root-filled teeth have persistent pain **with no demonstrable dental cause**; many of these cases are [persistent dentoalveolar pain](../dolor-dentoalveolar-persistente/) or myofascial pain.
-- A systematic review with recommendations by **Yatani and colleagues** (*Journal of Oral Rehabilitation*, 2014) concluded that **myofascial pain** is the most frequent non-dental cause of toothache, followed by neuropathic pain and neurovascular causes (migraine and related conditions).
+- A systematic review with recommendations by **Yatani and colleagues** (*Journal of Oral Rehabilitation*, 2014) grouped non-odontogenic toothache into eight categories, headed by **myofascial pain**, together with neuropathic pain, neurovascular causes (migraine and related conditions), sinusitis and others, and concluded that **unnecessary dental treatment should be avoided** when no dental cause is found.
 - In the studies by **Kreiner and colleagues** on cardiac ischaemia (*JADA*, 2007), a notable proportion of patients with angina or heart attack described pain in the jaw, throat or teeth, and in a minority this craniofacial pain was the **only symptom**.
 - In **Spain**, **Europe** and the **UK** there are no specific population data. Neither the Spanish Oral Health Survey 2020 nor the UK Adult Dental Health Survey breaks down this type of pain.
 

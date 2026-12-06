@@ -12,13 +12,13 @@ rel: tratamientos/ionomero-de-vidrio-y-restauracion-atraumatica, tratamientos/od
 ---
 **In brief**
 
-- **Who he is:** Jo E. Frencken, a Dutch dental public health specialist, professor at Groningen and Nijmegen (Radboud) and a leading advocate of minimally invasive dentistry.
+- **Who he is:** Jo E. Frencken, a Dutch dental public health specialist, researcher and teacher at Groningen and Nijmegen (Radboud), now retired, and a leading advocate of minimally invasive dentistry.
 - **What he did:** in the mid-**1980s**, in **Tanzania**, he began treating caries with **hand instruments** and sealing it with **glass ionomer**: **atraumatic restorative treatment (ART)**.
 - **Why it matters:** it allows caries to be treated in schools, villages, care homes or people's homes, without a dental chair or electricity and with less fear. The **WHO** introduced it in **1994**.
 
 ## Who he is
 
-**Jo E. Frencken** soon steered his career towards **dental public health** and international cooperation. In the **1980s** he worked in **Tanzania**, linked to the University of Dar es Salaam, where many rural health posts had no electricity or running water and the only answer to a decayed tooth was often to **extract it**. He later joined the WHO Collaborating Centre for oral health care planning, in **Groningen** and then at **Radboud University, Nijmegen**, where he became a professor. He has worked with groups in Thailand, Brazil, China and South Africa, among others.
+**Jo E. Frencken** soon steered his career towards **dental public health** and international cooperation. In the **1980s** he worked in **Tanzania**, linked to the University of Dar es Salaam, where many rural health posts had no electricity or running water and the only answer to a decayed tooth was often to **extract it**. He later joined the WHO Collaborating Centre for oral health care planning, in **Groningen** and then at **Radboud University, Nijmegen**, where he was an associate professor and researcher until he retired in 2015. He has worked with groups in Thailand, Brazil, China and South Africa, among others.
 
 ## His great contribution: atraumatic restorative treatment (ART)
 

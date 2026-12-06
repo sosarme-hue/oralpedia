@@ -172,7 +172,7 @@ Treated promptly, the vast majority of anaphylactic reactions resolve without la
 1. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
 2. Cardona V, et al. World Allergy Organization anaphylaxis guidance 2020. *World Allergy Organ J*. 2020;13:100472.
 3. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/). 2021.
-4. Spanish Society of Allergology and Clinical Immunology (SEAIC) and other societies. GALAXIA anaphylaxis management guideline (current edition).
+4. Spanish Society of Allergology and Clinical Immunology (SEAIC) and other societies. [GALAXIA 2022 anaphylaxis management guideline](https://www.guiagalaxia.com/) (1st ed. 2009; updated 2016 and 2022).
 5. Panesar SS, et al. The epidemiology of anaphylaxis in Europe: a systematic review. *Allergy*. 2013;68:1353-61.
 6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9.
 7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67.

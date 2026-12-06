@@ -17,7 +17,7 @@ rel: enfermedades/lesiones-dentales-en-el-deporte, tratamientos/protectores-buca
 
 ## Por qué importa
 
-Cabría esperar que personas tan cuidadosas con su cuerpo tuvieran bocas muy sanas, pero los estudios dicen lo contrario. Un grupo del University College de Londres exploró a **278 atletas** en la policlínica de los Juegos Olímpicos de **Londres 2012** (Needleman y colaboradores, 2013) y encontró:
+Cabría esperar que personas tan cuidadosas con su cuerpo tuvieran bocas muy sanas, pero los estudios dicen lo contrario. Un grupo del University College de Londres reclutó a **302 atletas** en la clínica dental de la villa olímpica de los Juegos de **Londres 2012** (Needleman y colaboradores, 2013) y encontró:
 
 | Hallazgo | Proporción aproximada |
 |---|---|

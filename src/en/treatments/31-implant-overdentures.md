@@ -143,6 +143,6 @@ The Spanish National Health System's common benefits package **does not cover im
 7. Müller F, Duvernay E, Loup A, et al. Implant-supported mandibular overdentures in very old adults: a randomized controlled trial. *J Dent Res*. 2013;92(12 Suppl):154S-160S.
 8. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71.
 9. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76.
-10. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006 and 2022 expansion.
+10. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006, updated by Order SND/606/2024.
 
 *Sources reviewed in December 2026.*

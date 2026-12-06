@@ -185,7 +185,7 @@ With drainage and treatment of the tooth, most dental abscesses improve within *
 
 1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
 2. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with updates).
+3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (updated web version; bacterial infections section revised in 2026).
 4. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 6. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).

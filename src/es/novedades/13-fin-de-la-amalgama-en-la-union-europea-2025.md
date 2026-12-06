@@ -33,12 +33,12 @@ El motivo de la retirada **no es que los empastes colocados envenenen** a quien 
 | **1 de enero de 2025** | **Prohibido su uso** salvo necesidad médica estricta; prohibida la **exportación** |
 | **1 de julio de 2026** | Prohibidas la **fabricación** y la **importación**, con excepciones limitadas |
 
-A escala mundial, la **sexta Conferencia de las Partes de Minamata (COP-6, Ginebra, noviembre de 2025)** acordó, según la información difundida tras la reunión, fijar **2034** como fecha para eliminar el uso de la amalgama en todos los países, con excepciones; conviene consultar el texto definitivo (ver [OMS y Convenio de Minamata](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
+A escala mundial, la **sexta Conferencia de las Partes de Minamata (COP-6, Ginebra, 3-7 de noviembre de 2025)** aprobó una enmienda del anexo A del Convenio que fija **2034** como fecha para eliminar el uso de la amalgama dental en todos los países, con una excepción limitada y medidas de reducción progresiva hasta entonces, según el comunicado del PNUMA (ver [OMS y Convenio de Minamata](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
 
 ## Qué dice el reglamento
 
 1. **Uso**: desde el 1 de enero de 2025 la amalgama **no se usará** en tratamientos dentales, **salvo** cuando el profesional la considere **estrictamente necesaria** según las **necesidades médicas específicas del paciente**.
-2. **Exportación**: prohibida desde el 1 de enero de 2025. **Fabricación e importación**: prohibidas desde el 1 de julio de 2026. El texto incluyó un **periodo transitorio**, hasta el 30 de junio de 2026, para los Estados miembros que necesitaban adaptar sus sistemas públicos.
+2. **Exportación**: prohibida desde el 1 de enero de 2025. **Fabricación e importación**: prohibidas desde el 1 de julio de 2026. El texto incluyó una **excepción transitoria**, hasta el 30 de junio de 2026, solo para los Estados miembros en los que la amalgama era el único material financiado públicamente (con un reembolso de al menos el 90 %) y que no podían financiar aún las alternativas sin mercurio.
 3. **Se mantienen** las obligaciones previas: forma encapsulada, separadores y gestión de los residuos como **residuos peligrosos**.
 
 Es un **reglamento**, no una directiva: se aplica directamente sin ley nacional. **No** da una lista cerrada de cuándo la amalgama es «estrictamente necesaria»; lo decide el dentista, que debe poder justificarlo (por ejemplo, alergia demostrada al composite).
@@ -103,7 +103,7 @@ Ante la pregunta «¿me quito los empastes?», el médico, la enfermera de famil
 1. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido. [EUR-Lex](https://eur-lex.europa.eu/)
 2. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio.
 3. Comisión Europea. Propuesta de revisión del Reglamento sobre el mercurio y evaluación de impacto. Julio de 2023.
-4. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/): decisiones de la Conferencia de las Partes (COP-4, 2022; COP-6, 2025).
+4. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/): decisiones de la Conferencia de las Partes (COP-4, 2022; COP-6, 2025). Comunicado del PNUMA: [Minamata Convention COP-6 agrees end to use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034) (7-11-2025).
 5. SCENIHR. *Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users*. Comisión Europea, 2015.
 6. U.S. Food and Drug Administration. *Recommendations about the use of dental amalgam in certain high-risk populations*. 2020.
 7. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83.

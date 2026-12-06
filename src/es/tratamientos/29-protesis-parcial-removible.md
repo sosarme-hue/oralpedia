@@ -128,7 +128,7 @@ Contraindicaciones relativas: **mala higiene** que no mejora, periodontitis sin 
 
 ## Situación en España
 
-En España, la **cartera común de servicios** del Sistema Nacional de Salud no incluye, con carácter general, las prótesis dentales para adultos; la [ampliación de la cartera de salud bucodental aprobada en 2022](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) se centra en la prevención y en grupos concretos. Algunas comunidades autónomas y ayuntamientos tienen **ayudas para prótesis** en personas mayores o con pocos recursos, con requisitos variables. Las PPR son **productos sanitarios a medida** que fabrica un laboratorio de prótesis dental autorizado; tienes derecho a recibir la **declaración de conformidad** y la información sobre los materiales.
+En España, la **cartera común de servicios** del Sistema Nacional de Salud no incluye, con carácter general, las prótesis dentales para adultos; la [ampliación de la cartera de salud bucodental (plan acordado en 2022 y regulado por la Orden SND/606/2024)](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) se centra en la prevención y en grupos concretos. Algunas comunidades autónomas y ayuntamientos tienen **ayudas para prótesis** en personas mayores o con pocos recursos, con requisitos variables. Las PPR son **productos sanitarios a medida** que fabrica un laboratorio de prótesis dental autorizado; tienes derecho a recibir la **declaración de conformidad** y la información sobre los materiales.
 
 ## Qué hacen el médico y la enfermera de familia
 
@@ -146,7 +146,7 @@ En atención primaria es habitual ver a personas mayores con prótesis parciales
 6. Abt E, Carr AB, Worthington HV. Interventions for replacing missing teeth: partially absent dentition. *Cochrane Database Syst Rev*. 2012;(2):CD003814.
 7. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62.
 8. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12.
-9. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006 y ampliación de 2022.
+9. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
 10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
 
 *Fuentes revisadas en diciembre de 2026.*

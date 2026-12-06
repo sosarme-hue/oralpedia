@@ -47,7 +47,7 @@ There are three situations:
 - Published rates of **post-extraction bleeding** vary widely depending on the definition (from "more than expected" to "needing to return to the surgery"). In people **without** bleeding disorders or antithrombotic medicines, bleeding that needs a further procedure is **uncommon**, and most cases are controlled with local pressure.
 - In people taking **oral anticoagulants** (warfarin, acenocoumarol, or direct oral anticoagulants such as apixaban, rivaroxaban, edoxaban or dabigatran) or **antiplatelet drugs**, minor bleeding is somewhat more frequent, but systematic reviews (Wahl and colleagues, *Oral Surgery, Oral Medicine, Oral Pathology, Oral Radiology*, 2015) and the guidance of the **Scottish Dental Clinical Effectiveness Programme (SDCEP)** conclude that the risk of **serious bleeding** with local measures is **low**, and lower than the risk of thrombosis or stroke if treatment is stopped without good reason.
 - **Von Willebrand disease**, the commonest inherited bleeding disorder, is estimated to affect around **1% of the population** in screening studies, although far fewer have symptoms. It is sometimes discovered precisely because of prolonged bleeding after an extraction.
-- In **Spain**, more than a million people take oral anticoagulants according to estimates from haematology and cardiology societies, and more take antiplatelets; in the **UK**, too, anticoagulation is very common in older adults, mainly for atrial fibrillation. That is why "do you take anything that makes you bleed?" is an essential question before any extraction.
+- In **Spain**, around a million people take oral anticoagulants according to estimates from haematology and cardiology societies, and more take antiplatelets; in the **UK**, too, anticoagulation is very common in older adults, mainly for atrial fibrillation. That is why "do you take anything that makes you bleed?" is an essential question before any extraction.
 
 ## Causes and risk factors
 
@@ -146,7 +146,7 @@ The **dental hygienist** and the practice team give aftercare instructions both 
 ## Prevention
 
 - **Before the extraction**, tell the dentist about **all** your medicines and any history of bleeding. They may need to liaise with your GP or haematologist.
-- **Vitamin K antagonists** (warfarin, acenocoumarol): SDCEP and European societies recommend **not stopping them** for simple extractions and checking the **INR** shortly beforehand (ideally within 24 hours, or up to 72 hours if control is stable); if the INR is in the therapeutic range and below the limit set by the guidance, the tooth is removed with local measures.
+- **Vitamin K antagonists** (warfarin, acenocoumarol): SDCEP and European societies recommend **not stopping them** for simple extractions and checking the **INR** shortly beforehand (ideally within 24 hours, or up to 72 hours if control is stable); if the INR is in the therapeutic range and below **4** (the limit set by the SDCEP guidance, 2nd edition 2022), the tooth is removed with local measures.
 - **Direct oral anticoagulants**: according to SDCEP and the European Heart Rhythm Association practical guide (Steffel and colleagues, *Europace*, 2021), for low-risk extractions it is usually enough to **schedule the extraction away from peak drug effect** (for example, early in the day before the dose, or delaying the morning dose by a few hours for some drugs), always **following the prescriber's advice**.
 - **Antiplatelets**: generally not stopped for extractions; dual therapy is planned with the cardiologist.
 - Plan **few extractions per visit**, early in the day and early in the week, with sutures and a haemostatic agent if there is a risk.
@@ -177,7 +177,7 @@ The outlook is **excellent**: almost all bleeds are controlled with local measur
 
 ## Sources
 
-1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs. Dental Clinical Guidance](https://www.sdcep.org.uk/).
+1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs. Dental Clinical Guidance](https://www.sdcep.org.uk/media/ypnl2cpz/sdcep-management-of-dental-patients-taking-anticoagulants-or-antiplatelet-drugs-2nd-edition.pdf). 2nd ed. Dundee: SDCEP; 2022.
 2. Kumbargere Nagraj S, et al. Interventions for treating post-extraction bleeding. *Cochrane Database Syst Rev*. 2018;3:CD011930.
 3. Engelen ET, et al. Antifibrinolytic therapy for preventing oral bleeding in people on anticoagulants undergoing minor oral surgery or dental extractions. *Cochrane Database Syst Rev*. 2018;7:CD012293.
 4. Wahl MJ, Pinto A, Kilham J, Lalla RV. Dental surgery in anticoagulated patients: stop the interruption. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2015;119:136-57.

@@ -19,7 +19,7 @@ rel: enfermedades/alergias-en-odontologia-latex-metales-y-materiales, urgencias/
 
 **Acude a urgencias** si estás en casa tras un tratamiento dental y notas hinchazón de labios, lengua o garganta, voz ronca, pitos, dificultad para tragar o respirar, mareo intenso o ronchas por todo el cuerpo: llama al **112**. Si tienes un autoinyector de adrenalina prescrito, úsalo y llama después.
 
-En la consulta, el equipo sigue el esquema **ABCDE** (vía aérea, respiración, circulación, nivel de conciencia, exposición de la piel) que recomiendan el Resuscitation Council UK (2021), la Academia Europea de Alergia e Inmunología Clínica (EAACI, 2021) y la guía española GALAXIA:
+En la consulta, el equipo sigue el esquema **ABCDE** (vía aérea, respiración, circulación, nivel de conciencia, exposición de la piel) que recomiendan el Resuscitation Council UK (2021), la Academia Europea de Alergia e Inmunología Clínica (EAACI, 2021) y la guía española GALAXIA (2022):
 
 1. **Parar el tratamiento** y retirar de la boca todo lo que haya (rollos de algodón, dique, instrumental, prótesis sueltas). Retirar el posible desencadenante: guantes de látex, enjuague, fármaco.
 2. **Pedir ayuda y llamar al 112** si hay cualquier síntoma respiratorio, circulatorio o de hinchazón de boca o garganta.
@@ -172,7 +172,7 @@ Tratada a tiempo, la gran mayoría de las anafilaxias se resuelve sin secuelas. 
 1. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
 2. Cardona V, et al. World Allergy Organization anaphylaxis guidance 2020. *World Allergy Organ J*. 2020;13:100472.
 3. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/). 2021.
-4. Sociedad Española de Alergología e Inmunología Clínica (SEAIC) y otras sociedades. Guía de actuación en anafilaxia GALAXIA (edición vigente).
+4. Sociedad Española de Alergología e Inmunología Clínica (SEAIC) y otras sociedades. [Guía de actuación en anafilaxia GALAXIA 2022](https://www.guiagalaxia.com/) (1.ª ed. 2009; actualizaciones 2016 y 2022).
 5. Panesar SS, et al. The epidemiology of anaphylaxis in Europe: a systematic review. *Allergy*. 2013;68:1353-61.
 6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9.
 7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67.

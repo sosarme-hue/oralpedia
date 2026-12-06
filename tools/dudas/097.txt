@@ -1,53 +1,16 @@
-Lote 097 – Datos que no pude verificar (historia 13-15)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria; no se cita ningún DOI. Los únicos datos cotejados con fichas ya publicadas del proyecto son: Angle 1899 en Dental Cosmos (enfermedades/84) y la Orden SND/606/2024, de 13 de junio, BOE núm. 147 de 18-06-2024 (guias/13, verificada allí en el BOE).
+Verificado con búsqueda el 6-12-2026
+Lote 097 (historia 13-15). Búsquedas usadas en este lote: 3 (cupo total del encargo agotado: 20). WebFetch no disponible en la sesión.
 
-13 Historia de la ortodoncia (ES y EN)
-- Celso, De Medicina: consejo de extraer el temporal y empujar el permanente con el dedo; de memoria.
-- Interpretación de las piezas etruscas/egipcias como prótesis o férulas «casi siempre»: general.
-- Fauchard 1728 (bandeau); Bourdet 1757 y su recomendación de extraer premolares; Delabarre 1819 (cunas); Lefoulon 1841 y el término «orthodontie» (algunas fuentes dan 1839); Angell 1860 (tornillo de expansión palatina); Kingsley 1880 («jumping the bite»): fechas de memoria.
-- Angle: escuela 1900, sociedad 1901 (origen de la AAO), sucesión de aparatos (arco E, pin and tube, arco de cinta, edgewise 1925-1928); debate Angle-Case de 1911: de memoria.
-- Tweed: retratamiento con extracciones en los años cuarenta; Begg y técnica de arco ligero (años cincuenta): de memoria.
-- Andresen (activador, «comienzos del siglo XX»), Häupl y el «sistema noruego»; bionator, regulador de Fränkel, twin block; Pancherz 1979 y el aparato de Herbst: de memoria.
-- Broadbent y Hofrath 1931 (cita Broadbent, Angle Orthod 1931;1:45-66: volumen y páginas no comprobados).
-- Newman 1965 (Am J Orthod 1965;51:901-912), Andrews 1972 (Am J Orthod 1972;62:296-309), Andreasen 1971 (níquel-titanio), Little, Riedel y Årtun 1988 (AJODO 1988;93:423-428), Brook y Shaw 1989 (Eur J Orthod 1989;11:309-320): datos bibliográficos de memoria.
-- Wahl N. «Orthodontics in 3 millennia», serie en AJODO 2005-2006: volúmenes aproximados (127-130).
-- Revisiones Cochrane: Batista 2018 (CD003452) y Littlewood 2016 (CD002283); puede existir una actualización posterior de Littlewood que no pude comprobar.
-- Proffit, Contemporary Orthodontics, 6.ª ed. 2019: edición vigente no comprobada.
-- Cronología de materiales (acero inoxidable años treinta-cuarenta, cerámicos años ochenta, TMA, autoligables con precedente en los años treinta, posicionador de Kesling 1945, alineadores por ordenador 1998-1999, microtornillos en los 2000): de memoria.
-- Obwegeser y Trauner, osteotomía sagital en los años cincuenta: de memoria.
-- EN: que la ortodoncia del NHS para menores de 18 años dependa de la puntuación IOTN: de memoria. URL del NHS (nhs.uk/conditions/orthodontics/) no comprobada.
+CORREGIDO (ES y EN)
+- 14 «Más de 40.000 colegiados» → «unos 43.000 colegiados (42.860 en 2024, según el INE)» (Estadística de Profesionales Sanitarios Colegiados 2024, publicada el 22-5-2025).
+- 15 Cronología: la placa municipal de la calle del Arenal 8 pasa de «años 2000» a «2003» (colocada por el Ayuntamiento de Madrid el 5-1-2003).
 
-14 La odontología en España (ES y EN)
-- Abulcasis: contenido dental del Kitab al-Tasrif (instrumentos, ferulización con hilo de oro, prótesis de hueso): de memoria.
-- Protomedicato (finales del s. XV) y licencias para «sacar dientes»: general, no comprobado.
-- Francisco Martínez de Castrillo, Coloquio... (Valladolid, 1557), «primer libro sobre dientes en castellano»: de memoria.
-- Félix Pérez Arroyo, tratado de 1799 (Madrid): título exacto y año no comprobados.
-- Título de cirujano-dentista en 1875 por examen ante la Facultad de Medicina, sin enseñanza oficial: de memoria (no doy el tipo ni la fecha exacta de la norma).
-- Título de odontólogo en 1901 vinculado a la Facultad de Medicina de Madrid; posterior Escuela de Odontología: de memoria.
-- Florestán Aguilar (1872-1934): nacido en Cuba, formado en EE. UU., dentista de la Casa Real, fundador de «La Odontología», figura de la FDI: de memoria.
-- Colegios oficiales con colegiación obligatoria en 1930: de memoria.
-- Estomatología como especialidad médica desde los años cuarenta (ley de sanidad de 1944 y normas posteriores): fechas aproximadas.
-- Directivas comunitarias de 1978 (78/686/CEE y 78/687/CEE, no citadas por número), Ley 10/1986 de 17 de marzo, RD 1594/1994 de 15 de julio, Ley 44/2003 de 21 de noviembre, Orden CIN/2136/2008 de 3 de julio: fechas de memoria, URL del BOE de cada una no comprobadas (solo se enlaza la portada del BOE).
-- «Más de 40.000 dentistas colegiados»: cifra aproximada del INE de mediados de los 2020, no comprobada.
-- «Más de una veintena» de facultades no se afirma; sí que la mayoría de las nuevas son privadas: general.
-- PADI vasco «a comienzos de los noventa»: tomado de guias/13.
-- Escándalos de cadenas en la década de 2010 (sin nombres): general.
-- Libro de Javier Sanz Serrulla, Historia general de la odontología española (Masson, 1998): editorial y año de memoria.
-- Encuesta de Salud Oral 2020 (Bravo Pérez y cols., RCOE 2020;25(4)): tomada de fichas del proyecto, no recomprobada.
-- EN: registro británico de dentistas creado en 1878 (Dentists Act 1878): de memoria.
+CONFIRMADO CON BÚSQUEDA
+- 15 Coloma escribió el cuento en 1894 por encargo de la reina regente para Alfonso XIII, de ocho años; el ratón vive en una caja de galletas en la confitería Prast, calle del Arenal 8; existe la casa-museo privada.
+- 15 Primera mención impresa del «tooth fairy»: Chicago Daily Tribune, 27-9-1908; la obra infantil de Esther Watkins Arnold es de 1927.
+- 15 Encuesta de los Dientes de Leche de San Luis (desde diciembre de 1958, unos 12 años); resultados preliminares en Science, 24-11-1961 (Reiss LZ, Science 1961;134:1669-73); su influencia en el Tratado de 1963.
 
-15 El Ratoncito Pérez y otras tradiciones (ES y EN)
-- Luis Coloma (1851-1915), cuento escrito «hacia 1894» para Alfonso XIII de unos ocho años; publicación «a comienzos del siglo XX» (no doy año exacto): de memoria.
-- Detalles del cuento (rey Buby, caja de galletas en una confitería de la calle del Arenal, visita a la casa de un niño pobre): de memoria.
-- Placa municipal en Arenal 8 colocada «en los años 2000» y casa-museo privada: no comprobado.
-- Ratón Pérez en el folclore anterior recogido por Fernán Caballero: de memoria.
-- Madame d'Aulnoy, La Bonne Petite Souris (1697): de memoria.
-- Tooth fairy: primera mención impresa en 1908 en un periódico de Chicago; obra infantil de 1927: de memoria.
-- Rosemary Wells (Northwestern) y su capítulo en The Good People (Garland, 1991): referencia de memoria.
-- Costumbres por países (Grecia, Oriente Próximo, Corea/Japón/Vietnam; vaso o caja en Hispanoamérica; tand-fé nórdico): generales, sin fuente concreta.
-- Rima eslava «toma mi diente de hueso y dame uno de hierro»: de memoria.
-- Encuesta de los Dientes de Leche de San Luis (1958-1970), «cientos de miles de dientes», Reiss LZ, Science 1961;134:1669-1673, y su influencia en el Tratado de 1963: de memoria.
-- SHED: Miura et al., PNAS 2003;100:5807-5812 (grupo de Songtao Shi): de memoria.
-- Que el «hada» deja más dinero con los años y según ingresos: general (no doy cifras).
-- Pérdida de dientes temporales antes de los 4 años sin traumatismo como posible signo de enfermedad general: dato clínico general, sin fuente específica citada.
-- URL de SEOP no incluida; URL del NHS reducida a la portada.
+SIGUE SIN CONFIRMAR
+- 13 Fechas de Fauchard, Bourdet, Delabarre, Lefoulon (1839/1841), Angell, Kingsley; cronología de Angle y Tweed; Broadbent 1931; Newman 1965, Andrews 1972, Little 1988, Brook y Shaw 1989; serie de Wahl; posible actualización de Littlewood (Cochrane); edición de Proffit; NHS/IOTN.
+- 14 Abulcasis; protomedicato; Martínez de Castrillo 1557; Pérez Arroyo 1799; títulos de 1875 y 1901; Florestán Aguilar; colegiación obligatoria 1930; fechas de la normativa (78/686 y 78/687/CEE, Ley 10/1986, RD 1594/1994, Ley 44/2003, Orden CIN/2136/2008); Sanz Serrulla 1998; Dentists Act 1878.
+- 15 Fernán Caballero; Madame d'Aulnoy 1697; autoría de Lillian Brown en el artículo de 1908; Rosemary Wells 1991; costumbres por países; Miura 2003 (PNAS 100:5807-12).

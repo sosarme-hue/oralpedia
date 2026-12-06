@@ -133,8 +133,8 @@ En España, la **anestesia general y la sedación profunda** las realiza un **an
 
 ## Fuentes
 
-1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Conscious Sedation in Dentistry. Dental Clinical Guidance, 3.ª ed.](https://www.sdcep.org.uk/). 2017.
-2. Intercollegiate Advisory Committee for Sedation in Dentistry (IACSD). Standards for Conscious Sedation in the Provision of Dental Care. Royal College of Surgeons of England; edición vigente.
+1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Conscious Sedation in Dentistry. Dental Clinical Guidance, 3.ª ed.](https://www.sdcep.org.uk/published-guidance/sedation/). 2017 (revisión de vigilancia de 2022 sin cambios).
+2. Intercollegiate Advisory Committee for Sedation in Dentistry (IACSD). Standards for Conscious Sedation in the Provision of Dental Care. Royal College of Surgeons of England; 2015, actualizado en 2020.
 3. American Society of Anesthesiologists. Continuum of Depth of Sedation: Definition of General Anesthesia and Levels of Sedation/Analgesia. Última modificación vigente.
 4. American Academy of Pediatric Dentistry. [Guideline for monitoring and management of pediatric patients before, during, and after sedation for diagnostic and therapeutic procedures](https://www.aapd.org/research/oral-health-policies--recommendations/) (AAPD/AAP). Edición vigente.
 5. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.

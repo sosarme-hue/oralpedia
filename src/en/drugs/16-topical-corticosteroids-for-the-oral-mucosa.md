@@ -68,7 +68,7 @@ Desquamative gingivitis from other causes, [erythema multiforme](../../enfermeda
 - On active, untreated **thrush** (see [oral candidiasis](../../enfermedades/candidiasis-oral/)).
 - On **traumatic ulcers** with an obvious cause (a broken tooth, a rubbing denture): the cause is corrected.
 - In [burning mouth syndrome](../../enfermedades/sindrome-de-boca-ardiente/) with normal-looking mucosa: there is no inflammation to treat.
-- In **mucositis** from chemotherapy or radiotherapy, where international guidelines do not recommend them for prevention.
+- In **mucositis** from chemotherapy or radiotherapy, where international guidelines (MASCC/ISOO 2020) make no recommendation in favour of using them for prevention.
 
 ## Effectiveness: what the studies show
 

@@ -74,7 +74,7 @@ Las primeras facultades y escuelas públicas empezaron a formar odontólogos a f
 | Antes | Después |
 |---|---|
 | Extracciones por barberos y sacamuelas | Dentistas con formación universitaria reglada |
-| Pocos dentistas, concentrados en ciudades | Más de 40.000 colegiados y consultas en casi todos los municipios medianos |
+| Pocos dentistas, concentrados en ciudades | Unos 43.000 colegiados (42.860 en 2024, según el INE) y consultas en casi todos los municipios medianos |
 | Sin prevención organizada | Programas de atención dental infantil (el PADI vasco, de comienzos de los noventa, fue pionero) |
 | Solo extracciones en la sanidad pública | Cartera común ampliada en 2024 (niños, embarazadas, personas con discapacidad y pacientes con cáncer de cabeza y cuello) |
 | Dentista «todoterreno» | Equipo con higienistas, protésicos y auxiliares |

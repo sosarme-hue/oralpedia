@@ -27,7 +27,7 @@ Unlike composite, it **does not bond** to the tooth: it is held in by the shape 
 
 ### The Minamata Convention
 
-The **Minamata Convention on Mercury** (adopted in 2013, in force since **August 2017**), promoted by the United Nations Environment Programme, requires countries to reduce mercury use worldwide. For dental amalgam it set out a **phase-down**: caries prevention, research into alternatives, training of professionals, waste management and discouraging its use in specific groups. At the fourth Conference of the Parties (**COP-4, 2022**) the exclusion of amalgam in **primary teeth, under-15s and pregnant or breastfeeding women**, unless necessary, was added. At later conferences the Parties have discussed setting a global date for complete phase-out (see [WHO and the Minamata Convention](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
+The **Minamata Convention on Mercury** (adopted in 2013, in force since **August 2017**), promoted by the United Nations Environment Programme, requires countries to reduce mercury use worldwide. For dental amalgam it set out a **phase-down**: caries prevention, research into alternatives, training of professionals, waste management and discouraging its use in specific groups. At the fourth Conference of the Parties (**COP-4, 2022**) the exclusion of amalgam in **primary teeth, under-15s and pregnant or breastfeeding women**, unless necessary, was added. At the sixth Conference of the Parties (**COP-6, Geneva, November 2025**) the Parties agreed to amend Annex A to **end the use of dental amalgam worldwide by 2034** (see [WHO and the Minamata Convention](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
 
 The reason is **environmental**: mercury from amalgam reaches dental practice wastewater, sewage sludge, crematorium emissions and landfill, where it can be converted into **methylmercury**, which accumulates in the food chain (large fish). Dentistry was one of the largest remaining uses of mercury in Europe.
 
@@ -39,7 +39,7 @@ The reason is **environmental**: mercury from amalgam reaches dental practice wa
 | **1 January 2019** | Only **encapsulated** amalgam (no bulk mercury) and mandatory **amalgam separators** in practices (retaining at least 95%) |
 | **13 June 2024** | Regulation (EU) 2024/1849 adopted |
 | **1 January 2025** | **Use banned** in dental treatment except where the dentist considers it strictly necessary for the patient's medical needs; export banned |
-| **Mid-2026** | **Manufacture and import** of dental amalgam banned in the EU, with very limited exceptions |
+| **1 July 2026** | **Manufacture and import** of dental amalgam banned in the EU, except for specific medical needs; the transitional derogation allowing Member States to keep using it for socio-economic reasons (low-income patients) until 30 June 2026 also ends |
 
 More details in [the end of amalgam in the European Union (2025)](../../novedades/fin-de-la-amalgama-en-la-union-europea-2025/).
 
@@ -117,7 +117,7 @@ In the **United Kingdom**, Great Britain keeps the 2018 restrictions (under-15s,
 
 ## Sources
 
-1. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/). Text and decisions of the Conference of the Parties (COP-4, 2022).
+1. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/). Text and decisions of the Conference of the Parties (COP-4, 2022). And: UNEP. [Minamata Convention COP-6 agrees to end use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034). Press release, November 2025.
 2. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury.
 3. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products.
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. European Commission, 2015.

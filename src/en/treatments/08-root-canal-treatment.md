@@ -121,7 +121,7 @@ Pulpitis pain **is not cured by antibiotics**: the inflammation is inside the to
 
 ## Availability in Spain and the UK
 
-In Spain, the National Health System's common portfolio of oral health services includes pulp treatment of permanent teeth for **children and adolescents**, with implementation varying by autonomous community, and the **2022 expansion plan** is gradually extending it to other groups. For most adults, root canal treatment is carried out privately (Spain's oral health services). In the UK, it is available on the NHS within Band 2 treatment; complex cases may be referred to a specialist in endodontics.
+In Spain, the National Health System's common portfolio of oral health services includes pulp treatment of permanent teeth for **children and adolescents**, with implementation varying by autonomous community, and the **Oral Health Plan** presented in 2022 is gradually expanding services, with a mainly preventive focus, for priority groups (children and adolescents, pregnant women, people with disabilities and patients with head and neck cancer). For most adults, root canal treatment is carried out privately (Spain's oral health services). In the UK, it is available on the NHS within Band 2 treatment; complex cases may be referred to a specialist in endodontics.
 
 ## Sources
 

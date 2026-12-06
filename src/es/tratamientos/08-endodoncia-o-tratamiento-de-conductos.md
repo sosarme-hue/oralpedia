@@ -121,7 +121,7 @@ El **médico o la enfermera de familia** ven a menudo el dolor de muelas: valora
 
 ## Situación en España
 
-En la cartera común de servicios de salud bucodental del Sistema Nacional de Salud, los tratamientos pulpares figuran en la atención a la **población infantil y juvenil** para dientes permanentes, con aplicación variable según la comunidad autónoma, y el plan de **ampliación de 2022** los extiende progresivamente a otros grupos. Para la mayoría de los adultos, la endodoncia se realiza en el ámbito privado (cartera de servicios). En el Reino Unido está disponible en el NHS dentro de la banda 2 de tratamiento.
+En la cartera común de servicios de salud bucodental del Sistema Nacional de Salud, los tratamientos pulpares figuran en la atención a la **población infantil y juvenil** para dientes permanentes, con aplicación variable según la comunidad autónoma, y el **Plan de Salud Bucodental** presentado en 2022 amplía, de forma escalonada y con un enfoque sobre todo preventivo, las prestaciones para colectivos prioritarios (población infantojuvenil, embarazadas, personas con discapacidad y pacientes con cáncer cervicofacial). Para la mayoría de los adultos, la endodoncia se realiza en el ámbito privado (cartera de servicios). En el Reino Unido está disponible en el NHS dentro de la banda 2 de tratamiento.
 
 ## Fuentes
 

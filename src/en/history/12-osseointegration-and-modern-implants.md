@@ -53,7 +53,7 @@ In the 18th century **tooth transplants** from donors, often poor people who sol
 
 Rather than seeing this as a problem, Brånemark sensed an opportunity. Having moved to Gothenburg, his team showed in animals and volunteers that titanium placed with a **very careful surgical technique** (slow, cooled drilling so as not to burn the bone) and left **unloaded** under the gum for a few months became joined to bone with no fibrous tissue in between. He called this **osseointegration**: a direct structural and functional connection between living bone and the surface of a load-bearing implant.
 
-In **1965** he treated the first patient, **Gösta Larsson**, a man with severe jaw deformities and no teeth in his lower jaw. His implants functioned for about **four decades**, until his death. Brånemark's group published results in 1969 and a monograph in 1977, but the dental community, wary after earlier failures, received the idea sceptically; moreover, Brånemark was a physician, not a dentist.
+In **1965** he treated the first patient, **Gösta Larsson**, a man with severe jaw deformities and no teeth in his lower jaw. His implants functioned for more than **four decades**, until his death in 2006. Brånemark's group published results in 1969 and a monograph in 1977, but the dental community, wary after earlier failures, received the idea sceptically; moreover, Brånemark was a physician, not a dentist.
 
 ### Toronto, 1982
 

@@ -72,7 +72,7 @@ As a guide, teams therefore usually wait **6-8 weeks** in back teeth and **3-6 m
 ## Effectiveness and results
 
 - There are no large trials comparing crown lengthening with doing nothing, because the alternative is often losing the tooth. The evidence comes from **case series and clinical healing studies** and from narrative and systematic reviews, which agree that the procedure exposes enough tooth when the amount of bone removed is adequate.
-- A **systematic review by Pilalas and colleagues** (*Journal of Clinical Periodontology*, 2016) concluded that evidence on gum margin stability is limited and heterogeneous, and that rebound is more likely if the distance to the bone is left too short.
+- A **systematic review by Pilalas and colleagues** (*Journal of Clinical Periodontology*, 2016; six studies, with heterogeneity and high risk of bias) found an average gain in crown length of about 1.4-3.3 mm at 6 months, with rebound of the gum margin occurring mainly in the first 3 months; technique (flap position, bone removal) and periodontal biotype influence the result, and rebound is more likely if the distance to the bone is left too short.
 - Long-term survival of the tooth depends mainly on the **quality of the restoration**, the ferrule achieved, the final crown-to-root ratio and plaque control. In heavily restored root-filled teeth, survival is lower than in vital teeth.
 
 **Important:** before crown lengthening it is worth asking "is this tooth worth it?". Sometimes crown lengthening plus root canal treatment, post and crown has a worse outlook and higher cost than extraction with an implant or bridge; the decision is individual and shared.
@@ -124,7 +124,7 @@ In Spain, crown lengthening is **not part of the common portfolio** of oral heal
 3. Sorensen JA, Engelman MJ. Ferrule design and fracture resistance of endodontically treated teeth. *J Prosthet Dent*. 1990;63:529-36.
 4. Pontoriero R, Carnevale G. Surgical crown lengthening: a 12-month clinical wound healing study. *J Periodontol*. 2001;72:841-8.
 5. Deas DE, Moritz AJ, McDonnell HT, Powell CA, Mealey BL. Osseous surgery for crown lengthening: a 6-month clinical study. *J Periodontol*. 2004;75:1288-94.
-6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43:1094-1108.
+6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43(12):1094-1108.
 7. Coslet JG, Vanarsdall R, Weisgold A. Diagnosis and classification of delayed passive eruption of the dentogingival junction in the adult. *Alpha Omegan*. 1977;70:24-8.
 8. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
 9. American Academy of Periodontology. [Crown lengthening: patient information](https://www.perio.org/).

@@ -1,44 +1,18 @@
-Lote 058 – Datos que no pude verificar (urgencias 09-12)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. Se han evitado cifras precisas cuando no estaba seguro.
+Verificado con búsqueda el 6-12-2026
+Lote 058 (urgencias 09-12). Búsquedas usadas en este lote: 2.
 
-09 Hemorragia tras una extracción (ES y EN)
-- SDCEP «Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs»: citada sin año porque no pude confirmar si la edición vigente es la de 2015 o una actualización posterior (¿2022?). Comprobar también el umbral de INR (<4) y la ventana de 24 h / 72 h, que se mencionan sin cifra de INR.
-- Kumbargere Nagraj S y cols., Cochrane 2018;3:CD011930: número de CD y número del issue de memoria.
-- Engelen ET y cols., Cochrane 2018;7:CD012293: número de CD e issue de memoria; conclusión («tendencia a menos sangrado, baja certeza») de memoria.
-- Wahl MJ, Pinto A, Kilham J, Lalla RV, OOOO 2015;119:136-57: páginas de memoria.
-- Steffel J y cols., EHRA 2021, Europace 2021;23:1612-76: páginas de memoria.
-- «Más de un millón de personas anticoaguladas en España»: estimación de sociedades citada sin fuente concreta; verificar o retirar.
-- Prevalencia de von Willebrand ~1 % en estudios de cribado: dato clásico, sin referencia concreta citada.
-- Hupp JR et al., Contemporary Oral and Maxillofacial Surgery, 7.ª ed. 2019: edición y año de memoria.
-- URL genéricas (sdcep.org.uk, cks.nice.org.uk, consejodentistas.es, nhs.uk) sin ruta de página concreta: comprobar páginas exactas.
+CORREGIDO
+- 09 Hemorragia tras extracción (ES/EN): la guía SDCEP vigente es la 2.ª edición (2022), que añade edoxabán y amplía las HBPM. Referencia actualizada con URL directa al PDF de la 2.ª ed. y año; añadido el umbral de INR <4 (dato de la guía SDCEP, conocido; el umbral concreto no apareció en el extracto de búsqueda, pero la estructura y edición sí).
+- 09: «más de un millón de personas anticoaguladas en España» suavizado a «en torno a un millón» (sin fuente concreta).
+- 12 Traumatismo facial (ES/EN): ATLS tiene 11.ª edición (ACS, 2025); referencia actualizada (antes 10.ª ed. 2018).
 
-10 Heridas en labios, lengua y encías (ES y EN)
-- Petti S, Glendor U, Andersson L, Dent Traumatol 2018;34:71-86 (15,2 % permanente, 22,7 % temporal): cifras redondeadas a 15 % y 23 %; páginas de memoria.
-- Levin L y cols. 2020;36:309-13 y Bourguignon C y cols. 2020;36:314-30 (IADT): páginas de memoria.
-- Umbral de «más de 1 cm aproximadamente» para suturar la lengua: criterio clínico habitual en la literatura, sin fuente única verificada.
-- NICE NG184 (2020): resumen cualitativo de sus indicaciones de antibiótico en mordeduras, de memoria.
-- Maguire S y cols., Arch Dis Child 2007;92:1113-7 (desgarro de frenillo y maltrato): referencia y conclusión de memoria.
-- Riesgo de lesión de carótida interna en heridas penetrantes del paladar blando lateral en niños: afirmación cualitativa sin cita específica.
-- Sangrado tardío de la arteria labial a los 7-14 días en quemaduras eléctricas de la comisura: de memoria (literatura pediátrica clásica).
-- Andreasen JO y cols., Textbook and Color Atlas of Traumatic Injuries to the Teeth, 5.ª ed. 2018: de memoria.
-- URL de Ministerio de Sanidad (tétanos), IADT y NHS «cuts and grazes»: genéricas o de memoria; comprobar.
+CONFIRMADO
+- SDCEP 2.ª ed. 2022 (existencia, contenido general, Quick Reference Guide de marzo de 2022).
+- ATLS 11 lanzada por el American College of Surgeons en 2025.
 
-11 Mandíbula desencajada (ES y EN)
-- Sin cifra de incidencia: no pude verificar ninguna incidencia poblacional fiable (en otras fuentes aparece «3 % de las luxaciones del cuerpo», no usado).
-- Prechel U y cols., Dtsch Arztebl Int 2018;115:59-64: páginas de memoria; la afirmación de que la eminectomía tiene altas tasas de éxito con estudios de baja calidad es de memoria.
-- Akinbami BO, Head Face Med 2011;7:10: de memoria.
-- Schiffman E y cols., DC/TMD, J Oral Facial Pain Headache 2014;28:6-27: de memoria.
-- Okeson JP, Management of Temporomandibular Disorders and Occlusion, 8.ª ed. 2019: edición y año de memoria.
-- Eficacia comparable de la técnica extraoral y la del reflejo nauseoso: cualitativa, sin estudio concreto citado.
-- URL NHS «broken-or-dislocated-jaw», SECOM (secom.org) y MHRA Drug Safety Update sobre metoclopramida: de memoria; comprobar.
-
-12 Traumatismo facial: fracturas (ES y EN)
-- Boffano P y cols., EURMAX, J Craniomaxillofac Surg 2015;43:62-70: número de pacientes («más de 3.000»), orden de fracturas más frecuentes (cigomático-orbitarias y mandibulares) y papel del alcohol, de memoria.
-- Lalloo R y cols., Inj Prev 2020;26(Suppl 1):i27-35: se dice «varios millones de fracturas faciales nuevas al año» sin cifra exacta; páginas de memoria.
-- Eckelt U y cols., J Craniomaxillofac Surg 2006;34:306-14: de memoria.
-- Andreasen JO, Jensen SS, Schwartz O, Hillerup Y, J Oral Maxillofac Surg 2006;64:1664-8: de memoria.
-- NICE NG232 (2023) y NG41 (2016): números y años de memoria.
-- ATLS 10.ª ed. 2018: de memoria (podría existir una 11.ª edición posterior; comprobar edición vigente).
-- Consolidación en 6-8 semanas: cifra clínica habitual, sin fuente concreta.
-- No hay cifra española ni británica de incidencia de fracturas faciales: no pude verificarla.
-- URL AO Surgery Reference y SECOM: de memoria.
+SIGUE SIN CONFIRMAR (sin búsqueda; sin cambios)
+- Kumbargere Nagraj 2018 (CD011930) y Engelen 2018 (CD012293): issue y conclusión de memoria (probablemente correctos).
+- Wahl 2015, Steffel 2021 (EHRA), Hupp 7.ª ed. 2019; von Willebrand ~1 %.
+- 10: Petti 2018 (15 %/23 %), Levin y Bourguignon 2020 (IADT), lengua >1 cm, NICE NG184, Maguire 2007, Andreasen 5.ª ed. 2018, URL de tétanos/IADT/NHS.
+- 11: Prechel 2018, Akinbami 2011, DC/TMD 2014, Okeson 8.ª ed., URL NHS/SECOM/MHRA metoclopramida.
+- 12: EURMAX (Boffano 2015, >3.000 pacientes), Lalloo 2020, Eckelt 2006, Andreasen 2006, NICE NG232 (2023) y NG41 (2016), consolidación 6-8 semanas. Nota: ATLS 11 introduce cambios en la secuencia inicial (control de la hemorragia exanguinante); el texto mantiene la prioridad clásica de vía aérea con protección cervical, que conviene revisar con el manual.

@@ -17,7 +17,7 @@ rel: enfermedades/lesiones-dentales-en-el-deporte, tratamientos/protectores-buca
 
 ## Why it matters
 
-You might expect people who look after their bodies so carefully to have very healthy mouths, but the studies say otherwise. A University College London team examined **278 athletes** at the polyclinic of the **London 2012** Olympic Games (Needleman and colleagues, 2013) and found:
+You might expect people who look after their bodies so carefully to have very healthy mouths, but the studies say otherwise. A University College London team recruited **302 athletes** at the dental clinic in the athletes' village of the **London 2012** Olympic Games (Needleman and colleagues, 2013) and found:
 
 | Finding | Approximate proportion |
 |---|---|

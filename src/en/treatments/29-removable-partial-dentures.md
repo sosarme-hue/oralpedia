@@ -128,7 +128,7 @@ Relative contraindications: **poor oral hygiene** that does not improve, untreat
 
 ## Availability in Spain and the UK
 
-In Spain, the National Health System's **common benefits package** does not generally cover dentures for adults; the [2022 expansion of public oral health services](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) focuses on prevention and specific groups. Some regions and councils offer **denture grants** for older people or those on low incomes, with varying criteria. RPDs are **custom-made medical devices** produced by an authorised dental laboratory; you are entitled to the **declaration of conformity** and information on the materials. In the UK, partial dentures are available on the **NHS** as part of the highest charge band (Band 3) in England, with exemptions for some groups; private cobalt-chrome dentures are also widely offered.
+In Spain, the National Health System's **common benefits package** does not generally cover dentures for adults; the [expansion of public oral health services (planned in 2022 and set out in Order SND/606/2024)](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) focuses on prevention and specific groups. Some regions and councils offer **denture grants** for older people or those on low incomes, with varying criteria. RPDs are **custom-made medical devices** produced by an authorised dental laboratory; you are entitled to the **declaration of conformity** and information on the materials. In the UK, partial dentures are available on the **NHS** as part of the highest charge band (Band 3) in England, with exemptions for some groups; private cobalt-chrome dentures are also widely offered.
 
 ## What the GP and practice nurse do
 
@@ -146,7 +146,7 @@ In primary care it is common to see older people with ill-fitting, broken or unu
 6. Abt E, Carr AB, Worthington HV. Interventions for replacing missing teeth: partially absent dentition. *Cochrane Database Syst Rev*. 2012;(2):CD003814.
 7. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62.
 8. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12.
-9. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006 and 2022 expansion.
+9. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006, updated by Order SND/606/2024.
 10. NHS. Dentures (false teeth). [nhs.uk](https://www.nhs.uk/).
 
 *Sources reviewed in December 2026.*

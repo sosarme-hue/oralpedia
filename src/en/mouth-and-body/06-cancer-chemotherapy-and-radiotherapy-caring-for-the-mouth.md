@@ -145,7 +145,7 @@ The **dental hygienist** carries out the pre-treatment cleaning, teaches adapted
 
 1. Elad S, et al. MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy. *Cancer*. 2020;126:4423-31.
 2. Peterson DE, et al. Management of oral and gastrointestinal mucosal injury: ESMO Clinical Practice Guidelines. *Ann Oncol*. 2015;26(Suppl 5):v139-51.
-3. Peterson DE, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024.
+3. Peterson DE, Koyfman SA, Yarom N, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42(16):1975-96.
 4. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
 5. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT). *Lancet Oncol*. 2011;12:127-36.
 6. Rugo HS, et al. Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH). *Lancet Oncol*. 2017;18:654-62.

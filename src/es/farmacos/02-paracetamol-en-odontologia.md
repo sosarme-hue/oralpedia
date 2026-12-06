@@ -75,7 +75,7 @@ Las interacciones con otros fármacos del día a día se tratan en [interaccione
 
 ### Embarazo y lactancia
 
-El paracetamol es el analgésico **de elección en el embarazo**, a la dosis eficaz más baja y el menor tiempo posible. En septiembre de 2025, el Gobierno de Estados Unidos lo relacionó públicamente con el autismo; la **Agencia Europea del Medicamento** y la agencia británica (**MHRA**) respondieron que los datos disponibles **no justifican cambiar las recomendaciones**. El estudio de hermanos de **Ahlqvist y colaboradores (*JAMA*, 2024)**, con unos 2,4 millones de niños nacidos en Suecia, no encontró asociación con autismo, TDAH ni discapacidad intelectual cuando se comparaban hermanos. Un dolor dental o una infección mal tratados durante el embarazo también tienen riesgos. Es compatible con la **lactancia**.
+El paracetamol es el analgésico **de elección en el embarazo**, a la dosis eficaz más baja y el menor tiempo posible. En septiembre de 2025, el Gobierno de Estados Unidos lo relacionó públicamente con el autismo; la **Agencia Europea del Medicamento** y la agencia británica (**MHRA**) respondieron que los datos disponibles **no justifican cambiar las recomendaciones**. El estudio de hermanos de **Ahlqvist y colaboradores (*JAMA*, 2024)**, con casi 2,5 millones de niños nacidos en Suecia, no encontró asociación con autismo, TDAH ni discapacidad intelectual cuando se comparaban hermanos. Un dolor dental o una infección mal tratados durante el embarazo también tienen riesgos. Es compatible con la **lactancia**.
 
 ### Niños
 

@@ -185,7 +185,7 @@ Supernumerary teeth **cannot be prevented**. What matters is **early detection**
 1. Rajab LD, Hamdan MA. Supernumerary teeth: review of the literature and a survey of 152 cases. *Int J Paediatr Dent*. 2002;12:244-54.
 2. Anthonappa RP, King NM, Rabie AB. Aetiology of supernumerary teeth: a literature review. *Eur Arch Paediatr Dent*. 2013;14:279-88.
 3. Garvey MT, Barry HJ, Blake M. Supernumerary teeth: an overview of classification, diagnosis and management. *J Can Dent Assoc*. 1999;65:612-6.
-4. Royal College of Surgeons of England, Faculty of Dental Surgery. *Management of unerupted maxillary incisors*. Clinical guideline (Yaqoob O, O'Neill J, Gregg T, et al.).
+4. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of unerupted maxillary incisors](https://www.rcseng.ac.uk/-/media/files/rcs/fds/publications/incisor-guideline-2016.pdf). Yaqoob O, O'Neill J, Patel S, et al. 2010; revised 2016-2017 (summary: Seehra J, Yaqoob O, Patel S, et al. *Br Dent J*. 2018;224(10):779-85).
 5. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023.
 6. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012.
 7. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.

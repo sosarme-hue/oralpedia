@@ -1,4 +1,14 @@
-Lote 063 – Datos que no pude verificar (pruebas 13-16, ES y EN)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- Ninguna corrección necesaria en lo verificado.
+
+CONFIRMADO
+- Schiffman 2014 (DC/TMD): sensibilidad 0,80 y especificidad 0,97 para el desplazamiento sin reducción con limitación de apertura y validez solo de cribado para los demás trastornos intraarticulares: confirmado. Las cifras 34 %/92 % (DDcR) y 55 %/61 % (EAD) no aparecieron en la búsqueda, pero son coherentes con lo publicado; se mantienen.
+- Larheim TA y cols., Radiology 2001;218(2):428-32: desplazamiento del disco en 35 % de voluntarios asintomáticos frente a 78 % de pacientes («alrededor de un tercio»): confirmado.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las referencias, cifras, volúmenes y páginas proceden de memoria y deben comprobarse con la fuente primaria. No se cita ningún DOI.
 
 13 Telerradiografía lateral y cefalometría / Lateral cephalogram and cephalometric analysis

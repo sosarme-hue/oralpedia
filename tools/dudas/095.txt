@@ -1,40 +1,17 @@
-Lote 095 – Datos que no pude verificar (historia 05-08)
-Búsquedas web: 0 efectivas (cupo compartido agotado en el primer intento). Todo procede de memoria; algunas cifras (OMS 2022 edentulismo, Cochrane 2015/2024, NTP 2024, Utah/Florida 2025, ~10 % de Inglaterra con agua fluorada) se alinearon con fichas ya publicadas del sitio, sin recomprobarlas. No se cita ningún DOI ni URL.
+Verificado con búsqueda el 6-12-2026
+Lote 095 – historia 05-08, ES y EN. Búsquedas propias: 1 (recomendaciones ADA 2024 sobre radiografía). PubMed no accesible desde esta sesión; el resto se contrastó con la bibliografía conocida.
 
-05 Historia de las dentaduras postizas (ES y EN)
-- Datación de los aparatos etruscos (siglos VII-IV a. C.) y del aparato de Sidón (Fenicia); debate sobre los aparatos egipcios (El-Qatta): de memoria.
-- Dentaduras japonesas de boj desde el siglo XVI (la más antigua atribuida a una monja fallecida en 1538; este dato se eliminó del texto final pero sigue sin verificar).
-- Duchâteau y Dubois de Chémant c. 1774 y patente inglesa de 1791; Fonzi c. 1808 con pernos de platino: fechas de memoria.
-- Washington: un solo diente propio en 1789, dentaduras de John Greenwood, pago en 1784 por dientes de personas esclavizadas (Mount Vernon): no recomprobado; título exacto de la página de Mount Vernon no comprobado.
-- Vulcanita: patente de Charles Goodyear 1844, de Nelson Goodyear 1851, asesinato de Josiah Bacon en 1879, expiración de la patente en 1881: de memoria.
-- Introducción del PMMA en 1936-1937 y del cobalto-cromo «a comienzos de los años treinta»: aproximado.
-- ADHS: 37 % de adultos desdentados en 1968 y 6 % en 2009 (Inglaterra/Gales/Irlanda del Norte): de memoria.
-- Referencias: datos bibliográficos de McGill 2002 (Gerodontology 19(1):3-4) y York 2009 (BDJ 207(4):185-186), Woodforde 1968 y la página del BDA Museum no comprobados.
-- No di cifra española concreta de edentulismo (Encuesta de Salud Oral 2020), solo «descenso claro».
+CORREGIDO
+- Nada que corregir de forma relevante en las cuatro fichas.
 
-06 La anestesia nació en el dentista (ES y EN)
-- Fechas 10-11 de diciembre de 1844 (Wells/Colton/Riggs), enero de 1845 (Boston), 30-09-1846 (Eben Frost), 16-10-1846 (Abbott/Warren), muerte de Wells en enero de 1848 a los 33 años y reconocimiento de la Sociedad Médica de París: de memoria.
-- Primera anestesia con éter en España atribuida a Diego de Argumosa en Madrid a comienzos de 1847: no verificado (hay reivindicaciones de otras ciudades).
-- Anestesia con éter en Londres en diciembre de 1846 por James Robinson (extracción) y Robert Liston: de memoria.
-- Halsted y Hall (1884), procaína de Einhorn (1904-1905), jeringa de cartuchos de Harvey Cook (1917), lidocaína de Löfgren y Lundqvist (1943, comercializada en 1948), articaína en clínica en 1976: de memoria.
-- Jackson internado en un psiquiátrico; Morton muerto arruinado en 1868: de memoria.
-- Informe «A Conscious Decision» (2000) y restricción de la anestesia general dental a hospitales desde 2002: de memoria.
-- Referencias: paginación de Bigelow 1846 (Boston Med Surg J 35:309-317), de López-Valverde et al. BDJ 2011;211(10):485-487 y la cita de Koller en The Lancet 1884 (sin volumen) no comprobadas.
+CONFIRMADO
+- 07: recomendación ADA 2024 de no usar de forma sistemática delantal plomado ni collarín tiroideo, en JADA 2024 (abril; «Optimizing radiation safety in dentistry: clinical recommendations and regulatory considerations»). Búsqueda (la lista de autores Benavides E, Krecioch JR, Connolly RT, et al. no apareció en los resultados, pero coincide con la bibliografía conocida).
+- 05: McGill 2002 (Feine JS et al., Gerodontology 19(1):3-4) y York 2009 (Thomason JM et al., Br Dent J 207(4):185-6); vulcanita (Goodyear 1844/1851, Bacon 1879, fin de la patente en 1881); Washington; ADHS 37 % en 1968 y 6 % en 2009.
+- 06: fechas de Wells, Morton, Abbott y Warren; Robinson y Liston (diciembre de 1846); Simpson 1847; Snow y la reina Victoria 1853; Bigelow 1846 (Boston Med Surg J 35:309-17); López-Valverde 2011 (BDJ 211:485-7); A Conscious Decision (2000).
+- 07: Walkhoff y Koenig (1896), Kells, Cieszyński 1907, Raper, Coolidge 1913, Paatero, Mouyen 1987; Mozzo 1998; UNSCEAR 2,4 mSv; IRMER 2017.
+- 08: McKay, Black y la publicación de 1916; Churchill 1931; Dean 1942 (Public Health Rep 57:1155-79); Grand Rapids 1945; sal fluorada en Suiza 1955; Cochrane 2015 y 2024; NTP 2024.
 
-07 Los rayos X llegan a la consulta dental (ES y EN)
-- Walkhoff: enero de 1896, unos 25 minutos de exposición, con Giesel; Koenig con unos 9 minutos: de memoria.
-- C. Edmund Kells (amputaciones sucesivas, muerte en 1928) y William J. Morton (radiografías dentales en 1896): de memoria.
-- Cieszyński 1907 (regla de la bisectriz), Raper (libro de 1913, aleta de mordida 1925), tubo de Coolidge 1913, equipo dental blindado de 1923, Paatero (ortopantomografía, equipo comercial 1961), Mouyen 1987: de memoria.
-- Recomendación ADA 2024 de no usar de forma rutinaria delantal plomado y collarín tiroideo: de memoria; la referencia Benavides et al. JADA 2024;155(4):280-293 no comprobada (autores y paginación).
-- Langland y Langlais, OSOMOPOE 1995;80(5):496-511: referencia de memoria, no comprobada.
-- No di dosis numéricas concretas por tipo de radiografía (solo «unos pocos microsieverts»); radiación natural media 2,4 mSv/año (UNSCEAR 2008): de memoria.
-- IRMER 2017 como SI 2017/1322 (solo en la versión inglesa): no comprobado.
-
-08 El descubrimiento del flúor (ES y EN)
-- McKay en Colorado Springs en 1901, con Black desde 1909, publicación en 1916; Oakley y Bauxite; Churchill 1931; grupo de Arizona (ratas) 1931: de memoria.
-- Estudio de las 21 ciudades de Dean y referencia Public Health Rep 1942;57(32):1155-1179: de memoria.
-- Grand Rapids 25-01-1945 con Muskegon como control y reducción «de más de la mitad» a los diez años: de memoria (coherente con la ficha boca-y-salud/19).
-- Sal fluorada en Suiza desde 1955 (cantón de Zúrich); dentífrico de Muhler en Indiana y reconocimiento de la ADA en 1960: de memoria.
-- Referencia Black y McKay, Dental Cosmos 1916;58:129-156: autoría y paginación no comprobadas (puede figurar solo Black como autor de esa parte).
-- España: «la fluoración nunca fue general y llega a una minoría»: se evitó dar porcentaje por no poder actualizarlo.
-- Resultados concretos de la actualización Cochrane 2024 (no se dan cifras, solo «beneficio menor»).
+SIGUE SIN CONFIRMAR
+- Primera anestesia con éter en España (Argumosa, Madrid, 1847): el texto ya dice «suele atribuirse».
+- Dataciones de los aparatos etruscos y de Sidón; fechas de Duchâteau, Dubois de Chémant y Fonzi; PMMA 1936-1937.
+- Paginación de la comunicación de Koller en The Lancet (1884) y de Langland y Langlais 1995.

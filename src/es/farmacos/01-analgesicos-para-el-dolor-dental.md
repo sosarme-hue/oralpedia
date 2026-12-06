@@ -61,7 +61,7 @@ Además, en el dolor posoperatorio ayuda **adelantarse**: tomar el analgésico p
 
 ## Metamizol: eficaz, pero con vigilancia
 
-El **metamizol** es uno de los analgésicos más dispensados en España, mientras que en el Reino Unido o en Estados Unidos no está comercializado por su riesgo de **agranulocitosis** (caída brusca de los neutrófilos). Este efecto es raro, pero puede ser grave y aparecer incluso tras pocas tomas. La **AEMPS** publicó en 2018 recomendaciones para limitar su uso a tratamientos cortos y vigilar a los pacientes, y la **Agencia Europea del Medicamento** revisó de nuevo el riesgo en 2024 y reforzó las advertencias: si durante el tratamiento aparecen **fiebre, dolor de garganta, llagas en la boca o malestar general**, hay que suspenderlo y consultar enseguida para hacer un análisis de sangre. Precisa receta médica en España.
+El **metamizol** es uno de los analgésicos más dispensados en España, mientras que en el Reino Unido o en Estados Unidos no está comercializado por su riesgo de **agranulocitosis** (caída brusca de los neutrófilos). Este efecto es raro, pero puede ser grave y aparecer incluso tras pocas tomas. La **AEMPS** publicó en 2018 recomendaciones para limitar su uso a tratamientos cortos y vigilar a los pacientes, y la **Agencia Europea del Medicamento** revisó de nuevo el riesgo en 2024 y reforzó las advertencias: no debe usarse en personas con mayor riesgo de agranulocitosis ni reintroducirse si esta se ha confirmado, y si durante el tratamiento aparecen **fiebre, dolor de garganta, llagas en la boca o malestar general**, hay que suspenderlo y consultar enseguida para hacer un análisis de sangre. Precisa receta médica en España.
 
 ## Opioides: el lugar más pequeño posible
 
@@ -140,7 +140,7 @@ El **paracetamol** y el **ibuprofeno** hasta 400 mg se dispensan sin receta; las
 4. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659.
 5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
 6. Suda KJ, et al. Comparison of opioid prescribing by dentists in the United States and England. *JAMA Netw Open*. 2019;2(5):e194303.
-7. Agencia Española de Medicamentos y Productos Sanitarios. Metamizol y riesgo de agranulocitosis (nota informativa, 2018) y [CIMA: fichas técnicas de paracetamol, ibuprofeno, metamizol, codeína y tramadol](https://cima.aemps.es/).
+7. Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis (nota informativa MUH (FV) 15/2018)](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2018/ni_muh_fv-15-2018-metamizol-agranulocitosis/) y [CIMA: fichas técnicas de paracetamol, ibuprofeno, metamizol, codeína y tramadol](https://cima.aemps.es/).
 8. European Medicines Agency. Restrictions on use of codeine for pain relief in children (2013) y revisión del riesgo de agranulocitosis por metamizol (PRAC, 2024).
 9. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. 2018.
 10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).

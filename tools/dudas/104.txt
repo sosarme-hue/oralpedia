@@ -1,23 +1,17 @@
-Lote 104 – Datos que no pude verificar (personajes 25-26)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de obras de referencia generales; no se cita ningún DOI ni URL.
+Verificado con búsqueda el 6-12-2026
+Lote 104 – personajes 25-26, ES y EN. Búsquedas propias: 3 (Keyes; Frencken; Wolff 1989). PubMed no accesible desde esta sesión.
 
-25 Paul Keyes y la tríada de la caries (ES y EN)
-- Fechas de nacimiento y muerte de Paul H. Keyes: no comprobadas; en la cabecera puse «vida: Siglo XX» / «20th century». Conviene completarlas.
-- Detalles de los experimentos de 1960 (dos colonias de hámsteres, transmisión por convivencia/heces/placa, crías criadas por madres sin caries, prevención con antibióticos como penicilina o eritromicina): de memoria.
-- Referencias: Keyes 1960 Arch Oral Biol 1:304-320; Fitzgerald y Keyes 1960 JADA 61:9-19; Keyes 1962 Int Dent J 12:443-464 (título abreviado): volúmenes y páginas no comprobados.
-- Newbrun 1978 (Cariology, Williams & Wilkins) como origen del cuarto círculo, el tiempo: de memoria.
-- Clarke 1924 (aislamiento de S. mutans) y grupo de Frank Orland en Chicago con ratas libres de gérmenes (mediados de los años cincuenta): de memoria.
-- «Técnica Keyes» (microscopio de contraste de fases; bicarbonato, sal y agua oxigenada; antibióticos): de memoria.
-- Estudio de 4 años de la Universidad de Minnesota: cita Wolff LF, Pihlstrom BL, Bakdash MB, et al. JADA 1989;118(1):67-72: autores, volumen y páginas no comprobados.
-- Vacunas anti-S. mutans ensayadas sin llegar a la práctica: formulación general, sin cita concreta.
-- Creación del NIDR en 1948: de memoria.
+CORREGIDO
+- 25 Paul Keyes: cabecera «vida» pasa de «Siglo XX» a «1917–2017» (nacido el 3-05-1917 en Nueva York; fallecido el 7-02-2017, a los 99 años; obituario del Washington Post y ADA News). Se añade en «Quién fue» su formación en la Universidad de Pensilvania (1941) y su etapa en Harvard hasta 1954. Confirmado por búsqueda.
+- 26 Jo Frencken: no fue catedrático; fue profesor titular (associate professor) e investigador en Radboud (Nimega) hasta su jubilación en 2015 (nota de Radboudumc, 2021). Corregido en «En resumen» y en «Quién es» (ES y EN). Confirmado por búsqueda.
 
-26 Jo Frencken y la restauración atraumática (ES y EN)
-- Año y lugar de nacimiento de Jo E. Frencken: no comprobados; en la cabecera puse «Siglos XX–XXI» / «20th–21st centuries». Se le trata como vivo («Quién es»): no comprobado.
-- Vinculación con la Universidad de Dar es Salaam a mediados de los ochenta; paso por el Centro Colaborador de la OMS en Groningen y después en Nimega (Radboud); cargo de catedrático: de memoria.
-- Cronología: ensayo de Khon Kaen (Tailandia) en 1991, Zimbabue en 1993, presentación por la OMS el Día Mundial de la Salud del 7-04-1994: de memoria.
-- Invención del ionómero por Wilson y Kent a finales de los sesenta; ionómeros de alta viscosidad en los noventa: de memoria.
-- Resultados de las metarrevisiones de Amorim 2012/2018 y de la Cochrane Dorri 2017: expresados de forma cualitativa a propósito (sin cifras de supervivencia) porque no pude comprobar los porcentajes.
-- Inclusión del cemento de ionómero de vidrio, el dentífrico fluorado y el SDF en la Lista Modelo de Medicamentos Esenciales de la OMS en 2021 (22.ª lista): de memoria.
-- Referencias (volumen, número y páginas) de Frencken 1996 JPHD, Tyas 2000 IDJ, Frencken 2012 Clin Oral Investig, Frencken 2012 IDJ, Frencken 2011 IDJ (CAST), de Amorim 2018 Clin Oral Investig y Dorri 2017 Cochrane CD008072: no comprobadas en línea.
-- Fecha de aplicación de la prohibición de la amalgama en la UE (1-01-2025, Reglamento 2024/1849): tomada de la guía de redacción, no comprobada aparte.
+CONFIRMADO
+- Keyes y Fitzgerald 1960 (hámsteres; transmisibilidad; papel de los estreptococos), NIDR. Búsqueda (cronología del NIDCR).
+- Wolff LF, Pihlstrom BL, Bakdash MB, et al. JADA 1989;118(1):67-72 (4 años, 171 sujetos, sin diferencias frente a la higiene convencional). Búsqueda.
+- Origen del ART en Tanzania a mediados de los ochenta; Frencken neerlandés. Búsqueda.
+- Referencias de Frencken 1996 (J Public Health Dent), Tyas 2000, Frencken 2011/2012, de Amorim 2018, Dorri 2017 CD008072: coinciden con la bibliografía conocida.
+
+SIGUE SIN CONFIRMAR
+- Año y lugar de nacimiento de Frencken (no se encontraron; la cabecera mantiene «Siglos XX–XXI»).
+- Detalles finos de los experimentos de 1960 (crías, antibióticos usados) y de la «técnica Keyes».
+- Fechas de los ensayos de Khon Kaen (1991) y Zimbabue (1993); inclusión de ionómero, dentífrico fluorado y SDF en la Lista Modelo OMS 2021.

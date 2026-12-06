@@ -116,7 +116,7 @@ In **oligodontia and ectodermal dysplasias**, dentures are used from an early ag
 
 ### What is on the horizon
 
-In 2024 the first human trial began in Japan of an **antibody against the USAG-1 protein**, which in animals allowed teeth to develop that would otherwise not form. This is an **early research** avenue with no proven effect in humans (see [drugs to regrow teeth](../../novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/)).
+In September 2024 the first human trial (phase 1, focused on **safety**, in adults missing at least one tooth) began at Kyoto University Hospital, Japan, of an **antibody against the USAG-1 protein**, which in animals allowed teeth to develop that would otherwise not form; the developer plans phase 2 trials in children with multiple missing teeth. This is an **early research** avenue with no proven effect in humans (see [drugs to regrow teeth](../../novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/)).
 
 ## What happens in primary care and when to refer
 

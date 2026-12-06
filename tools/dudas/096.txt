@@ -1,44 +1,16 @@
-Dudas y datos no verificados (lote 096). La búsqueda web no estuvo disponible (cupo de búsquedas agotado), así que todo se redactó con conocimiento previo; estos son los puntos menos seguros.
+Verificado con búsqueda el 6-12-2026
+Lote 096 (historia 09-12). Búsquedas usadas en este lote: 2. PubMed y Cochrane Library no eran accesibles con WebFetch.
 
-historia/09 Historia del cepillo y la pasta de dientes
-- Papiro egipcio de época romana (s. IV) con receta de sal, menta, flor de lirio y pimienta: dato muy repetido en divulgación; no comprobada la signatura del papiro.
-- Cepillos de cerda en la China medieval y la «patente» de 1498: se presenta como dudoso en el texto.
-- William Addis hacia 1780 y la anécdota de la cárcel: tradición no contrastada con fuente primaria.
-- Fecha del tubo plegable (década de 1890) y de las pastas en tarro (2.ª mitad del XIX): aproximadas.
-- Primer cepillo eléctrico comercial en Suiza en 1954 y llegada a EE. UU. en 1960: no verificado.
-- Charles C. Bass y la técnica de Bass «en los años cincuenta»: fecha aproximada (sus publicaciones son de 1948-1954).
-- Pasta con fluoruro de estaño de la Universidad de Indiana (Muhler) lanzada en 1955-1956 y reconocida por la ADA en 1960: no comprobado con fuente primaria.
-- Cifras Cochrane 2014 (Yaacob): placa -11 % y -21 %, gingivitis -6 % y -11 %; Cochrane 2003 (Marinho): -24 % (fracción prevenida D(M)FS). Citadas de memoria.
-- Inclusión de la pasta fluorada en la Lista de Medicamentos Esenciales de la OMS en 2021 y restricción UE de microplásticos añadidos en 2023 (Reglamento 2023/2055): no comprobados.
-- Retirada del triclosán «de la mayoría de las pastas»: formulación general, sin cifra.
+CORREGIDO (ES y EN)
+- 12 Osteointegración: Gösta Larsson murió en 2006 con sus implantes de 1965 funcionando más de 40 años (American College of Prosthodontists, Brånemark first patient; alguna fuente da 2005). Texto: «más de cuatro décadas, hasta su muerte en 2006».
 
-historia/10 La amalgama: dos siglos de controversia
-- Sexta Conferencia de las Partes de Minamata (noviembre de 2025) y acuerdo de eliminación mundial de la amalgama en 2034: no verificado; se atribuye al PNUMA en el texto. Comprobar en mercuryconvention.org.
-- COP-4 (2022): exclusión en dientes temporales, menores de 15 años y embarazadas/lactancia: tomado de otras fichas de Oralpedia, no verificado de nuevo.
-- Fechas de la primera guerra (resolución de 1845, disolución en 1856), Taveau 1826, Crawcour 1833, farmacopea de Su Gong 659: datos clásicos no contrastados con fuente primaria.
-- Composición de la aleación de Black (dos tercios de plata, un cuarto de estaño) y fecha 1895-1896: aproximada.
-- Innes y Youdelis 1963 (amalgama de alto cobre): no verificado.
-- Hal Huggins: retirada de licencia en Colorado en 1996 y programa 60 Minutes de 1990: no verificados.
-- Revisión Cochrane Worthington y cols. 2021: «aproximadamente el doble» de fracaso y caries secundaria (RR en torno a 1,9 y 2,1 en la versión de 2014); no comprobados los autores completos ni las cifras exactas de 2021.
-- Datos de los ensayos NECAT (534 niños, 6-10 años, 5 años) y Casa Pia (507 niños, 8-10 años, 7 años): de memoria.
-- Afirmación sobre el Reino Unido (sigue el «phase-down» de Minamata con legislación propia) solo en la versión inglesa: genérica.
+CONFIRMADO
+- 10 Amalgama: la COP-6 del Convenio de Minamata (Ginebra, 3-7 de noviembre de 2025) adoptó una enmienda al anexo A que fija 2034 para el fin del uso (fabricación, importación y exportación) de la amalgama dental, con alguna exención (PNUMA, nota de prensa de 7-11-2025). La ficha es correcta.
+- Las medidas para niños y embarazadas acordadas en 2022 (COP-4) entraron en vigor en 2023.
 
-historia/11 La odontología adhesiva
-- El catálogo titula la ficha del personaje «Robert Bowen», pero el investigador del Bis-GMA es Rafael L. Bowen; el texto usa «Rafael (L.) Bowen» enlazando al slug del catálogo. Conviene revisar el título del catálogo.
-- Oskar Hagger (1949-1951) y Kramer y McLean (1952): fechas aproximadas.
-- Gwinnett y Matsui 1967 («tags» de resina), primer sellador comercial con luz UV a comienzos de los setenta, lámparas de luz visible a finales de los setenta: no verificados.
-- Título exacto y paginación del artículo de Fusayama 1979 (J Dent Res 58:1364-1370) y de Bowen 1963 (JADA 66:57-64): citados de memoria.
-- Opdam y cols. 2014: tasa anual de fracaso 1,8 % a 5 años y 2,4 % a 10 años: de memoria.
-- Declaración de la FDI sobre mínima intervención en 2002; puentes adhesivos (Rochette 1973; Maryland, años ochenta); infiltración de resina «década de 2000»: no verificados.
-- Cochrane de selladores (Ahovuo-Saloranta 2017): citada sin cifra.
-
-historia/12 La osteointegración y los implantes modernos
-- Mandíbula maya hallada en 1931 en Honduras y radiografiada por Amadeo Bobbio en 1970: dato clásico no contrastado.
-- Strock 1937 (vitalio), implantes subperiósticos en los años cuarenta, láminas de Linkow en los sesenta: aproximados.
-- Gösta Larsson: implantes funcionando «unas cuatro décadas» hasta su muerte (2005-2006): no verificado el año exacto.
-- Adell 1981: supervivencia superior al 90 % en mandíbula: formulación aproximada.
-- Fundación del ITI en 1980 y Premio Europeo al Inventor 2011 de Brånemark: no verificados.
-- Cartera común del SNS: implantes solo en procesos oncológicos de cabeza y cuello y malformaciones con anodoncia (anexo II del RD 1030/2006): comprobar redacción vigente.
-- Cierre de iDental en 2018: dato de prensa no comprobado de nuevo; en la versión inglesa, NHS implantes limitados a casos clínicos concretos (formulación general).
-- Derks y Tomasi 2015 (mucositis 43 %, periimplantitis 22 %) y Moraschini 2015 (94,6 %): de memoria.
-- Referencia de Schroeder 1976 (título en alemán y paginación): de memoria.
+SIGUE SIN CONFIRMAR (de memoria, plausibles)
+- Revisar el título del catálogo: la ficha de personaje figura como «Robert Bowen», pero el creador del Bis-GMA es Rafael L. Bowen (no se ha tocado el catálogo).
+- 09: papiro egipcio del s. IV, cepillo chino de 1498, William Addis hacia 1780, tubo plegable, cepillo eléctrico de 1954/1960, técnica de Bass, pasta de Muhler (1955-1960), cifras Cochrane de Yaacob 2014 y Marinho 2003, Lista de la OMS 2021, Reglamento (UE) 2023/2055, triclosán.
+- 10: fechas de la primera guerra de la amalgama, Taveau, Crawcour, Su Gong 659, aleación de Black, Innes y Youdelis 1963, Huggins (1990, 1996), Worthington 2021 (RR ~1,9 y ~2,1), datos de NECAT y Casa Pia.
+- 11: Hagger, Kramer y McLean, Gwinnett y Matsui 1967, selladores y lámparas, Fusayama 1979, Bowen 1963, Opdam 2014 (1,8 % y 2,4 %), FDI 2002, Rochette 1973, Maryland, infiltración, Ahovuo-Saloranta 2017.
+- 12: mandíbula maya de 1931 y Bobbio 1970, Strock 1937, subperiósticos, Linkow, Adell 1981, ITI 1980, premio de 2011, cartera común de implantes, iDental 2018, Derks y Tomasi 2015, Moraschini 2015, Schroeder 1976.

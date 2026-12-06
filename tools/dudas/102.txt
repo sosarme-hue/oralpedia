@@ -1,44 +1,16 @@
-Lote 102 – Datos que no pude verificar (personajes 17-20)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de obras de referencia generales; no se cita ningún DOI. Las URL citadas son portadas de dominio.
+Verificado con búsqueda el 6-12-2026
+Lote 102 (personajes 17-20). Búsquedas usadas en este lote: 3.
 
-17 Michael Buonocore (ES y EN)
-- Fechas de vida 1918–1981 y lugar/fecha exactos de nacimiento y muerte: no comprobados (no se dan en el texto).
-- Formación académica concreta (química/odontología) y cargo exacto en el Eastman Dental Center: se describe de forma genérica.
-- Detalles del artículo de 1955 (ácido fosfórico al 85 %, ~30 s; inspiración en el tratamiento industrial de metales): de memoria.
-- Referencias: J Dent Res 1956;35(6):846-851 (con Wileman y Brudevold); Arch Oral Biol 1968;13(1):61-70; JADA 1971;82(5):1090-1093; libro de 1975 (Charles C Thomas): volumen/páginas/editorial no comprobados.
-- Cochrane Ahovuo-Saloranta 2017 (CD001830): conclusión resumida sin cifras; calidad «moderada» de memoria.
-- Nakabayashi 1982 «capa híbrida»: de memoria.
-- El catálogo titula la ficha 22 «Robert Bowen y el composite», pero el creador del Bis-GMA es Rafael L. Bowen; en el texto se usa «Rafael L. Bowen» y el enlace se rotula «Bowen y el composite». Conviene revisar el título del catálogo.
+Corregido
+- 18 Brånemark (ES/EN): lugar de nacimiento Karlshamn, no Karlskrona (3-05-1929). Texto corregido en las dos versiones.
 
-18 Per-Ingvar Brånemark (ES y EN)
-- Nacimiento 3-05-1929 en Karlskrona y muerte 20-12-2014 en Gotemburgo: de memoria.
-- Premio al Inventor Europeo 2011 (trayectoria, Oficina Europea de Patentes): de memoria; quitar del campo premio si no se confirma.
-- Hallazgo de la cámara de titanio a principios de los años 50 en Lund; traslado a Gotemburgo a comienzos de los 60; cátedra de anatomía: de memoria.
-- Primer paciente Gösta Larsson (1965), implantes ~40 años hasta su muerte en 2006: de memoria.
-- Protocolo original (3-6 meses de espera, etc.): resumen general.
-- Adell 1981: «supervivencia mayor en mandíbula que en maxilar» sin cifras.
-- Audífono anclado al hueso en 1977 con Anders Tjellström; prótesis de extremidades desarrolladas por su hijo Rickard; centro en Bauru (Brasil): de memoria.
-- Conferencia de Toronto 1982 (George Zarb); trabajo paralelo de André Schroeder: de memoria.
-- Referencias 1969, 1977 (Suppl 16:1-132), 1981 (Int J Oral Surg; Acta Orthop Scand), libro 1985, Berglundh 2018: páginas no comprobadas.
-- EN: «implantes generalmente no disponibles en el NHS salvo casos concretos»: formulación general.
+Confirmado
+- 18: Premio al Inventor Europeo 2011, categoría de trayectoria (Oficina Europea de Patentes, ceremonia de Budapest); muerte el 20-12-2014 en Gotemburgo.
+- 17: artículo de Buonocore de 1955 y uso de ácido fosfórico al 85 %, tomado del tratamiento industrial de superficies metálicas antes de pintar o recubrir.
+- 20: Florestán Aguilar nació en La Habana en 1872 y murió en 1934 (necrológica de 1934 del Nederlands Tijdschrift voor Tandheelkunde: muerte repentina el 28 de noviembre); dentista de la Casa Real y formación en Filadelfia (índice del libro «Florestán Aguilar, patriarca de la odontología española»).
 
-19 Harald Löe (ES y EN)
-- Año de nacimiento 1926, muerte 2008 (fechas y lugares exactos no se dan): no comprobados.
-- Trayectoria (Oslo, Real Escuela de Odontología de Aarhus, decano en la Universidad de Connecticut, director del NIDR 1983-1994): de memoria.
-- Detalles del estudio de 1965 (gingivitis en 10-21 días; normalización en ~1 semana; secuencia de la flora): de memoria.
-- Estudio de Sri Lanka: 8 % rápida, 81 % moderada, 11 % sin progresión; páginas J Clin Periodontol 1986;13(5):431-445: de memoria.
-- Impulso del Journal of Periodontal Research: de memoria, formulado de forma genérica.
-- EN: adopción de la guía S3 de la EFP por la British Society of Periodontology: de memoria.
-
-20 Florestán Aguilar (ES y EN)
-- Nacimiento en La Habana en 1872 y muerte en Madrid en 1934: de memoria.
-- Graduación en el Philadelphia Dental College (año no indicado): de memoria.
-- Revista La Odontología fundada en 1892: de memoria.
-- Dentista de la Casa Real (regencia de María Cristina y Alfonso XIII): de memoria.
-- Título de cirujano-dentista (1875), título de odontólogo (1901), Escuela de Odontología de Madrid (1914), colegiación obligatoria (1930): fechas de memoria; el papel concreto de Aguilar en cada una (director, profesor) no comprobado.
-- Papel en la FDI: no pude confirmar si llegó a presidirla; se formula como «una de las figuras españolas más activas».
-- Apartado de controversias: formulado de forma genérica (tensiones con cirujanos-dentistas y estomatólogos), sin fuente concreta.
-- Ratoncito Pérez (Luis Coloma, 1894, para Alfonso XIII): de memoria.
-- Licenciatura de Odontología independiente en 1986: de memoria (Ley 10/1986).
-- EN: Dentists Act 1921 en el Reino Unido: de memoria.
-- Referencias: Sanz Serrulla 1998 (Masson) y la voz del Diccionario Biográfico Español de la RAH: existencia de la voz no comprobada; RCOE 2020;25(4):12-69 de la Encuesta de Salud Oral 2020: páginas no comprobadas.
+Sigue sin confirmar
+- 17: fechas de vida 1918-1981 (no encontradas en la búsqueda), cargo en el Eastman Dental Center, referencias 1956/1968/1971/1975, Cochrane 2017, Nakabayashi 1982. Título del catálogo «Robert Bowen» (el creador del Bis-GMA es Rafael L. Bowen): pendiente de revisar en CATALOGO.txt.
+- 18: cronología Lund/Gotemburgo, Gösta Larsson, protocolo, Adell 1981, Tjellström 1977, Bauru, Toronto 1982, referencias.
+- 19: Löe (1926-2008), trayectoria y NIDR 1983-1994, detalles del estudio de 1965, Sri Lanka 1986 (8/81/11 %).
+- 20: papel en la FDI (no se encontró que la presidiera; el texto ya no lo afirma), fechas de La Odontología (1892) y de los títulos (1875, 1901, 1914, 1930), Ratoncito Pérez 1894, Ley de 1986, Dentists Act 1921, voz del DB~e de la RAH, paginación de RCOE 2020.

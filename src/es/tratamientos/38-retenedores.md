@@ -126,7 +126,7 @@ Los retenedores forman parte del tratamiento de ortodoncia, que no está incluid
 
 ## Fuentes
 
-1. Martin C, Littlewood SJ, Millett DT, et al. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5:CD002283.
+1. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5:CD002283.
 2. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2016;(1):CD002283.
 3. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-65.
 4. Al-Moghrabi D, Johal A, O'Rourke N, et al. Effects of fixed vs removable orthodontic retainers on stability and periodontal health: 4-year follow-up of a randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2018;154:167-74.

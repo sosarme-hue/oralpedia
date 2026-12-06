@@ -120,7 +120,7 @@ No hay un método mejor para todos. El temor a que las extracciones bien indicad
 
 ### Retención
 
-El apiñamiento es la maloclusión con **más tendencia a volver**. Los estudios de **Little y colaboradores** en la Universidad de Washington (desde 1981) mostraron que, años después de retirar la retención, la mayoría de los casos recuperaba parte del apiñamiento de los incisivos inferiores. Por eso se recomiendan **[retenedores](../../tratamientos/retenedores/)** fijos o removibles **a largo plazo**. La revisión Cochrane de **Littlewood y colaboradores** (2016) no encontró pruebas de calidad suficientes para preferir claramente un tipo de retenedor sobre otro.
+El apiñamiento es la maloclusión con **más tendencia a volver**. Los estudios de **Little y colaboradores** en la Universidad de Washington (desde 1981) mostraron que, años después de retirar la retención, la mayoría de los casos recuperaba parte del apiñamiento de los incisivos inferiores. Por eso se recomiendan **[retenedores](../../tratamientos/retenedores/)** fijos o removibles **a largo plazo**. La revisión Cochrane sobre retención (Littlewood y colaboradores, 2016; actualizada por **Martin y colaboradores** en 2023) no encontró pruebas de calidad suficientes para preferir claramente un tipo de retenedor sobre otro.
 
 ## Qué se hace en atención primaria y cuándo derivar
 
@@ -180,7 +180,7 @@ El tratamiento suele dar **buenos resultados**; un tratamiento típico con brack
 2. Proffit WR, Fields HW Jr, Moray LJ. Prevalence of malocclusion and orthodontic treatment need in the United States: estimates from the NHANES III survey. *Int J Adult Orthodon Orthognath Surg*. 1998;13(2):97-106.
 3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68(5):554-563.
 4. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80(4):349-365.
-5. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2016;(1):CD002283.
+5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5(5):CD002283.
 6. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25(2):117-122.
 7. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320.

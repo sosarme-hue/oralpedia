@@ -26,7 +26,7 @@ En España, como en el resto de Europa, la población envejece y cada vez más p
 - **Dolor no expresado**: en la demencia avanzada, el dolor dental puede manifestarse como agitación, rechazo de la comida, insomnio o golpearse la cara (ver [demencia y cuidado de la boca](../demencia-y-cuidado-de-la-boca/)).
 - **Lesiones de la mucosa** que no se ven si nadie mira, incluidas las que deben descartar un [cáncer oral](../../enfermedades/cancer-oral/).
 
-La **neumonía por aspiración** es la consecuencia más estudiada. Un ensayo japonés en residencias (Yoneyama y colaboradores, *J Am Geriatr Soc*, 2002) observó menos neumonías y menos muertes por neumonía con cuidados orales profesionales semanales más cepillado diario. Las revisiones sistemáticas posteriores confirman una **reducción probable del riesgo de neumonía** con la higiene oral, aunque la revisión Cochrane sobre neumonía adquirida en residencias (Liu y colaboradores, 2018) consideró la calidad de las pruebas baja y pidió ensayos mejores.
+La **neumonía por aspiración** es la consecuencia más estudiada. Un ensayo japonés en residencias (Yoneyama y colaboradores, *J Am Geriatr Soc*, 2002) observó menos neumonías y menos muertes por neumonía con cuidados orales profesionales semanales más cepillado diario. Las revisiones sistemáticas posteriores confirman una **reducción probable del riesgo de neumonía** con la higiene oral, aunque la revisión Cochrane sobre neumonía adquirida en residencias (Liu y colaboradores, 2018; actualizada por Cao y colaboradores en 2022) consideró la calidad de las pruebas baja y pidió ensayos mejores.
 
 ## Cuánto afecta
 
@@ -124,7 +124,7 @@ Si la persona deja de comer o de usar la prótesis, tiene mal olor persistente, 
 3. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
 4. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3.
 5. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30.
-6. Liu C, Cao Y, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2018;(9):CD012416.
+6. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416 (actualización de la versión de 2018 de Liu y colaboradores).
 7. Chalmers JM, King PL, Spencer AJ, et al. The oral health assessment tool: validity and reliability. *Aust Dent J*. 2005;50:191-9.
 8. Zimmerman S, Sloane PD, Cohen LW, Barrick AL. Changing the culture of mouth care: Mouth Care Without a Battle. *Gerontologist*. 2014;54(Suppl 1):S25-34.
 9. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.

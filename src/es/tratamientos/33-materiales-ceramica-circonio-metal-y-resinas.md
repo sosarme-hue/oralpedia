@@ -74,12 +74,12 @@ Las mejores cifras proceden de las revisiones sistemáticas de Sailer, Pjetursso
 
 | Restauración | Supervivencia estimada a 5 años | Complicación más frecuente |
 |---|---|---|
-| Corona unitaria metal-cerámica | ≈ 95 % | Desconchado, pérdida de retención |
-| Corona de disilicato de litio o vitrocerámica reforzada | ≈ 96-97 % | Fractura en zona posterior |
+| Corona unitaria metal-cerámica | ≈ 95 % (94,7 %) | Desconchado, pérdida de retención |
+| Corona de disilicato de litio o vitrocerámica reforzada | ≈ 96-97 % (96,6 %) | Fractura en zona posterior |
 | Corona de circonio (mayoritariamente recubierta) | ≈ 92 % | Desconchado de la porcelana |
-| Corona feldespática o de silicato | ≈ 90-91 % | Fractura |
+| Corona feldespática o de silicato | Significativamente menor que las anteriores | Fractura |
 | Puente de 3-4 piezas metal-cerámico | ≈ 94 % | Desconchado, caries en el pilar |
-| Puente de 3-4 piezas de circonio | ≈ 90 % | Desconchado, fractura del conector |
+| Puente de 3-4 piezas de circonio | Menor que la del metal-cerámico (todos los puentes totalmente cerámicos) | Desconchado, fractura del conector |
 
 En resumen: para **coronas unitarias**, el disilicato de litio y el circonio son una **alternativa equivalente** a la metal-cerámica; en **puentes**, la metal-cerámica conserva una ligera ventaja de datos a largo plazo, y el circonio monolítico ha mejorado los resultados con menos seguimiento. Y el **material importa menos que** la encía, la caries, la higiene, la mordida y la calidad del trabajo clínico y de laboratorio.
 

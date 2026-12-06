@@ -65,7 +65,7 @@ Not always. Some studies have shown new bone forming under the lifted membrane *
 
 ## Effectiveness and survival
 
-- **Lateral window:** the systematic review by **Pjetursson and colleagues** (*Journal of Clinical Periodontology*, 2008) estimated implant survival of **90.1% at 3 years** overall, rising to **98.3%** with **rough-surfaced** implants (those used today). Membrane perforation was recorded in about **19.5%** of procedures and post-operative infection in about **3%**.
+- **Lateral window:** the systematic review by **Pjetursson and colleagues** (*Journal of Clinical Periodontology*, 2008) estimated implant survival of **90.1% at 3 years** overall, rising to **98.3%** with **rough-surfaced** implants (those used today) and a membrane covering the window; on the other hand, **16.6%** of patients lost at least one implant over those 3 years. Membrane perforation was recorded in roughly **one in five** procedures and post-operative infection in about **3%**.
 - **Transcrestal:** the review by **Tan and colleagues** (*Journal of Clinical Periodontology*, 2008) found survival of **92.8% at 3 years**, with less frequent perforations (around **4%**), although they are harder to detect.
 - **Long term**, the review by **Raghoebar and colleagues** (*Journal of Clinical Periodontology*, 2019) found high implant survival in augmented sinuses with follow-up of at least 5 years.
 - **Versus short implants:** the Cochrane review by Esposito and colleagues (2014) suggested that, where residual height allows, **short implants** give similar short- and medium-term results with **fewer complications** and less treatment time, although very long-term data are lacking.

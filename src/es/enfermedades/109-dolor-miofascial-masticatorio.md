@@ -112,7 +112,7 @@ El objetivo es **reducir el dolor y recuperar la función** con medidas **conser
 
 ### Fisioterapia, ejercicio y abordaje psicológico
 
-La guía de práctica clínica del *BMJ* de 2023 (Busse y colaboradores) sobre el **dolor crónico por TTM** dio sus recomendaciones más favorables a la **terapia cognitivo-conductual** (con relajación o biorretroalimentación), la **movilización mandibular** por terapeuta, la **terapia manual de puntos gatillo** y el **ejercicio supervisado** de mandíbula y postura: beneficios moderados con pocos riesgos. La terapia psicológica ayuda sobre todo cuando hay dolor crónico, discapacidad, ansiedad o depresión.
+La guía de práctica clínica del *BMJ* de 2023 (Busse y colaboradores) sobre el **dolor crónico por TTM** dio sus recomendaciones más favorables a la **terapia cognitivo-conductual** (con relajación o biorretroalimentación), la **movilización mandibular** por terapeuta, la **terapia manual de puntos gatillo** y el **ejercicio supervisado** de mandíbula y postura: beneficios moderados con pocos riesgos. En cambio, para el dolor crónico emitió recomendaciones condicionales **en contra** de las férulas oclusales reversibles, la artrocentesis y el láser de baja intensidad, entre otras opciones, por falta de beneficio demostrado frente a placebo. La terapia psicológica ayuda sobre todo cuando hay dolor crónico, discapacidad, ansiedad o depresión.
 
 ### Férulas
 

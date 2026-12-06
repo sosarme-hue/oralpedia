@@ -60,7 +60,7 @@ Un empaste de una o dos caras suele llevar **20-60 minutos**, más que uno de am
 
 ## Eficacia y supervivencia
 
-- **Supervivencia**: en dientes posteriores fallan un **1-3 % al año** (Demarco y cols., 2012). El metaanálisis de **Opdam y colaboradores** (*J Dent Res*, 2014), con más de 2.800 restauraciones posteriores, estimó una tasa de fracaso anual del **1,8 % a 5 años y del 2,4 % a 10 años**. Fallaban más en personas con **riesgo de caries alto**, en restauraciones de **muchas superficies** y en dientes **endodonciados**.
+- **Supervivencia**: en dientes posteriores fallan un **1-3 % al año** (Demarco y cols., 2012). El metaanálisis de **Opdam y colaboradores** (*J Dent Res*, 2014), con más de 2.800 restauraciones posteriores, estimó una tasa de fracaso anual del **1,8 % a 5 años y del 2,4 % a 10 años**. Fallaban más en personas con **riesgo de caries alto** (3,2 % y 4,6 % anual) y en restauraciones de **muchas superficies**; en otras series también fallan más en dientes **endodonciados**.
 - **Causas de fracaso**: al principio, sobre todo **fracturas**; a largo plazo, **caries secundaria**. El riesgo de caries de la persona pesa tanto como el material.
 - **Comparación con la amalgama**: la revisión **Cochrane** (Rasines Alcaraz y cols., 2014; actualizada en 2021) halló con el composite **más fracasos y más caries secundaria** que con la amalgama, con pruebas de certeza baja y ensayos antiguos; los materiales actuales han mejorado.
 
@@ -124,8 +124,8 @@ En el **Reino Unido**, el NHS cubre los empastes (banda 2, con copago en Inglate
 ## Fuentes
 
 1. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJM. Longevity of posterior composite restorations: not only a matter of materials. *Dental Materials*. 2012;28:87-101.
-2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93:943-9.
-3. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021 (actualización de Rasines Alcaraz MG y cols., 2014). [Cochrane Library](https://www.cochranelibrary.com/).
+2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93(10):943-9.
+3. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021;8(8):CD005620 (actualización de Rasines Alcaraz MG y cols., 2014). [Cochrane Library](https://doi.org/10.1002/14651858.CD005620.pub3).
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. Comisión Europea, 2015.
 5. European Food Safety Authority (EFSA). Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. *EFSA Journal*. 2023.
 6. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67.

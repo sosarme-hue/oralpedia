@@ -124,7 +124,7 @@ Durante décadas se usó el **oxígeno en cámara hiperbárica** para prevenir y
 - El ensayo **ORN96** (Annane y colaboradores, *Journal of Clinical Oncology*, 2004), aleatorizado y con placebo, no encontró beneficio en la ORN establecida y se detuvo antes de tiempo.
 - El ensayo británico **HOPON** (Shaw y colaboradores, 2019) no mostró una reducción significativa de la ORN tras extracciones en hueso irradiado con oxígeno hiperbárico preventivo.
 
-Hoy su uso es **selectivo** y varía entre centros y países.
+Hoy su uso es **selectivo** y varía entre centros y países. La guía ISOO-MASCC-ASCO de 2024 (Peterson y colaboradores) concluye que el oxígeno hiperbárico para prevenir o tratar la ORN sigue estando en gran medida injustificado, con pocas pruebas a su favor.
 
 ### Cirugía
 
@@ -202,7 +202,7 @@ La prevención es la mejor herramienta. La guía ISOO-MASCC-ASCO 2024 y las guí
 
 ## Fuentes
 
-1. Peterson DE, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42:1975-96.
+1. Peterson DE, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42(16):1975-1996.
 2. Watson E, et al. Development and standardization of an osteoradionecrosis classification system in head and neck cancer: implementation of a risk-based model. *J Clin Oncol*. 2024;42:1922-33.
 3. Marx RE. Osteoradionecrosis: a new concept of its pathophysiology. *J Oral Maxillofac Surg*. 1983;41:283-8.
 4. Delanian S, Lefaix JL. The radiation-induced fibroatrophic process: therapeutic perspective via the antioxidant pathway. *Radiother Oncol*. 2004;73:119-31.

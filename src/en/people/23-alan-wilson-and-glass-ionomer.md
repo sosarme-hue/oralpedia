@@ -1,7 +1,7 @@
 ---
 title: Alan Wilson and glass ionomer
 desc: British chemist at the Laboratory of the Government Chemist in London who, with Brian Kent, invented glass ionomer cement in the late 1960s: a material that bonds to teeth and releases fluoride, now essential in paediatric dentistry and atraumatic restorative treatment.
-vida: 20th century
+vida: 1928–2011
 pais: United Kingdom
 campo: Materials chemistry, dental materials
 aporte: Invented, with Brian Kent, glass ionomer cement, which bonds to teeth and releases fluoride
@@ -12,7 +12,7 @@ rel: tratamientos/ionomero-de-vidrio-y-restauracion-atraumatica, personajes/jo-f
 ---
 **In brief**
 
-- **Who he was:** **Alan D. Wilson**, a British chemist who led a research group at the **Laboratory of the Government Chemist** (LGC) in London, a public laboratory devoted to analytical and applied chemistry.
+- **Who he was:** **Alan Donald Wilson** (London, 1928-2011), a British chemist who for 24 years, until he retired in 1988, led a research group at the **Laboratory of the Government Chemist** (LGC) in London, a public laboratory devoted to analytical and applied chemistry.
 - **What he did:** with his colleague **Brian E. Kent** he invented **glass ionomer cement** around **1969**, publishing it in **1971–1972**. They first called it **ASPA** (alumino-silicate polyacrylic acid).
 - **Why it matters:** it was the first tooth-coloured restorative material that **bonds chemically** to enamel and dentine and **releases fluoride** over a long period.
 - **Today:** it is used in baby teeth, root caries, luting crowns and bands, sealants and **atraumatic restorative treatment (ART)**, which the WHO regards as a public health tool.
@@ -72,3 +72,4 @@ For primary care and nursing, the message is that **simple, minimally invasive a
 5. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *J Funct Biomater*. 2016;7(3):16.
 6. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clin Oral Investig*. 2012;16(5):1337-1346.
 7. World Health Organization. *Global Oral Health Status Report: Towards Universal Health Coverage for Oral Health by 2030*. Geneva: WHO; 2022.
+8. Royal College of Surgeons of England. Wilson, Alan Donald (1928-2011). *Plarr's Lives of the Fellows*; and obituary [Alan Donald Wilson OBE (1928–2011)](https://pocketdentistry.com/alan-donald-wilson-obe-1928-2011/).

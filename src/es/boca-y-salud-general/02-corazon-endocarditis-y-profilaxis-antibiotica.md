@@ -109,7 +109,7 @@ El **higienista dental** tiene aquí un papel central: la higiene impecable redu
 ## Prevención: lo que más protege
 
 - **Cepillado dos veces al día** con dentífrico fluorado y limpieza interdental diaria.
-- **Revisiones dentales** al menos una o dos veces al año en personas de alto riesgo, según indique el dentista.
+- **Revisiones dentales** dos veces al año en personas de alto riesgo y una vez al año en el resto (guía ESC), o con la frecuencia que indique el dentista.
 - **Tratar pronto** la caries, la periodontitis y las infecciones, sin esperar a que duela.
 - **Evitar tatuajes y piercings** (incluidos los piercings orales) en personas de alto riesgo, como aconseja la ESC.
 - **No automedicarse con antibióticos**: el uso innecesario selecciona bacterias resistentes y no previene la endocarditis.

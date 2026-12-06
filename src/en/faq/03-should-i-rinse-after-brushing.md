@@ -27,6 +27,7 @@ Fluoride works mainly **topically**, on the tooth surface. After brushing, a sma
 
 - Studies by **Sjögren and Birkhed** (*Caries Research*, 1990s) showed that rinsing with plenty of water after brushing lowers the fluoride left in saliva, and that a low-water technique raises it.
 - In a Scottish caries trial analysed by **Chestnutt and colleagues** (*Community Dentistry and Oral Epidemiology*, 1998), children who rinsed with a beaker of water after brushing had more decay than those who did not, although this is an observational association.
+- By contrast, a prospective study of Lithuanian schoolchildren (**Machiulskiene and colleagues**, *Caries Research*, 2002) found that rinsing with water did not significantly reduce the effect of fluoride toothpaste under the study conditions, so the evidence is not entirely consistent.
 - A narrative review by **Pitts and colleagues** (*British Dental Journal*, 2012) concluded that the evidence, while not of the highest quality, supports advising **no rinsing or minimal rinsing**.
 - The **Cochrane review by Walsh and colleagues (2019)** confirmed that the anti-decay effect depends on the fluoride concentration of the toothpaste; getting the most from it means not washing it away straight after.
 
@@ -67,3 +68,4 @@ Babies and toddlers **cannot spit**, which is why the amount of toothpaste is ti
 6. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
 7. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284.
 8. Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019.
+9. Machiulskiene V, Richards A, Nyvad B, Baelum V. Prospective study of the effect of post-brushing rinsing behaviour on dental caries. *Caries Res*. 2002;36(5):301-7.

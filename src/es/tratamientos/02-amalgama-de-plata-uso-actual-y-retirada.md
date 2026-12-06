@@ -27,7 +27,7 @@ A diferencia del composite, **no se adhiere** al diente: se retiene por la forma
 
 ### El Convenio de Minamata
 
-El **Convenio de Minamata sobre el Mercurio** (adoptado en 2013, en vigor desde **agosto de 2017**), promovido por el Programa de Naciones Unidas para el Medio Ambiente, obliga a reducir el uso de mercurio en todo el mundo. Para la amalgama dental fijó una **reducción gradual** («phase down»): prevención de la caries, investigación de alternativas, formación de los profesionales, gestión de residuos y desaconsejar su uso en grupos concretos. En la cuarta Conferencia de las Partes (**COP-4, 2022**) se añadió la exclusión de la amalgama en **dientes temporales, menores de 15 años y embarazadas o en lactancia**, salvo necesidad. En conferencias posteriores las Partes han debatido fijar una fecha global para eliminarla por completo (ver [OMS y Convenio de Minamata](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
+El **Convenio de Minamata sobre el Mercurio** (adoptado en 2013, en vigor desde **agosto de 2017**), promovido por el Programa de Naciones Unidas para el Medio Ambiente, obliga a reducir el uso de mercurio en todo el mundo. Para la amalgama dental fijó una **reducción gradual** («phase down»): prevención de la caries, investigación de alternativas, formación de los profesionales, gestión de residuos y desaconsejar su uso en grupos concretos. En la cuarta Conferencia de las Partes (**COP-4, 2022**) se añadió la exclusión de la amalgama en **dientes temporales, menores de 15 años y embarazadas o en lactancia**, salvo necesidad. En la sexta Conferencia de las Partes (**COP-6, Ginebra, noviembre de 2025**) se acordó modificar el anexo A para **eliminar el uso de la amalgama dental en todo el mundo en 2034** (ver [OMS y Convenio de Minamata](../../guias/oms-salud-bucodental-mundial-y-convenio-de-minamata/)).
 
 El motivo es **ambiental**: el mercurio de las amalgamas llega al agua residual de las clínicas, a los lodos, al aire de los crematorios y a los vertederos, donde puede transformarse en **metilmercurio**, que se acumula en la cadena alimentaria (peces grandes). La odontología era uno de los mayores usos de mercurio que quedaban en Europa.
 
@@ -39,7 +39,7 @@ El motivo es **ambiental**: el mercurio de las amalgamas llega al agua residual 
 | **1 enero 2019** | Solo amalgama **encapsulada** (sin mercurio a granel) y **separadores de amalgama** obligatorios en las clínicas (retención de al menos el 95 %) |
 | **13 junio 2024** | Se aprueba el Reglamento (UE) 2024/1849 |
 | **1 enero 2025** | **Prohibido su uso** en tratamientos dentales salvo cuando el dentista lo considere estrictamente necesario por las necesidades médicas del paciente; prohibida la exportación |
-| **Mediados de 2026** | Prohibida la **fabricación e importación** de amalgama dental en la UE, con excepciones muy limitadas |
+| **1 julio 2026** | Prohibida la **fabricación e importación** de amalgama dental en la UE, salvo para necesidades médicas específicas; termina también la excepción transitoria que permitía a los Estados miembros seguir usándola por motivos socioeconómicos (pacientes con pocos recursos) hasta el 30 de junio de 2026 |
 
 Más detalles en [fin de la amalgama en la Unión Europea (2025)](../../novedades/fin-de-la-amalgama-en-la-union-europea-2025/).
 
@@ -117,7 +117,7 @@ En el **Reino Unido**, Gran Bretaña mantiene las restricciones de 2018 (menores
 
 ## Fuentes
 
-1. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/). Texto y decisiones de la Conferencia de las Partes (COP-4, 2022).
+1. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/). Texto y decisiones de la Conferencia de las Partes (COP-4, 2022). Y: PNUMA. [Minamata Convention COP-6 agrees to end use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034). Nota de prensa, noviembre de 2025.
 2. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio.
 3. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido.
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. Comisión Europea, 2015.

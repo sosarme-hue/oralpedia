@@ -1,28 +1,14 @@
-Lote 085 — datos no verificados (la búsqueda web no estaba disponible: cupo agotado; todo se redactó con conocimiento previo)
+Verificado con búsqueda el 6-12-2026
+Lote 085 (fármacos 21-22). Búsquedas usadas en este lote: 2.
 
-farmacos/21 antirresortivos-y-riesgo-de-osteonecrosis (y EN drugs/21)
-- Cifras AAOMS 2022: osteoporosis con bifosfonatos orales <0,05 %; denosumab semestral <0,3 %; romosozumab "del orden de los bifosfonatos"; cáncer 1-5 %. Rangos tomados de memoria y coherentes con las fichas 04 y 66 ya publicadas; comprobar en el texto original.
-- Vida media del alendronato en el hueso "más de 10 años".
-- Aumento del riesgo con bifosfonatos orales "a partir de unos 4 años".
-- Plazo de 2-3 semanas para la cicatrización antes de iniciar dosis oncológicas (AAOMS 2022).
-- HORIZON: -70 % vertebrales, ~-40 % cadera; FREEDOM: -68 % vertebrales, -40 % cadera (cifras de memoria, muy citadas).
-- ARCH (Saag 2017): señal de más eventos cardiovasculares graves; páginas 1417-27.
-- "Biosimilares de denosumab ya disponibles" (sin fecha exacta de autorización EMA/AEMPS).
-- Tarjeta de información al paciente para denosumab y bifosfonatos intravenosos (exigida por la EMA hacia 2015): no se dio fecha en el texto.
-- Osteonecrosis del conducto auditivo externo como efecto muy raro de los antirresortivos.
-- Referencia SEIOMM: Riancho JA et al. Rev Clin Esp 2022;222:432-9 (revista, volumen y páginas sin verificar).
-- Suplemento SDCEP MRONJ de 2024 (citado como en la ficha 66) y que SDCEP no recomienda la pausa de rutina.
-- Inclusión de pacientes oncológicos en la ampliación de la cartera común de salud bucodental (formulado de forma genérica).
-- EN: mención a la guía NOGG (Reino Unido) sin referencia propia.
+CORREGIDO
+- 22 Interacciones (ES/EN): avisos de la MHRA sobre miconazol: el «reminder» es de junio de 2016 y en septiembre de 2017 la MHRA contraindicó el gel oral de venta sin receta en personas que toman warfarina. Texto y referencia actualizados (con las dos URL de gov.uk).
 
-farmacos/22 interacciones-de-farmacos-en-la-consulta-dental (y EN drugs/22)
-- Lapi F et al. BMJ 2013;346:e8525: riesgo mayor en los primeros 30 días (no se dieron cifras).
-- Ray WA et al. NEJM 2004;351:1089-96: eritromicina + inhibidores CYP3A (no se dio la cifra, ~5 veces).
-- MHRA Drug Safety Update sobre miconazol tópico/gel oral y warfarina: año 2016 y título exacto sin verificar.
-- FSRH, Drug interactions with hormonal contraception: edición 2017 y fecha de la última actualización sin verificar.
-- FDA Drug Safety Communication opioides + benzodiacepinas: 2016 (título aproximado).
-- AGS Beers Criteria 2023: J Am Geriatr Soc 2023;71:2052-81 (páginas sin verificar).
-- Hersh EV, Moore PA. Periodontol 2000 2008;46:109-42 y Becker DE. Anesth Prog 2011;58:31-41 (volumen y páginas de memoria).
-- SDCEP Drug Prescribing for Dentistry 3.ª ed. 2016 y existencia de actualizaciones posteriores.
-- Afirmación de que la interacción adrenalina-IMAO no es clínicamente relevante (consenso de revisiones; comprobar fuente concreta).
-- Recomendación de no tomar alcohol con metronidazol "durante y unos días después" (ficha técnica; la evidencia del efecto disulfiram es discutida).
+CONFIRMADO
+- Ruggiero SL y cols., AAOMS 2022, J Oral Maxillofac Surg 2022;80(5):920-43 (doi 10.1016/j.joms.2022.02.008).
+- MHRA Drug Safety Update junio 2016 (miconazol tópico y warfarina).
+
+SIGUE SIN CONFIRMAR (no se pudo abrir el texto completo de la AAOMS; sin cambios)
+- Cifras de riesgo de ONMM (bifosfonatos orales <0,05 %, denosumab osteoporosis <0,3 %, romosozumab, cáncer 1-5 %), umbral de 4 años, 2-3 semanas de cicatrización: coherentes con lo publicado pero no comprobadas en el texto.
+- HORIZON/FREEDOM, ARCH (páginas), biosimilares de denosumab, tarjeta de información al paciente, conducto auditivo externo, Riancho 2022 (Rev Clin Esp 222:432-9), SDCEP MRONJ 2017 y suplemento 2024, NOGG.
+- 22: Lapi 2013, Ray 2004, FSRH 2017 (actualizaciones), FDA 2016, Beers 2023 (71:2052-81), Hersh y Moore 2008, Becker 2011, SDCEP Drug Prescribing 3.ª ed., adrenalina-IMAO, metronidazol-alcohol.

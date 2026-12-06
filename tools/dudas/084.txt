@@ -1,44 +1,17 @@
-Lote 084 – Datos que no pude verificar (fármacos 17-20)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 084 (fármacos 17-20). Búsquedas usadas en este lote: 3 (una compartida con el lote 066).
 
-17 Sustitutos de saliva y sialogogos (ES y EN)
-- Furness S y cols., Cochrane 2011;(12):CD008934: «36 ensayos, más de 1.500 participantes» y conclusiones, de memoria.
-- Furness S y cols., Cochrane 2013;(9):CD009603 (intervenciones no farmacológicas): número y conclusión de memoria.
-- Davies AN, Thompson J, Cochrane 2015;(10):CD003782: «aproximadamente la mitad responde» es una aproximación de memoria.
-- Mercadante V y cols., J Clin Oncol 2021;39:2825-43 (ISOO/MASCC/ASCO): páginas y contenido de las recomendaciones (IMRT, pilocarpina, acupuntura, transferencia submandibular, no amifostina sistemática) de memoria.
-- Ramos-Casals M y cols., Ann Rheum Dis 2020;79:3-18 (EULAR): escalado leve/moderado/grave de la sequedad oral de memoria.
-- Johnson JT y cols., N Engl J Med 1993;329:390-5; Vivino FB y cols., Arch Intern Med 1999;159:174-81: volúmenes y páginas de memoria.
-- Wolff A y cols., Drugs R D 2017;17:1-28: de memoria.
-- Ensayos de ácido málico al 1 % (Gómez-Moreno y cols., antidepresivos y antihipertensivos, mejoría a las 2 semanas): citados sin revista ni año por no recordarlos con seguridad.
-- Umbrales de hiposalivación (reposo <0,1 ml/min; estimulado <0,5-0,7 ml/min): conocimiento general.
-- Indicaciones de la pilocarpina en ficha técnica española (xerostomía posradioterapia de cabeza y cuello y Sjögren) y que la cevimelina no está comercializada en España ni en el Reino Unido: no comprobado en CIMA/BNF.
-- Que la guía NICE CKS de boca seca recomiende un enfoque escalonado similar y que el NHS prescriba sustitutos de saliva: general, no comprobado.
+Corregido
+- 19 Ácido tranexámico (ES/EN): el ensayo EXTRACT-NOAC (Ockerman A y cols., PLoS Med 2021;18(5):e1003601) NO mostró beneficio significativo en su variable principal: 218 pacientes, sangrado hasta el día 7 en el 26,4 % con tranexámico frente al 28,6 % con placebo (RR 0,92; IC 95 % 0,60-1,42); menos sangrados totales (RR 0,57; no significativo) y menos consultas no programadas (RR 0,39). Se sustituyó la frase de «beneficio limitado concentrado en sangrados leves de extracciones simples» por estos resultados y se añadió el número (5).
+- 19 (ES/EN): guía SDCEP citada ahora como 2.ª ed., Dundee: SDCEP; 2022, con URL de la página de la guía.
+- 20 (ES/EN): estándares IACSD citados como 2015 (actualizados en 2020) con URL de la página del RCS England; URL de la guía SDCEP de sedación concretada. En 2023 la IACSD inició una revisión; no se encontró nueva edición publicada.
 
-18 Desensibilizantes dentales (ES y EN)
-- Poulsen S y cols., Cochrane 2006;(3):CD001476: conclusiones de memoria.
-- Martins CC y cols., J Dent Res 2020;99:514-22: «más de un centenar de ensayos» y conclusión sobre combinaciones, de memoria.
-- Lin PY y cols., J Clin Periodontol 2013;40:53-64: de memoria.
-- Favaro Zeola L y cols., J Dent 2019;81:1-6: prevalencia 11,5 % de memoria.
-- West NX y cols., J Dent 2013;41:841-51: 41,9 % en 18-35 años de siete países europeos (incluidos España y Reino Unido) de memoria.
-- Canadian Advisory Board, J Can Dent Assoc 2003;69:221-6; Holland GR y cols., J Clin Periodontol 1997;24:808-13: páginas de memoria.
-- Que la cartera común del SNS no incluya tratamientos desensibilizantes en adultos: inferido, no comprobado en el texto normativo.
-- Colofonia en algunos barnices de flúor como contraindicación en alérgicos: conocimiento general.
+Confirmado
+- SDCEP anticoagulantes: 2.ª edición, marzo de 2022.
+- IACSD: informe de abril de 2015, actualizado en marzo de 2020.
 
-19 Ácido tranexámico y hemostáticos locales (ES y EN)
-- Guía SDCEP sobre anticoagulantes y antiagregantes: no pude confirmar si la edición vigente es la 2.ª (2022); se cita como «edición vigente». INR ≤4 en las 24-72 h previas: de memoria.
-- Engelen ET y cols., Cochrane 2018;(7):CD012293 y van Galen KP y cols., Cochrane 2019;(4):CD011385: números de issue y títulos exactos de memoria.
-- Ockerman A y cols., EXTRACT-NOAC, PLoS Med 2021;18:e1003601: el resultado («beneficio limitado, concentrado en rezumado leve de extracciones simples») es mi recuerdo y DEBE comprobarse; si no coincide, reformular.
-- Srivastava A y cols., WFH 2020, Haemophilia 2020;26 Suppl 6:1-158: páginas de memoria.
-- CRASH-2 (Lancet 2010;376:23-32) y WOMAN (Lancet 2017;389:2105-16): de memoria.
-- Contraindicaciones del tranexámico (insuficiencia renal grave, hematuria alta, convulsiones, alteraciones visuales): según recuerdo de la ficha técnica; no comprobado en CIMA.
-- Que en España el enjuague se prepare a menudo a partir de las ampollas y en el Reino Unido a partir de comprimidos/ampollas o como «special»: práctica habitual, no comprobada en fuente.
-
-20 Benzodiacepinas y óxido nitroso para la ansiedad dental (ES y EN)
-- Ashley PF y cols., Cochrane 2018;(12):CD003877: issue y conclusiones de memoria.
-- SDCEP Conscious Sedation in Dentistry, 3.ª ed., 2017: de memoria. Estándares IACSD: no pude confirmar la edición vigente (2015, revisada 2020?); se cita como «edición vigente» y la URL apunta a la raíz de rcseng.ac.uk.
-- Silveira ER y cols., J Dent 2021;108:103632 (≈15 % adultos) y Grisolia BM y cols., Int J Paediatr Dent 2021;31:168-83 (≈24 % niños): cifras y páginas de memoria.
-- Wide Boman U y cols., Eur J Oral Sci 2013;121:225-34: de memoria.
-- Aviso de la FDA de 2016 sobre benzodiacepinas + opioides: de memoria (URL a la raíz de fda.gov).
-- Tiempos de inicio/recuperación de la tabla: valores clínicos orientativos generales.
-- Que las guías británicas no exijan ayuno sistemático para la sedación consciente: de memoria.
-- España: autorización de la mezcla equimolar N2O/O2 como medicamento (sí la recuerdo), requisitos autonómicos de sedación en consultas, participación frecuente de anestesiólogo en la sedación IV y oferta de anestesia general para pacientes con discapacidad en hospitales públicos: no comprobado; redactado de forma general.
+Sigue sin confirmar (no buscado por cupo)
+- 17: Furness 2011 y 2013, Davies 2015, Mercadante 2021, Ramos-Casals 2020, Johnson 1993, Vivino 1999, Wolff 2017, ácido málico, umbrales de hiposalivación, indicaciones de la pilocarpina en CIMA, cevimelina no comercializada en España/Reino Unido, NICE CKS.
+- 18: Poulsen 2006, Martins 2020, Lin 2013, Favaro Zeola 2019 (11,5 %), West 2013 (41,9 %), Canadian Advisory Board 2003, Holland 1997, cartera del SNS, colofonia.
+- 19: Engelen 2018 y van Galen 2019 (issue), WFH 2020, CRASH-2, WOMAN, contraindicaciones en CIMA, preparación del enjuague; momento del INR (24-72 h) e INR ≤4.
+- 20: Ashley 2018, SDCEP 3.ª ed. 2017 (año), Silveira 2021, Grisolia 2021, Wide Boman 2013, aviso FDA 2016, tiempos de la tabla, ayuno, situación normativa española.

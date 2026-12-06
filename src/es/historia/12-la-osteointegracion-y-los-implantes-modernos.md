@@ -53,7 +53,7 @@ En el siglo XVIII se pusieron de moda los **trasplantes de dientes** de donantes
 
 En lugar de verlo como un problema, Brånemark intuyó una oportunidad. Ya en Gotemburgo, su equipo demostró en animales y en voluntarios que el titanio, colocado con una **técnica quirúrgica muy cuidadosa** (fresado lento con refrigeración para no quemar el hueso) y dejado **sin carga** durante unos meses bajo la encía, quedaba unido al hueso sin tejido fibroso interpuesto. Llamó a esto **osteointegración**: una conexión directa, estructural y funcional, entre el hueso vivo y la superficie de un implante que soporta carga.
 
-En **1965** trató al primer paciente, **Gösta Larsson**, un hombre con graves malformaciones de los maxilares y sin dientes en la mandíbula. Sus implantes funcionaron durante unas **cuatro décadas**, hasta su muerte. El grupo de Brånemark publicó resultados en 1969 y una monografía en 1977, pero la comunidad odontológica, escaldada por los fracasos anteriores, recibió la idea con escepticismo; además, Brånemark era médico, no dentista.
+En **1965** trató al primer paciente, **Gösta Larsson**, un hombre con graves malformaciones de los maxilares y sin dientes en la mandíbula. Sus implantes funcionaron durante más de **cuatro décadas**, hasta su muerte en 2006. El grupo de Brånemark publicó resultados en 1969 y una monografía en 1977, pero la comunidad odontológica, escaldada por los fracasos anteriores, recibió la idea con escepticismo; además, Brånemark era médico, no dentista.
 
 ### Toronto, 1982
 

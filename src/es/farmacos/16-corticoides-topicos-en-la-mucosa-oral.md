@@ -68,7 +68,7 @@ Gingivitis descamativa de otras causas, [eritema multiforme](../../enfermedades/
 - En la **candidiasis** activa sin tratar (ver [candidiasis oral](../../enfermedades/candidiasis-oral/)).
 - En **úlceras traumáticas** con causa evidente (un diente roto, una prótesis que roza): se corrige la causa.
 - En el [síndrome de boca ardiente](../../enfermedades/sindrome-de-boca-ardiente/) con mucosa normal: no hay inflamación que tratar.
-- En la **mucositis** por quimioterapia o radioterapia, donde las guías internacionales no los recomiendan para la prevención.
+- En la **mucositis** por quimioterapia o radioterapia, donde las guías internacionales (MASCC/ISOO 2020) no incluyen ninguna recomendación a favor de usarlos para prevenirla.
 
 ## Eficacia: qué dicen los estudios
 

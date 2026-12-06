@@ -62,7 +62,7 @@ La «extensión por prevención» supuso durante el siglo XX **eliminar mucho te
 
 ## Su legado hoy
 
-En el Lincoln Park de Chicago se levanta una estatua de G. V. Black, inaugurada en 1918. Su hijo **Arthur D. Black** le sucedió como decano de Northwestern. Su mayor herencia es el **método**: observar, medir y estandarizar, la misma lógica que hoy aplican la [odontología mínimamente invasiva](../../tratamientos/odontologia-minimamente-invasiva/) y la retirada progresiva de la amalgama en la Unión Europea desde 2025 (ver [la amalgama, dos siglos de controversia](../../historia/la-amalgama-dos-siglos-de-controversia/)).
+En el Lincoln Park de Chicago se levanta un monumento a G. V. Black, inaugurado pocos años después de su muerte. Su hijo **Arthur D. Black** le sucedió como decano de Northwestern. Su mayor herencia es el **método**: observar, medir y estandarizar, la misma lógica que hoy aplican la [odontología mínimamente invasiva](../../tratamientos/odontologia-minimamente-invasiva/) y la retirada progresiva de la amalgama en la Unión Europea desde 2025 (ver [la amalgama, dos siglos de controversia](../../historia/la-amalgama-dos-siglos-de-controversia/)).
 
 ## Fuentes
 

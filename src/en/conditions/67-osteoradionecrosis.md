@@ -124,7 +124,7 @@ For decades **hyperbaric oxygen** was used to prevent and treat ORN, following M
 - The **ORN96** trial (Annane and colleagues, *Journal of Clinical Oncology*, 2004), randomised and placebo-controlled, found no benefit in established ORN and was stopped early.
 - The UK **HOPON** trial (Shaw and colleagues, 2019) did not show a significant reduction in ORN after extractions in irradiated bone with preventive hyperbaric oxygen.
 
-Today its use is **selective** and varies between centres and countries.
+Today its use is **selective** and varies between centres and countries. The 2024 ISOO-MASCC-ASCO guideline (Peterson and colleagues) concludes that hyperbaric oxygen for preventing or treating ORN remains largely unjustified, with limited supporting evidence.
 
 ### Surgery
 
@@ -202,7 +202,7 @@ Prevention is the best tool. The 2024 ISOO-MASCC-ASCO guideline and the UK guide
 
 ## Sources
 
-1. Peterson DE, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42:1975-96.
+1. Peterson DE, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42(16):1975-1996.
 2. Watson E, et al. Development and standardization of an osteoradionecrosis classification system in head and neck cancer: implementation of a risk-based model. *J Clin Oncol*. 2024;42:1922-33.
 3. Marx RE. Osteoradionecrosis: a new concept of its pathophysiology. *J Oral Maxillofac Surg*. 1983;41:283-8.
 4. Delanian S, Lefaix JL. The radiation-induced fibroatrophic process: therapeutic perspective via the antioxidant pathway. *Radiother Oncol*. 2004;73:119-31.

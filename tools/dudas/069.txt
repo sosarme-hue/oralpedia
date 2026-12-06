@@ -1,47 +1,15 @@
-Lote 069 – Datos que no pude verificar (tratamientos 09-12, endodoncia)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 069 (tratamientos 09-12, endodoncia). Búsquedas usadas en este lote: 2. PubMed y Cochrane Library no eran accesibles con WebFetch.
 
-09 Recubrimiento pulpar y pulpotomía (ES y EN)
-- Hilton TJ y cols., J Dent Res 2013;92(7 Suppl):16S-22S: fracasos a ~2 años «uno de cada cinco» con MTA frente a «uno de cada tres» con hidróxido de calcio (recuerdo ~19,7 % frente a ~31,5 %); cifras, título exacto y páginas de memoria.
-- Duncan HF y cols., declaración ESE 2019 (Int Endod J 2019;52:923-34) y guía S3 ESE 2023 (Int Endod J 2023;56 Suppl 3:238-95): volumen y páginas de memoria; revisiones a 6 meses y 1 año, de memoria.
-- AAE position statement on vital pulp therapy, J Endod 2021;47:1340-4: páginas de memoria.
-- Bjørndal L y cols., Eur J Oral Sci 2010;118:290-7, y J Dent Res 2017;96:747-53: citados cualitativamente; páginas de memoria.
-- Asgary S y cols., Clin Oral Investig 2015;19:335-41 (pulpotomía con CEM frente a endodoncia, 5 años): de memoria.
-- Cushley S y cols., J Dent 2019;88:103158: «éxito en general >90 % al año»: de memoria.
-- Cvek M, J Endod 1978;4:232-7: citado sin porcentaje (recuerdo 96 %).
-- Smaïl-Faugeron V y cols., Cochrane 2018;5:CD003220 (MTA probablemente el más eficaz): de memoria.
-- Guía AAPD 2020 de terapias pulpares vitales en dientes temporales: año y título de memoria; URL a la página general de políticas de la AAPD (no comprobada).
-- IARC Monographs vol. 88 (formaldehído, grupo 1) fechado en 2006: de memoria.
-- Cobertura NHS (EN): afirmación general, no comprobada en detalle.
+CORREGIDO
+- Nada que corregir en lo comprobado.
 
-10 Retratamiento endodóntico (ES y EN)
-- Ng YL, Mann V, Gulabivala K, Int Endod J 2008;41:1026-46: curación ~77 % en retratamientos; de memoria.
-- Ng y cols. 2011 parte 2 (supervivencia dentaria alta a 2-4 años en primarios y retratamientos): de memoria.
-- Torabinejad M y cols., J Endod 2009;35:930-7: cirugía mejor a corto plazo, retratamiento mejor a largo plazo; citado sin cifras (recuerdo ~78 % frente a ~71 % a 2-4 años y ~72 % frente a ~83 % a 4-6 años).
-- Del Fabbro M y cols., Cochrane 2016;10:CD005511: de memoria.
-- Iqbal MK, Kim S, Int J Oral Maxillofac Implants 2007;22 Suppl:96-116: de memoria.
-- «Hasta cuatro de cada diez dientes endodonciados» con periodontitis apical: basado en Tibúrcio-Machado 2021 (39 %), cifra tomada de la ficha ya publicada de necrosis pulpar.
-- Seguimiento hasta 4 años (criterio ESE 2006): de memoria.
-- URL de la AAE dejada en la página principal (aae.org); nombre exacto del formulario de dificultad de memoria.
-- Situación NHS (EN): afirmación general sobre derivación a servicios especializados, no comprobada.
+CONFIRMADO
+- Hilton TJ, Ferracane JL, Mancl L. J Dent Res 2013 (ensayo PBRN, 376 pacientes): fracaso a 24 meses 19,7 % con MTA frente a 31,5 % con hidróxido de calcio (p = 0,046). La redacción «uno de cada cinco» frente a «uno de cada tres» es correcta. Matiz: el resultado depende del análisis (al excluir una consulta con muchos fracasos la diferencia deja de ser significativa).
+- AAE Clinical Considerations for a Regenerative Procedure: hay revisiones de 2016 y 2018 alojadas en la web de la AAE y una fuente secundaria cita una revisión de noviembre de 2022; la ficha la cita como «revisión vigente» sin año, lo que es correcto (el «2021» de las dudas originales no se confirmó y no figura en el texto).
 
-11 Cirugía apical (ES y EN)
-- Setzer FC y cols., J Endod 2010;36:1757-65: 94 % frente a 59 %; de memoria.
-- Tsesis I y cols., J Endod 2013;39:332-9: «en torno al 90 %» (recuerdo 91,6 %); de memoria.
-- von Arx T y cols., J Endod 2019;45:394-401 (10 años, 119 dientes, MTA): citado cualitativamente; autores y páginas de memoria.
-- Kim S, Kratchman S, J Endod 2006;32:601-23: de memoria.
-- Duración de 30-90 minutos, retirada de puntos a los 3-7 días, resección de ~3 mm y preparación retrógrada de ~3 mm: datos clásicos de manuales, no verificados con fuente concreta.
-- Ruggiero SL y cols., AAOMS 2022, J Oral Maxillofac Surg 2022;80:920-43: de memoria.
-- Disponibilidad NHS (EN): afirmación general, no comprobada.
-
-12 Endodoncia regenerativa (ES y EN)
-- AAE Clinical Considerations for a Regenerative Procedure: citada como «revisión vigente» sin año (creo que la última es de 2021, no comprobado); URL a la página principal de la AAE.
-- Galler KM y cols., declaración ESE 2016, Int Endod J 2016;49:717-23: de memoria.
-- Iwaya 2001 (Dent Traumatol 17:185-7), Banchs y Trope 2004 (J Endod 30:196-200), Nygaard-Østby 1961 (Acta Odontol Scand 19:324-53): páginas y título completo de Nygaard-Østby de memoria.
-- Torabinejad M y cols., J Endod 2017;43:1806-20: supervivencia y curación >90 % sin diferencias con el tapón de MTA; de memoria.
-- Kim SG y cols., Int Endod J 2018;51:1367-88: de memoria.
-- Andreasen JO y cols., Dent Traumatol 2002;18:134-7: de memoria.
-- Nakashima M y cols., Stem Cell Res Ther 2017;8:61 (5 pacientes): de memoria.
-- Xuan K y cols., Sci Transl Med 2018;10:eaaf3227 (ensayo aleatorizado con células de dientes temporales): de memoria.
-- Edad orientativa 7-16 años, ~3 años para completar la raíz tras la erupción, medicación 1-4 semanas, revisiones a 6, 12 y 24 meses: datos habituales de protocolos AAE/ESE, no verificados.
-- Cobertura en España: según la ficha ya publicada del proyecto, la cartera común (Orden SND/606/2024) incluye endodoncias en traumatismos de incisivos y caninos permanentes en menores; no comprobado en el BOE. Situación del Reino Unido (EN): afirmación general.
+SIGUE SIN CONFIRMAR (de memoria, plausibles)
+- 09: Duncan 2019 y ESE S3 2023 (páginas), AAE 2021 (páginas), Bjørndal 2010 y 2017, Asgary 2015, Cushley 2019, Cvek 1978, Smaïl-Faugeron 2018, guía AAPD 2020, IARC vol. 88.
+- 10: Ng 2008 (~77 %) y 2011, Torabinejad 2009, Del Fabbro 2016, Iqbal y Kim 2007, ESE 2006.
+- 11: Setzer 2010 (94 % frente a 59 %), Tsesis 2013 (~90 %), von Arx 2019, Kim y Kratchman 2006, datos técnicos de manual, Ruggiero 2022.
+- 12: Galler 2016, Iwaya 2001, Banchs y Trope 2004, Nygaard-Østby 1961, Torabinejad 2017, Kim 2018, Andreasen 2002, Nakashima 2017, Xuan 2018; edades y tiempos de protocolo; inclusión en la cartera común (Orden SND/606/2024) de endodoncias en traumatismos de incisivos y caninos de menores: la orden existe (BOE 18-6-2024) pero no se pudo leer el anexo.

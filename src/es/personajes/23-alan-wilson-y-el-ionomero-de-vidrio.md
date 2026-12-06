@@ -1,7 +1,7 @@
 ---
 title: Alan Wilson y el ionómero de vidrio
 desc: Químico británico del Laboratory of the Government Chemist de Londres que, con Brian Kent, inventó a finales de los sesenta el cemento de ionómero de vidrio: un material que se adhiere al diente y libera flúor, clave en odontopediatría y en la restauración atraumática.
-vida: siglo XX
+vida: 1928–2011
 pais: Reino Unido
 campo: Química de materiales, materiales dentales
 aporte: Inventó con Brian Kent el cemento de ionómero de vidrio, adhesivo y liberador de flúor
@@ -12,7 +12,7 @@ rel: tratamientos/ionomero-de-vidrio-y-restauracion-atraumatica, personajes/jo-f
 ---
 **En resumen**
 
-- **Quién fue:** **Alan D. Wilson**, químico británico que dirigía un grupo de investigación en el **Laboratory of the Government Chemist** (LGC) de Londres, un laboratorio público dedicado a la química analítica y aplicada.
+- **Quién fue:** **Alan Donald Wilson** (Londres, 1928-2011), químico británico que dirigió durante 24 años, hasta su jubilación en 1988, un grupo de investigación en el **Laboratory of the Government Chemist** (LGC) de Londres, un laboratorio público dedicado a la química analítica y aplicada.
 - **Qué hizo:** con su colaborador **Brian E. Kent** inventó hacia **1969** el **cemento de ionómero de vidrio**, que publicaron en **1971-1972**. Lo llamaron inicialmente **ASPA** (*alumino-silicate polyacrylic acid*).
 - **Por qué importa:** fue el primer material restaurador del color del diente que **se pega químicamente** al esmalte y a la dentina y **libera flúor** de forma prolongada.
 - **Hoy:** se usa en dientes temporales, caries radiculares, cementado de coronas y bandas, selladores y en la **restauración atraumática (ART)**, que la OMS considera una herramienta de salud pública.
@@ -72,3 +72,4 @@ Para la atención primaria y la enfermería, el mensaje es que existen **tratami
 5. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *J Funct Biomater*. 2016;7(3):16.
 6. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clin Oral Investig*. 2012;16(5):1337-1346.
 7. World Health Organization. *Global Oral Health Status Report: Towards Universal Health Coverage for Oral Health by 2030*. Ginebra: OMS; 2022.
+8. Royal College of Surgeons of England. Wilson, Alan Donald (1928-2011). *Plarr's Lives of the Fellows*; y obituario [Alan Donald Wilson OBE (1928–2011)](https://pocketdentistry.com/alan-donald-wilson-obe-1928-2011/).

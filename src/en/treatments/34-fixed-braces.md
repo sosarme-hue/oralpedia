@@ -71,7 +71,7 @@ To assess **need** for treatment, indices such as the **IOTN** (Index of Orthodo
 
 ### How long it takes
 
-In the systematic review by Tsichlaki and colleagues (*American Journal of Orthodontics and Dentofacial Orthopedics*, 2016), mean treatment time with fixed appliances was **about 20 months**, with wide variation according to complexity, extractions, patient cooperation and missed appointments. No non-surgical method to "speed up" orthodontics (vibration, low-level laser and others) has convincingly shown an important clinical benefit, according to the Cochrane review by El-Angbawi and colleagues (2015).
+In the systematic review by Tsichlaki and colleagues (*American Journal of Orthodontics and Dentofacial Orthopedics*, 2016), mean treatment time with fixed appliances was **about 20 months**, with wide variation according to complexity, extractions, patient cooperation and missed appointments. No non-surgical method to "speed up" orthodontics (vibration, low-level laser and others) has convincingly shown an important clinical benefit, according to the Cochrane review by El-Angbawi and colleagues (updated in 2023).
 
 ## Effectiveness
 
@@ -129,7 +129,7 @@ In Spain, orthodontics is **not generally part of the common portfolio** of the 
 6. Benson PE, Parkin N, Dyer F, Millett DT, Germain P. Fluorides for preventing early tooth decay (demineralised lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;(11):CD003809.
 7. Weltman B, Vig KW, Fields HW, Shanker S, Kaizar EE. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137(4):462-76.
 8. Monk AB, Harrison JE, Worthington HV, Teague A. Pharmacological interventions for pain relief during orthodontic treatment. *Cochrane Database Syst Rev*. 2017;(11):CD003976.
-9. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing fixed orthodontic treatment. *Cochrane Database Syst Rev*. 2015;(11):CD010887.
+9. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing orthodontic treatment. *Cochrane Database Syst Rev*. 2023;(6):CD010887.
 10. Martin C, Littlewood SJ, Millett DT, et al. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283.
 11. Javidi H, Vettore M, Benson PE. Does orthodontic treatment before the age of 18 years improve oral health-related quality of life? A systematic review and meta-analysis. *Am J Orthod Dentofacial Orthop*. 2017;151(4):644-55.
 12. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

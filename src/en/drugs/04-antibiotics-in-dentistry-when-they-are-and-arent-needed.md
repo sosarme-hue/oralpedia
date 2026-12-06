@@ -94,7 +94,7 @@ The choice, dose and duration are decided by the dentist or doctor according to 
 - **Taking antibiotics for toothache** ([does an antibiotic cure toothache?](../../preguntas-frecuentes/un-antibiotico-quita-el-dolor-de-muelas/)).
 - **Repeated courses** without treating the source: the abscess keeps coming back.
 - **Applying heat** to a swollen face or lancing the swelling at home.
-- **Prescribing antibiotics to delay an appointment**: the ADA guideline advises against this for localised infections.
+- **Prescribing antibiotics to "tide the patient over" until the appointment** for a localised infection without systemic involvement: it does not replace treating the tooth and guidelines do not recommend it routinely.
 - **Keeping a "penicillin allergy" label** without having it assessed.
 
 ## Alternatives
@@ -122,7 +122,7 @@ In Spain antibiotics are available **only on prescription**. The **National Plan
 
 ## Sources
 
-1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
+1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
 2. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
 3. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
 4. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.

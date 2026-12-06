@@ -1,4 +1,14 @@
-Lote 081 – Datos que no pude verificar (fármacos 05-08)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 05 Amoxicilina (ES/EN): el NNT ≈ 19 de Lodi 2021 no se pudo confirmar; suavizado a «del orden de una o dos decenas» de personas.
+
+CONFIRMADO
+- Thornhill MH y cols., J Antimicrob Chemother 2015;70(8):2382-8: amoxicilina 0 mortales y 22,62 no mortales por millón; clindamicina 13 mortales y 149 no mortales por millón, la mayoría por C. difficile: confirmado.
+- Lodi G y cols., Cochrane 2021 (CD003811.pub3, 24-2-2021): existencia y conclusión general confirmadas.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
 
 05 Amoxicilina y amoxicilina-clavulánico (ES y EN)

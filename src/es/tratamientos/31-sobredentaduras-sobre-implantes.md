@@ -143,6 +143,6 @@ La cartera común del Sistema Nacional de Salud **no cubre los implantes** salvo
 7. Müller F, Duvernay E, Loup A, et al. Implant-supported mandibular overdentures in very old adults: a randomized controlled trial. *J Dent Res*. 2013;92(12 Suppl):154S-160S.
 8. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71.
 9. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76.
-10. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006 y ampliación de 2022.
+10. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
 
 *Fuentes revisadas en diciembre de 2026.*

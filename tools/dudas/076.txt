@@ -1,46 +1,15 @@
-Lote 076 – Datos que no pude verificar (tratamientos 37-40: ortodoncia en adultos, retenedores, ortodoncia por internet, blanqueamiento)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 076 (tratamientos 37-40). Búsquedas usadas en este lote: 2 (una compartida con el lote 040: Cochrane de retención).
 
-37 Ortodoncia en adultos (ES y EN)
-- Herrera D y cols., guía S3 EFP estadio IV, J Clin Periodontol 2022;49(Suppl 24):4-71: páginas de memoria.
-- Papageorgiou SN y cols., Eur J Orthod 2020;42:331-43 (alineadores frente a brackets): título exacto y páginas de memoria.
-- El-Angbawi A y cols., Cochrane 2015;(11):CD010887: puede existir una actualización posterior (¿2023?) no comprobada.
-- Weltman B y cols., AJODO 2010;137:462-76 (reabsorción radicular): de memoria; «grave en una minoría» sin cifra.
-- Michelotti A, Iodice G, J Oral Rehabil 2010;37:411-29: de memoria.
-- Littlewood SJ, Mitchell L, An Introduction to Orthodontics, 5.ª ed. 2019: edición y año de memoria.
-- Proffit WR y cols., Contemporary Orthodontics 6.ª ed.: año (2018/2019) de memoria.
-- Duración 12-30 meses y revisiones cada 4-10 semanas: rangos orientativos generales, sin fuente única.
-- EN: afirmación sobre NHS (ortodoncia NHS limitada a menores de 18 con IOTN suficiente): general, no comprobada en detalle.
-- URL de SEDO, AAO, BOS y NHS: páginas generales, no comprobadas.
+CORREGIDO
+- 38 Retenedores (ES/EN): lista completa de autores de la Cochrane 2023 (Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A). Año y número (2023;5:CD002283, pub5, publicada el 22-5-2023) confirmados.
 
-38 Retenedores (ES y EN)
-- Martin C y cols., Cochrane 2023;5:CD002283 (actualización): año, número y autores de memoria; conclusiones resumidas cualitativamente.
-- Littlewood SJ y cols., Cochrane 2016;(1):CD002283: de memoria.
-- Little RM, Wallen TR, Riedel RA, Am J Orthod 1981;80:349-65: «alrededor de dos de cada tres» con alineación insatisfactoria a 10 años (se suele citar ~70 %): de memoria.
-- Al-Moghrabi D y cols., AJODO 2018;154:167-74 (fijo frente a termoplástico, 4 años): autores, páginas y resultados de memoria.
-- Kučera J, Marek I, AJODO 2016;149:202-11 (complicaciones inesperadas de retenedores fijos): revista y páginas de memoria.
-- Littlewood SJ, Kandasamy S, Huang G, Aust Dent J 2017;62(Suppl 1):51-7: de memoria.
-- Ensayos de uso a tiempo completo frente a solo nocturno: citados sin autores (no comprobados).
-- EN: afirmación sobre periodo de retención incluido en la ortodoncia NHS y reposición privada: general, no comprobada.
+CONFIRMADO
+- Cochrane de retención 2023 (pub5) es la versión vigente; la de 2016 (pub4) queda superada.
+- Directiva 2011/84/UE: peróxido de hidrógeno >0,1 % y hasta 6 % solo con examen clínico previo, primera aplicación de cada ciclo por el dentista (o bajo su supervisión directa) y el dentista facilita el producto para el resto del ciclo; etiquetado con la concentración exacta.
 
-39 Ortodoncia por internet sin control presencial (ES y EN)
-- SmileDirectClub: concurso de acreedores (Chapter 11) en 2023 y cese de actividad a finales de 2023: de memoria, no comprobado.
-- Declaraciones de AAO, ADA, BOS, GDC, Consejo General de Dentistas y SEDO: citadas de forma general, sin fecha ni título exacto; URL a páginas generales.
-- Kravitz ND y cols., J Clin Orthod 2016;50:718-26: de memoria.
-- Casos publicados de pérdida de incisivos por gomas elásticas («gap bands»): citados sin referencia concreta.
-- «No hay estudios de calidad» sobre ortodoncia directa al consumidor: síntesis general, sin revisión concreta citada.
-- Ley 10/1986 y Ley 44/2003: títulos de memoria; afirmación de que el MDR exige prescripción escrita para productos a medida: general.
-- EN: afirmación sobre la postura del GDC (evaluación clínica antes de prescribir alineadores): general, no comprobada.
-
-40 Blanqueamiento dental (ES y EN)
-- Directiva 2011/84/UE: DOUE L283, págs. 36-38, de memoria; condiciones (0,1 %/6 %, primer ciclo por el dentista, no menores de 18) recordadas, no releídas.
-- Equivalencias peróxido de carbamida 10 % ≈ 3,5 % H2O2 y 16 % ≈ 6 %: cálculo estándar, no comprobado en fuente concreta.
-- Aplicación en España «a través de la legislación de cosméticos» (Real Decreto 85/2018): no se cita el número de norma por no haberlo comprobado.
-- Hasson H y cols., Cochrane 2006;(4):CD006202: de memoria; posible actualización no comprobada.
-- Haywood VB, Heymann HO, Quintessence Int 1989;20:173-6: de memoria.
-- He LB y cols., J Dent 2012;40:644-53: título exacto de memoria.
-- Brooks JK y cols., JADA 2017;148:661-70: de memoria.
-- Plotino G y cols., J Endod 2008;34:394-407: de memoria.
-- Opinión SCCP 2007 sobre peróxido de hidrógeno: año y título de memoria.
-- Duración del resultado (uno a varios años) y espera de 2 semanas antes de adherir composite: datos generales de la literatura, sin fuente única.
-- EN: Reino Unido (límites retenidos tras el Brexit, blanqueamiento solo por dentistas o higienistas/terapeutas con prescripción, ilegal en salones de belleza): general, no comprobado; URL de NHS (live-well/teeth-whitening) y del GDC no comprobadas.
+SIGUE SIN CONFIRMAR (sin búsqueda; sin cambios)
+- 40: prohibición en menores de 18 años y cita DOUE L283 págs. 36-38 (no aparecieron en los resultados; dato conocido, sin cambios); equivalencias de peróxido de carbamida; Real Decreto 85/2018; Hasson 2006; Haywood 1989; He 2012; Brooks 2017; Plotino 2008; SCCP 2007; situación en el Reino Unido.
+- 37: Herrera 2022 (EFP estadio IV), Papageorgiou 2020, El-Angbawi 2015 (posible actualización), Weltman 2010, Michelotti 2010, Littlewood y Mitchell 5.ª ed., Proffit 6.ª ed., duración y NHS.
+- 38: Little 1981 (~2/3), Al-Moghrabi 2018, Kučera 2016, Littlewood 2017.
+- 39: SmileDirectClub (Chapter 11 y cierre en 2023), declaraciones de AAO/ADA/BOS/GDC/CGD/SEDO, Kravitz 2016, leyes españolas.

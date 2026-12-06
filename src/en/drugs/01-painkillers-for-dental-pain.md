@@ -61,7 +61,7 @@ In post-operative pain it also helps to **stay ahead**: taking the recommended p
 
 ## Metamizole: effective but needs vigilance
 
-**Metamizole** is one of the most dispensed painkillers in Spain, whereas it is not marketed in the UK or the USA because of its risk of **agranulocytosis** (a sudden fall in neutrophils). The reaction is rare but can be serious and may appear after only a few doses. The Spanish medicines agency (**AEMPS**) issued recommendations in 2018 to limit it to short courses and monitor patients, and the **European Medicines Agency** reviewed the risk again in 2024 and strengthened the warnings: if **fever, sore throat, mouth ulcers or general malaise** appear during treatment, stop it and seek care at once for a blood test. UK travellers may be given it in Spain on prescription.
+**Metamizole** is one of the most dispensed painkillers in Spain, whereas it is not marketed in the UK or the USA because of its risk of **agranulocytosis** (a sudden fall in neutrophils). The reaction is rare but can be serious and may appear after only a few doses. The Spanish medicines agency (**AEMPS**) issued recommendations in 2018 to limit it to short courses and monitor patients, and the **European Medicines Agency** reviewed the risk again in 2024 and strengthened the warnings: it should not be used in people at increased risk of agranulocytosis or restarted if agranulocytosis has been confirmed, and if **fever, sore throat, mouth ulcers or general malaise** appear during treatment, stop it and seek care at once for a blood test. UK travellers may be given it in Spain on prescription.
 
 ## Opioids: the smallest possible role
 
@@ -140,7 +140,7 @@ In Spain, **paracetamol** and **ibuprofen** up to 400 mg are available without p
 4. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659.
 5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
 6. Suda KJ, et al. Comparison of opioid prescribing by dentists in the United States and England. *JAMA Netw Open*. 2019;2(5):e194303.
-7. Agencia Española de Medicamentos y Productos Sanitarios. Metamizole and risk of agranulocytosis (safety note, 2018) and [CIMA: product information for paracetamol, ibuprofen, metamizole, codeine and tramadol](https://cima.aemps.es/).
+7. Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis (safety note MUH (FV) 15/2018)](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2018/ni_muh_fv-15-2018-metamizol-agranulocitosis/) and [CIMA: product information for paracetamol, ibuprofen, metamizole, codeine and tramadol](https://cima.aemps.es/).
 8. European Medicines Agency. Restrictions on use of codeine for pain relief in children (2013) and review of the risk of agranulocytosis with metamizole (PRAC, 2024).
 9. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. 2018.
 10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).

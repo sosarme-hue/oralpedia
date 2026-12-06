@@ -98,7 +98,7 @@ El tratamiento depende del tipo, la edad y el origen. Se decide con la familia o
 
 ### Dentición mixta (7-10 años): la ventana habitual
 
-- **Expansión del maxilar**: con aparatos **fijos** (quad-hélix, disyuntor o expansor rápido del paladar) o **removibles** (placa con tornillo). Antes de la pubertad, la **sutura media del paladar** aún no está fusionada y el expansor rápido puede separarla, ensanchando el hueso además de inclinar los dientes. La **revisión Cochrane** de **Agostino y colaboradores** (2014) concluyó, con pruebas de calidad baja a moderada, que el **quad-hélix** probablemente es más eficaz que la placa removible para corregir la mordida cruzada posterior en la dentición mixta, y señaló la necesidad de más ensayos.
+- **Expansión del maxilar**: con aparatos **fijos** (quad-hélix, disyuntor o expansor rápido del paladar) o **removibles** (placa con tornillo). Antes de la pubertad, la **sutura media del paladar** aún no está fusionada y el expansor rápido puede separarla, ensanchando el hueso además de inclinar los dientes. La **revisión Cochrane** sobre la mordida cruzada posterior (Agostino y colaboradores, 2014; actualizada por **Ugolini y colaboradores** en 2021, solo con ensayos aleatorizados) concluye, con pruebas de certeza baja a moderada, que el **quad-hélix** puede ser más eficaz que la placa removible para corregir la mordida cruzada posterior en la dentición mixta, y señaló la necesidad de más ensayos.
 - **Cruzada anterior de un diente**: planos inclinados, placa con resorte o aparatología fija sencilla; suele corregirse en pocos meses.
 - **Pseudoclase III**: alinear los incisivos y eliminar el contacto prematuro; buen pronóstico.
 - **Clase III esquelética en crecimiento**: expansión combinada con **máscara facial** de protracción (ver prognatismo y clase III).
@@ -167,7 +167,7 @@ La mordida cruzada posterior tratada en la dentición mixta tiene, en general, *
 ## Fuentes
 
 1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-2. Agostino P, Ugolini A, Signori A, Silvestrini-Biavati A, Harrison JE, Riley P. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2014;(8):CD000979.
+2. Ugolini A, Agostino P, Silvestrini-Biavati A, Harrison JE, Batista KBSL. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2021;12(12):CD000979. Actualiza: Agostino P y cols., 2014;(8):CD000979.
 3. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934.
 4. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
 5. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451.

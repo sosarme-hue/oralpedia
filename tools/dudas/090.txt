@@ -1,4 +1,13 @@
-Lote 090 – Datos que no pude verificar (novedades 01-04)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 02 SDF (ES/EN): CariedAway – «miles de escolares» sustituido por «casi 3.000 escolares de 5 a 13 años en 47 escuelas, 2 años»; referencia corregida: Ruff RR, Barry-Godín T, Niederman R. Effect of silver diamine fluoride on caries arrest and prevention: the CariedAway school-based randomized clinical trial. JAMA Netw Open 2023;6(2):e2255458.
+
+CONFIRMADO
+- Cantu y cols., J Dent 2020: exactitud 0,80 (red) frente a 0,71 (dentistas), siete dentistas, 3.686 aletas de mordida: confirmado. Sensibilidad 0,75 frente a 0,36 y especificidad 0,83 frente a 0,91 no aparecieron en la búsqueda (coherentes con lo hallado; se mantienen).
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado al primer intento). Todo procede de memoria y de las fichas ya publicadas tratamientos/51 (fluoruro diamino de plata) y tratamientos/12 (endodoncia regenerativa). No se cita ningún DOI.
 
 01 Inteligencia artificial en el diagnóstico dental (ES y EN)

@@ -43,7 +43,7 @@ Some case-control studies (for example, on benign brain tumours or thyroid cance
 
 - **Pregnancy**: the beam is aimed at the mouth and the dose reaching the womb is practically nil. An X-ray needed to diagnose pain or infection **can be taken** in any trimester; routine ones can be postponed. See [oral health in pregnancy](../../boca-y-salud-general/salud-oral-en-el-embarazo/) and [can I go to the dentist when pregnant?](../puedo-ir-al-dentista-embarazada/).
 - **Children**: paediatric settings with lower doses are used, and X-rays are spaced according to caries risk.
-- **Lead aprons and thyroid collars**: the most recent recommendations from radiology bodies (the American Academy of Oral and Maxillofacial Radiology with the ADA, and UK guidance on patient shielding from 2020 onwards) consider that they are **not needed routinely** in dental radiography, because the dose outside the beam is minimal and a collar can cover the area being examined and force a retake. In Spain, practice follows current regulations and each service's policy, so some surgeries still use them.
+- **Lead aprons and thyroid collars**: the most recent recommendations (the American Dental Association expert panel in 2024, which applies this to all patients, including pregnant women and children, and UK guidance on patient shielding from 2020 onwards) consider that they are **not needed routinely** in dental radiography, because the dose outside the beam is minimal and a collar can cover the area being examined and force a retake. In Spain, practice follows current regulations and each service's policy, so some surgeries still use them.
 
 ## How often X-rays are taken
 
@@ -64,7 +64,7 @@ There is no fixed interval for everyone. It is decided after an examination and 
 1. European Commission. Radiation Protection 136: European guidelines on radiation protection in dental radiology. Luxembourg; 2004.
 2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012.
 3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3rd ed. London: FGDP; 2018.
-4. American Dental Association; American Academy of Oral and Maxillofacial Radiology. Recommendations on radiation safety and patient protection in dentomaxillofacial radiography. *J Am Dent Assoc*. 2023-2024.
+4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
 5. Council of the European Union. Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation.
 6. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK legislation.
 7. UK Health Security Agency (formerly Public Health England). Guidance notes for dental practitioners on the safe use of X-ray equipment. 2nd ed. 2020.

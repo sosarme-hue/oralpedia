@@ -1,41 +1,20 @@
-Lote 103 – Datos que no pude verificar (personajes 21-24)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de obras de referencia generales; no se cita ningún DOI ni URL.
+Verificado con búsqueda el 6-12-2026
+Lote 103 (personajes 21-24). Búsquedas usadas en este lote: 4.
 
-21 Bernhard Gottlieb (ES y EN)
-- Lugar de nacimiento: la ficha dice «Galitzia o Bucovina» (tradición: Kuty); fecha exacta de nacimiento y muerte (1885–1950, Dallas) no comprobadas.
-- Exilio: Palestina (1938) y después Baylor College of Dentistry, Dallas (hacia 1940): de memoria.
-- Lista de discípulos/colaboradores (Orban, Weinmann, Sicher, Kronfeld) y que todos emigraran a EE. UU.: de memoria.
-- Referencia Gottlieb 1921, Dtsch Monatsschr Zahnheilkd 39:142-147: volumen/páginas no comprobados.
-- Gottlieb y Orban, edición inglesa 1938 (Macmillan): editorial y traductor no comprobados.
-- «Dental Caries» 1947, Lea & Febiger: editorial no comprobada.
-- Erupción pasiva «en cuatro fases» (Gottlieb y Orban, 1933): fase y año no comprobados.
-- Gargiulo, Wentz, Orban 1961; Schroeder y Listgarten 1971 (Karger); Löe 1965: datos bibliográficos de memoria.
+CORREGIDO
+- 22 Rafael L. Bowen (ES/EN): murió el 20 de abril de 2020, a los 94 años; vida cambiada de «n. 1925» a «1925–2020». DDS por la USC en 1953 (antes «comienzos de los cincuenta»); director del Paffenbarger Research Center desde 1983; jubilación en 2018 tras 62 años en la ADA. Añadida fuente (USC Ostrow, 2020).
+- 23 Alan Wilson (ES/EN): Alan Donald Wilson (Londres, 1928-2011); vida cambiada de «siglo XX» a «1928–2011»; dirigió 24 años el grupo del LGC hasta su jubilación en 1988. Añadida fuente (Plarr's Lives RCS y obituario).
+- 24 Hugo Obwegeser (ES/EN): nacimiento 21-10-1920 en Hohenems y muerte 2-9-2017 en Schwerzenbach (Suiza), 96 años; añadido a la cronología que practicó las primeras osteotomías sagitales intraorales en 1953 (dos pacientes). Añadida fuente (Plarr's Lives RCS).
+- 21 Bernhard Gottlieb (ES/EN): retirada la afirmación «Galitzia o Bucovina (hoy Ucrania)»; ahora «Kuty, en el antiguo Imperio austrohúngaro», y se indica que algunas fuentes dan 1886 como año de nacimiento.
 
-22 Robert (Rafael L.) Bowen (ES y EN)
-- AVISO para el catálogo: el inventor del Bis-GMA se llama Rafael L. Bowen, no «Robert». La ficha mantiene el título del catálogo y lo aclara en el texto; valorar renombrar.
-- Año de nacimiento 1925 (vida: «n. 1925»). No pude comprobar si ha fallecido ni cuándo (creo que hacia 2020), por eso no se da fecha de muerte.
-- DDS por la Universidad del Sur de California a comienzos de los cincuenta; ingreso en el NBS en 1956; dirección del Paffenbarger Research Center: de memoria.
-- Patente US 3.066.112 (1962) y JADA 1963;66:57-64: de memoria.
-- Desarrollo de adhesivos dentinarios en los años ochenta (NTG-GMA/NPG-GMA, oxalato férrico): mencionado sin detalles.
-- Tasa de fracaso «en torno al 2 % anual» (Opdam 2014, J Dent Res 93:943-949): cifra aproximada de memoria.
-- Conclusión de los comités científicos europeos sobre BPA de composites (SCENIHR 2015/EFSA): citada genéricamente, sin referencia concreta.
-- Reglamento (UE) 2024/1849 «de 13 de junio de 2024»: fecha de adopción no comprobada (la prohibición desde el 1-1-2025 sí figura en la guía).
-- EN: frase sobre el descenso del uso de amalgama en el Reino Unido bajo Minamata: genérica, sin cifra.
+CONFIRMADO
+- Bowen: patente de 1962, ingreso en el laboratorio de la ADA en el NBS en 1956.
+- Wilson: coinventor con Brian Kent; invención hacia 1969.
+- Obwegeser: formación con Sir Harold Gillies; papel en la fundación de la EACMFS; Le Fort I/bimaxilar 1969-1970 (las fuentes difieren entre 1969 y 1970, como ya refleja la ficha).
+- Gottlieb: 1885 (o 1886)-1950, despido de Viena en 1938, década de 1940 en la facultad de odontología de Dallas (Baylor, hoy Texas A&M).
 
-23 Alan Wilson y el ionómero de vidrio (ES y EN)
-- Fechas de nacimiento y muerte de Alan D. Wilson desconocidas: por eso vida «siglo XX». Su segundo nombre (¿Donald?) no comprobado; solo se usa «Alan D. Wilson».
-- Invención «hacia 1969» y publicación 1971 (J Appl Chem Biotechnol) y 1972 (Br Dent J 132:133-135): la primera de memoria.
-- Nombre ASPA, adición de ácido tartárico en los años setenta, ionómeros modificados con resina a finales de los ochenta: de memoria.
-- Smith DC, Br Dent J 1968;124(9):381-384: volumen/páginas no comprobados.
-- Libros Wilson y McLean (Quintessence 1988) y Wilson y Nicholson (CUP 1993): de memoria.
-- Sidhu y Nicholson 2016 (J Funct Biomater 7:16) y Frencken, Leal, Navarro 2012 (Clin Oral Investig 16:1337-1346): de memoria.
-- EN: mención a Delivering Better Oral Health/NHS favoreciendo opciones mínimamente invasivas en niños: genérica.
-
-24 Hugo Obwegeser (ES y EN)
-- Fechas 1920 (Hohenems) – 2017: de memoria; día exacto no se da.
-- Formación en el Reino Unido con Sir Harold Gillies: de memoria, formulado de forma genérica.
-- Llegada a Zúrich «en los años cincuenta» y jefatura del departamento universitario: fechas exactas no comprobadas.
-- Cronología Dal Pont 1961, Hunsuck 1968, Epker 1977, bimaxilar «hacia 1970»: de memoria.
-- Papel en la fundación de la EACMFS: formulado de forma genérica («uno de los impulsores»).
-- Referencias: Trauner y Obwegeser 1957 (Oral Surg 10:677-689), Obwegeser 1969 (Plast Reconstr Surg 43:351-365), Dal Pont 1961, Obwegeser 2007 (Clin Plast Surg 34:331-355), libro Springer 2001: datos bibliográficos de memoria.
-- No se da cifra de alteración sensitiva persistente del nervio dentario tras la osteotomía sagital (varía mucho entre series).
+SIGUE SIN CONFIRMAR (sin cambios)
+- 21: Palestina 1938, discípulos, Gottlieb 1921, edición inglesa 1938 (Macmillan), Dental Caries 1947, erupción pasiva 1933, Gargiulo 1961, Schroeder y Listgarten 1971, Löe 1965; lugar exacto de Kuty (hay localidades homónimas en Ucrania y Eslovaquia).
+- 22: adhesivos de los ochenta, JADA 1963;66:57-64, SCENIHR/EFSA.
+- 23: publicación 1971, ASPA, ácido tartárico, Smith 1968, libros de 1988 y 1993.
+- 24: llegada a Zúrich (¿1956?), Dal Pont 1961, Hunsuck 1968, Epker 1977, referencias bibliográficas.

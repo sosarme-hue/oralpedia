@@ -1,35 +1,15 @@
-Lote 075 — datos no verificados (la búsqueda web no estuvo disponible: cupo de búsquedas agotado; todo se redactó con conocimiento previo y se citó de forma prudente)
+Verificado con búsqueda el 6-12-2026
+Lote 075 (tratamientos 33-36). Búsquedas usadas en este lote: 2.
 
-33 Materiales: cerámica, circonio, metal y resinas
-- Cifras de supervivencia a 5 años de Sailer et al. y Pjetursson et al. (Dent Mater 2015;31:603-23 y 624-39): metal-cerámica ≈95 %, disilicato/vitrocerámica reforzada ≈96-97 %, circonio ≈92 %, feldespática ≈90-91 %; puentes metal-cerámicos ≈94 % y de circonio ≈90 %. Comprobar valores exactos, páginas y orden de autores.
-- Rangos de resistencia a la flexión (feldespática 60-120 MPa, leucita 120-160, disilicato 350-500, 3Y-TZP 900-1.200, 4Y/5Y 600-900): orientativos de libro de texto, no contrastados con una fuente concreta.
-- Edición vigente de ISO 6872 (citada sin año).
-- Zhang Y, Kelly JR. Dent Clin North Am 2017;61(4):797-819: comprobar volumen y páginas.
-- RD 192/2023 y derecho del paciente a la declaración de la prótesis a medida (redacción general).
-- EN: URL del NHS sobre costes dentales (nhs.uk/nhs-services/dentists/dental-costs/how-much-will-i-pay-for-nhs-dental-treatment/) y que coronas/puentes/prótesis están en la Band 3.
+Corregido
+- 33 Materiales (ES/EN): tabla de supervivencia a 5 años. Confirmados en los resúmenes de Sailer 2015 y Pjetursson 2015 (Dent Mater 2015;31(6):603-23 y 624-39): corona metal-cerámica 94,7 %, disilicato/leucita 96,6 %, circonio 92,1 % (91,2 % en la corrección posterior), puente metal-cerámico 94,4 %. No confirmados y retirados: feldespática «90-91 %» (el resumen solo dice que es significativamente menor) y puente de circonio «≈90 %» (sustituido por «menor que el metal-cerámico», conclusión del resumen para todos los puentes totalmente cerámicos). Se añadieron entre paréntesis los valores exactos confirmados.
+- 34 Ortodoncia con brackets (ES/EN): la revisión Cochrane de El-Angbawi sobre aceleración del movimiento dental tiene actualización de 2023 (CD010887.pub3, título «...in patients undergoing orthodontic treatment»); se actualizaron cita y texto.
 
-34 Ortodoncia con brackets
-- Revisión Cochrane de retención citada como Martin C, Littlewood SJ, Millett DT et al. 2023;(5):CD002283 (actualización de Littlewood 2016): confirmar año, número y conclusiones.
-- Revisión Cochrane de El-Angbawi et al. 2015 (CD010887) sobre aceleración: comprobar si existe actualización (posiblemente 2023) y citarla.
-- Sundararaj et al. 2015: «alrededor de la mitad» de pacientes con manchas blancas (incidencia ≈46 %, prevalencia ≈68 % según recuerdo).
-- Tsichlaki et al. 2016: duración media ≈19,9 meses.
-- Que en España no existe aún título oficial de especialista en ortodoncia (a diciembre de 2026) y que algunos servicios hospitalarios cubren la ortodoncia en malformaciones (fisura labiopalatina): no verificado.
-- EN: ortodoncia del NHS para <18 años según umbral IOTN y especialistas en el registro del GDC; URL nhs.uk/conditions/orthodontics/.
+Confirmado
+- Cochrane de retención: Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Cochrane Database Syst Rev 2023;(5):CD002283 (pub5).
 
-35 Alineadores transparentes
-- Haouili et al. 2020: exactitud media ≈50 %.
-- Papageorgiou et al. 2020: resultados oclusales algo peores con alineadores (sin dato de duración, retirado por duda).
-- Jiang et al. JADA 2018;149(8):712-20: autores y páginas.
-- Cifra de diseño de ≈0,25 mm por etapa y 20-22 h/día: práctica habitual, no fuente concreta.
-- Cierre de la principal empresa de alineadores «directos al consumidor» en diciembre de 2023 tras quiebra (SmileDirectClub, no nombrada).
-- Advertencias del Consejo General de Dentistas y de la SEDO sobre ortodoncia por internet; en EN, avisos de la BOS y del GDC: no comprobadas las publicaciones concretas.
-- Posible menor reabsorción radicular con alineadores y liberación de micropartículas in vitro: formulados de forma general sin estudio concreto.
-
-36 Ortodoncia interceptiva infantil
-- Conclusiones de las revisiones Cochrane citadas (Agostino 2014; Watkinson 2013; Batista 2018; Borrie 2015; Carvalho 2016): comprobar si alguna tiene actualización posterior.
-- Husain, Burden, McSherry: guía RCS England sobre el canino ectópico palatino «actualizada en 2016».
-- AAPD «Management of the developing dentition and occlusion»: año de la última revisión no comprobado (citada como edición vigente).
-- Recomendación AAO de primera revisión antes de los 7 años: correcta según conocimiento previo; URL genérica aaoinfo.org.
-- URL de la SEOP (odontologiapediatrica.com) no comprobada.
-- Programas PADI: que no incluyen, en general, aparatos de ortodoncia (puede haber excepciones autonómicas).
-- EN: que la BOS sugiere valorar hacia los 9-10 años: no verificado.
+Sigue sin confirmar (no buscado por cupo)
+- Rangos de resistencia a la flexión, ISO 6872, Zhang y Kelly 2017, RD 192/2023, Band 3 del NHS.
+- Sundararaj 2015, Tsichlaki 2016 (~20 meses), situación de la especialidad de ortodoncia en España, IOTN del NHS.
+- Haouili 2020 (~50 %), Papageorgiou 2020, Jiang 2018, 0,25 mm/etapa y 20-22 h/día, cierre de la empresa de alineadores directos en diciembre de 2023, avisos del CGD/SEDO/BOS/GDC.
+- Conclusiones de Cochrane Agostino 2014, Watkinson 2013, Batista 2018, Borrie 2015, Carvalho 2016; guía RCS del canino palatino; AAPD; AAO 7 años; URL SEOP; PADI; BOS 9-10 años.

@@ -53,7 +53,7 @@ Guidelines indicate antibiotics **only** when there is **spread** or **systemic 
 
 ### Debated situations
 
-- **Wisdom teeth**: according to the Cochrane review by Lodi et al. (2021), preventive antibiotics reduce infection and dry socket after extractions, but about **19 people** must be treated to prevent one infection, with more side effects. They are not recommended routinely in healthy people.
+- **Wisdom teeth**: according to the Cochrane review by Lodi et al. (2021), preventive antibiotics reduce infection and dry socket after extractions, but **quite a few people** (in the order of one or two dozen) must be treated to prevent one infection, with more side effects. They are not recommended routinely in healthy people.
 - **Implants**: a single pre-operative dose slightly reduces early failures (Cochrane, Esposito et al., 2013); continuing afterwards has shown no benefit.
 - **Advanced periodontitis**: **amoxicillin plus metronidazole** as an adjunct to root surface instrumentation slightly improves pocket reduction; the [EFP S3 guideline (2020)](../../guias/guia-s3-de-la-efp-para-la-periodontitis/) does not recommend it routinely and reserves it for specific cases, such as generalised stage III periodontitis in young adults.
 

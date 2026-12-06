@@ -12,7 +12,7 @@ rel: enfermedades/agenesias-dentales, boca-y-salud/desarrollo-y-erupcion-de-los-
 
 - **Qué es:** Un **anticuerpo monoclonal** que neutraliza la proteína **USAG-1**, un freno natural del desarrollo de los dientes. Al quitar ese freno, gérmenes dentales que se habían quedado detenidos podrían terminar de formarse. El candidato en ensayo clínico se conoce como **TRG-035**.
 - **Qué ha demostrado:** En **ratones** con falta congénita de dientes y en **hurones** (que, como nosotros, tienen dos denticiones), una sola inyección del anticuerpo permitió que se formaran dientes completos (Murashima-Suginami y colaboradores, *Science Advances*, 2021). En personas **todavía no ha demostrado eficacia**.
-- **Estado actual:** En **septiembre de 2024** empezó en el Hospital Universitario de Kioto (Japón) el **primer ensayo en humanos (fase 1)**, centrado en la **seguridad**, en adultos sanos. Los investigadores esperan pasar después a niños con **agenesias dentales múltiples** y hablan de una posible aplicación clínica hacia **2030**. **No está aprobado** en ningún país.
+- **Estado actual:** En **otoño de 2024** empezó en el Hospital Universitario de Kioto (Japón) el **primer ensayo en humanos (fase 1)**, centrado en la **seguridad**, en adultos sanos. La empresa ha comunicado que la fase 1 concluyó sin problemas de seguridad relevantes (sin datos detallados publicados) y en 2026 se ha anunciado una fase 2 en niños con **agenesias dentales múltiples**; se habla de una posible aplicación clínica hacia **2030**. **No está aprobado** en ningún país.
 - **Qué falta por saber:** Si es seguro en personas, si funciona en humanos, qué forma, tamaño y posición tendrían los dientes nuevos y si algún día serviría para quien ha perdido dientes por caries o periodontitis, no solo para quien nació sin ellos.
 
 ## Qué es y por qué interesa
@@ -55,11 +55,12 @@ Los propios autores subrayaron que eran estudios en animales y que la eficacia, 
 
 ### El primer ensayo en personas (2024)
 
-En **septiembre de 2024** comenzó en el **Hospital Universitario de Kioto** el primer ensayo clínico del anticuerpo, desarrollado por la empresa emergente japonesa **Toregem BioPharma** con el código **TRG-035**. Según la información difundida por los investigadores:
+En **otoño de 2024** (septiembre u octubre, según las fuentes) comenzó en el **Hospital Universitario de Kioto** el primer ensayo clínico del anticuerpo, desarrollado por la empresa emergente japonesa **Toregem BioPharma** con el código **TRG-035**. Según la información difundida por los investigadores:
 
 - Es un ensayo de **fase 1**: su objetivo es comprobar la **seguridad** y cómo se comporta el fármaco en el organismo, **no** si hace crecer dientes.
 - Participan unas **treinta** personas **adultas sanas** (varones a los que les falta al menos un diente), que reciben el fármaco **por vía intravenosa**.
-- Si la seguridad es aceptable, el plan es probarlo en **niños pequeños con agenesia congénita de varios dientes**, en los que el beneficio potencial justifica más el riesgo.
+- Si la seguridad es aceptable, el plan es probarlo en **niños con agenesia congénita de varios dientes**, en los que el beneficio potencial justifica más el riesgo.
+- Según la empresa, la fase 1 **terminó sin efectos adversos graves**, pero los resultados detallados no se han publicado. En 2026 la prensa profesional ha informado de la preparación de una **fase 2** en niños con **hipodoncia congénita grave** (falta de seis o más dientes permanentes).
 - Los investigadores han mencionado **2030** como horizonte para un posible uso clínico. Es un objetivo, no una fecha garantizada: la mayoría de los fármacos que entran en fase 1 no llegan a aprobarse.
 
 A fecha de redacción (diciembre de 2026) **no tenemos constancia de resultados de eficacia publicados en una revista con revisión por pares**.
@@ -70,7 +71,7 @@ A fecha de redacción (diciembre de 2026) **no tenemos constancia de resultados 
 |---|---|
 | Aprobación en Japón, EE. UU. (FDA) o Europa (EMA) | **Ninguna** |
 | Disponibilidad en España | **No disponible**, ni en ensayos clínicos abiertos en España de los que tengamos constancia |
-| Fase de desarrollo | Primer ensayo en humanos (fase 1) iniciado en 2024 |
+| Fase de desarrollo | Fase 1 (iniciada en 2024) completada según la empresa; fase 2 en niños en preparación (2026) |
 | Población a la que se dirige primero | Niños con **agenesias dentales múltiples** (oligodoncia, anodoncia) |
 | Pérdida de dientes por caries o periodontitis | **No** es el objetivo inicial; no hay datos |
 
@@ -102,7 +103,7 @@ El anti-USAG-1 no es la única vía. Hay otras líneas **experimentales**:
 
 ## Qué falta por saber
 
-- **Seguridad** en personas: los resultados de la fase 1.
+- **Seguridad** en personas: los resultados detallados de la fase 1, aún no publicados.
 - **Eficacia** en humanos: si hace que se formen dientes y en qué proporción de pacientes.
 - **Dosis, momento y vía** de administración: cuántas inyecciones y a qué edad.
 - **Calidad del diente** resultante: esmalte, raíz, ligamento y erupción, y su duración en el tiempo.
@@ -118,5 +119,5 @@ Hasta que haya respuestas, la mejor estrategia sigue siendo **conservar los dien
 3. Murashima-Suginami A, Takahashi K, Kawabata T, et al. Rudiment incisors survive and erupt as supernumerary teeth as a result of USAG-1 abrogation. *Biochemical and Biophysical Research Communications*. 2007;359:549-555.
 4. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dentistry and Oral Epidemiology*. 2004;32:217-226.
 5. Ikeda E, Morita R, Nakao K, et al. Fully functional bioengineered tooth replacement as an organ replacement therapy. *Proceedings of the National Academy of Sciences USA*. 2009;106:13475-13480.
-6. Hospital Universitario de Kioto y Toregem BioPharma. Información pública sobre el ensayo de fase 1 de TRG-035 (inicio en septiembre de 2024). Registro japonés de ensayos clínicos (jRCT).
+6. Hospital Universitario de Kioto y Toregem BioPharma. Información pública sobre el ensayo de fase 1 de TRG-035 (inicio en otoño de 2024). Registro japonés de ensayos clínicos (jRCT).
 7. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. Elsevier, ediciones vigentes.

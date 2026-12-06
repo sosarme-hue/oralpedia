@@ -116,7 +116,7 @@ En la **oligodoncia y las displasias ectodérmicas** se usan prótesis desde los
 
 ### Lo que viene
 
-En 2024 comenzó en Japón el primer ensayo en personas de un **anticuerpo frente a la proteína USAG-1**, que en animales permitió que se desarrollaran dientes que de otro modo no se forman. Es una línea **en investigación inicial**, sin eficacia demostrada en humanos (ver [fármacos para hacer crecer dientes](../../novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/)).
+En septiembre de 2024 comenzó en el Hospital Universitario de Kioto (Japón) el primer ensayo en personas (fase 1, centrado en la **seguridad**, en adultos a los que les falta algún diente) de un **anticuerpo frente a la proteína USAG-1**, que en animales permitió que se desarrollaran dientes que de otro modo no se forman; la empresa que lo desarrolla prevé ensayos de fase 2 en niños con agenesias múltiples. Es una línea **en investigación inicial**, sin eficacia demostrada en humanos (ver [fármacos para hacer crecer dientes](../../novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/)).
 
 ## Qué se hace en atención primaria y cuándo derivar
 

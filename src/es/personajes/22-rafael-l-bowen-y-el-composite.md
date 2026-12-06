@@ -1,7 +1,7 @@
 ---
 title: Rafael L. Bowen y el composite
 desc: Rafael L. Bowen, dentista e investigador estadounidense (a menudo citado como «Robert»), creó a finales de los años cincuenta la resina Bis-GMA y la unió a partículas de vidrio tratadas con silano. Así nació el composite, hoy el material de empaste más usado del mundo.
-vida: n. 1925
+vida: 1925–2020
 pais: Estados Unidos
 campo: Materiales dentales, odontología restauradora
 aporte: Desarrolló la resina Bis-GMA y el composite con relleno inorgánico silanizado
@@ -12,14 +12,14 @@ rel: tratamientos/empastes-de-composite, historia/la-odontologia-adhesiva, perso
 ---
 **En resumen**
 
-- **Quién fue:** **Rafael Lee Bowen** (nacido en 1925), dentista e investigador estadounidense. En muchos textos divulgativos aparece por error como «Robert Bowen»; su nombre es Rafael, y sus colegas lo llamaban «Ray».
+- **Quién fue:** **Rafael Lee Bowen** (1925-2020), dentista e investigador estadounidense. En muchos textos divulgativos aparece por error como «Robert Bowen»; su nombre es Rafael, y sus colegas lo llamaban «Ray».
 - **Qué hizo:** entre 1956 y 1962 sintetizó la resina **Bis-GMA** y la combinó con un **relleno de sílice tratado con silano**, que se une químicamente a la resina. Patentó el material en **1962** y lo publicó en 1963.
 - **Por qué importa:** es el origen del **composite**, el material blanco con el que hoy se hacen la mayoría de los [empastes](../../tratamientos/empastes-de-composite/) del mundo.
 - **Contexto actual:** desde el **1 de enero de 2025** la Unión Europea prohíbe, salvo excepciones médicas, la amalgama dental, y el composite es la alternativa principal.
 
 ## Quién fue
 
-Rafael L. Bowen se licenció en odontología (**DDS**) por la **Universidad del Sur de California** a comienzos de los años cincuenta y ejerció unos años en consulta privada. En **1956** se incorporó al programa de investigación que la **American Dental Association (ADA)** mantenía en el **National Bureau of Standards** (hoy NIST), en Washington, el laboratorio donde se fijaban las normas de calidad de los materiales dentales. Allí, y después en el **Centro de Investigación Paffenbarger** de la ADA, que llegó a dirigir, pasó toda su carrera.
+Rafael L. Bowen se licenció en odontología (**DDS**) por la **Universidad del Sur de California** en **1953** y ejerció unos años en consulta privada. En **1956** se incorporó al programa de investigación que la **American Dental Association (ADA)** mantenía en el **National Bureau of Standards** (hoy NIST), en Washington, el laboratorio donde se fijaban las normas de calidad de los materiales dentales. Allí, y después en el **Centro de Investigación Paffenbarger** de la ADA, que dirigió desde 1983, pasó toda su carrera: se jubiló en 2018, tras 62 años en la ADA, y murió el 20 de abril de 2020, a los 94 años.
 
 ## Su gran aportación: el composite
 
@@ -70,3 +70,4 @@ Para pacientes y profesionales de primaria conviene recordar que **ningún mater
 5. Ferracane JL. Resin composite: state of the art. *Dent Mater*. 2011;27(1):29-38.
 6. Opdam NJ, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93(10):943-949.
 7. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, sobre el mercurio. *Diario Oficial de la Unión Europea*; 2024.
+8. Herman Ostrow School of Dentistry of USC. [Ostrow Hall of Famer Rafael Bowen DDS ’53 dies at 94](https://dentistry.usc.edu/ostrow-hall-of-famer-rafael-bowen-dds-53-dies/). 2020.

@@ -112,7 +112,7 @@ The aim is to **reduce pain and restore function** with **conservative, reversib
 
 ### Physiotherapy, exercise and psychological approaches
 
-The 2023 *BMJ* clinical practice guideline (Busse and colleagues) on **chronic TMD pain** gave its most favourable recommendations to **cognitive behavioural therapy** (with relaxation or biofeedback), therapist-assisted **jaw mobilisation**, **manual trigger point therapy** and **supervised exercise** of the jaw and posture: moderate benefits with few risks. Psychological therapy helps above all when there is chronic pain, disability, anxiety or depression.
+The 2023 *BMJ* clinical practice guideline (Busse and colleagues) on **chronic TMD pain** gave its most favourable recommendations to **cognitive behavioural therapy** (with relaxation or biofeedback), therapist-assisted **jaw mobilisation**, **manual trigger point therapy** and **supervised exercise** of the jaw and posture: moderate benefits with few risks. By contrast, for chronic pain it made conditional recommendations **against** reversible occlusal splints, arthrocentesis and low-level laser therapy, among other options, because benefit over placebo had not been shown. Psychological therapy helps above all when there is chronic pain, disability, anxiety or depression.
 
 ### Splints
 

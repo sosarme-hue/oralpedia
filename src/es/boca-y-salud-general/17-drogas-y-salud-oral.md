@@ -31,7 +31,7 @@ La boca es la puerta de entrada de muchas sustancias (fumadas, masticadas, aspir
 - **Mundo:** el *World Drug Report 2024* de la Oficina de las Naciones Unidas contra la Droga y el Delito (UNODC) estimó **292 millones de consumidores** de drogas en 2022, un 20 % más que una década antes; el **cannabis** fue la más consumida (228 millones), seguida de opioides, anfetaminas, cocaína y éxtasis.
 - **España:** la encuesta **EDADES 2024** del Plan Nacional sobre Drogas confirma que, tras el alcohol, el tabaco y los hipnosedantes, el **cannabis** es la sustancia más consumida y la **cocaína** la segunda droga ilegal, con un consumo más alto en hombres jóvenes.
 - **Salud oral:** una revisión sistemática con metaanálisis (Baghaie y colaboradores, *Addiction*, 2017) encontró que las personas con trastorno por consumo de sustancias tienen **más dientes cariados, perdidos u obturados** y más enfermedad periodontal que la población general, y menos probabilidad de recibir atención dental.
-- **Metanfetamina:** en un estudio de **571 consumidores** en Los Ángeles (Shetty y colaboradores, *Journal of the American Dental Association*, 2015), el **96 %** tenía caries, el **58 %** caries sin tratar y el **31 %** había perdido seis dientes o más; la afectación aumentaba con la intensidad del consumo.
+- **Metanfetamina:** en un estudio de **571 consumidores** en Los Ángeles (Shetty y colaboradores, *Journal of the American Dental Association*, 2015), el **96 %** tenía caries, el **58 %** caries sin tratar y solo el **23 %** conservaba todos sus dientes naturales (frente al 48 % de la población general estadounidense); la afectación aumentaba con la intensidad del consumo.
 
 ## Sustancia por sustancia
 

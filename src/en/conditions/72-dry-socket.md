@@ -84,7 +84,7 @@ It is **clinical**: the dentist recognises it from the history (recent extractio
 
 ## Treatment
 
-The aim is to **relieve pain** while the socket heals. The **Cochrane review** on treating dry socket (Daly and colleagues, updated in 2022) concluded that the evidence on the various dressings and products is **of low or very low quality**, so guidance (such as the Scottish SDCEP guidance on acute dental problems, 2013) relies mainly on established clinical practice.
+The aim is to **relieve pain** while the socket heals. The **Cochrane review** on treating and preventing dry socket (Daly and colleagues, updated in 2022) concluded that the evidence on the various dressings and products is **of low or very low quality**, so guidance (such as the Scottish SDCEP guidance on acute dental problems, 2013) relies mainly on established clinical practice.
 
 ### At the dental practice
 
@@ -173,7 +173,7 @@ Dry socket **always heals**, although it can be very unpleasant. With local trea
 
 1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
 2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63.
-3. Daly BJ, et al. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
+3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
 4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (earlier version, including the chlorhexidine prevention studies).
 5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
 6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.

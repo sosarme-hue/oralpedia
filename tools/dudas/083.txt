@@ -1,49 +1,15 @@
-Lote 083 – Datos que no pude verificar (fármacos 13-16)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; las cifras y referencias proceden de memoria y de las fuentes ya citadas en fichas publicadas de Oralpedia (barniz de flúor, dentífricos, candidiasis, herpes, liquen plano, aftas). No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 083 (fármacos 13-16). Búsquedas usadas en este lote: 1.
 
-13 Fluoruros de uso profesional y doméstico (ES y EN)
-- Cochrane pasta fluorada (Marinho 2003): «74 ensayos» y «24 %» de reducción de superficies cariadas, de memoria.
-- Cochrane Walsh 2019: que las pastas de 440-550 ppm no muestran beneficio claro en dentición permanente, de memoria (redacción simplificada).
-- Cochrane geles (28 %, 28 ensayos) y colutorios (27 %, 37 ensayos): tomadas de la ficha ya publicada de barniz de flúor; no recomprobadas.
-- Ekstrand KR y cols., Caries Res 2013;47:391-8: título, autores, volumen y páginas de memoria.
-- Dosis probablemente tóxica de flúor ~5 mg/kg: cifra clásica (Whitford), no comprobada en fuente concreta.
-- Edades de la pasta de 2.800 ppm (desde 10 años) y 5.000 ppm (desde 16 años): según DBOH/fichas técnicas, de memoria.
-- Inclusión de la pasta fluorada en la lista de medicamentos esenciales de la OMS (2021): de memoria.
-- Límite de 1,5 mg/L en el debate sobre neurotoxicidad y la cifra de fluoración comunitaria: generales.
-- Cobertura NHS (EN): prescripción de 2.800/5.000 ppm por dentistas y médicos de familia del NHS; Reglamento 1223/2009 «retained in UK law»: generales, no comprobados.
-- Concentración del FDP al 38 % (~44.800 ppm) y APF 1,23 %: coherentes con fichas publicadas, no comprobadas en ficha técnica.
+CORREGIDO
+- 15 Antivirales (ES/EN): aclarado que valaciclovir y famciclovir se transforman en aciclovir y penciclovir «respectivamente» (la frase podía leerse como que ambos dan los dos fármacos).
+- 16 Corticoides tópicos (ES/EN): «las guías internacionales no los recomiendan para la prevención [de la mucositis]» se suaviza a «las guías internacionales (MASCC/ISOO 2020) no incluyen ninguna recomendación a favor de usarlos para prevenirla», que es lo comprobable.
 
-14 Antifúngicos orales y tópicos (ES y EN)
-- Recomendaciones IDSA 2016 (Pappas y cols.) para candidiasis orofaríngea (tópico en leve, fluconazol 7-14 días en moderada-grave, itraconazol/posaconazol en refractaria): de memoria.
-- «Ensayos clásicos» de fluconazol frente a nistatina en VIH (p. ej., Pons y cols., Clin Infect Dis 1997): no citado expresamente; sin cifras.
-- Conclusiones de las revisiones Cochrane de Worthington 2010 (absorbidos eficaces para prevenir; nistatina sin beneficio claro): de memoria.
-- Retirada del ketoconazol oral en la UE (EMA, 2013): de memoria; referencia sin URL.
-- Edad mínima del miconazol gel oral en lactantes: no la cifro (remito a ficha técnica).
-- Disponibilidad en España: no comprobé en CIMA si hay anfotericina B oral ni comprimidos mucoadhesivos de miconazol; afirmo que no hay pastillas de clotrimazol para uso oral.
-- Interacción nistatina-clorhexidina (inactivación): conocimiento general.
-- Riesgo teratógeno del fluconazol en dosis altas/prolongadas en el primer trimestre: general, sin cifra.
-- Nomenclatura Nakaseomyces glabratus: de memoria.
-- (EN) Inclusión de nistatina, miconazol gel y fluconazol en el Dental Practitioners' Formulary del Reino Unido y venta en farmacia del miconazol gel: de memoria.
-- URL de NICE CKS «candida-oral»: no comprobada.
+CONFIRMADO
+- Famciclovir 1.500 mg en dosis única para el herpes labial recurrente: pauta autorizada en EE. UU. (ficha de la FDA; eficacia no establecida si se inicia >48 h). La ficha ya dice «según el país», correcto. No se encontró la ficha técnica española en CIMA.
 
-15 Antivirales para el herpes oral (ES y EN)
-- Cifra OMS/James 2020: ~3.700 millones de menores de 50 años con VHS-1 en 2016 (~67 %): de memoria.
-- Spruance 1997 (penciclovir crema, JAMA 1997;277:1374-9): «más de 1.500 adultos» y beneficio de 0,5-1 día, de memoria; autores intermedios no comprobados.
-- Spruance 2002 (aciclovir crema, Antimicrob Agents Chemother 2002;46:2238-43): autores, volumen, páginas y el «medio día» de memoria.
-- Spruance 2003 (valaciclovir un día): reducción de ~1 día, de memoria.
-- Amir 1997 (BMJ): 72 niños, 4 frente a 10 días de lesiones orales, de memoria.
-- Chi 2015 (Cochrane): «32 ensayos» y conclusiones, de memoria.
-- Famciclovir en dosis única: autorizado en EE. UU.; no comprobé si figura en la ficha técnica española.
-- Docosanol: disponibilidad en España no comprobada (redactado como «variable en Europa»).
-- Resistencia al aciclovir <1 % en inmunocompetentes: cifra general de memoria.
-- Qué cremas se dispensan sin receta en España (aciclovir; penciclovir no comprobado).
-- Microangiopatía trombótica con valaciclovir a dosis muy altas en VIH avanzado/trasplante: de memoria.
-
-16 Corticoides tópicos en la mucosa oral (ES y EN)
-- Conclusiones de Lodi 2020 (Cochrane): «certeza baja, reducción del dolor frente a placebo, sin diferencias claras entre corticoides»: de memoria; conviene comprobar la redacción exacta.
-- Tacrolimus tópico con «eficacia comparable en algunos ensayos»: de memoria, sin estudio concreto citado.
-- Clasificación de potencias (fluocinonida 0,05 % alta; clobetasol muy alta): clasificación dermatológica general.
-- Supresión suprarrenal con clobetasol oral prolongado: casos descritos, sin cita concreta.
-- MASCC/ISOO 2020 (Elad y cols.): que no se recomiendan corticoides tópicos para prevenir la mucositis; la referencia está, la recomendación concreta no la comprobé.
-- NICE CKS: comprimidos mucoadhesivos de hidrocortisona y betametasona soluble como enjuague (opciones en aftas): de memoria; URL «lichen-planus» de NICE CKS no comprobada.
-- Que en España se usen mucho fórmulas magistrales (triamcinolona o clobetasol en orabase): conocimiento general, sin fuente.
+SIGUE SIN CONFIRMAR CON BÚSQUEDA (de memoria, coherentes con lo publicado; no se tocaron)
+- 13: Marinho 2003 (74 ensayos, 24 %); Walsh 2019 (440-550 ppm sin beneficio claro en permanentes); geles 28 % y colutorios 27 %; Ekstrand 2013; dosis probablemente tóxica 5 mg/kg; edades de 2.800 y 5.000 ppm; lista de medicamentos esenciales OMS 2021; concentraciones de FDP y APF.
+- 14: recomendaciones IDSA 2016; Cochrane Worthington 2010; retirada del ketoconazol oral (EMA 2013); disponibilidad en España de anfotericina B oral y miconazol mucoadhesivo; Dental Practitioners' Formulary; URL NICE CKS.
+- 15: James 2020 (3.700 millones, 67 %); Spruance 1997, 2002 y 2003; Amir 1997; Chi Cochrane 2015; docosanol en Europa; resistencia <1 %; cremas sin receta en España.
+- 16: redacción exacta de Lodi Cochrane 2020; tacrolimus; potencias; supresión suprarrenal; NICE CKS; fórmulas magistrales.

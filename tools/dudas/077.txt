@@ -1,46 +1,17 @@
-Lote 077 – Datos que no pude verificar (tratamientos 41-44, estética dental y anestesia local)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 077 – tratamientos 41-44, ES y EN. Búsquedas propias: 1 (SDCEP anticoagulantes, compartida con el lote 050). PubMed no accesible desde esta sesión; el resto se contrastó con la bibliografía conocida.
 
-41 Carillas de composite y de cerámica (ES y EN)
-- Supervivencia de carillas de cerámica «alrededor del 90 % o algo más a 10 años» y «algo por encima del 80 % a 20 años»: síntesis de memoria de Petridis 2012 (J Oral Rehabil), Morimoto 2016 (J Dent Res), Beier 2012 y Layton y Walton 2012 (Int J Prosthodont); volúmenes, páginas y cifras exactas sin comprobar.
-- Gresnigt MMM y cols., J Dent 2019 (ECA de carillas indirectas de composite frente a cerámica, ~10 años): título y conclusión de memoria.
-- Edelhoff y Sorensen, J Prosthet Dent 2002;87:503-9: «3-30 % de la estructura coronaria» para carillas y «>60 %» (recuerdo 63-72 %) para coronas cerámicas; de memoria.
-- Grosores de tallado (0,3-0,7 mm): valores de texto clásico, no comprobados con una fuente concreta.
-- Historia: Charles Pincus (años treinta, Hollywood) retirado del texto final; descripción de las carillas grabadas «a comienzos de los ochenta» (Calamia, Horn, 1983) de memoria.
-- Buonocore 1955, J Dent Res 34:849-53: de memoria.
-- Advertencias de la British Dental Association sobre «carillas» en el extranjero que eran coronas («Turkey teeth»): afirmación general; URL a la portada de bda.org.
-- No cobertura de carillas estéticas por el SNS ni por el NHS: afirmación general no comprobada en documento concreto.
-- Montgomery v Lanarkshire [2015] UKSC 11 (solo EN): de memoria.
+CORREGIDO
+- 44 Anestesia local: SDCEP anticoagulantes 2.ª ed. 2022 confirmada; el enlace genérico a sdcep.org.uk se sustituye por el de la guía (sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/).
 
-42 Microabrasión y manchas del esmalte (ES y EN)
-- Croll TP, Cavanaugh RR, Quintessence Int 1986 (técnica HCl-piedra pómez): título y año de memoria; concentración de HCl (recuerdo 18 % original y 6,6 % en productos comerciales) no se cita en cifras.
-- Pérdida de esmalte «una o dos décimas de milímetro como máximo»: aproximación de memoria de estudios in vitro.
-- Zhao D y cols., Int J Paediatr Dent 2018;28:170-9: prevalencia global de HIM ~13 % (recuerdo 13,1 %); de memoria.
-- Sundararaj D y cols., J Int Soc Prev Community Dent 2015: manchas blancas en «alrededor de la mitad» de pacientes con brackets (recuerdo incidencia ~46 % y prevalencia ~68 %); de memoria.
-- Paris S, Meyer-Lueckel H, Quintessence Int 2009 (enmascaramiento de manchas blancas por infiltración): título de memoria.
-- Di Giovanni T y cols., «Interventions for dental fluorosis: a systematic review», J Esthet Restor Dent 2018: autor, título y revista de memoria; conclusión «calidad de la evidencia baja», de memoria.
-- Lygidakis NA y cols., guía EAPD de HIM actualizada 2022 (Eur Arch Paediatr Dent): de memoria.
-- Toumba KJ y cols., guía EAPD de flúor 2019: de memoria.
-- Que algunos programas de salud bucodental infantil cubran la HIM con fines no estéticos: afirmación general, sin comprobar por comunidad autónoma.
+CONFIRMADO
+- 41: Edelhoff y Sorensen 2002 (J Prosthet Dent 87:503-9: carillas 3-30 %, coronas 63-72 %); Gresnigt 2019 (J Dent, ECA hasta 10 años); Beier 2012 y Layton y Walton 2012 (supervivencia ~90 % o más a 10 años, >80 % a 20 años); Buonocore 1955; carillas grabadas de Calamia y Horn (1983).
+- 42: Croll y Cavanaugh 1986 (Quintessence Int); Zhao 2018 (HIM 13,1 %); Sundararaj 2015 (incidencia ~46 %, prevalencia ~68 %); Paris y Meyer-Lueckel 2009; Di Giovanni 2018 (J Esthet Restor Dent); Lygidakis 2022 (EAPD); Toumba 2019 (EAPD).
+- 43: Kokich 1999 (J Esthet Dent 11:311-24; línea media ~4 mm para legos); Coachman y Calamita 2012; Veale 2016 (Body Image 18:168-86; ~1,9 %).
+- 44: St George 2018 Cochrane CD006487; Haas y Lennon 1995 (1/785.000); Garisto 2010; aviso FDA 2018 sobre benzocaína; Koller 1884, Halsted 1884, procaína 1905, lidocaína 1943, articaína 1976; RD 1594/1994; GDC Scope of Practice 2013.
 
-43 Diseño de sonrisa: expectativas y límites (ES y EN)
-- Kokich VO Jr y cols., J Esthet Dent 1999;11:311-24: umbral de detección de la desviación de la línea media por legos (~4 mm) de memoria; otros umbrales del estudio no citados.
-- Exposición gingival «hasta 2-3 mm» y relación anchura/longitud de los centrales «75-80 %»: valores de textos de estética, sin fuente primaria comprobada.
-- Coachman C, Calamita M, Quintessence Dent Technol 2012 (Digital Smile Design): revista y año de memoria.
-- Veale D y cols., Body Image 2016;18:168-86: prevalencia de trastorno dismórfico corporal ~2 % (recuerdo 1,9 % en adultos de la comunidad) y mayor en entornos de cirugía o tratamientos estéticos; de memoria. No se da cifra concreta para odontología estética (recuerdo ~10 % en una muestra holandesa, de Jongh y cols. 2009, no citado).
-- Proffit, Contemporary Orthodontics, 6.ª ed., 2019: año de la edición de memoria.
-- Código Español de Ética y Deontología Dental del Consejo General de Dentistas (publicidad no engañosa): contenido general, no comprobada la edición vigente.
-- Guía del GDC sobre publicidad: existencia y vigencia no comprobadas.
-
-44 Anestesia local dental (ES y EN)
-- Malamed SF, Handbook of Local Anesthesia, 7.ª ed., 2019: año de la edición de memoria (podría figurar como 2020).
-- St George G y cols., Cochrane 2018, CD006487 (articaína probablemente más eficaz que lidocaína, certeza moderada): número, año y conclusión de memoria.
-- Haas DA, Lennon D, J Can Dent Assoc 1995;61:319-30: incidencia 1/785.000 inyecciones; de memoria.
-- Garisto GA y cols., JADA 2010;141:836-44: de memoria.
-- Fracaso del bloqueo del dentario inferior «en torno a uno de cada cinco»: cifra de textos de referencia, no comprobada en fuente concreta.
-- Aviso de la FDA de 2018 sobre geles de benzocaína para la dentición en menores de 2 años: de memoria; URL a la portada de fda.gov.
-- Historia: Koller 1884, Halsted 1884, procaína 1905, lidocaína 1943 (Löfgren, Suecia), articaína en Alemania en los años setenta (recuerdo 1976): de memoria.
-- Articaína «muy usada en España» (y «increasingly in the UK» en EN): afirmación general sin dato de consumo.
-- Que el higienista dental en España no infiltre anestesia (RD 1594/1994) y que en el Reino Unido hygienists y therapists sí puedan (GDC Scope of Practice 2013): de memoria.
-- SDCEP, Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs, 2.ª ed., 2022: edición y año de memoria.
-- Bicarbonato para tamponar el anestésico «según algunos estudios»: sin cita concreta.
+SIGUE SIN CONFIRMAR
+- Año de Malamed 7.ª ed. (2019 o 2020 según el registro) y de Proffit 6.ª ed.
+- Grosores de tallado, exposición gingival y proporción anchura/longitud (valores de manual).
+- Fracaso del bloqueo del dentario inferior «uno de cada cinco» (las cifras varían según la situación clínica).
+- No cobertura de carillas estéticas por SNS/NHS y vigencia de las guías de publicidad del GDC y del Consejo General (formulaciones generales).

@@ -96,7 +96,7 @@ Tests, **only when they change management**:
 
 ## Treatment
 
-The aims are to **reduce pain, restore function** and give people tools to manage flare-ups. Most cases improve with **conservative, reversible** measures. A clinical practice guideline published in the *BMJ* (Busse and colleagues, 2023) on chronic TMD pain recommends prioritising therapies such as **cognitive behavioural therapy**, **supervised exercise** and **manual therapy** with a physiotherapist, and **advises against irreversible interventions**.
+The aims are to **reduce pain, restore function** and give people tools to manage flare-ups. Most cases improve with **conservative, reversible** measures. A clinical practice guideline published in the *BMJ* (Busse and colleagues, 2023) on chronic TMD pain recommends prioritising therapies such as **cognitive behavioural therapy**, **supervised exercise** and **manual therapy** with a physiotherapist, and **advises against irreversible interventions**. The same guideline makes conditional recommendations **against** some widely used reversible measures in chronic pain, such as occlusal splints, arthrocentesis and low-level laser therapy.
 
 ### 1. Education and self-care
 
@@ -123,7 +123,7 @@ Mobility and stretching exercises, coordination exercises, manual and trigger-po
 
 ### 5. Splints
 
-**[Occlusal splints](../../tratamientos/ferulas-de-descarga/)** (stabilisation splints covering the whole arch, mostly worn at night) may help some people, especially with sleep bruxism, although reviews show **modest and uncertain** benefits on pain compared with other measures (Riley and colleagues, *Br Dent J*, 2020). They should be **reversible**, made and monitored by a dentist. Splints that cover only some teeth, or that reposition the jaw for long periods, can **move teeth** and change the bite.
+**[Occlusal splints](../../tratamientos/ferulas-de-descarga/)** (stabilisation splints covering the whole arch, mostly worn at night) may help some people, especially with sleep bruxism, although reviews show **modest and uncertain** benefits on pain compared with other measures (Riley and colleagues, *Br Dent J*, 2020); the 2023 *BMJ* guideline makes a conditional recommendation against their use for chronic TMD pain. They should be **reversible**, made and monitored by a dentist. Splints that cover only some teeth, or that reposition the jaw for long periods, can **move teeth** and change the bite.
 
 ### 6. What is not recommended
 

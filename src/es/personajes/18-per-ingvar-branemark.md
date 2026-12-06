@@ -19,7 +19,7 @@ rel: historia/la-osteointegracion-y-los-implantes-modernos, tratamientos/implant
 
 ## Quién fue
 
-**Per-Ingvar Brånemark** nació el **3 de mayo de 1929** en **Karlskrona**, en el sur de Suecia. Estudió medicina en la **Universidad de Lund**, donde se doctoró con una tesis sobre la microcirculación de la médula ósea observada en animales vivos. A principios de los años sesenta se trasladó a la **Universidad de Gotemburgo**, donde dirigió el laboratorio de biología experimental y fue catedrático de anatomía.
+**Per-Ingvar Brånemark** nació el **3 de mayo de 1929** en **Karlshamn**, en el sur de Suecia. Estudió medicina en la **Universidad de Lund**, donde se doctoró con una tesis sobre la microcirculación de la médula ósea observada en animales vivos. A principios de los años sesenta se trasladó a la **Universidad de Gotemburgo**, donde dirigió el laboratorio de biología experimental y fue catedrático de anatomía.
 
 Conviene subrayar algo que sorprende a muchos pacientes: **Brånemark no era dentista**, sino médico investigador. Su interés inicial no eran los dientes, sino cómo se cura el hueso y cómo circula la sangre en él.
 

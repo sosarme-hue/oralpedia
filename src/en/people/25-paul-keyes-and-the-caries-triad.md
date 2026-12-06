@@ -1,7 +1,7 @@
 ---
 title: Paul Keyes and the caries triad
 desc: The American researcher who showed in hamsters in 1960 that tooth decay is an infectious, transmissible disease, and who drew the three overlapping circles (tooth, bacteria and sugars) still used to teach how caries begins.
-vida: 20th century
+vida: 1917–2017
 pais: United States
 campo: Dentistry, cariology, experimental research
 aporte: Showed that caries needs bacteria and summed it up in three circles: host, microbiota and diet
@@ -19,7 +19,7 @@ rel: enfermedades/caries-dental, boca-y-salud/microbioma-oral-y-biofilm, boca-y-
 
 ## Who he was
 
-**Paul H. Keyes** was an American dentist who spent much of his career at the **National Institute of Dental Research (NIDR)**, created in 1948 within the US National Institutes of Health. In the 1950s it was one of the world's leading cariology laboratories; the microbiologist **Robert J. Fitzgerald** also worked there.
+**Paul H. Keyes** (New York, 1917 – 2017) was an American dentist, trained at the University of Pennsylvania and on the Harvard faculty until 1954, who spent much of his career at the **National Institute of Dental Research (NIDR)**, created in 1948 within the US National Institutes of Health. In the 1950s it was one of the world's leading cariology laboratories; the microbiologist **Robert J. Fitzgerald** also worked there.
 
 The underlying question was an old one. In the late nineteenth century [Willoughby D. Miller](../willoughby-d-miller/) had proposed that bacteria ferment sugars and produce acids that dissolve enamel, but he thought any acid-producing bacterium could do this, and many dentists still saw caries as a matter of "weak teeth" or heredity. In 1924 the British researcher J. K. Clarke had isolated *Streptococcus mutans* from human caries, a finding largely forgotten for forty years. In the mid-1950s Frank Orland's group in Chicago showed that **germ-free** rats did not get caries even on a very sugary diet. What remained was to prove that caries **could be transmitted** and which bacteria caused it.
 

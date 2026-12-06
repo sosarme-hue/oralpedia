@@ -137,6 +137,6 @@ Los anestésicos dentales son **medicamentos autorizados por la AEMPS**, cuyas f
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de articaína, lidocaína, mepivacaína y prilocaína](https://cima.aemps.es/).
 7. General Dental Council. [Scope of Practice](https://www.gdc-uk.org/). 2013 (vigente).
 8. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla la Ley 10/1986 que regula la profesión de odontólogo, protésico e higienista dental. *BOE*. 1994.
-9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/). 2.ª ed., 2022.
+9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2.ª ed., 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

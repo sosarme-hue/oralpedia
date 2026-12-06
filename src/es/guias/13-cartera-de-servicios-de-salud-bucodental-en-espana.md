@@ -21,7 +21,7 @@ rel: boca-y-salud/salud-oral-en-espana-encuestas-y-cartera-de-servicios, higiene
 
 En España, la sanidad pública define sus prestaciones en una **cartera de servicios comunes**, aprobada por el **Ministerio de Sanidad** con el acuerdo del **Consejo Interterritorial del SNS**. La norma de base es el **Real Decreto 1030/2006**, de 15 de septiembre, que sustituyó al Real Decreto 63/1995. La atención a la salud bucodental figura en el **anexo II (atención primaria), apartado 9**. Las comunidades autónomas la prestan con sus propios medios y pueden añadir una **cartera complementaria** con fondos propios.
 
-Durante casi dos décadas el apartado 9 fue muy limitado para los adultos (urgencias, extracciones, revisión de la mucosa) y las prestaciones infantiles variaban mucho de una comunidad a otra. En **2022** el Ministerio y las comunidades aprobaron el **Plan para la ampliación de la cartera común de servicios de salud bucodental**, con financiación finalista en los Presupuestos Generales del Estado y un despliegue por fases que empezaba por la población infantil.
+Durante casi dos décadas el apartado 9 fue muy limitado para los adultos (urgencias, extracciones, revisión de la mucosa) y las prestaciones infantiles variaban mucho de una comunidad a otra. El **15 de junio de 2022** el Pleno del Consejo Interterritorial aprobó el **Plan para la ampliación de la cartera común de servicios de salud bucodental**, con financiación finalista en los Presupuestos Generales del Estado (unos 44 millones de euros en 2022 y 68 millones repartidos en 2023) y un despliegue por fases que empezaba por la población infantil.
 
 ## Edición vigente
 
@@ -107,7 +107,7 @@ La ampliación no cubre a los **adultos sin condiciones especiales** ni a las **
 1. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE núm. 222, de 16 de septiembre de 2006.
 2. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE núm. 147, de 18 de junio de 2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
 3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE núm. 115, de 13 de mayo de 2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9277).
-4. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022.
+4. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022. [Nota de prensa del 15 de junio de 2022](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=5783).
 5. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
 6. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
 7. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Ginebra: OMS; 2024.

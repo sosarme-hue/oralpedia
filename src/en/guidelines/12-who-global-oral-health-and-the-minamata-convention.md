@@ -12,7 +12,7 @@ rel: boca-y-salud/la-salud-oral-en-el-mundo, tratamientos/amalgama-de-plata-uso-
 
 - **What they are:** Two international frameworks. First, the **World Health Organization (WHO)** documents that make oral health a public health priority: resolution **WHA74.5** (2021), the **Global Oral Health Status Report** (2022) and the **global strategy and action plan 2023-2030**. Second, the **Minamata Convention on Mercury** (2013), a United Nations environmental treaty that regulates, among other things, **dental amalgam**.
 - **Why they matter:** Oral diseases affect around **3.5 billion people** (WHO, 2022) and are the most common non-communicable diseases. Minamata has driven the shift towards **mercury-free fillings** and caries prevention.
-- **What they recommend:** Integrating oral health into **primary care** and **universal health coverage**, reducing **sugar**, ensuring access to **fluoride**, building teams that include dental hygienists and therapists, and phasing down amalgam. In the European Union, amalgam has been banned since **1 January 2025** except where strictly necessary for medical reasons.
+- **What they recommend:** Integrating oral health into **primary care** and **universal health coverage**, reducing **sugar**, ensuring access to **fluoride**, building teams that include dental hygienists and therapists, and phasing down amalgam, which the Minamata Convention agreed in 2025 to phase out worldwide by **2034**. In the European Union, amalgam has been banned since **1 January 2025** except where strictly necessary for medical reasons.
 - **When to get help:** These documents guide policy, not individual treatment. If you have amalgam fillings in good condition, **there is no need to remove them**; see your dentist if they break or hurt.
 
 *This text summarises international documents for educational purposes. It does not replace individual assessment by a professional.*
@@ -73,7 +73,7 @@ The **Minamata Convention on Mercury** is named after the Japanese bay where, in
 |---|---|
 | Original text (2013) | **Phase-down**: each country adopts at least two of nine measures, such as national caries prevention targets, promotion of mercury-free alternatives, professional training, encapsulated amalgam only and good environmental practice (amalgam separators) |
 | COP-4 (2022) | Exclude amalgam in **primary teeth, under-15s and pregnant or breastfeeding women**, unless clinically necessary |
-| Later conferences | Debate on a global date for complete phase-out |
+| COP-6 (Geneva, November 2025) | Amendment to Annex A setting **2034** as the global phase-out date: after that, manufacture, import and export of dental amalgam will no longer be allowed; phase-down measures apply until then |
 
 ### The European Union, Spain and the UK
 

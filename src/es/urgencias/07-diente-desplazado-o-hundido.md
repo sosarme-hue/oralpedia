@@ -107,7 +107,7 @@ La guía de la **IADT 2020** para fracturas y luxaciones (Bourguignon y colabora
 - En **extrusiones y luxaciones laterales** de dientes maduros, la endodoncia también es probable, pero se decide en el seguimiento según los signos de necrosis.
 - En los dientes **inmaduros**, la pulpa puede **revascularizarse**; se vigila de cerca y solo se trata si aparecen signos de necrosis o infección.
 
-Un estudio clásico (Andreasen y Pedersen, *Endodontics & Dental Traumatology*, 1985) sobre casi 400 dientes permanentes luxados describió que la necrosis pulpar aumentaba con la gravedad: era rara en la **concusión** (en torno al 3 %) y la **subluxación** (6 %), más frecuente en la **extrusión** (26 %) y la **luxación lateral** (58 %), y muy frecuente en la **intrusión** (85 %), sobre todo con raíz madura.
+Un estudio clásico (Andreasen y Pedersen, *Endodontics & Dental Traumatology*, 1985) sobre 637 dientes permanentes luxados de 400 pacientes, seguidos hasta 10 años, describió que la necrosis pulpar aumentaba con la gravedad (cifras aproximadas): era rara en la **concusión** (en torno al 3 %) y la **subluxación** (6 %), más frecuente en la **extrusión** (26 %) y la **luxación lateral** (58 %), y muy frecuente en la **intrusión** (85 %), sobre todo con raíz madura.
 
 ### Otras medidas
 

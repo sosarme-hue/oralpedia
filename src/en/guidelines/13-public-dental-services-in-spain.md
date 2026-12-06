@@ -21,7 +21,7 @@ rel: boca-y-salud/salud-oral-en-espana-encuestas-y-cartera-de-servicios, higiene
 
 In Spain the public health system defines its benefits in a **common services portfolio**, approved by the **Ministry of Health** with the agreement of the **Interterritorial Council of the SNS**. The core regulation is **Royal Decree 1030/2006** of 15 September, which replaced Royal Decree 63/1995. Oral health care appears in **annex II (primary care), section 9**. The autonomous communities deliver it with their own resources and may add a **supplementary portfolio** funded by themselves.
 
-For almost two decades section 9 offered adults very little (acute care, extractions, mucosal examination) and children's benefits varied widely from region to region. In **2022** the Ministry and the regions approved the **Plan to expand the common oral health services portfolio**, with ring-fenced funding in the national budget and a phased roll-out starting with children.
+For almost two decades section 9 offered adults very little (acute care, extractions, mucosal examination) and children's benefits varied widely from region to region. On **15 June 2022** the plenary of the Interterritorial Council approved the **Plan to expand the common oral health services portfolio**, with ring-fenced funding in the national budget (about €44 million in 2022 and €68 million distributed in 2023) and a phased roll-out starting with children.
 
 ## Current edition
 
@@ -108,7 +108,7 @@ The expansion does not cover **adults without special conditions** or **older pe
 1. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE no. 222, 16 September 2006.
 2. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE no. 147, 18 June 2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
 3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE no. 115, 13 May 2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9277).
-4. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022.
+4. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022. [Press release, 15 June 2022](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=5783) (in Spanish).
 5. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
 6. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
 7. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Geneva: WHO; 2024.

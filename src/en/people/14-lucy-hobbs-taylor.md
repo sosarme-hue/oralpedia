@@ -13,13 +13,13 @@ rel: personajes/chapin-harris-y-horace-hayden, historia/la-odontologia-en-espana
 **In brief**
 
 - **Who she was:** Lucy Beaman Hobbs Taylor (1833–1910), an American dentist.
-- **What she did:** on **21 February 1866** she graduated from the **Ohio College of Dental Surgery** in Cincinnati and became the **first woman in the world with a university degree in dentistry** (Doctor of Dental Surgery, DDS).
+- **What she did:** in **February 1866** she graduated from the **Ohio College of Dental Surgery** in Cincinnati and became the **first woman in the world with a university degree in dentistry** (Doctor of Dental Surgery, DDS).
 - **How she did it:** after being refused by medical and dental schools, she trained as an apprentice, opened a practice and won the trust of her patients and of the Iowa dental society, which backed her entry to the college.
 - **Why it matters:** she opened the door to a profession that today, in Spain and many other countries, is practised mostly by women.
 
 ## Who she was
 
-**Lucy Beaman Hobbs** was born on **14 March 1833** in **Franklin County**, in the north of **New York State**, into a large family. She was orphaned as a child. She studied at a girls' seminary and worked for about ten years as a **schoolteacher** in Brooklyn (Michigan), one of the few occupations then considered acceptable for an educated woman.
+**Lucy Beaman Hobbs** was born on **14 March 1833** in **Constable**, **Franklin County**, in the north of **New York State**, into a large family. She was orphaned as a child. She studied at a girls' seminary and worked for about ten years as a **schoolteacher** in Brooklyn (Michigan), one of the few occupations then considered acceptable for an educated woman.
 
 Her real calling was medicine. Around **1859** she moved to **Cincinnati (Ohio)** and tried to enrol at a medical school, which refused her because she was a woman. One of its professors agreed to teach her privately and suggested **dentistry**, then a young profession (the world's first dental college, the Baltimore College of Dental Surgery, had been founded in 1840; see [Chapin Harris and Horace Hayden](../chapin-harris-y-horace-hayden/)).
 
@@ -40,7 +40,7 @@ In **1865** the **Iowa State Dental Society** admitted her as a member, which wa
 | 1861 | Refused by the Ohio College of Dental Surgery; trains with Samuel Wardle and opens a practice |
 | 1862–1865 | Practises in Iowa (Bellevue and McGregor) |
 | 1865 | Admitted to the Iowa State Dental Society |
-| 21 February 1866 | Graduates as a **DDS**: the first woman with a university degree in dentistry |
+| February 1866 | Graduates as a **DDS**: the first woman with a university degree in dentistry |
 | 1867 | Marries James Myrtle Taylor; they settle in **Lawrence (Kansas)** |
 | 1910 | Dies in Lawrence on 3 October |
 
@@ -70,7 +70,7 @@ Today women are the **majority of registered dentists in Spain** and of dental s
 
 ## Sources
 
-1. Kansas Historical Society. Kansapedia: [Lucy Hobbs Taylor](https://www.kshs.org/kansapedia).
+1. Kansas Historical Society. Kansapedia: [Lucy Hobbs Taylor](https://www.kshs.org/kansapedia/lucy-hobbs-taylor/15500).
 2. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
 3. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.
 4. American Dental Association. [History of dentistry: women in the profession](https://www.ada.org/).

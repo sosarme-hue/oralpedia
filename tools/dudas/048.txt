@@ -1,44 +1,16 @@
-Lote 048 — datos que no pude verificar (sin búsquedas web: el cupo compartido de búsquedas estaba agotado; todo procede de conocimiento previo y debe contrastarse)
+Verificado con búsqueda el 6-12-2026
+Lote 048 (enfermedades 117-120). Búsquedas usadas en este lote: 2 (una compartida con el lote 057 sobre las guías IADT).
 
-117 Dolor dental que no viene del diente / Toothache that doesn't come from the tooth
-- Nixdorf DR et al., J Endod 2010;36(9):1494-8: cifra de ~3 % de dolor no odontogénico persistente tras endodoncia y paginación.
-- Yatani H et al., J Oral Rehabil 2014;41(11):843-52: que concluya que el dolor miofascial es la causa no odontogénica más frecuente; paginación.
-- Kreiner M et al., JADA 2007;138(1):74-9: proporciones (no di cifras; solo «minoría» con dolor craneofacial como único síntoma).
-- ICOP, Cephalalgia 2020;40(2):129-221: paginación.
-- Bendtsen L et al., guía EAN de neuralgia del trigémino, Eur J Neurol 2019;26(6):831-49: paginación.
-- Okeson, Bell's Oral and Facial Pain 7.ª ed. 2014; Burket's Oral Medicine 13.ª ed. 2021 (editor y año).
-- Cefalea en racimos 15-180 min (criterio ICHD-3, verificar).
+Corregido
+- 117 Dolor dental que no viene del diente (ES/EN): Yatani H y cols., J Oral Rehabil 2014;41(11):843-52 existe (doi:10.1111/joor.12208), pero su resumen no dice que el dolor miofascial sea la causa más frecuente: clasifica la odontalgia no odontogénica en ocho categorías (encabezadas por el dolor miofascial) y concluye que deben evitarse tratamientos dentales innecesarios. Se reformuló la frase en las dos versiones.
 
-118 Halitosis
-- Silva MF et al., Clin Oral Investig 2018;22(1):47-55: prevalencia combinada ~31,8 % (escribí «cercana al 32 %» / «en torno al 30 %»).
-- Quirynen M et al., J Clin Periodontol 2009;36(11):970-5 (serie de ~2.000 pacientes): revista, paginación y reparto de causas (no di porcentajes concretos).
-- «Alrededor de 8 de cada 10 casos» de origen oral: cifra habitual en la literatura, no comprobada con una fuente concreta.
-- Seemann R et al., J Breath Res 2014;8(1):017101.
-- Kumbargere Nagraj S et al., Cochrane 2019;12:CD012213 (conclusiones de evidencia baja/muy baja).
-- Outhouse TL et al., Cochrane 2006;(2):CD005519.
-- Yaegaki K, Coil JM, J Can Dent Assoc 2000;66(5):257-61; Rosenberg M, McCulloch CA, J Periodontol 1992;63(9):776-82; Tangerman A, Winkel EG, J Breath Res 2010;4(1):017003: referencias bibliográficas sin comprobar.
+Confirmado
+- 120: guías IADT 2020, Dent Traumatol 2020;36(4): Bourguignon 314-30, Fouad 331-42, Day 343-59 (y Levin 309-13). No se encontró una actualización posterior de la IADT.
+- 117: cita bibliográfica de Yatani 2014 (autores, volumen, páginas).
 
-119 Ronquido y apnea del sueño / Snoring and sleep apnoea
-- Benjafield AV et al., Lancet Respir Med 2019;7(8):687-98: 936 millones (IAH ≥ 5) y 425 millones (IAH ≥ 15), adultos de 30-69 años, 16 países.
-- Mediano O et al., Documento internacional de consenso sobre AOS, Arch Bronconeumol 2022;58(1):52-68 (coordinación SEPAR).
-- Ramar K et al., guía AASM/AADSM, J Clin Sleep Med 2015;11(7):773-827.
-- NICE NG202 (2021): que contemple los dispositivos de avance mandibular (no detallé en qué escalón).
-- Phillips CL et al., Am J Respir Crit Care Med 2013;187(8):879-87 (resultados similares CPAP vs dispositivo).
-- Durán J et al., Am J Respir Crit Care Med 2001;163(3):685-9 (estudio de Vitoria); Heinzer R et al., HypnoLaus, Lancet Respir Med 2015;3(4):310-8; Marklund M et al., JAMA Intern Med 2015;175(8):1278-85; Chung F et al., Chest 2016;149(3):631-8; McEvoy RD et al., SAVE, NEJM 2016;375(10):919-31: referencias sin comprobar.
-- Tirzepatida: aprobación FDA para AOS moderada-grave con obesidad en diciembre de 2024 (SURMOUNT-OSA, Malhotra A et al., NEJM 2024;391(13):1193-205). Situación en la EMA/España/MHRA no comprobada (se remite a CIMA/EMA/MHRA).
-- Directiva 2014/85/UE sobre AOS y permiso de conducir y su incorporación en España; en la versión inglesa, la obligación de notificar a la DVLA.
-- Pico de AOS infantil entre 2 y 8 años (cifra habitual, no comprobada).
-
-120 Lesiones dentales en el deporte / Sports-related dental injuries
-- Petti S, Glendor U, Andersson L, Dent Traumatol 2018;34(2):71-86: 15,2 % (permanente), 22,7 % (temporal), incidencia ~2,82/100 personas-año, >1.000 millones.
-- Petti S, Dent Traumatol 2015;31(1):1-8: que el resalte aumentado «aproximadamente duplique» el riesgo.
-- Proporción de traumatismos atribuidos al deporte («entre una de cada diez y una de cada tres»): rango aproximado, no comprobado con una fuente concreta.
-- Knapik JJ et al., Sports Med 2007;37(2):117-44: riesgo 1,6-1,9 veces mayor sin protector.
-- Guías IADT 2020 (Levin, Bourguignon, Fouad, Day; Dent Traumatol 2020;36(4)): paginación; duración de ferulización (avulsión ~2 semanas; fractura radicular ~4 semanas; luxaciones 2-4 semanas) y la recomendación sobre antibióticos sistémicos en la avulsión (dejado como «según la guía»).
-- Calendario de revisiones (semanas, 3 y 6 meses, 1 año y anual al menos 5 años) en lesiones graves.
-- Patricios JS et al., consenso de Ámsterdam 2022, Br J Sports Med 2023;57(11):695-711: que no haya pruebas suficientes de que el protector bucal prevenga la conmoción.
-- Que la FDI y la ADA recomienden protectores bucales en deportes de contacto y de riesgo (sin citar documentos concretos).
-- Versión inglesa: mención a que las Children's Dental Health Surveys del Reino Unido registraron traumatismos en los dientes anteriores de una minoría notable de niños (sin cifra).
-- Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth, 5.ª ed. 2018.
-
-Nota general: las cuatro fichas españolas miden unas 2.700-2.850 palabras (recuento por espacios, sin URL), por encima del máximo de 2.500 de la guía; las inglesas, unas 2.600-2.700.
+Sigue sin confirmar (no buscado por cupo)
+- Nixdorf 2010 (~3 %), Kreiner 2007, ICOP 2020, Bendtsen 2019, ediciones de Okeson y Burket.
+- 118: Silva 2018 (31,8 %), Quirynen 2009, «8 de cada 10» de origen oral, Seemann 2014, Cochrane Kumbargere Nagraj 2019 y Outhouse 2006, Yaegaki 2000, Rosenberg 1992, Tangerman 2010.
+- 119: Benjafield 2019 (936 y 425 millones), Mediano 2022, Ramar 2015, NG202, Phillips 2013, Durán 2001, Heinzer 2015, Marklund 2015, Chung 2016, SAVE; tirzepatida (FDA diciembre de 2024; situación EMA/MHRA remitida a la fuente); Directiva 2014/85/UE; pico de AOS infantil 2-8 años.
+- 120: Petti 2018 y 2015, proporción atribuida al deporte, Knapik 2007, duraciones de ferulización, calendario de revisiones, consenso de Ámsterdam 2022, posicionamientos FDI/ADA sobre protectores, Andreasen 5.ª ed.
+- Extensión de las fichas por encima del máximo de la guía (no modificada: el encargo de verificación pide no acortar).

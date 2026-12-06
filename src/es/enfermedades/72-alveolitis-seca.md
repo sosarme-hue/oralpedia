@@ -84,7 +84,7 @@ Es **clínico**: el dentista lo reconoce por la historia (extracción reciente, 
 
 ## Tratamiento
 
-El objetivo es **aliviar el dolor** mientras el alveolo cicatriza. La **revisión Cochrane** sobre el tratamiento de la alveolitis seca (Daly y colaboradores, actualizada en 2022) concluyó que la evidencia sobre los distintos apósitos y productos es **de baja o muy baja calidad**, por lo que las guías (como la del SDCEP escocés sobre problemas dentales agudos, 2013) se basan sobre todo en la práctica clínica habitual.
+El objetivo es **aliviar el dolor** mientras el alveolo cicatriza. La **revisión Cochrane** sobre el tratamiento y la prevención de la alveolitis seca (Daly y colaboradores, actualizada en 2022) concluyó que la evidencia sobre los distintos apósitos y productos es **de baja o muy baja calidad**, por lo que las guías (como la del SDCEP escocés sobre problemas dentales agudos, 2013) se basan sobre todo en la práctica clínica habitual.
 
 ### En la consulta
 
@@ -173,7 +173,7 @@ La alveolitis seca **se cura siempre**, aunque puede ser muy molesta. Con la cur
 
 1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
 2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63.
-3. Daly BJ, et al. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
+3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
 4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (versión anterior, con los estudios de prevención con clorhexidina).
 5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
 6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.

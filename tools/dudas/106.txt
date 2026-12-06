@@ -1,28 +1,18 @@
-Lote 106 – Datos que no pude verificar (preguntas frecuentes 05-08)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Las cifras y referencias proceden de memoria y se han alineado con las fichas ya existentes de Oralpedia (tratamientos/blanqueamiento-dental, extraccion-de-las-muelas-del-juicio, implantes-dentales, puentes-fijos, protesis-parcial-removible y boca-y-salud-general/salud-oral-en-el-embarazo), que tampoco he podido contrastar ahora. Ningún DOI citado. Las URL son portadas de dominio o las mismas que ya usan esas fichas.
+Verificado con búsqueda el 6-12-2026
+Lote 106 (preguntas frecuentes 05-08). Búsquedas usadas en este lote: 1 (cupo total del encargo agotado: 20). WebFetch no disponible en la sesión.
 
-05 ¿Es malo el blanqueamiento dental? (ES y EN)
-- Directiva 2011/84/UE: páginas L283:36-8 tomadas de la ficha de tratamiento; no comprobadas.
-- Que el Reino Unido mantenga los mismos límites (0,1 %/6 %, no a menores de 18) tras el Brexit y la existencia/título de la «Position statement on tooth whitening» del General Dental Council: de memoria; la GDC no figura en la lista de fuentes de la guía (citada sin enlace).
-- Frecuencia de sensibilidad descrita de forma cualitativa («una parte importante»), sin cifra, porque no pude comprobar porcentajes.
-- Referencias He 2012, Brooks 2017, Joiner 2006, Hasson 2006, SCCP 2007: datos bibliográficos copiados de la ficha de tratamiento, no verificados.
+CORREGIDO
+- Nada que corregir en lo verificado.
 
-06 ¿Hay que quitar siempre las muelas del juicio? (ES y EN)
-- NICE TA1 (2000) sigue vigente y su criterio de pericoronaritis (un primer episodio no es indicación salvo que sea grave; dos o más sí): de memoria.
-- Conclusiones de Ghaeminia 2020 (Cochrane) y de Renton 2005 sobre coronectomía: de memoria.
-- Papel nulo o escaso de las muelas del juicio en el apiñamiento incisivo: consenso conocido, no comprobado con fuente concreta en la ficha.
-- Posición de la AAOMS (white paper sobre terceros molares): sin título ni año exactos.
-- Indicación «antes de antirresortivos a dosis altas / radioterapia / cirugía ortognática»: criterio clínico general, sin cita específica.
+CONFIRMADO CON BÚSQUEDA
+- 06 NICE TA1 («Guidance on the extraction of wisdom teeth», marzo de 2000): un primer episodio de pericoronaritis no justifica la extracción salvo que sea especialmente grave; el segundo o posteriores sí. Pasó a la lista estática en 2003 y sigue publicada (reimpresión de 2023).
 
-07 ¿Implante, puente o dentadura? (ES y EN)
-- Supervivencias (implante ~95 % a 10 años; puente ~89 % a 10 años; PPR: mitad en uso a 10 años en Vermeulen 1996; periimplantitis 22 % en Derks y Tomasi 2015): tomadas de las fichas de tratamiento, no reverificadas.
-- Cobertura del SNS (implantes solo en procesos oncológicos y malformaciones congénitas): de las fichas existentes; no comprobado en el texto vigente.
-- Reino Unido: puentes y dentaduras en la banda 3 del NHS e implantes solo excepcionalmente: de memoria.
+COHERENTE CON CONOCIMIENTO PREVIO, NO BUSCADO (se deja como está)
+- 05 Directiva 2011/84/UE (0,1 % / 6 % de peróxido de hidrógeno; no a menores de 18) y su mantenimiento en el Reino Unido.
+- 08 Advertencia FDA de octubre de 2020 sobre AINE a partir de la semana 20; atención dental gratuita del NHS durante el embarazo y 12 meses tras el parto.
 
-08 ¿Puedo ir al dentista embarazada? (ES y EN)
-- Gingivitis del embarazo 60-75 % (ACOG 2013) y vigencia «reafirmada» de la Committee Opinion 569: de memoria/ficha existente.
-- Contenido exacto de la ampliación de la cartera de 2022 para embarazadas (flúor tópico y tartrectomía): de la ficha existente, no comprobado en el documento del Ministerio.
-- Restricción de AINE desde la semana 20 (advertencias FDA 2020 / EMA-AEMPS) y contraindicación en el tercer trimestre: de memoria; no cito la nota de seguridad concreta.
-- Gratuidad del NHS dental durante el embarazo y 12 meses tras el parto con certificado de exención: de memoria.
-- Recomendación de esperar «alrededor de una hora» para cepillarse tras vomitar: consejo habitual, sin fuente concreta.
-- No mencioné la recomendación ADA de 2023-2024 de abandonar los delantales plomados y collarines tiroideos porque no pude verificar la referencia.
+SIGUE SIN CONFIRMAR
+- 05 Páginas de la Directiva; título del posicionamiento del GDC; He 2012, Brooks 2017, Joiner 2006, Hasson 2006, SCCP 2007.
+- 06 Ghaeminia 2020 y Renton 2005 (conclusiones); white paper de la AAOMS; indicaciones previas a antirresortivos/radioterapia.
+- 07 Supervivencias (implante ~95 % y puente ~89 % a 10 años, Vermeulen 1996, Derks y Tomasi 2015); cobertura de implantes en el SNS; bandas del NHS.
+- 08 ACOG 2013 (60-75 %) y su vigencia; contenido de la ampliación de cartera 2022 para embarazadas; nota concreta de EMA/AEMPS sobre AINE; recomendación ADA sobre delantales plomados (no se añadió).

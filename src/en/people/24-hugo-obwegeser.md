@@ -19,9 +19,9 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/deformidades-dentofaciales, 
 
 ## Who he was
 
-**Hugo Obwegeser** was born in **1920** in **Hohenems**, in the Austrian state of Vorarlberg, close to the Swiss border. He studied **medicine and dentistry**, the dual training that maxillofacial surgery requires in Europe. He trained under **Richard Trauner** at the maxillofacial surgery clinic in **Graz**, one of the great centres of the specialty in the German-speaking world, and completed his training in the **United Kingdom**, among the British plastic surgeons who had treated the war wounded, including **Sir Harold Gillies**.
+**Hugo Obwegeser** was born on **21 October 1920** in **Hohenems**, in the Austrian state of Vorarlberg, close to the Swiss border. He studied **medicine and dentistry**, the dual training that maxillofacial surgery requires in Europe. He trained under **Richard Trauner** at the maxillofacial surgery clinic in **Graz**, one of the great centres of the specialty in the German-speaking world, and completed his training in the **United Kingdom**, among the British plastic surgeons who had treated the war wounded, including **Sir Harold Gillies**.
 
-In the 1950s he settled in **Zurich**, where for decades he was head of the university department of maxillofacial surgery. Hundreds of surgeons from around the world passed through his clinic and took his techniques back to their own countries.
+In the 1950s he settled in **Zurich**, where for decades he was head of the university department of maxillofacial surgery. Hundreds of surgeons from around the world passed through his clinic and took his techniques back to their own countries. He died on **2 September 2017** in Schwerzenbach, Switzerland, aged 96.
 
 ## His great contribution: the sagittal split ramus osteotomy
 
@@ -39,6 +39,7 @@ In **1957** Trauner and Obwegeser published their technique of **sagittal split 
 
 | Year | Milestone |
 |---|---|
+| **1953** | Obwegeser performs the first intraoral sagittal split osteotomies, in two patients |
 | **1957** | Trauner and Obwegeser describe the sagittal split ramus osteotomy |
 | **1961** | **Giorgio Dal Pont** extends the cut into the mandibular body to increase bone contact |
 | **1968** | **Hunsuck** shortens the medial cut to reduce dissection |
@@ -75,3 +76,4 @@ For the GP, the practical point is that these deformities **can be treated**, th
 4. Obwegeser HL. *Mandibular Growth Anomalies: Terminology, Aetiology, Diagnosis, Treatment*. Berlin: Springer; 2001.
 5. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34(3):331-355.
 6. Proffit WR, White RP, Sarver DM. *Contemporary Treatment of Dentofacial Deformity*. St Louis: Mosby; 2003.
+7. Royal College of Surgeons of England. [Obwegeser, Hugo Lorenz (1920 - 2017)](https://livesonline.rcseng.ac.uk/biogs/E009481b.htm). *Plarr's Lives of the Fellows*.

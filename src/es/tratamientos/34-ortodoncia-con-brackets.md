@@ -71,7 +71,7 @@ Para valorar la **necesidad** de tratamiento se usan índices como el **IOTN** (
 
 ### Cuánto dura
 
-En la revisión sistemática de Tsichlaki y colaboradores (*American Journal of Orthodontics and Dentofacial Orthopedics*, 2016), la duración media del tratamiento con aparatos fijos fue de **unos 20 meses**, con mucha variación según la complejidad, las extracciones, la colaboración del paciente y las citas perdidas. Ningún método no quirúrgico para «acelerar» la ortodoncia (vibración, láser de baja potencia y otros) ha demostrado de forma convincente un beneficio clínico importante, según la revisión Cochrane de El-Angbawi y colaboradores (2015).
+En la revisión sistemática de Tsichlaki y colaboradores (*American Journal of Orthodontics and Dentofacial Orthopedics*, 2016), la duración media del tratamiento con aparatos fijos fue de **unos 20 meses**, con mucha variación según la complejidad, las extracciones, la colaboración del paciente y las citas perdidas. Ningún método no quirúrgico para «acelerar» la ortodoncia (vibración, láser de baja potencia y otros) ha demostrado de forma convincente un beneficio clínico importante, según la revisión Cochrane de El-Angbawi y colaboradores (actualizada en 2023).
 
 ## Eficacia
 
@@ -129,7 +129,7 @@ La ortodoncia **no forma parte, con carácter general, de la cartera común** de
 6. Benson PE, Parkin N, Dyer F, Millett DT, Germain P. Fluorides for preventing early tooth decay (demineralised lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;(11):CD003809.
 7. Weltman B, Vig KW, Fields HW, Shanker S, Kaizar EE. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137(4):462-76.
 8. Monk AB, Harrison JE, Worthington HV, Teague A. Pharmacological interventions for pain relief during orthodontic treatment. *Cochrane Database Syst Rev*. 2017;(11):CD003976.
-9. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing fixed orthodontic treatment. *Cochrane Database Syst Rev*. 2015;(11):CD010887.
+9. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing orthodontic treatment. *Cochrane Database Syst Rev*. 2023;(6):CD010887.
 10. Martin C, Littlewood SJ, Millett DT, et al. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283.
 11. Javidi H, Vettore M, Benson PE. Does orthodontic treatment before the age of 18 years improve oral health-related quality of life? A systematic review and meta-analysis. *Am J Orthod Dentofacial Orthop*. 2017;151(4):644-55.
 12. Sociedad Española de Ortodoncia (SEDO). [Información para pacientes](https://www.sedo.es/).

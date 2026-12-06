@@ -11,7 +11,7 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/agenesias-dentales, enfermed
 **In brief**
 
 - **What it is:** A congenital condition in which the upper lip, the gum ridge (alveolus) and/or the palate do not close completely during the first weeks of pregnancy, leaving a gap that may connect the mouth with the nose.
-- **How common it is:** Around **1 in 700 births** worldwide (Mossey and colleagues, *Lancet*, 2009); popular sources estimate about 750 new cases a year in Spain, and in the UK a little over 1,000 babies a year are born with a cleft.
+- **How common it is:** Around **1 in 700 births** worldwide (Mossey and colleagues, *Lancet*, 2009); in the UK around 1,200 babies a year are born with a cleft, according to the patient charity CLAPA.
 - **Symptoms or how it is found:** A cleft lip is usually seen on the **20-week anomaly scan**; an isolated cleft palate is rarely seen before birth and must be looked for in the **newborn examination** by inspecting and feeling the palate. It causes problems with feeding, hearing, speech and teeth.
 - **Treatment and follow-up:** In a **multidisciplinary cleft team**: lip repair at about 3-6 months, palate repair at about 6-12 months (the TOPS trial, 2023, favours 6 months), bone graft to the gum ridge between 8 and 11 years, speech and language therapy, hearing checks, orthodontics and, in some cases, jaw surgery when growth has finished.
 - **When to get help:** Seek advice early if the baby is not gaining weight, chokes or often has milk coming out of the nose; go to A&E if they have difficulty breathing, turn blue during feeds or, after an operation, have persistent bleeding, a high temperature or stop drinking.
@@ -33,8 +33,8 @@ The cleft affects key structures: the **orbicularis oris** muscle of the lip, th
 
 - **Worldwide**: orofacial cleft is the most common craniofacial birth condition, with a global prevalence of around **1 in 700 births**, varying widely by ancestry: higher in Asian and Native American populations and lower in those of African origin (Mossey and colleagues, *Lancet*, 2009).
 - **Europe**: European registries put prevalence at around 1 per 1,000 births or slightly more.
-- **Spain**: the Spanish Collaborative Study of Congenital Malformations (ECEMC) has monitored this condition since 1976; popular sources estimate about **750 new cases a year**. Birth prevalence has fallen over recent decades, partly because of antenatal diagnosis and terminations in cases associated with other malformations.
-- **United Kingdom**: the national CRANE database records a little over **1,000 births** with a cleft each year in England, Wales and Northern Ireland, equivalent to about 1 in 700.
+- **Spain**: the Spanish Collaborative Study of Congenital Malformations (ECEMC) has monitored this condition since 1976; we have not found a recent official annual count of new cases, so none is given here. Birth prevalence has fallen over recent decades, partly because of antenatal diagnosis and terminations in cases associated with other malformations.
+- **United Kingdom**: the national CRANE database records a little over **1,000 births** with a cleft each year in England, Wales and Northern Ireland, equivalent to about 1 in 700; including Scotland, CLAPA estimates about **1,200 a year** across the UK.
 - Roughly half of cases are CL±P and somewhat fewer are isolated CP; about **70% of CL±P** are "non-syndromic", whereas about **half of isolated CP** cases are associated with syndromes or other anomalies (Dixon and colleagues, *Nature Reviews Genetics*, 2011).
 
 ## Causes and risk factors

@@ -107,7 +107,7 @@ The **IADT 2020** guideline on fractures and luxations (Bourguignon and colleagu
 - In **extrusions and lateral luxations** of mature teeth, root canal treatment is also likely, but it is decided during follow-up according to signs of necrosis.
 - In **immature** teeth the pulp may **revascularise**; it is monitored closely and treated only if signs of necrosis or infection appear.
 
-A classic study (Andreasen and Pedersen, *Endodontics & Dental Traumatology*, 1985) of almost 400 luxated permanent teeth found that pulp necrosis increased with severity: it was rare after **concussion** (about 3%) and **subluxation** (6%), more frequent after **extrusion** (26%) and **lateral luxation** (58%), and very frequent after **intrusion** (85%), especially with a mature root.
+A classic study (Andreasen and Pedersen, *Endodontics & Dental Traumatology*, 1985) of 637 luxated permanent teeth in 400 patients, followed for up to 10 years, found that pulp necrosis increased with severity (approximate figures): it was rare after **concussion** (about 3%) and **subluxation** (6%), more frequent after **extrusion** (26%) and **lateral luxation** (58%), and very frequent after **intrusion** (85%), especially with a mature root.
 
 ### Other measures
 

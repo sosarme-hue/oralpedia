@@ -27,7 +27,7 @@ La **Federación Europea de Periodoncia (EFP)** agrupa a las sociedades nacional
 | Periodontitis en estadio IV | 2022 | Casos complejos que necesitan rehabilitación: ortodoncia, prótesis, implantes |
 | Prevención y tratamiento de las enfermedades periimplantarias | 2023 | Mucositis periimplantaria y periimplantitis |
 
-A fecha de diciembre de 2026, estas tres guías siguen siendo la referencia europea. Muchas sociedades las han **adaptado** a su país con la metodología ADOLOPMENT (adopción, adaptación o elaboración propia); por ejemplo, la Sociedad Británica de Periodoncia (BSP) publicó su adaptación al Reino Unido en 2021.
+A fecha de diciembre de 2026, estas tres guías siguen siendo la referencia europea para la periodontitis y las enfermedades periimplantarias. En noviembre de 2025 la EFP celebró en La Granja un nuevo taller europeo (el XXI) para elaborar con la misma metodología una guía sobre las **enfermedades gingivales y las afecciones periodontales agudas**; conviene consultar la web de la EFP para saber si ya se ha publicado. Muchas sociedades las han **adaptado** a su país con la metodología ADOLOPMENT (adopción, adaptación o elaboración propia); por ejemplo, la Sociedad Británica de Periodoncia (BSP) publicó su adaptación al Reino Unido en 2021.
 
 ## Las cuatro etapas del tratamiento
 
@@ -54,7 +54,7 @@ La guía fija un **objetivo final medible**: que no queden **bolsas de 4 mm o m�
 - Se **recomienda** la instrumentación subgingival para reducir las bolsas y el sangrado. Da igual hacerla con instrumentos manuales o mecánicos (ultrasónicos) y por cuadrantes o en boca completa en 24 horas: la eficacia es similar.
 - **Antibióticos sistémicos:** **no deben usarse de forma rutinaria**, por el riesgo para la salud pública de las resistencias. Pueden **considerarse** en grupos concretos, como la periodontitis generalizada en estadio III en adultos jóvenes. Ver [antibióticos en odontología](../guias-de-antibioticos-en-odontologia/).
 - **Clorhexidina** de liberación lenta local: puede considerarse. Los colutorios de [clorhexidina](../../farmacos/clorhexidina/) pueden usarse durante periodos limitados en casos concretos.
-- La guía **recomienda no usar** como coadyuvantes: **láser**, **terapia fotodinámica antimicrobiana**, **probióticos**, **doxiciclina en dosis subantimicrobiana**, **bisfosfonatos** y **AINE** sistémicos o locales, ácidos grasos omega-3 ni otros moduladores del huésped, por falta de pruebas o por sus riesgos.
+- La guía **recomienda o sugiere no usar** (según la fuerza de cada recomendación) como coadyuvantes: **láser**, **terapia fotodinámica antimicrobiana**, **probióticos**, **doxiciclina en dosis subantimicrobiana**, **bisfosfonatos** y **AINE** sistémicos o locales, ácidos grasos omega-3 ni otros moduladores del huésped, por falta de pruebas o por sus riesgos.
 
 ### Etapa 3
 

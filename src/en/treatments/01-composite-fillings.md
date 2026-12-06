@@ -60,7 +60,7 @@ A one- or two-surface filling usually takes **20-60 minutes**, longer than an am
 
 ## Effectiveness and survival
 
-- **Survival**: in back teeth they fail at **1-3% a year** (Demarco and colleagues, 2012). The meta-analysis by **Opdam and colleagues** (*J Dent Res*, 2014), with more than 2,800 posterior restorations, estimated an annual failure rate of **1.8% at 5 years and 2.4% at 10 years**. Failure was more frequent in people at **high caries risk**, in restorations with **many surfaces** and in **root-filled** teeth.
+- **Survival**: in back teeth they fail at **1-3% a year** (Demarco and colleagues, 2012). The meta-analysis by **Opdam and colleagues** (*J Dent Res*, 2014), with more than 2,800 posterior restorations, estimated an annual failure rate of **1.8% at 5 years and 2.4% at 10 years**. Failure was more frequent in people at **high caries risk** (3.2% and 4.6% a year) and in restorations with **many surfaces**; other series also report more failures in **root-filled** teeth.
 - **Reasons for failure**: early on, mainly **fractures**; in the long term, **secondary caries**. The person's caries risk matters as much as the material.
 - **Comparison with amalgam**: the **Cochrane** review (Rasines Alcaraz and colleagues, 2014; updated in 2021) found **more failures and more secondary caries** with composite than with amalgam, based on low-certainty evidence from older trials; current materials have improved.
 
@@ -124,8 +124,8 @@ In the **United Kingdom**, the NHS covers fillings (Band 2, with a patient charg
 ## Sources
 
 1. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJM. Longevity of posterior composite restorations: not only a matter of materials. *Dental Materials*. 2012;28:87-101.
-2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93:943-9.
-3. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021 (update of Rasines Alcaraz MG et al., 2014). [Cochrane Library](https://www.cochranelibrary.com/).
+2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93(10):943-9.
+3. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021;8(8):CD005620 (update of Rasines Alcaraz MG et al., 2014). [Cochrane Library](https://doi.org/10.1002/14651858.CD005620.pub3).
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. European Commission, 2015.
 5. European Food Safety Authority (EFSA). Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. *EFSA Journal*. 2023.
 6. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67.

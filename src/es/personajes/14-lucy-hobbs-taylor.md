@@ -13,13 +13,13 @@ rel: personajes/chapin-harris-y-horace-hayden, historia/la-odontologia-en-espana
 **En resumen**
 
 - **Quién fue:** Lucy Beaman Hobbs Taylor (1833–1910), dentista estadounidense.
-- **Qué hizo:** el **21 de febrero de 1866** se graduó en el **Ohio College of Dental Surgery** de Cincinnati y se convirtió en la **primera mujer del mundo con un título universitario de odontología** (Doctor of Dental Surgery, DDS).
+- **Qué hizo:** en **febrero de 1866** se graduó en el **Ohio College of Dental Surgery** de Cincinnati y se convirtió en la **primera mujer del mundo con un título universitario de odontología** (Doctor of Dental Surgery, DDS).
 - **Cómo lo logró:** tras ser rechazada por escuelas de medicina y de odontología, aprendió como aprendiz, abrió consulta y ganó la confianza de sus pacientes y de la sociedad dental de Iowa, que la apoyó para entrar en la universidad.
 - **Por qué importa:** abrió la puerta de una profesión que hoy, en España y en muchos países, ejercen mayoritariamente mujeres.
 
 ## Quién fue
 
-**Lucy Beaman Hobbs** nació el **14 de marzo de 1833** en el condado de **Franklin**, en el norte del estado de **Nueva York**, en una familia numerosa. Quedó huérfana siendo niña. Estudió en un seminario femenino y trabajó durante unos diez años como **maestra** en Brooklyn (Míchigan), uno de los pocos oficios que entonces se consideraban aceptables para una mujer con estudios.
+**Lucy Beaman Hobbs** nació el **14 de marzo de 1833** en **Constable**, condado de **Franklin**, en el norte del estado de **Nueva York**, en una familia numerosa. Quedó huérfana siendo niña. Estudió en un seminario femenino y trabajó durante unos diez años como **maestra** en Brooklyn (Míchigan), uno de los pocos oficios que entonces se consideraban aceptables para una mujer con estudios.
 
 Su verdadera vocación era la medicina. Hacia **1859** se trasladó a **Cincinnati (Ohio)** e intentó matricularse en una escuela de medicina, que la rechazó por ser mujer. Uno de sus profesores aceptó enseñarle de forma privada y le sugirió la **odontología**, una profesión entonces joven (la primera facultad del mundo, el Baltimore College of Dental Surgery, se había fundado en 1840; ver [Chapin Harris y Horace Hayden](../chapin-harris-y-horace-hayden/)).
 
@@ -40,7 +40,7 @@ En **1865** la **Iowa State Dental Society** la admitió como miembro, algo ins�
 | 1861 | Rechazada en el Ohio College of Dental Surgery; aprende con Samuel Wardle y abre consulta |
 | 1862–1865 | Ejerce en Iowa (Bellevue y McGregor) |
 | 1865 | Admitida en la Iowa State Dental Society |
-| 21 de febrero de 1866 | Se gradúa como **DDS**: primera mujer con título universitario de odontología |
+| Febrero de 1866 | Se gradúa como **DDS**: primera mujer con título universitario de odontología |
 | 1867 | Se casa con James Myrtle Taylor y se establecen en **Lawrence (Kansas)** |
 | 1910 | Muere en Lawrence, el 3 de octubre |
 
@@ -70,7 +70,7 @@ Hoy las mujeres son **mayoría entre los dentistas colegiados en España** y ent
 
 ## Fuentes
 
-1. Kansas Historical Society. Kansapedia: [Lucy Hobbs Taylor](https://www.kshs.org/kansapedia).
+1. Kansas Historical Society. Kansapedia: [Lucy Hobbs Taylor](https://www.kshs.org/kansapedia/lucy-hobbs-taylor/15500).
 2. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
 3. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 4. American Dental Association. [Historia de la odontología: mujeres en la profesión](https://www.ada.org/).

@@ -1,46 +1,16 @@
-Lote 064 – Datos que no pude verificar (pruebas 17-20)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las cifras y referencias proceden de memoria y deben comprobarse con la fuente primaria. Ningún DOI citado.
+Verificado con búsqueda el 6-12-2026
+Lote 064 (pruebas 17-20). Búsquedas usadas en este lote: 3. WebFetch no disponible.
 
-17 Radiación en odontología: dosis y protección (ES y EN)
-- Tabla de dosis efectivas (intraoral <5 µSv, a menudo 1-2; OPG 5-25 µSv; cefalometría 2-6; serie completa 35-170; TCHC campo pequeño 10-200 y grande 30-1.000+; TC médico 0,5-2 mSv; tórax PA ~20 µSv; vuelo transatlántico 40-80 µSv): órdenes de magnitud de memoria (Ludlow, RP172, NCRP 177); no comprobadas una a una.
-- Radiación natural: media mundial UNSCEAR ~2,4 mSv/año; «unos 2,3 mSv natural en el Reino Unido» (solo EN): de memoria.
-- «La colimación rectangular reduce la dosis hasta un 60 %»: cifra clásica de memoria.
-- Riesgo teórico «uno entre varios millones» (intraoral) y «uno entre cientos de miles a un millón» (OPG): cálculo aproximado con coeficientes ICRP 103, no tomado de una fuente concreta.
-- Niños 2-3 veces más radiosensibles: de memoria.
-- Intervalos FGDP(UK) de aletas de mordida (6/12/24 meses según riesgo): de memoria; edición vigente de Selection Criteria no comprobada (cito «edición vigente en línea»).
-- Benavides E et al., JADA 2023;154(9):826-835 (AAOMR, abandono de collarín y delantal): volumen y páginas de memoria.
-- Ludlow JB et al., Dentomaxillofac Radiol 2015;44:20140197: de memoria.
-- Documento británico de 2020 sobre blindaje de pacientes (BIR, IPEM y otros): citado sin título exacto; no incluido en Fuentes.
-- RD 601/2019 (justificación y optimización) y Directiva 2013/59/Euratom: de memoria; no comprobé si hay normativa española posterior específica de radiodiagnóstico (RD 1085/2009 no citado).
-- PHE «Guidance notes for dental practitioners on the safe use of X-ray equipment», 2.ª ed. 2020 (solo EN): de memoria.
-- ADA/FDA 2012 «Dental radiographic examinations…»: se quitó la URL por no poder verificarla.
-- Distancia mínima del operador «2 m o más»: orientación general, de memoria.
+CORREGIDO
+- Ninguna corrección necesaria en lo verificado.
 
-18 Hallazgos incidentales en la radiografía dental (ES y EN)
-- «La mayoría de los pacientes con TCHC tiene al menos un hallazgo fuera de la zona de interés»: afirmación cualitativa de memoria (series con prevalencias muy variables); no se dan cifras.
-- Prevalencia de calcificaciones carotídeas en OPG: solo «una minoría de adultos» (no doy porcentaje por no poder verificarlo).
-- USPSTF 2021, JAMA 2021;325(5):476-481, recomendación D frente al cribado de estenosis carotídea asintomática: páginas de memoria.
-- ESC 2021 de prevención cardiovascular (Visseren, Eur Heart J 2021;42:3227-3337): de memoria; menciono SCORE2 (y QRISK3 en EN).
-- Umbral de cortical mandibular «menos de unos 3 mm»: de memoria; Klemetti 1994 (Scand J Dent Res 102:68-72) y Taguchi 2010 (Oral Dis 16:316-327): referencias de memoria.
-- Friedlander y Lande 1981, Oral Surg Oral Med Oral Pathol 52:102-104: de memoria.
-- White and Pharoah's Oral Radiology 8.ª ed. 2019: no comprobé si hay 9.ª edición (pongo «o edición posterior»).
-- Neville 5.ª ed. 2023: de memoria.
+CONFIRMADO
+- 17: Benavides E, Bhula A, Gohel A, Lurie AG, Mallya SM, Ramesh A, Tyndall DA. Patient shielding during dentomaxillofacial radiography: recommendations from the AAOMR. JADA 2023;154(9):826-835 (doi 10.1016/j.adaj.2023.06.015). Correcta. Recomienda abandonar el blindaje de gónadas, pelvis y feto, y aborda también mama y tiroides. Existe además Benavides E y cols., «Optimizing radiation safety in dentistry», JADA 2024;155(4):280-293.e4 (no citado; podría añadirse).
+- 20: Cochrane Walsh 2021 (CD010276.pub3): citología S 0,90 / E 0,94 y tinciones vitales S 0,86 / E 0,68 (esta última según un resumen en Evidence-Based Dentistry de la misma revisión).
+- 19 (y 20): NICE NG12, criterios orales (véase lote 055); guía de 2015 con actualizaciones posteriores.
 
-19 Biopsia oral (ES y EN)
-- GLOBOCAN 2022 labio y cavidad oral: ~390.000 casos y ~188.000 muertes; Bray F et al., CA Cancer J Clin 2024;74(3):229-263: cifras y páginas de memoria.
-- España: «varios miles de cánceres de cavidad oral y faringe al año» (REDECAN): sin cifra exacta por no poder verificar la estimación vigente.
-- Reino Unido (solo EN): aumento de la incidencia del cáncer oral en las últimas décadas (Cancer Research UK): de memoria, sin cifra.
-- Iocca O et al., Head Neck 2020;42:539-555: transformación global ~7,9 %, leucoplasia ~9,5 %, eritroplasia ~33 %, liquen plano ~1,4 %, LVP ~49,5 %: de memoria (redondeadas en el texto).
-- OMS 5.ª ed. 2022 (displasia en tres grados y sistema binario aceptado): de memoria.
-- Tamaño orientativo de la muestra (≥5 mm), punch de 3-6 mm, escisional en lesiones <1 cm, fijación en formol al 10 %: recomendaciones técnicas habituales de memoria.
-- Kumaraswamy KL et al., J Cancer Res Ther 2012;8:192-198: de memoria.
-- NICE NG12 (2015, actualizada): no comprobé la fecha de la última actualización.
-
-20 Citología oral y pruebas complementarias de cribado (ES y EN)
-- Cifras de la revisión Cochrane Walsh 2021 (CD010276): tinciones vitales S ~86 %/E ~68 %; citología S ~90 %/E ~94 %; dispositivos de luz S ~87 %/E ~50 %: de memoria, redondeadas; conviene comprobar.
-- Ensayo de Kerala (Sankaranarayanan, Lancet 2005;365:1927-33): reducción de mortalidad en consumidores de tabaco/alcohol; no doy el porcentaje.
-- Brocklehurst P et al., Cochrane 2013, CD004150: de memoria; no comprobé si existe actualización posterior.
-- USPSTF cáncer oral: Moyer VA, Ann Intern Med 2014;160:55-60 (evidencia insuficiente, «I»): de memoria; no comprobé si hay actualización posterior a 2014.
-- Lingen MW et al., JADA 2017;148:712-727 (guía ADA; citología solo si el paciente rechaza biopsia/derivación): contenido y páginas de memoria.
-- «No existe programa nacional de cribado del cáncer oral en el Reino Unido» (solo EN): de memoria.
-- No se citan marcas comerciales de dispositivos (independencia de la web).
+SIGUE SIN CONFIRMAR
+- 17: tabla de dosis efectivas, radiación natural, reducción de dosis con colimación rectangular, riesgos teóricos, intervalos FGDP de aletas de mordida, Ludlow 2015, RD 601/2019, guía PHE 2020.
+- 18: USPSTF 2021 carótida (páginas), ESC 2021, Klemetti 1994, Taguchi 2010, Friedlander y Lande 1981, ediciones de White & Pharoah y Neville.
+- 19: GLOBOCAN 2022 (cifras y páginas de Bray 2024), Iocca 2020 (tasas de transformación), recomendaciones técnicas de la biopsia, Kumaraswamy 2012.
+- 20: dispositivos de luz S ~0,87 / E ~0,50 en la versión 2021; Kerala 2005; Brocklehurst 2013; USPSTF 2014; Lingen 2017.

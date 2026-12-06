@@ -1,49 +1,15 @@
-Lote 078 – Datos que no pude verificar (tratamientos 45-48, otros procedimientos)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado al primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+Verificado con búsqueda el 6-12-2026
+Lote 078 (tratamientos 45-48). Búsquedas usadas en este lote: 2. PubMed y Cochrane Library no eran accesibles con WebFetch.
 
-45 Sedación consciente y anestesia general (ES y EN)
-- SDCEP Conscious Sedation in Dentistry, 3.ª ed. 2017: edición vigente no comprobada (puede haber actualización).
-- Estándares IACSD (RCS England): citados como «edición vigente» sin año (recuerdo 2015 y actualización 2020); no comprobado si hay edición posterior.
-- Definición ASA del continuo de sedación: citada sin año de última modificación.
-- Guía AAPD/AAP de sedación pediátrica: citada como «edición vigente» (recuerdo actualización 2019); URL general de políticas de la AAPD no comprobada.
-- Ashley PF y cols., Cochrane 2018;(12):CD003877: número y conclusiones (midazolam oral y óxido nitroso, evidencia de baja calidad) de memoria.
-- McCann ME y cols., Lancet 2019;393:664-77 (ensayo GAS a 5 años): páginas de memoria.
-- Aviso de la FDA de 2016 (>3 h, menores de 3 años; actualización 2017): de memoria; URL genérica.
-- Informe «A Conscious Decision» (2000) y restricción de la anestesia general dental a hospitales desde 2002 (fecha exacta 31-12-2001): de memoria.
-- Oxígeno mínimo ~30 % en los equipos de sedación inhalatoria dental: de memoria.
-- Servicio de fobia dental del King's College London (TCC): citado sin cifras.
-- España: que la sedación profunda/anestesia general las realice anestesiólogo y que el óxido nitroso lo apliquen dentistas formados: práctica habitual, sin norma concreta verificada. Inclusión en la cartera común (RD 1030/2006) de tratamiento con sedación/anestesia general hospitalaria para personas con discapacidad que no colaboran: de memoria, redacción prudente.
-- EN: informes OHID «Hospital tooth extractions in 0 to 19 year olds» citados sin cifras; NHS: sedación en servicios comunitarios/hospitalarios, afirmación general.
+CORREGIDO (ES y EN)
+- 45 Sedación: SDCEP Conscious Sedation in Dentistry 3.ª ed. (junio de 2017) sigue vigente; su revisión de vigilancia de diciembre de 2022 no introdujo cambios. Referencia 1 con URL específica (https://www.sdcep.org.uk/published-guidance/sedation/) y nota de la revisión de 2022. Referencia 2 (IACSD): «edición vigente» sustituido por «2015, actualizado en 2020».
 
-46 Férulas de descarga (ES y EN)
-- Riley P y cols., Health Technol Assess 2020;24(7) (férulas para TTM y bruxismo; evidencia de muy baja certeza): volumen y conclusiones de memoria; no comprobado si existe además una revisión Cochrane actualizada sobre férulas.
-- Lobbezoo F y cols., J Oral Rehabil 2018;45:837-44: páginas de memoria; no comprobado si se ha publicado un consenso posterior (p. ej. herramienta STAB 2024) que debiera citarse.
-- Manfredini D y cols., J Orofac Pain 2013;27:99-110: «~13 % bruxismo del sueño» y «uno de cada cuatro o cinco» de vigilia, de memoria (recuerdo 12,8 % y 22-31 %).
-- Valesan LF y cols., Clin Oral Investig 2021;25:441-53: «~30 % adultos, algo más del 10 % niños», de memoria (recuerdo 31 % y 11 %).
-- Schiffman E y cols., DC/TMD 2014: referencia estándar, páginas de memoria.
-- Empeoramiento de la apnea con férula superior (Gagnon y cols. 2004, no citado en fuentes): de memoria; redactado de forma cualitativa.
-- NICE CKS «Temporomandibular disorders»: existencia y contenido (férula tras autocuidado) no comprobados en su revisión vigente.
-- Libro AAOP (de Leeuw y Klasser): edición vigente no comprobada (recuerdo 6.ª ed., 2018; posible 7.ª).
-- SEDCYDO: citada sin URL ni documento concreto.
-- No financiación en la cartera del SNS: deducción, no comprobada en norma. EN: banda de copago NHS para férulas (redactado como «higher charge band»), no comprobado.
+CONFIRMADO
+- IACSD: informe de 2015 actualizado en 2020 (no se encontró edición posterior).
+- 48: Fernandes LM y cols., Dent Traumatol 2019;35(1):54-72, «The use of mouthguards and prevalence of dento-alveolar trauma among athletes: a systematic review and meta-analysis»: existe y concluye que el protector se asocia a menor prevalencia de traumatismo dentoalveolar (estudios observacionales). Coincide con la ficha.
 
-47 Dispositivos de avance mandibular (ES y EN)
-- Ramar K y cols., J Clin Sleep Med 2015;11:773-827: de memoria.
-- Mediano O y cols., Arch Bronconeumol 2022;58:52-68: autores y páginas de memoria; liderazgo «Spanish Sleep Network y SEPAR», de memoria.
-- Benjafield AV y cols., Lancet Respir Med 2019;7:687-98: 936 y 425 millones, de memoria.
-- Phillips CL y cols., AJRCCM 2013;187:879-87; Bratton DJ y cols., JAMA 2015;314:2280-93; Vanderveken OM y cols., AJRCCM 2008;178:197-202; Pliska BT y cols., J Clin Sleep Med 2014;10:1285-91 (~11 años de seguimiento); McEvoy RD y cols., NEJM 2016;375:919-31 (SAVE): todos de memoria.
-- «Reducción media del IAH en torno a la mitad», «6-10 dientes por arcada», «avance inicial a la mitad/dos tercios del máximo»: orientaciones habituales, de memoria.
-- NICE NG202 (2021): papel del DAM en el texto descrito en términos generales; recomendaciones concretas no comprobadas.
-- España: CPAP financiada como terapia respiratoria domiciliaria y DAM no incluidos en la cartera común: de memoria. EN: disponibilidad variable en el NHS y requisitos de la DVLA: afirmación general.
-
-48 Protectores bucales deportivos (ES y EN)
-- Knapik JJ y cols., Sports Med 2007;37:117-44 (riesgo 1,6-1,9 veces mayor sin protector): de memoria.
-- Fernandes LM y cols., Dent Traumatol 2019;35:54-72: autores, páginas y conclusiones de memoria; sin cifra.
-- Petti S, Glendor U, Andersson L, Dent Traumatol 2018;34:71-86 (mil millones; ~15 % permanente; >20 % temporal, recuerdo 22,7 %): de memoria.
-- Levin L y cols., IADT 2020 introducción general, Dent Traumatol 2020;36:309-13: no comprobado que trate específicamente de protectores bucales.
-- Patricios JS y cols., BJSM 2023;57:695-711 (consenso de Ámsterdam 2022) y dato de hockey sobre hielo (revisión de Eliason y cols. 2023): de memoria, redactado sin cifra.
-- Grosor de 3-4 mm en zona de incisivos y extensión hasta premolares/primeros molares: de memoria (estudios de laboratorio de Takeda y otros).
-- Uso obligatorio en el fútbol americano escolar de EE. UU. desde los años sesenta y caída de lesiones: de memoria, sin cifras.
-- Reglamentos que exigen protector (boxeo, hockey, lacrosse, rugby según país/categoría): genérico, no comprobado federación por federación.
-- URL de la ADA (página «Mouthguards»), FDI «Policy statement: Sports dentistry» (año no comprobado), página del Consejo General de Dentistas (URL general) y NHS (URL general): no comprobadas.
-- España: no financiación pública; Reino Unido: no disponibles en el NHS en general: de memoria.
+SIGUE SIN CONFIRMAR (de memoria, plausibles)
+- 45: definición ASA, guía AAPD/AAP de sedación, Ashley 2018 (Cochrane), McCann 2019 (GAS), aviso FDA 2016-2017, «A Conscious Decision» y restricción de 2002, oxígeno mínimo 30 %, normativa española.
+- 46: Riley 2020 (HTA 24(7)), Lobbezoo 2018 (y posible cita del STAB), Manfredini 2013, Valesan 2021, Schiffman 2014, NICE CKS, edición del libro AAOP, SEDCYDO.
+- 47: Ramar 2015, Mediano 2022, Benjafield 2019, Phillips 2013, Bratton 2015, Vanderveken 2008, Pliska 2014, McEvoy 2016; recomendaciones concretas de NICE NG202; financiación en España.
+- 48: Knapik 2007 (1,6-1,9 veces), Petti 2018, Levin 2020 (IADT), Patricios 2023, grosor 3-4 mm, reglamentos deportivos, URL de ADA/FDI/Consejo/NHS.

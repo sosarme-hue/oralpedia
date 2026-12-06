@@ -12,13 +12,13 @@ rel: tratamientos/ionomero-de-vidrio-y-restauracion-atraumatica, tratamientos/od
 ---
 **En resumen**
 
-- **Quién es:** Jo E. Frencken, dentista neerlandés de salud pública oral, profesor en Groningen y en Nimega (Radboud) y gran impulsor de la odontología mínimamente invasiva.
+- **Quién es:** Jo E. Frencken, dentista neerlandés de salud pública oral, investigador y profesor en Groningen y en Nimega (Radboud), ya jubilado, y gran impulsor de la odontología mínimamente invasiva.
 - **Qué hizo:** a mediados de los **años ochenta**, en **Tanzania**, empezó a tratar caries con **instrumentos de mano** y a sellarlas con **ionómero de vidrio**: la **restauración atraumática (ART)**.
 - **Por qué importa:** permite tratar caries en escuelas, aldeas, residencias o domicilios, sin sillón ni electricidad y con menos miedo. La **OMS** la presentó en **1994**.
 
 ## Quién es
 
-**Jo E. Frencken** orientó pronto su carrera hacia la **salud pública oral** y la cooperación. En los **años ochenta** trabajó en **Tanzania**, vinculado a la Universidad de Dar es Salaam, donde muchas consultas rurales no tenían electricidad ni agua corriente y la única respuesta a un diente con caries era a menudo **extraerlo**. Después se incorporó al Centro Colaborador de la OMS para la planificación de la salud oral, en **Groningen** y luego en la Universidad **Radboud de Nimega**, donde fue catedrático. Ha trabajado con grupos de Tailandia, Brasil, China y Sudáfrica, entre otros.
+**Jo E. Frencken** orientó pronto su carrera hacia la **salud pública oral** y la cooperación. En los **años ochenta** trabajó en **Tanzania**, vinculado a la Universidad de Dar es Salaam, donde muchas consultas rurales no tenían electricidad ni agua corriente y la única respuesta a un diente con caries era a menudo **extraerlo**. Después se incorporó al Centro Colaborador de la OMS para la planificación de la salud oral, en **Groningen** y luego en la Universidad **Radboud de Nimega**, donde fue profesor titular (associate professor) e investigador hasta su jubilación en 2015. Ha trabajado con grupos de Tailandia, Brasil, China y Sudáfrica, entre otros.
 
 ## Su gran aportación: la restauración atraumática (ART)
 

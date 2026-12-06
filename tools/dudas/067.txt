@@ -1,45 +1,19 @@
-Lote 067 – Datos que no pude verificar (tratamientos 01-04)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las cifras y referencias proceden de memoria y deben comprobarse con la fuente primaria. Ningún DOI citado.
+Verificado con búsqueda el 6-12-2026
+Lote 067 (tratamientos 01-04). Búsquedas usadas en este lote: 4.
 
-01 Empastes de composite (ES y EN)
-- Demarco FF y cols., Dent Mater 2012;28:87-101: fracaso anual 1-3 % en posteriores; volumen y páginas de memoria.
-- Opdam NJM y cols., J Dent Res 2014;93:943-9: «más de 2.800 restauraciones», fracaso anual 1,8 % a 5 años y 2,4 % a 10 años; mayor fracaso con riesgo de caries alto, muchas superficies y dientes endodonciados. Cifras y páginas de memoria.
-- Cochrane composite frente a amalgama: Rasines Alcaraz MG y cols. 2014; actualización Worthington HV y cols. 2021 (autores y año de la actualización de memoria). Se cita sin RR (recuerdo RR fracaso ~1,9 y caries secundaria ~2,1, no puestos en el texto).
-- SCENIHR 2015 (amalgama y materiales alternativos; BPA de composites exposición muy baja): conclusión de memoria.
-- EFSA 2023, reevaluación del BPA (rebaja de la ingesta diaria tolerable): de memoria; sin volumen.
-- Bowen y el Bis-GMA a principios de los sesenta; Buonocore 1955 grabado ácido: datos históricos de memoria.
-- Bulk-fill hasta 4-5 mm; longitud de onda 450-470 nm; 20-60 minutos por empaste: valores orientativos de memoria.
-- NHS: empastes en banda 2 con copago en Inglaterra: de memoria, sin importe.
-- España: obturaciones de dientes permanentes en población infantojuvenil dentro del plan de ampliación 2022: coherente con otras fichas del proyecto, no comprobado en el texto oficial.
+CORREGIDO
+- 02 Amalgama (ES/EN): añadida la decisión de la COP-6 del Convenio de Minamata (Ginebra, noviembre de 2025): enmienda del anexo A para eliminar el uso de la amalgama dental en todo el mundo en 2034, con fuente (nota de prensa del PNUMA). Antes solo decía que «se ha debatido».
+- 02: fecha exacta de la prohibición de fabricación e importación en la UE: 1 de julio de 2026 (antes «mediados de 2026»), y mención a la excepción socioeconómica transitoria hasta el 30-6-2026 (Reglamento (UE) 2024/1849, adoptado el 13-6-2024, publicado en el DOUE el 10-7-2024; exportación prohibida desde el 1-1-2025).
+- 01 Composite (ES/EN): Opdam 2014 no identifica la endodoncia como predictor en el resumen: el texto ahora atribuye a Opdam solo riesgo de caries alto (3,2 % y 4,6 % anual) y número de superficies; la endodoncia queda como dato de «otras series». Añadido número (10) a la cita.
+- 01: cita Cochrane completa: Worthington HV y cols., Cochrane 2021;8:CD005620 (pub3, 13-8-2021) con enlace DOI.
 
-02 Amalgama de plata (ES y EN)
-- Reglamento (UE) 2024/1849: prohibición de uso desde el 1-1-2025 salvo necesidad estricta y prohibición de exportación desde esa fecha: de memoria. «Mediados de 2026» para la prohibición de fabricación e importación (recuerdo 1 de julio de 2026): no comprobado, por eso no doy el día. No menciono posibles excepciones transitorias nacionales hasta junio de 2026 porque no pude confirmarlas.
-- Reglamento (UE) 2017/852: restricciones desde 1-7-2018; encapsulada y separadores (≥95 %) desde 1-1-2019: de memoria.
-- Convenio de Minamata: adoptado 2013, en vigor agosto de 2017; COP-4 (2022) exclusión en dientes temporales, <15 años, embarazo y lactancia: de memoria. NO he afirmado una fecha global de eliminación: recuerdo que la COP-6 (Ginebra, noviembre de 2025) acordó eliminar la amalgama dental hacia 2034, pero no pude verificarlo; el texto dice solo que «las Partes han debatido fijar una fecha global». Conviene comprobarlo y, si se confirma, añadirlo.
-- FDA, septiembre de 2020: recomendaciones para grupos de alto riesgo y no retirar amalgamas en buen estado: de memoria; URL dejada en la página principal fda.gov.
-- Bellinger DC y cols., JAMA 2006;295:1775-83 y DeRouen TA y cols., JAMA 2006;295:1784-92: páginas de memoria; seguimiento «5-7 años» aproximado.
-- G. V. Black estandarizó la amalgama hacia 1895; amalgamas ricas en cobre desde los años setenta: de memoria.
-- FDI policy statement sobre amalgama y Minamata: título aproximado y año no comprobado (sin año en la referencia).
-- Reino Unido: Gran Bretaña mantiene las restricciones de 2018 y la amalgama se sigue usando en el NHS; Irlanda del Norte sigue la normativa europea (Marco de Windsor): de memoria, no comprobado.
-- España: residuos de amalgama como residuos peligrosos: afirmación general.
+CONFIRMADO
+- Opdam NJM y cols., J Dent Res 2014;93(10):943-9: 2.816 restauraciones, fracaso anual 1,8 % a 5 años y 2,4 % a 10 años.
+- Cochrane composite vs amalgama: actualización 2021 de Worthington y cols. (último autor Rasines Alcaraz MG).
+- Reglamento (UE) 2024/1849: fechas 13-6-2024, 1-1-2025 (uso y exportación), 1-7-2026 (fabricación e importación).
 
-03 Ionómero de vidrio y ART (ES y EN)
-- Wilson AD, Kent BE, Br Dent J 1972;132:133-5: de memoria.
-- Frencken JE, Leal SC, Navarro MF, Clin Oral Investig 2012;16:1337-46: de memoria.
-- de Amorim RG y cols., Clin Oral Investig 2012;16:429-41 y 2018;22:2703-25: cifras de supervivencia citadas de forma aproximada («más del 90 % a 2 años» en temporales de una superficie; «en torno al 85 % a varios años» en permanentes); deben comprobarse.
-- Dorri M y cols., Cochrane 2017 (ART frente a convencional): conclusión cualitativa de memoria, sin OR.
-- OMS: promoción de la ART en el Día Mundial de la Salud de 1994 e inclusión del ionómero de vidrio en la Lista Modelo de Medicamentos Esenciales de 2021 (22.ª lista): de memoria.
-- Sidhu SK, Nicholson JW, J Funct Biomater 2016;7:16: de memoria.
-- SDCEP, Prevention and management of dental caries in children, 2.ª ed. 2018: edición vigente no comprobada.
-- Sellados de ionómero con efecto preventivo comparable pese a menor retención: afirmación cualitativa de memoria.
-
-04 Odontología mínimamente invasiva (ES y EN)
-- FDI policy statement MID 2016: año de memoria.
-- Innes NPT y cols., Adv Dent Res 2016;28:49-57 y Schwendicke F y cols., Adv Dent Res 2016;28:58-67: páginas de memoria.
-- Schwendicke F y cols., Cochrane 2021 «Interventions for treating cavitated or dentine carious lesions»: título y conclusión (menos exposiciones pulpares con eliminación selectiva/por etapas) de memoria; Ricketts D y cols., Cochrane 2013: de memoria.
-- ESE (Duncan HF y cols.), Int Endod J 2019;52:923-34: páginas de memoria.
-- Innes NPT y cols., BMC Oral Health 2007;7:18 (técnica de Hall) y resultados a 5 años en 2011 (Br Dent J/J Dent Res, no citado como referencia): de memoria. Innes NPT y cols., Cochrane 2015 coronas preformadas: de memoria.
-- Ahovuo-Saloranta A y cols., Cochrane 2017 selladores: de memoria, sin cifras.
-- Pitts NB, Ekstrand KR, Community Dent Oral Epidemiol 2013;41:e41-52 (ICDAS/ICCMS): de memoria.
-- NICE CG19 (intervalos de 3 a 24 meses en adultos): de memoria; no comprobé si ha sido sustituida o actualizada.
-- Dentífrico de 1.450 ppm para adultos: recomendación estándar (DBOH), no comprobada en la edición vigente.
+SIGUE SIN CONFIRMAR (sin búsqueda; sin cambios)
+- 01: Demarco 2012, SCENIHR 2015, EFSA 2023, datos históricos (Bowen, Buonocore), valores técnicos, banda 2 NHS, cartera española 2022.
+- 02: Reglamento 2017/852 (fechas 2018/2019), COP-4 2022, FDA 2020, Bellinger y DeRouen 2006, G. V. Black 1895, política FDI, situación Reino Unido/Irlanda del Norte.
+- 03: Wilson y Kent 1972, Frencken 2012, de Amorim 2012/2018 (cifras de supervivencia aproximadas), Dorri 2017, OMS 1994 y Lista Modelo 2021, SDCEP 2018.
+- 04: FDI 2016, Innes y Schwendicke 2016, Cochrane 2021/2013/2015/2017, ESE 2019, Pitts 2013, NICE CG19, 1.450 ppm.

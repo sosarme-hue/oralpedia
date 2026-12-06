@@ -96,7 +96,7 @@ Pruebas, **solo si cambian la decisión**:
 
 ## Tratamiento
 
-El objetivo es **reducir el dolor, recuperar la función** y dar herramientas para manejar las recaídas. La mayoría de los casos mejora con medidas **conservadoras y reversibles**. Una guía de práctica clínica publicada en el *BMJ* (Busse y colaboradores, 2023) para el dolor crónico por TTM recomienda priorizar terapias como la **terapia cognitivo-conductual**, los **ejercicios supervisados** y la **terapia manual** con fisioterapeuta, y **desaconseja las intervenciones irreversibles**.
+El objetivo es **reducir el dolor, recuperar la función** y dar herramientas para manejar las recaídas. La mayoría de los casos mejora con medidas **conservadoras y reversibles**. Una guía de práctica clínica publicada en el *BMJ* (Busse y colaboradores, 2023) para el dolor crónico por TTM recomienda priorizar terapias como la **terapia cognitivo-conductual**, los **ejercicios supervisados** y la **terapia manual** con fisioterapeuta, y **desaconseja las intervenciones irreversibles**. Esa misma guía emite recomendaciones condicionales **en contra** de algunas medidas reversibles muy usadas, como las férulas oclusales, la artrocentesis o el láser de baja intensidad, en el dolor crónico.
 
 ### 1. Educación y autocuidado
 
@@ -123,7 +123,7 @@ La **terapia cognitivo-conductual**, la relajación y el biofeedback ayudan sobr
 
 ### 5. Férulas
 
-Las **[férulas de descarga](../../tratamientos/ferulas-de-descarga/)** (de estabilización, que cubren toda la arcada y se usan sobre todo por la noche) pueden aliviar a algunas personas, especialmente con bruxismo del sueño, aunque las revisiones muestran beneficios **modestos e inciertos** sobre el dolor frente a otras medidas (Riley y colaboradores, *Br Dent J*, 2020). Deben ser **reversibles**, hechas y controladas por un dentista. Las férulas que cubren solo parte de los dientes o recolocan la mandíbula durante mucho tiempo pueden **mover los dientes** y cambiar la mordida.
+Las **[férulas de descarga](../../tratamientos/ferulas-de-descarga/)** (de estabilización, que cubren toda la arcada y se usan sobre todo por la noche) pueden aliviar a algunas personas, especialmente con bruxismo del sueño, aunque las revisiones muestran beneficios **modestos e inciertos** sobre el dolor frente a otras medidas (Riley y colaboradores, *Br Dent J*, 2020); la guía del *BMJ* de 2023 desaconseja de forma condicional su uso en el dolor crónico por TTM. Deben ser **reversibles**, hechas y controladas por un dentista. Las férulas que cubren solo parte de los dientes o recolocan la mandíbula durante mucho tiempo pueden **mover los dientes** y cambiar la mordida.
 
 ### 6. Lo que no se recomienda
 

@@ -17,7 +17,7 @@ rel: enfermedades/agrandamiento-gingival-y-farmacos, farmacos/interacciones-de-f
 
 ## Qué relación hay
 
-España es líder mundial en donación y trasplante de órganos desde hace más de tres décadas: según la Organización Nacional de Trasplantes (ONT), en 2023 se realizaron **más de 5.800 trasplantes de órganos** (riñón, hígado, corazón, pulmón, páncreas e intestino), a los que se suman varios miles de trasplantes de progenitores hematopoyéticos («de médula») al año. Cada vez hay más personas que viven muchos años con un injerto funcionante y con medicación inmunosupresora.
+España es líder mundial en donación y trasplante de órganos desde hace más de tres décadas: según la Organización Nacional de Trasplantes (ONT), en 2024 se realizaron **6.464 trasplantes de órganos**, cifra récord (riñón, hígado, corazón, pulmón, páncreas e intestino), a los que se suman varios miles de trasplantes de progenitores hematopoyéticos («de médula») al año. Cada vez hay más personas que viven muchos años con un injerto funcionante y con medicación inmunosupresora.
 
 Hay dos grandes situaciones:
 

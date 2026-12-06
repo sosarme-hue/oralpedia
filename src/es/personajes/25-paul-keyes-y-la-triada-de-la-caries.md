@@ -1,7 +1,7 @@
 ---
 title: Paul Keyes y la tríada de la caries
 desc: El investigador estadounidense que en 1960 demostró con hámsteres que la caries es una enfermedad infecciosa y transmisible, y que dibujó los tres círculos (diente, bacterias y azúcares) con los que se sigue enseñando su origen.
-vida: Siglo XX
+vida: 1917–2017
 pais: Estados Unidos
 campo: Odontología, cariología, investigación experimental
 aporte: Demostró que la caries necesita bacterias y la resumió en tres círculos: huésped, microbiota y dieta
@@ -19,7 +19,7 @@ rel: enfermedades/caries-dental, boca-y-salud/microbioma-oral-y-biofilm, boca-y-
 
 ## Quién fue
 
-**Paul H. Keyes** fue un dentista estadounidense que hizo buena parte de su carrera en el **National Institute of Dental Research (NIDR)**, creado en 1948 dentro de los Institutos Nacionales de Salud. En los años cincuenta era uno de los grandes laboratorios de cariología del mundo; allí trabajaba también el microbiólogo **Robert J. Fitzgerald**.
+**Paul H. Keyes** (Nueva York, 1917 – 2017) fue un dentista estadounidense, formado en la Universidad de Pensilvania y profesor en Harvard hasta 1954, que hizo buena parte de su carrera en el **National Institute of Dental Research (NIDR)**, creado en 1948 dentro de los Institutos Nacionales de Salud. En los años cincuenta era uno de los grandes laboratorios de cariología del mundo; allí trabajaba también el microbiólogo **Robert J. Fitzgerald**.
 
 La pregunta de fondo era antigua. [Willoughby D. Miller](../willoughby-d-miller/) había propuesto a finales del siglo XIX que las bacterias fermentan los azúcares y producen ácidos que disuelven el esmalte, pero pensaba que cualquier bacteria acidógena podía hacerlo, y muchos dentistas seguían viendo la caries como cosa de «dientes débiles» o de herencia. En 1924 el británico J. K. Clarke había aislado *Streptococcus mutans* de caries humanas, un hallazgo casi olvidado durante cuarenta años. A mediados de los cincuenta, el grupo de Frank Orland en Chicago mostró que las ratas **libres de gérmenes** no tenían caries aunque comieran mucho azúcar. Faltaba demostrar que la caries **se transmitía** y qué bacterias la causaban.
 

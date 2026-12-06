@@ -38,7 +38,7 @@ These sit alongside other beliefs, such as the [tooth worm](../el-gusano-dental-
 | 1908 | Earliest known printed references to the tooth fairy in the US press |
 | 1927 | A children's play about the tooth fairy helps make her popular in the US |
 | 1958-1970 | The St Louis **Baby Tooth Survey**: thousands of donated teeth used to measure radioactive fallout |
-| 2000s | Madrid City Council puts up a plaque in Calle del Arenal marking the mouse's "home" |
+| 2003 | Madrid City Council puts up a plaque in Calle del Arenal marking the mouse's "home" |
 
 ## The key figures
 

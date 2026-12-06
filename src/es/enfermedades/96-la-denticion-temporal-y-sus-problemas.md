@@ -38,7 +38,7 @@ Sirven para **masticar**, **hablar**, **sonreír**, estimular el crecimiento de 
 
 - **Caries**: la OMS estimó en 2022 unos **514 millones** de niños con caries en dientes temporales en el mundo. En **España**, la Encuesta de Salud Oral 2020 la encontró en **uno de cada tres niños de 5-6 años**, una cifra estable respecto a 2015, con la mayoría de los dientes cariados sin tratar. En **Inglaterra**, el **22,4 %** de los niños de 5 años tenía caries en dentina en 2024 (encuesta nacional de salud oral de niños de 5 años, OHID).
 - **Traumatismos**: el metaanálisis de **Petti, Glendor y Andersson** (*Dental Traumatology*, 2018) estimó una prevalencia mundial del **22,7 %** en la dentición temporal; el pico se da entre **los 2 y los 3 años**, cuando el niño corre y explora.
-- **Hipomineralización de los segundos molares temporales**: defectos del esmalte parecidos a la [hipomineralización incisivo-molar](../hipomineralizacion-incisivo-molar/), presentes en torno al **7 %** de los niños según una revisión sistemática de 2022; el niño que los tiene tiene más riesgo de tener después HIM.
+- **Hipomineralización de los segundos molares temporales**: defectos del esmalte parecidos a la [hipomineralización incisivo-molar](../hipomineralizacion-incisivo-molar/), presentes en torno al **7 %** de los niños (6,8 % en la revisión sistemática de McCarra y colaboradores, 2022); el niño que los tiene tiene más riesgo de tener después HIM.
 - **Anomalías de número y forma**: las **agenesias** son mucho más raras en la dentición temporal (menos del 1 %) que en la permanente; la **fusión y la geminación** son más frecuentes en los dientes de leche (alrededor del 0,5-2,5 %; ver [anomalías de forma y tamaño](../anomalias-de-forma-y-tamano-de-los-dientes/)).
 
 ## Los problemas más frecuentes
@@ -171,5 +171,6 @@ Con prevención, la mayoría de los niños llegan al recambio **sin caries ni do
 11. U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain. Comunicado de seguridad, diciembre de 2018.
 12. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. St. Louis: Elsevier; 2022.
 13. Sociedad Española de Odontopediatría (SEOP). [Información para familias](https://www.odontologiapediatrica.com/).
+14. McCarra C, Olegário IC, O'Connell AC, Leith R. Prevalence of hypomineralised second primary molars (HSPM): a systematic review and meta-analysis. *Int J Paediatr Dent*. 2022;32(3):367-382.
 
 *Fuentes revisadas en diciembre de 2026.*

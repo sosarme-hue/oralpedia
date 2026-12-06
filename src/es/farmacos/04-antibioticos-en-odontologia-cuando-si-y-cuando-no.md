@@ -94,7 +94,7 @@ La elección, la dosis y la duración las decide el dentista o el médico según
 - **Tomar antibióticos para el dolor de muelas** ([¿un antibiótico quita el dolor de muelas?](../../preguntas-frecuentes/un-antibiotico-quita-el-dolor-de-muelas/)).
 - **Encadenar antibióticos** sin tratar el foco: el «flemón» vuelve una y otra vez.
 - **Aplicar calor** en la cara hinchada o pinchar el flemón en casa.
-- **Recetar antibióticos para retrasar la cita**: la guía de la ADA lo desaconseja en las infecciones localizadas.
+- **Recetar antibióticos para «aguantar» hasta la cita** en una infección localizada sin afectación general: no sustituye al tratamiento del diente y las guías no lo recomiendan de rutina.
 - **Mantener la etiqueta de «alergia a la penicilina»** sin estudiarla.
 
 ## Alternativas
@@ -122,7 +122,7 @@ En España los antibióticos solo se dispensan **con receta**. El **Plan Naciona
 
 ## Fuentes
 
-1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
+1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
 2. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
 3. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
 4. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.

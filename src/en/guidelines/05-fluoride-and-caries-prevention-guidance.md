@@ -120,7 +120,7 @@ The differences are nuances; the **common message** is the same: **fluoride toot
 4. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
 5. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
 6. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284.
-7. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024 (update of the 2015 review).
+7. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;(10):CD010856 (update of the 2015 review).
 8. Weyant RJ, Tracy SL, Anselmo TT, et al. Topical fluoride for caries prevention: executive summary of the updated clinical recommendations and supporting systematic review. *J Am Dent Assoc*. 2013;144:1279-91.
 9. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.

@@ -100,7 +100,7 @@ The **retention** phase is part of treatment, not an extra (see [retainers](../.
 
 What studies show:
 
-- The **Cochrane** review by Littlewood and colleagues (2016) concluded that there is **insufficient evidence** that any type of retainer is clearly better than the others; the quality of evidence was low.
+- The **Cochrane** review on retention (Littlewood and colleagues, 2016; updated by Martin and colleagues in 2023) concludes that there is **insufficient evidence** that any type of retainer is clearly better than the others; the certainty of the evidence is low or very low.
 - A clinical trial (Rowland and colleagues, 2007) found that **vacuum-formed** retainers kept lower incisor alignment slightly better than Hawley retainers in the short term.
 - Several trials suggest that wearing a removable retainer **at night only**, after an initial phase, is as effective as full-time wear, **provided it is worn**.
 - **Circumferential supracrestal fiberotomy** (a small cut of the gum fibres around badly rotated teeth) reduced rotational relapse in **Edwards**'s follow-up (1988); it is used in selected cases.
@@ -171,7 +171,7 @@ With a retainer that is worn and checked, most results stay **stable for many ye
 2. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *Am J Orthod Dentofacial Orthop*. 1988;93:423-428.
 3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68:554-563.
 4. Reitan K. Clinical and histologic observations on tooth movement during and after orthodontic treatment. *Am J Orthod*. 1967;53:721-745.
-5. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2016;(1):CD002283.
+5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283.
 6. Rowland H, Hichens L, Williams A, et al. The effectiveness of Hawley and vacuum-formed retainers: a single-center randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2007;132:730-737.
 7. Edwards JG. A long-term prospective evaluation of the circumferential supracrestal fiberotomy in alleviating orthodontic relapse. *Am J Orthod Dentofacial Orthop*. 1988;93:380-387.
 8. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25:117-122.

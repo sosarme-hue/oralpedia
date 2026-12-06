@@ -204,7 +204,7 @@ La mayoría de las fracturas faciales **consolidan en 6-8 semanas** y, con un tr
 4. Andreasen JO, Jensen SS, Schwartz O, Hillerup Y. A systematic review of prophylactic antibiotics in the surgical treatment of maxillofacial fractures. *J Oral Maxillofac Surg*. 2006;64:1664-8.
 5. National Institute for Health and Care Excellence (NICE). [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.
 6. National Institute for Health and Care Excellence (NICE). [Spinal injury: assessment and initial management (NG41)](https://www.nice.org.uk/guidance/ng41). 2016.
-7. American College of Surgeons. *Advanced Trauma Life Support (ATLS) Student Course Manual*. 10.ª ed. 2018.
+7. American College of Surgeons. *Advanced Trauma Life Support (ATLS) Student Course Manual*. 11.ª ed. Chicago: ACS; 2025.
 8. AO Foundation. [AO Surgery Reference: CMF trauma](https://surgeryreference.aofoundation.org/).
 9. Bourguignon C, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
 10. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Elsevier; 2019.

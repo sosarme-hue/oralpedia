@@ -106,7 +106,7 @@ The **dental hygienist** teaches techniques adapted to nausea and carries out pr
 
 ## The situation in Spain and other countries
 
-In Spain, the National Health System's common oral health services portfolio has long included preventive measures for **pregnant women** (oral hygiene advice and preventive examination), and the **extension approved in 2022** adds topical fluoride and scaling when indicated, being rolled out gradually by each region. See [oral health services portfolio in Spain](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/). In the UK, NHS dental treatment is free during pregnancy and for 12 months after the birth with a maternity exemption certificate.
+In Spain, the National Health System's common oral health services portfolio has long included preventive measures for **pregnant women** (oral hygiene advice and preventive examination), and the **extension agreed in 2022 and formalised in Order SND/606/2024** adds topical fluoride and scaling when indicated, being rolled out gradually by each region. See [oral health services portfolio in Spain](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/). In the UK, NHS dental treatment is free during pregnancy and for 12 months after the birth with a maternity exemption certificate.
 
 ## Myths and facts
 
@@ -134,7 +134,7 @@ In Spain, the National Health System's common oral health services portfolio has
 5. European Federation of Periodontology. [Oral health and pregnancy](https://www.efp.org/).
 6. Sociedad Española de Periodoncia (SEPA). [Salud bucodental y embarazo](https://www.sepa.es/).
 7. American Dental Association. [Pregnancy: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy).
-8. Ministerio de Sanidad. [Cartera común de servicios de salud bucodental del SNS](https://www.sanidad.gob.es/).
+8. Ministerio de Sanidad. [Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera común de servicios del SNS)](https://www.boe.es/eli/es/o/2024/06/13/snd606). BOE, 18 de junio de 2024.
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed., 2021, with updates.
 10. NHS. [Dental treatment during pregnancy and free NHS dental care](https://www.nhs.uk/).
 11. Newman MG, Takei HH, Klokkevold PR, Carranza FA (eds.). *Newman and Carranza's Clinical Periodontology*. 13th ed. Elsevier; 2019.

@@ -32,7 +32,7 @@ The mouth is the entry point for many substances (smoked, chewed, snorted or dis
 - **Spain:** the **EDADES 2024** survey of the National Plan on Drugs confirms that, after alcohol, tobacco and sedatives, **cannabis** is the most used substance and **cocaine** the second most used illegal drug, with higher use among young men.
 - **United Kingdom:** the Crime Survey for England and Wales consistently shows cannabis as the most used illegal drug, followed by powder cocaine.
 - **Oral health:** a systematic review and meta-analysis (Baghaie and colleagues, *Addiction*, 2017) found that people with substance use disorders have **more decayed, missing or filled teeth** and more periodontal disease than the general population, and are less likely to receive dental care.
-- **Methamphetamine:** in a study of **571 users** in Los Angeles (Shetty and colleagues, *Journal of the American Dental Association*, 2015), **96%** had caries, **58%** had untreated decay and **31%** had lost six or more teeth; the damage rose with the intensity of use.
+- **Methamphetamine:** in a study of **571 users** in Los Angeles (Shetty and colleagues, *Journal of the American Dental Association*, 2015), **96%** had caries, **58%** had untreated decay and only **23%** had kept all their natural teeth (against 48% of the general US population); the damage rose with the intensity of use.
 
 ## Substance by substance
 

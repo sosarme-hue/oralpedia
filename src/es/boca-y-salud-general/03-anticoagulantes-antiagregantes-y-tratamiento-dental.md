@@ -147,7 +147,7 @@ El **higienista dental** puede hacer la mayor parte de la prevención y del mant
 
 ## Fuentes
 
-1. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs: dental clinical guidance](https://www.sdcep.org.uk/). 2015 (consúltese la edición vigente).
+1. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2.ª ed. Dundee: SDCEP; 2022 (1.ª ed. 2015).
 2. Steffel J, Collins R, Antz M, et al. 2021 European Heart Rhythm Association practical guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation. *Europace*. 2021;23:1612-76.
 3. Douketis JD, Spyropoulos AC, Murad MH, et al. Perioperative management of antithrombotic therapy: an American College of Chest Physicians clinical practice guideline. *Chest*. 2022;162:e207-43.
 4. Douketis JD, Spyropoulos AC, Kaatz S, et al. Perioperative bridging anticoagulation in patients with atrial fibrillation (BRIDGE). *N Engl J Med*. 2015;373:823-33.

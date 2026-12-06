@@ -74,12 +74,12 @@ The best figures come from the systematic reviews by Sailer, Pjetursson and coll
 
 | Restoration | Estimated 5-year survival | Most common complication |
 |---|---|---|
-| Metal-ceramic single crown | ≈ 95% | Chipping, loss of retention |
-| Lithium disilicate or reinforced glass-ceramic crown | ≈ 96-97% | Fracture in back teeth |
+| Metal-ceramic single crown | ≈ 95% (94.7%) | Chipping, loss of retention |
+| Lithium disilicate or reinforced glass-ceramic crown | ≈ 96-97% (96.6%) | Fracture in back teeth |
 | Zirconia crown (mostly veneered) | ≈ 92% | Chipping of the porcelain |
-| Feldspathic or silica-based crown | ≈ 90-91% | Fracture |
+| Feldspathic or silica-based crown | Significantly lower than the above | Fracture |
 | 3-4 unit metal-ceramic bridge | ≈ 94% | Chipping, caries on the abutment |
-| 3-4 unit zirconia bridge | ≈ 90% | Chipping, connector fracture |
+| 3-4 unit zirconia bridge | Lower than metal-ceramic (as for all all-ceramic bridges) | Chipping, connector fracture |
 
 In short: for **single crowns**, lithium disilicate and zirconia are an **equivalent alternative** to metal-ceramic; for **bridges**, metal-ceramic keeps a slight advantage in long-term data, and monolithic zirconia has improved results with shorter follow-up. And **the material matters less than** the gums, caries control, hygiene, the bite and the quality of clinical and laboratory work.
 

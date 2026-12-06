@@ -101,7 +101,7 @@ Son aparatos que **sujetan el hueco** hasta que sale el diente definitivo. La de
 | **Mantenedor removible** (placa con o sin dientes) | Varios dientes perdidos, también incisivos por estética | Repone la estética y la masticación; depende de que el niño lo lleve |
 | **Prótesis fija anterior estética** | Pérdida de incisivos temporales en niños pequeños, por motivos estéticos o del habla | Indicación individual; sin beneficio demostrado sobre el espacio |
 
-Las revisiones sistemáticas sobre mantenedores de espacio, incluida una revisión **Cochrane** de 2018, encontraron **muy pocos ensayos clínicos de calidad**: los mantenedores se usan por su fundamento biológico y por estudios observacionales, pero no se ha demostrado con ensayos cuánto reducen la necesidad de ortodoncia futura. Los fallos más frecuentes son el despegamiento del cemento, la rotura y las caries o la inflamación de la encía alrededor de las bandas. La guía de la Academia Americana de Odontopediatría (AAPD) sobre el manejo de la dentición en desarrollo recomienda individualizar la indicación y revisar el aparato periódicamente.
+Las revisiones sistemáticas sobre mantenedores de espacio, incluida una revisión de 2018 de la University College London (Ahmad y cols.: 20 estudios, la mayoría de calidad baja o muy baja, sin pruebas sólidas a favor de un tipo concreto), encontraron **muy pocos ensayos clínicos de calidad**: los mantenedores se usan por su fundamento biológico y por estudios observacionales, pero no se ha demostrado con ensayos cuánto reducen la necesidad de ortodoncia futura. Los fallos más frecuentes son el despegamiento del cemento, la rotura y las caries o la inflamación de la encía alrededor de las bandas. La guía de la Academia Americana de Odontopediatría (AAPD) sobre el manejo de la dentición en desarrollo recomienda individualizar la indicación y revisar el aparato periódicamente.
 
 ### Recuperar espacio y ortodoncia interceptiva
 
@@ -168,7 +168,7 @@ Con un diagnóstico a tiempo, la mayoría de las pérdidas prematuras **no dejan
 1. American Academy of Pediatric Dentistry. Management of the developing dentition and occlusion in pediatric dentistry. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
 2. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar tooth. *Cochrane Database Syst Rev*. 2018.
+4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar: a review. *Eur Arch Paediatr Dent*. 2018;19:311-320.
 5. Northway WM, Wainright RL, Demirjian A. Effects of premature loss of deciduous molars. *Angle Orthod*. 1984;54:295-329.
 6. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-59.
 7. Whyte MP. Hypophosphatasia: aetiology, nosology, pathogenesis, diagnosis and treatment. *Nat Rev Endocrinol*. 2016;12:233-46.

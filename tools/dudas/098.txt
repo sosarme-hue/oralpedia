@@ -1,37 +1,12 @@
-Lote 098 – Datos que no pude verificar (personajes 01-04)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado). Todo procede de memoria. No se cita ningún DOI ni URL. Las referencias bibliográficas (volumen, páginas, editorial) deben comprobarse.
+Verificado con búsqueda el 6-12-2026
+Lote 098 (personajes 01-04). Búsquedas: 1 (Hesy-Ra).
 
-01 Hesy-Ra (ES y EN)
-- Datación (III dinastía, reinado de Djoser o poco después, siglo XXVII a. C.): de memoria.
-- Transcripción del título (wr ibḥy swnw) y traducciones «jefe de los dentistas y de los médicos» / «el más grande de los que tratan los dientes»: de memoria; la debate la egiptología.
-- Mariette exploró la tumba en el siglo XIX y Quibell la excavó en 1911-1912; paneles en el Museo Egipcio de El Cairo: de memoria (no doy número de paneles conservados).
-- Referencias: Quibell 1913 (título y editor IFAO), Forshaw BDJ 2009;206(9):481-486, Leek J Egypt Archaeol 1967;53:51-58, Nunn 1996: datos bibliográficos no comprobados.
-- «Puente» de oro de Giza (IV dinastía) y su posible interpretación funeraria; posturas de Leek (años sesenta) y Forshaw: de memoria, resumidas de forma general.
-- Papiro Ebers hacia 1550 a. C. con recetas dentales (miel, resinas, minerales): de memoria.
-- Patrones de enfermedad en momias (desgaste por arena, abscesos, periodontitis, caries más frecuente en élites): generales.
+Corregido
+- 01 Hesy-Ra (ES/EN): Mariette exploró la tumba (mastaba S-2405) en la década de 1860; Quibell la excavó en dos campañas entre 1910 y 1912 (no «1911-1912»); añadida la signatura de los paneles en El Cairo (CG 1426-1428) y la lectura alternativa del título («el más grande de los tallistas de marfil»), que explica el debate.
 
-02 Abulcasis (ES y EN)
-- Fechas c. 936–c. 1013, nacimiento en Madinat al-Zahra, muerte durante la fitna; médico de corte con al-Hakam II: de memoria y con fuentes medievales escasas.
-- Al-Tasrif en 30 libros; libro 30 de cirugía en tres partes (cauterización, operaciones, fracturas y luxaciones); «unas doscientas» ilustraciones de instrumentos: de memoria.
-- Contenido dental (raspadores para el sarro, prudencia en la extracción, ferulización con hilo de oro o plata, dientes de hueso de buey, limado, ránula, frenillo, luxación mandibular): de memoria, no cotejado con la edición de Spink y Lewis.
-- Traducción de Gerardo de Cremona en Toledo (siglo XII) y citas de Guy de Chauliac; dependencia de Pablo de Egina: de memoria.
-- Calle y estatua en Córdoba (judería): de memoria; ubicación exacta no comprobada.
-- Referencias: Spink y Lewis 1973; Amr y Tbakhi, Ann Saudi Med 2007;27(3):220-221; Hoffmann-Axthelm 1981: datos bibliográficos no comprobados.
+Confirmado
+- Paneles en el Museo Egipcio de El Cairo; título leído como «el más grande de los dentistas» o «de los tallistas de marfil»; título de «jefe de los escribas reales».
 
-03 Santa Apolonia (ES y EN)
-- Año 249, bajo Filipo el Árabe, antes de la persecución de Decio; carta de Dionisio a Fabio en Eusebio, Historia eclesiástica VI, 41: de memoria.
-- Expresión griega parthenos presbytis («virgen de edad avanzada»): de memoria.
-- Fiesta el 9 de febrero; celebración por colegios y facultades de odontología en España, Italia, Portugal y Latinoamérica: general.
-- Atribución y ubicación de las pinturas (Piero della Francesca en la National Gallery of Art de Washington; Zurbarán en el Louvre): de memoria.
-- Leyendas tardías (princesa, tenazas) y confusión con una Apolonia romana: de memoria.
-- Anécdota de Enrique VI y el cofre de dientes: presentada expresamente como sin fuente documental clara.
-- Butler's Lives of the Saints (edición y editorial): no comprobado.
-
-04 Ambroise Paré (ES y EN)
-- Nacimiento hacia 1510 en Bourg-Hersent (Laval); llegada a París hacia 1533 y trabajo en el Hôtel-Dieu; muerte el 20-12-1590: de memoria.
-- Turín 1537 (yema de huevo, aceite de rosas, trementina) y libro de 1545; «bec de corbin»; frase «Je le pansai, Dieu le guérit»: de memoria.
-- Experimento del bezoar (1567) y atención a Enrique II con Vesalio (1559): de memoria.
-- Religión dudosa y episodio de San Bartolomé; entierro en iglesia católica (Saint-André-des-Arts, no citada): de memoria.
-- Contenido dental de las Œuvres de 1575 (reimplante, trasplante de oídas, dientes de hueso/marfil con hilo de oro, obturadores palatinos con esponja, pelícano, incisión de encías en la dentición, fracturas y luxación mandibular): de memoria, no cotejado con el texto original.
-- Version podálica y prótesis de miembros y ojos: de memoria.
-- Referencias: Packard 1921, Drucker Yale J Biol Med 2008;81(4):199-202, guía IADT 2020 de avulsión (Fouad y cols., Dent Traumatol 2020;36(4):331-342): datos bibliográficos no comprobados.
+Sigue sin confirmar
+- 01: datación, Quibell 1913 (título del libro), Forshaw 2009, Leek 1967, Nunn 1996, «puente» de Giza, papiro Ebers; madera de los paneles (cedro o acacia: las fuentes discrepan; la ficha no la menciona).
+- 02 Abulcasis, 03 Santa Apolonia, 04 Ambroise Paré: sin búsquedas (cupo); todas las fechas, atribuciones de cuadros y referencias (Spink y Lewis 1973, Amr y Tbakhi 2007, Butler, Packard 1921, Drucker 2008, Fouad 2020) siguen de memoria.

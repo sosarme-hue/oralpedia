@@ -132,5 +132,5 @@ El **dentista** la indica e interpreta. El **cirujano oral y maxilofacial** la u
 5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28(1):20-25.
 6. Estrela C, Bueno MR, Leles CR, Azevedo B, Azevedo JR. Accuracy of cone beam computed tomography and panoramic and periapical radiography for detection of apical periodontitis. *J Endod*. 2008;34(3):273-279.
 7. White SC, Pharoah MJ, eds. *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8.ª ed. St. Louis: Elsevier; 2019.
-8. Benavides E, Krecioch JM, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.
+8. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
 9. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. *BOE*. 2019.

@@ -10,7 +10,7 @@ rel: enfermedades/herpes-labial-y-gingivoestomatitis-herpetica, sintomas/llagas-
 ---
 **In brief**
 
-- **What it is:** Medicines that stop the herpes simplex virus (mainly type 1, HSV-1) from multiplying. The most used are **aciclovir** (cream, tablets and intravenous), **valaciclovir** and **famciclovir** (tablets the body converts into aciclovir and penciclovir) and **penciclovir** cream. **They do not eliminate the virus**, which stays dormant in the trigeminal ganglion.
+- **What it is:** Medicines that stop the herpes simplex virus (mainly type 1, HSV-1) from multiplying. The most used are **aciclovir** (cream, tablets and intravenous), **valaciclovir** and **famciclovir** (tablets the body converts into aciclovir and penciclovir, respectively) and **penciclovir** cream. **They do not eliminate the virus**, which stays dormant in the trigeminal ganglion.
 - **What it is used for:** To shorten recurrent [cold sores](../../enfermedades/herpes-labial-y-gingivoestomatitis-herpetica/), to treat **primary herpetic gingivostomatitis** in children if started early, to prevent very frequent recurrences or those triggered by a procedure, and to treat extensive herpes in people with weakened immunity.
 - **Benefits and risks:** The benefit is **modest and depends on timing**: started within the first hours, creams shorten a cold sore by about half a day to a day, and short oral courses by a little more. They are **very safe**; the main caution is **kidney function**.
 - **Alternatives:** No treatment (a cold sore heals on its own in 7-10 days), painkillers, lip sunscreen and hydrocolloid patches. Topical corticosteroids are **not** used on herpes.

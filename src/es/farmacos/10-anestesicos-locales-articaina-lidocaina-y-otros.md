@@ -82,7 +82,7 @@ Las técnicas (infiltración, bloqueo del nervio dentario inferior, intraligamen
 - **Enfermedad hepática grave**: las amidas se eliminan peor; se usan dosis menores. La articaína depende menos del hígado.
 - **Metahemoglobinemia congénita o déficit de G6PD**: evitar prilocaína, benzocaína y dosis altas de articaína.
 - **Déficit de colinesterasa plasmática**: precaución con los ésteres.
-- **Niños**: la dosis máxima depende del peso; la ficha técnica de la articaína **no la recomienda en menores de 4 años**.
+- **Niños**: la dosis máxima depende del peso; en España la ficha técnica de la articaína indica que **no se ha establecido su seguridad en menores de 4 años** y, a partir de esa edad, fija un máximo de unos 7 mg/kg de articaína.
 - **Enfermedades cardiovasculares**: el anestésico en sí no suele ser el problema; la cuestión es el vasoconstrictor. Ver la ficha correspondiente y [corazón, endocarditis y profilaxis antibiótica](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/).
 - **Interacciones**: fármacos que reducen el metabolismo hepático de la lidocaína (algunos antiarrítmicos o betabloqueantes) y otros depresores del sistema nervioso; ver [interacciones de fármacos en la consulta dental](../interacciones-de-farmacos-en-la-consulta-dental/).
 

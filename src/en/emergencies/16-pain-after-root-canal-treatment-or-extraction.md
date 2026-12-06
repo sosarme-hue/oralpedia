@@ -173,15 +173,15 @@ Normal pain after root canal treatment usually settles within **a week**. After 
 2. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65.
 3. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
 4. Duncan HF, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56 Suppl 3:238-95.
-5. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018.
+5. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
 6. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38.
 7. Sathorn C, Parashos P, Messer H. The prevalence of postoperative pain and flare-up in single- and multiple-visit endodontic treatment: a systematic review. *Int Endod J*. 2008;41:91-9.
 8. Nixdorf DR, et al. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:224-30.
 9. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
 10. Cardoso CL, et al. Clinical concepts of dry socket. *J Oral Maxillofac Surg*. 2010;68:1922-32.
-11. Daly BJM, et al. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022.
-12. Daly B, et al. Local interventions for the prevention of dry socket. *Cochrane Database Syst Rev*. 2012.
-13. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021.
+11. Daly BJM, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
+12. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (earlier version, which also covered prevention).
+13. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
 14. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of acute dental problems](https://www.sdcep.org.uk/) and [Drug prescribing for dentistry](https://www.sdcep.org.uk/) (current editions).
 
 *Sources reviewed in December 2026.*

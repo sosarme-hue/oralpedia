@@ -98,7 +98,7 @@ Treatment depends on the type, the age and the cause. It is decided with the fam
 
 ### Mixed dentition (7-10 years): the usual window
 
-- **Upper jaw expansion**: with **fixed** (quad-helix, rapid maxillary expander) or **removable** appliances (plate with a screw). Before puberty the **midpalatal suture** has not yet fused, and a rapid expander can separate it, widening the bone as well as tipping the teeth. The **Cochrane review** by **Agostino and colleagues** (2014) concluded, with low-to-moderate quality evidence, that the **quad-helix** is probably more effective than a removable plate for correcting posterior crossbite in the mixed dentition, and called for more trials.
+- **Upper jaw expansion**: with **fixed** (quad-helix, rapid maxillary expander) or **removable** appliances (plate with a screw). Before puberty the **midpalatal suture** has not yet fused, and a rapid expander can separate it, widening the bone as well as tipping the teeth. The **Cochrane review** of posterior crossbite (Agostino and colleagues, 2014; updated by **Ugolini and colleagues** in 2021, including randomised trials only) concludes, with low-to-moderate certainty evidence, that the **quad-helix** may be more effective than a removable plate for correcting posterior crossbite in the mixed dentition, and called for more trials.
 - **Single-tooth anterior crossbite**: inclined planes, a removable plate with a spring or simple fixed appliances; it usually corrects within a few months.
 - **Pseudo-Class III**: aligning the incisors and removing the premature contact; good outlook.
 - **Growing skeletal Class III**: expansion combined with **facemask** protraction (see prognathism and Class III).
@@ -167,7 +167,7 @@ Posterior crossbite treated in the mixed dentition generally has a **good outloo
 ## Sources
 
 1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-2. Agostino P, Ugolini A, Signori A, Silvestrini-Biavati A, Harrison JE, Riley P. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2014;(8):CD000979.
+2. Ugolini A, Agostino P, Silvestrini-Biavati A, Harrison JE, Batista KBSL. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2021;12(12):CD000979. Updates: Agostino P et al., 2014;(8):CD000979.
 3. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934.
 4. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 5. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451.

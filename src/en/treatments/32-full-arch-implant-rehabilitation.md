@@ -139,6 +139,6 @@ The Spanish National Health System's common benefits package covers implants onl
 7. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71.
 8. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76.
 9. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: Consensus report of workgroup 4 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S286-91.
-10. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006 and 2022 expansion.
+10. Spanish Ministry of Health. [Common oral health services of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006, updated by Order SND/606/2024.
 
 *Sources reviewed in December 2026.*

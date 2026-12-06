@@ -36,7 +36,7 @@ Armfield y colaboradores (*BMC Oral Health*, 2007) describieron el **«círculo 
 
 | Población | Dato | Fuente |
 |---|---|---|
-| Niños y adolescentes, mundo | Prevalencia agrupada de ansiedad dental en torno al **24 %**, con gran variación entre estudios y países | Grisolia y colaboradores, *Int J Paediatr Dent*, 2021 (metaanálisis) |
+| Niños y adolescentes, mundo | Prevalencia agrupada de ansiedad dental en torno al **24 %** (23,9 %; 50 estudios), más alta en preescolares (≈37 %) que en escolares (≈26 %) y adolescentes (≈13 %), con gran variación entre estudios y países | Grisolia y colaboradores, *Int J Paediatr Dent*, 2021 (metaanálisis) |
 | Niños y adolescentes, revisiones clásicas | Ansiedad dental de intensidad clínica en aproximadamente **6-20 %**, según la escala y el punto de corte | Klingberg y Broberg, *Int J Paediatr Dent*, 2007 |
 | España | Sin encuesta nacional reciente específica; estudios locales con cifras dentro de los rangos internacionales | — |
 | Adultos | La ansiedad dental del adulto con frecuencia **empezó en la infancia** | Revisiones sobre ansiedad dental del adulto (ver [ansiedad y fobia dental](../../boca-y-salud-general/ansiedad-y-fobia-dental/)) |
@@ -118,7 +118,7 @@ En la ansiedad intensa o la fobia, la **terapia cognitivo-conductual** (TCC) ayu
 ### Sedación y anestesia general
 
 - **Sedación inhalada con óxido nitroso y oxígeno**: segura en manos formadas, de efecto rápido y reversible, útil en ansiedad leve-moderada en niños que pueden respirar por la nariz y aceptan la mascarilla. Ver [benzodiacepinas y óxido nitroso para la ansiedad dental](../../farmacos/benzodiacepinas-y-oxido-nitroso-para-la-ansiedad-dental/).
-- **Sedación oral o intravenosa** (por ejemplo, con midazolam): solo por equipos con formación y medios específicos y siguiendo guías como las del SDCEP (*Conscious Sedation in Dentistry*) o la guía NICE de sedación en menores de 19 años. La revisión Cochrane sobre sedación en odontopediatría (Lourenço-Matharu y colaboradores, 2012) encontró pruebas de **baja calidad** a favor del midazolam oral y del óxido nitroso.
+- **Sedación oral o intravenosa** (por ejemplo, con midazolam): solo por equipos con formación y medios específicos y siguiendo guías como las del SDCEP (*Conscious Sedation in Dentistry*) o la guía NICE de sedación en menores de 19 años. La revisión Cochrane sobre sedación en odontopediatría (Ashley y colaboradores, 2018; 50 ensayos, la mayoría con alto riesgo de sesgo) encontró pruebas de **certeza moderada** de que el midazolam oral mejora la colaboración frente a placebo, con efectos adversos escasos y leves; sobre el óxido nitroso y los demás sedantes, las pruebas fueron insuficientes para sacar conclusiones.
 - **Anestesia general**: para tratamientos extensos o cuando nada de lo anterior es posible. Resuelve el problema dental, pero **no trata el miedo**; debe ir acompañada de un plan de prevención y de aclimatación posterior (ver [sedación consciente y anestesia general en odontología](../../tratamientos/sedacion-consciente-y-anestesia-general-en-odontologia/)).
 
 ## Qué se hace en atención primaria y cuándo derivar
@@ -182,7 +182,7 @@ La mayoría de los niños con miedo leve o moderado **mejora con la edad** y con
 3. Armfield JM, Stewart JF, Spencer AJ. The vicious cycle of dental fear: exploring the interplay between oral health, service utilization and dental fear. *BMC Oral Health*. 2007;7:1.
 4. Themessl-Huber M, Freeman R, Humphris G, MacGillivray S, Terzi N. Empirical evidence of the relationship between parental and child dental fear: a structured review and meta-analysis. *Int J Paediatr Dent*. 2010;20:83-101.
 5. American Academy of Pediatric Dentistry. Behavior guidance for the pediatric dental patient. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
-6. Lourenço-Matharu L, Ashley PF, Furness S. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2012;(3):CD003877.
+6. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.
 7. Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3.ª ed. Dundee: SDCEP; 2017.
 8. National Institute for Health and Care Excellence. [Sedation in under 19s: using sedation for diagnostic and therapeutic procedures (CG112)](https://www.nice.org.uk/guidance/cg112). Londres: NICE; 2010.
 9. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90:1405-10.

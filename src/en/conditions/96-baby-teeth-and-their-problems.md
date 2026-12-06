@@ -38,7 +38,7 @@ They are used for **chewing**, **speaking**, **smiling**, stimulating jaw growth
 
 - **Decay**: the WHO estimated in 2022 that about **514 million** children worldwide have decay in their baby teeth. In **Spain**, the 2020 Oral Health Survey found it in **one in three children aged 5-6**, a figure unchanged since 2015, with most decayed teeth untreated. In **England**, **22.4%** of 5-year-olds had dentine decay in 2024 (national oral health survey of 5-year-olds, OHID).
 - **Injuries**: the meta-analysis by **Petti, Glendor and Andersson** (*Dental Traumatology*, 2018) estimated a worldwide prevalence of **22.7%** in the primary dentition; the peak is between **2 and 3 years**, when children run and explore.
-- **Hypomineralised second primary molars**: enamel defects similar to [molar-incisor hypomineralisation](../hipomineralizacion-incisivo-molar/), found in around **7%** of children according to a 2022 systematic review; children who have them are more likely to develop MIH later.
+- **Hypomineralised second primary molars**: enamel defects similar to [molar-incisor hypomineralisation](../hipomineralizacion-incisivo-molar/), found in around **7%** of children (6.8% in the systematic review by McCarra and colleagues, 2022); children who have them are more likely to develop MIH later.
 - **Anomalies of number and shape**: **missing teeth** are much rarer in the primary dentition (under 1%) than in the permanent one; **fusion and gemination** are more common in baby teeth (around 0.5-2.5%; see [anomalies of tooth shape and size](../anomalias-de-forma-y-tamano-de-los-dientes/)).
 
 ## The most common problems
@@ -171,5 +171,6 @@ With prevention, most children reach the changeover **free of decay and pain**. 
 11. U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain. Safety communication, December 2018.
 12. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022.
 13. NHS. [Children's teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/).
+14. McCarra C, Olegário IC, O'Connell AC, Leith R. Prevalence of hypomineralised second primary molars (HSPM): a systematic review and meta-analysis. *Int J Paediatr Dent*. 2022;32(3):367-382.
 
 *Sources reviewed in December 2026.*

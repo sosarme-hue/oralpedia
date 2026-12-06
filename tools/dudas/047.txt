@@ -1,41 +1,16 @@
-Lote 047 – Datos que no pude verificar con fuente primaria (enfermedades 113-116: ATM y dolor orofacial)
-Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde la primera consulta, así que todas las cifras y referencias siguientes proceden de mi memoria y conviene contrastarlas.
+Verificado con búsqueda el 6-12-2026
+Lote 047 (enfermedades 113-116: ATM y dolor orofacial). Búsquedas usadas en este lote: 3.
 
-113 Bruxismo
-- Lobbezoo F y cols., J Oral Rehabil 2018;45(11):837-44 (consenso; grados posible/probable/definitivo) y Lobbezoo 2013, J Oral Rehabil 40(1):2-4: volumen y páginas de memoria.
-- Manfredini D y cols., STAB, J Oral Rehabil 2024;51(1):29-58: año, volumen y páginas sin comprobar (puede haber salido en línea en 2023).
-- Manfredini 2013, J Orofac Pain 27(2):99-110: vigilia 22,1-31 %, sueño 12,8 % ± 3,1 % (redondeado a «alrededor del 13 %»): de memoria.
-- Ohayon MM 2001, Chest 119:53-61: 8,2 % rechinar al menos semanal: de memoria.
-- Cifras en niños («de menos del 5 % a cerca del 40 %») y la frase sobre metaanálisis globales recientes («una de cada cinco personas para cada tipo», posiblemente Zieliński y cols., J Clin Med 2024) sin comprobar; no he citado este último en Fuentes.
-- Macedo CR y cols., Cochrane 2007;CD005514: de memoria; no comprobé si hay actualización posterior.
-- Lavigne 2008, J Oral Rehabil 35:476-94: de memoria.
-- Toxina botulínica: que el bruxismo no figura entre las indicaciones autorizadas en España (CIMA) ni en Reino Unido: no comprobado en las fichas técnicas actuales.
-- ICSD-3-TR (AASM, 2023): edición de memoria.
+CORREGIDO
+- Nada que corregir en lo comprobado.
 
-114 Neuralgia del trigémino
-- Incidencia 4-13/100.000/año y Koopman JS y cols., Pain 2009;147:122-7 (12,6/100.000): de memoria.
-- De Toledo IP y cols., JADA 2016;147(7):570-6 (prevalencia 0,03-0,3 %): de memoria.
-- Proporción de formas secundarias «alrededor del 15 %», relación mujeres/hombres 1,5-2:1, 2-5 % con esclerosis múltiple, <5 % bilateral: cifras de revisiones, de memoria.
-- Barker FG y cols., NEJM 1996;334:1077-83: 1.185 pacientes, 70 % con resultado excelente a 10 años: de memoria.
-- Bendtsen L y cols., guía EAN, Eur J Neurol 2019;26(6):831-49, y Cruccu G y cols., NEJM 2020;383:754-62: volumen y páginas de memoria. Las recomendaciones (RM a todos; carbamazepina/oxcarbazepina primera línea; lista de segunda línea) también de memoria.
-- NICE CG173: que siga vigente (actualizada en 2020) y que recomiende carbamazepina en la neuralgia del trigémino: de memoria.
-- Recomendación de estudiar HLA-B*15:02 en personas de origen asiático: según ficha técnica, de memoria.
+CONFIRMADO
+- Manfredini D y cols., Standardised Tool for the Assessment of Bruxism (STAB), J Oral Rehabil 2024;51(1):29-58 (doi 10.1111/joor.13411; en línea febrero de 2023). Cita de la ficha correcta.
+- Malacarne A, Spierings ELH, Lu C, Maloney GE, Persistent dentoalveolar pain disorder: a comprehensive review, J Endod 2018;44(2):206-11 (PMID 29174443). Cita correcta.
+- Wu S y cols., Worldwide prevalence estimates of burning mouth syndrome, Oral Dis 2022;28(6):1431-40: 1,73 % en población general y 7,72 % en pacientes clínicos; 18 estudios; más frecuente en mujeres y >50 años. Cifras de la ficha correctas.
 
-115 Síndrome de boca ardiente
-- Wu S y cols., Oral Dis 2022;28(6):1431-40: prevalencia global ~1,73 % y ~7,7 % en pacientes de consulta: de memoria (título exacto sin comprobar).
-- Relación mujeres/hombres 3:1 a 7:1 y edad 50-70: cifras de revisiones, de memoria.
-- McMillan R y cols., Cochrane 2016;11:CD002779: de memoria.
-- Gremeau-Richard C y cols., Pain 2004;108:51-7 (clonazepam tópico): de memoria.
-- Lauria G y cols., Pain 2005;115(3):332-7: volumen y páginas de memoria.
-- Jääskeläinen SK y Woda A, Cephalalgia 2017;37(7):627-47: de memoria.
-- Burket's Oral Medicine 13.ª ed. 2021: edición y editores de memoria.
-- Pronóstico (mejoría notable en una parte, remisión completa espontánea en una minoría): descrito sin cifras por no poder comprobarlas.
-- URL de la página del NHS (nhs.uk/conditions/burning-mouth-syndrome/): no comprobada.
-
-116 Dolor dentoalveolar persistente
-- Nixdorf DR y cols., J Endod 2010: dos metaanálisis (dolor persistente de cualquier origen ~5,3 %; no odontogénico ~3,4 %). Asignación de volumen/páginas a cada artículo (36(2):224-30 y 36(9):1494-8) de memoria; podrían estar intercambiadas.
-- Malacarne A y cols., «Persistent dentoalveolar pain disorder: a comprehensive review», J Endod 2018;44(2):206-11: revista, volumen y páginas sin comprobar.
-- Nixdorf DR y cols., J Oral Rehabil 2012;39(3):161-9 y Benoliel R y cols., J Orofac Pain 2012;26(1):49-58: de memoria.
-- Sharav y Benoliel, Orofacial Pain and Headache, 2.ª ed. 2015: de memoria.
-- Denominación ICOP «dolor dentoalveolar idiopático persistente» y criterio de 6 meses para la neuropatía trigeminal postraumática dolorosa: de memoria.
-- Perfil «mujeres de 40-60 años» y tratamiento tópico con férula (lidocaína/capsaicina): series clínicas, sin cifras verificadas.
+SIGUE SIN CONFIRMAR CON BÚSQUEDA (de memoria, plausibles; no se tocaron)
+- Bruxismo: Lobbezoo 2013 y 2018 (volumen/páginas); Manfredini 2013 (prevalencias); Ohayon 2001 (8,2 %); cifras en niños; Macedo Cochrane 2007; Lavigne 2008; ICSD-3-TR 2023; ausencia de bruxismo en las indicaciones autorizadas de la toxina botulínica (coherente con las fichas técnicas conocidas).
+- Neuralgia del trigémino: incidencia 4-13/100.000 y Koopman 2009; De Toledo 2016; proporciones (secundarias ~15 %, EM 2-5 %, bilateral <5 %); Barker NEJM 1996; Bendtsen EAN 2019 y Cruccu NEJM 2020 (páginas); vigencia de NICE CG173; HLA-B*15:02.
+- Boca ardiente: proporción mujeres/hombres; McMillan Cochrane 2016; Gremeau-Richard 2004; Lauria 2005; Jääskeläinen y Woda 2017; Burket's 13.ª ed.; URL del NHS.
+- Dolor dentoalveolar persistente: asignación de volumen/páginas a los dos metaanálisis de Nixdorf 2010 (36(2):224-30 dolor persistente ~5,3 %; 36(9):1494-8 no odontogénico ~3,4 %), Nixdorf 2012, Benoliel 2012, Sharav y Benoliel 2.ª ed., terminología ICOP.

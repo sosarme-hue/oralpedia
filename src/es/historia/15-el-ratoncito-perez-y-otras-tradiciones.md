@@ -38,7 +38,7 @@ Conviven con otras creencias, como el [gusano dental](../el-gusano-dental-y-otra
 | 1908 | Primeras menciones impresas conocidas del *tooth fairy* en la prensa de Estados Unidos |
 | 1927 | Una obra infantil sobre el hada de los dientes contribuye a popularizarla en EE. UU. |
 | 1958-1970 | **Encuesta de los dientes de leche** de San Luis (EE. UU.): miles de dientes donados para medir la lluvia radiactiva |
-| Años 2000 | El Ayuntamiento de Madrid coloca una placa en la calle del Arenal recordando la «casa» del Ratón Pérez |
+| 2003 | El Ayuntamiento de Madrid coloca una placa en la calle del Arenal recordando la «casa» del Ratón Pérez |
 
 ## Los protagonistas
 

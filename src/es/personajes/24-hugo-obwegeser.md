@@ -19,9 +19,9 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/deformidades-dentofaciales, 
 
 ## Quién fue
 
-**Hugo Obwegeser** nació en **1920** en **Hohenems**, en el estado austriaco de Vorarlberg, cerca de la frontera suiza. Estudió **medicina y odontología**, la doble formación que exige la cirugía maxilofacial en Europa. Se formó con **Richard Trauner** en la clínica de cirugía maxilofacial de **Graz**, uno de los grandes centros de la especialidad en el mundo germánico, y completó su aprendizaje en el **Reino Unido**, en el ambiente de los cirujanos plásticos británicos que habían tratado a los heridos de guerra, entre ellos **Sir Harold Gillies**.
+**Hugo Obwegeser** nació el **21 de octubre de 1920** en **Hohenems**, en el estado austriaco de Vorarlberg, cerca de la frontera suiza. Estudió **medicina y odontología**, la doble formación que exige la cirugía maxilofacial en Europa. Se formó con **Richard Trauner** en la clínica de cirugía maxilofacial de **Graz**, uno de los grandes centros de la especialidad en el mundo germánico, y completó su aprendizaje en el **Reino Unido**, en el ambiente de los cirujanos plásticos británicos que habían tratado a los heridos de guerra, entre ellos **Sir Harold Gillies**.
 
-En los años cincuenta se estableció en **Zúrich**, donde fue durante décadas jefe del departamento de cirugía maxilofacial de la universidad. Por su clínica pasaron cientos de cirujanos de todo el mundo, que se llevaron sus técnicas a sus países.
+En los años cincuenta se estableció en **Zúrich**, donde fue durante décadas jefe del departamento de cirugía maxilofacial de la universidad. Por su clínica pasaron cientos de cirujanos de todo el mundo, que se llevaron sus técnicas a sus países. Murió el **2 de septiembre de 2017** en Schwerzenbach (Suiza), a los 96 años.
 
 ## Su gran aportación: la osteotomía sagital de la rama
 
@@ -39,6 +39,7 @@ En **1957** Trauner y Obwegeser publicaron en *Oral Surgery, Oral Medicine, Oral
 
 | Año | Hito |
 |---|---|
+| **1953** | Obwegeser practica las primeras osteotomías sagitales intraorales en dos pacientes |
 | **1957** | Trauner y Obwegeser describen la osteotomía sagital de la rama |
 | **1961** | **Giorgio Dal Pont** prolonga el corte hacia el cuerpo mandibular para aumentar el contacto óseo |
 | **1968** | **Hunsuck** acorta el corte interno para reducir la disección |
@@ -75,3 +76,4 @@ Para el médico de familia, la idea práctica es saber que estas deformidades **
 4. Obwegeser HL. *Mandibular Growth Anomalies: Terminology, Aetiology, Diagnosis, Treatment*. Berlín: Springer; 2001.
 5. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34(3):331-355.
 6. Proffit WR, White RP, Sarver DM. *Contemporary Treatment of Dentofacial Deformity*. San Luis: Mosby; 2003.
+7. Royal College of Surgeons of England. [Obwegeser, Hugo Lorenz (1920 - 2017)](https://livesonline.rcseng.ac.uk/biogs/E009481b.htm). *Plarr's Lives of the Fellows*.

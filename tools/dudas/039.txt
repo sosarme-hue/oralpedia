@@ -1,47 +1,16 @@
-Lote 039 – Datos que no pude verificar con fuente primaria (enfermedades 81-84: implantes y ortodoncia)
-Búsquedas web: 5 realizadas; el cupo compartido de búsquedas se agotó antes de poder comprobar el resto.
+Verificado con búsqueda el 6-12-2026
+Lote 039 (enfermedades 81-84: periimplantitis, fracaso de implantes, complicaciones mecánicas, clases de Angle). Búsquedas usadas en este lote: 1 (cupo compartido limitado).
 
-Verificado por búsqueda web (resúmenes, no texto completo):
-- Rodrigo D y cols., J Clin Periodontol 2018;45(12):1510-20, doi:10.1111/jcpe.13017: prevalencia global de enfermedad periimplantaria 51 % de pacientes. Las cifras por paciente de mucositis 27 % y periimplantitis 24 % proceden de una fuente secundaria; el resumen recuperado no etiquetaba con claridad cada cifra (a nivel de implante: 27 % y 20 %).
-- Alhammadi MS y cols., Dental Press J Orthod 2018: dentición permanente clase I 74,7 %, II 19,56 %, III 5,93 %; mixta 72,74 %, 23,11 %, 3,98 %; rango de clase III 1-20 %. Páginas (23(6):40.e1-40.e10) de memoria.
-- Derks J y cols., J Dent Res 2015;94(3 Suppl):44S-51S: pérdida temprana 4,4 % de pacientes (1,4 % implantes), tardía 4,2 % (2,0 %) a 9 años; 7,6 % con al menos una pérdida; 2.765 pacientes y 11.311 implantes; implantes <10 mm asociados a pérdida temprana.
-- Jung RE y cols., Clin Oral Implants Res 2008;19:119-30: supervivencia del implante 96,8 % a 5 años; aflojamiento de tornillo/pilar 12,7 %; fractura de tornillo/pilar 0,35 %; fractura de cerámica 4,5 %; metalcerámica 95,4 % frente a cerámica 91,2 %. Volumen y páginas de memoria.
-- Herrera D y cols., guía S3 de la EFP de enfermedades periimplantarias, J Clin Periodontol 2023;50(Suppl 26):4-76, doi:10.1111/jcpe.13823. No pude leer el texto completo de las recomendaciones: la recomendación de no usar antibióticos sistémicos de forma rutinaria con el tratamiento no quirúrgico, la reevaluación a las 6-12 semanas y el intervalo de mantenimiento «a menudo 3-6 meses» proceden de mi memoria de la guía.
+Corregido
+- 81 Periimplantitis (ES/EN): Rodrigo D y cols., J Clin Periodontol 2018;45(12):1510-20 confirmado: 275 pacientes y 474 implantes (≥5 años), 51 % con enfermedad periimplantaria; por paciente mucositis 27 % y periimplantitis 24 % (por implante 27 % y 20 %). Se añadió la muestra y la definición de caso del estudio (sangrado + nivel óseo ≥2 mm) y el número (12) a la referencia.
 
-81 Periimplantitis
-- Derks y Tomasi 2015 (J Clin Periodontol 42 Suppl 16:S158-71): mucositis 43 %, periimplantitis 22 %, rango 1-47 %. De memoria.
-- Derks y cols. 2016 (J Dent Res 95:43-49): 45 % periimplantitis, 14,5 % moderada o grave (>2 mm). De memoria.
-- Definición de caso del Workshop 2017 (PD ≥6 mm, nivel óseo ≥3 mm, sangrado/supuración) y referencias de Berglundh, Schwarz y Renvert (volúmenes y páginas): de memoria.
-- Costa FO y cols. 2012 (J Clin Periodontol 39:173-81): más periimplantitis sin mantenimiento a 5 años; se cita sin cifras.
-- Carcuac O y cols. 2016 (J Dent Res 95:50-57): beneficio de los antibióticos sistémicos limitado a algunas superficies; descrito de forma cualitativa, de memoria.
-- Wilson TG 2009 (J Periodontol 80:1388-92), exceso de cemento: de memoria.
-- Lindhe's, 7.ª edición 2021: de memoria.
+Confirmado
+- Cifras de Rodrigo 2018 por paciente (27 % y 24 %) tal como figuraban.
+- Ya confirmados en la redacción original: Alhammadi 2018, Derks 2015 (J Dent Res), Jung 2008, guía S3 de la EFP (Herrera 2023).
 
-82 Fracaso de implantes dentales
-- Jung RE y cols. 2012 (Clin Oral Implants Res 23 Suppl 6:2-21): supervivencia a 10 años «en torno al 95 %»; de memoria.
-- Chrcanovic BR y cols., J Dent 2015;43:487-98 (tabaco, riesgo aproximadamente el doble): de memoria.
-- Albrektsson 1986 (criterios: <1,5 mm el primer año, <0,2 mm/año después) y Esposito 1998 (Eur J Oral Sci 106:527-51): de memoria.
-- Primer paciente de Brånemark en 1965: de memoria (dato histórico clásico).
-- Asociación de ISRS/IBP con fracaso: descrita como no demostrada, sin cifras.
-- Supervivencia algo menor del segundo implante en el mismo lecho: descrita sin cifras.
-- Retirar o desenroscar el implante que comprime el nervio «en las primeras horas o días»: recomendación de la literatura de lesiones nerviosas, sin comprobar una cifra exacta (se ha evitado dar un número de horas).
-- AAOMS 2022 (Ruggiero, J Oral Maxillofac Surg 80:920-43): de memoria.
-
-83 Complicaciones mecánicas de las prótesis sobre implantes
-- Pjetursson BE y cols. 2014 (Int J Oral Maxillofac Implants 29 Suppl:308-24): menos aflojamientos de tornillos en publicaciones recientes; de memoria, descrito sin cifras.
-- Pjetursson 2012 (puentes sobre implantes) y Sailer 2018 / Pjetursson 2018 (circonio frente a metalcerámica): conclusiones cualitativas de memoria (más desconchado en puentes de circonio recubierto); no se dan cifras.
-- Fractura del implante «por debajo del 1 % en la mayoría de las series»: estimación de manual, sin una fuente concreta comprobada.
-- Pérdida de retención como complicación más frecuente de las sobredentaduras: dato de manual.
-- Lobbezoo F y cols., consenso de bruxismo 2018 (J Oral Rehabil 45:837-44): de memoria.
-
-84 Maloclusiones: clases de Angle
-- Angle EH, Dental Cosmos 1899;41:248-64, 350-7: paginación de memoria.
-- Nguyen QV y cols. 1999 (Eur J Orthod 21:503-15): resalte >3 mm, riesgo aproximadamente doble de traumatismo; de memoria.
-- Revisión Cochrane de Batista y cols. 2018 (CD003452): reducción de traumatismos con el tratamiento temprano en dos fases, sin otras ventajas; descrito sin cifras (no pude comprobar la OR).
-- Revisión Cochrane de Watkinson y cols. 2013 (CD003451) y beneficio de la máscara facial «antes de los 10 años»: de memoria; no se citan cifras de ensayos posteriores (p. ej., Mandall 2016).
-- Clasificación incisiva BSI (BS 4492, 1983), Ackerman y Proffit 1969, Andrews 1972, Brook y Shaw 1989 (IOTN): referencias de memoria.
-- Financiación de ortodoncia del NHS para menores de 18 años según el IOTN: de memoria (no se detallan los grados).
-- Recomendación de la American Association of Orthodontists de una primera valoración hacia los 7 años: de memoria.
-- Proffit, Contemporary Orthodontics, 6.ª ed. 2019: de memoria.
-- URL del NHS (https://www.nhs.uk/conditions/orthodontics/): no comprobada.
-- España: no encontré datos nacionales de distribución de clases de Angle; el texto lo dice así. No se ha incluido la cobertura pública española de la ortodoncia por no poder verificarla.
+Sigue sin confirmar (no buscado por cupo; datos plausibles y formulados con prudencia)
+- Derks y Tomasi 2015 (22 %, 43 %), Derks 2016 (45 %, 14,5 %), referencias del Workshop 2017, Costa 2012, Carcuac 2016, Wilson 2009.
+- Jung 2012, Chrcanovic 2015, Albrektsson 1986, Esposito 1998, Ruggiero 2022 (paginación).
+- Pjetursson 2014/2012/2018, Sailer 2018, fractura del implante <1 %, Lobbezoo 2018.
+- Angle 1899 (paginación), Nguyen 1999, Cochrane Batista 2018 y Watkinson 2013, BSI 4492, IOTN, recomendación AAO de los 7 años, URL del NHS de ortodoncia.
+- Detalles de la guía S3 de la EFP (antibióticos sistémicos, reevaluación a 6-12 semanas, mantenimiento 3-6 meses).

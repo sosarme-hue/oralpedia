@@ -62,7 +62,7 @@ Throughout the twentieth century "extension for prevention" meant **removing a g
 
 ## His legacy today
 
-A statue of G. V. Black, unveiled in 1918, stands in Chicago's Lincoln Park. His son **Arthur D. Black** succeeded him as dean at Northwestern. His greatest inheritance is his **method**: observe, measure and standardise, the same logic behind [minimally invasive dentistry](../../tratamientos/odontologia-minimamente-invasiva/) and the phasing out of amalgam in the European Union from 2025 (see [amalgam: two centuries of controversy](../../historia/la-amalgama-dos-siglos-de-controversia/)). In the UK, NHS guidance already restricts amalgam in children under 15 and in pregnant or breastfeeding women, following the EU rules adopted in 2018.
+A memorial to G. V. Black, unveiled a few years after his death, stands in Chicago's Lincoln Park. His son **Arthur D. Black** succeeded him as dean at Northwestern. His greatest inheritance is his **method**: observe, measure and standardise, the same logic behind [minimally invasive dentistry](../../tratamientos/odontologia-minimamente-invasiva/) and the phasing out of amalgam in the European Union from 2025 (see [amalgam: two centuries of controversy](../../historia/la-amalgama-dos-siglos-de-controversia/)). In the UK, NHS guidance already restricts amalgam in children under 15 and in pregnant or breastfeeding women, following the EU rules adopted in 2018.
 
 ## Sources
 

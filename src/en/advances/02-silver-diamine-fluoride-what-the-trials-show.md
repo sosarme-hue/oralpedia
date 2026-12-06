@@ -35,7 +35,7 @@ It works in three ways: **silver** kills bacteria in the biofilm and in carious 
 | **Fung and colleagues**, *Journal of Dental Research*, 2018 | 888 preschool children in Hong Kong, 30 months | **38% every six months** was the most effective regimen, better than 12% and than annual application; no serious adverse effects |
 | **Chibinski and colleagues**, *Caries Research*, 2017 (meta-analysis) | Primary teeth | SDF arrested more caries than other active treatments or placebo |
 | **Urquhart and colleagues**, *Journal of Dental Research*, 2019 (network meta-analysis) | Non-restorative treatments | 38% SDF was among the most effective for arresting cavitated caries in primary teeth and root caries |
-| **Ruff and colleagues**, **CariedAway** trial, *JAMA Network Open*, 2023 | Thousands of schoolchildren in New York, school-based programme | SDF applied at school by nurses and hygienists was **not inferior** to sealants plus atraumatic restorations for preventing and arresting caries |
+| **Ruff and colleagues**, **CariedAway** trial, *JAMA Network Open*, 2023 | Almost 3,000 children aged 5 to 13 in 47 New York schools, 2-year follow-up | SDF applied at school by nurses and hygienists was **not inferior** to sealants plus atraumatic restorations for preventing and arresting caries |
 
 ### What emerges
 
@@ -104,7 +104,7 @@ It works in three ways: **silver** kills bacteria in the biofilm and in carious 
 9. Crystal YO, Marghalani AA, Ureles SD, et al. Use of silver diamine fluoride for dental caries management in children and adolescents, including those with special health care needs. *Pediatric Dentistry*. 2017;39:135-45.
 10. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. *JADA*. 2018;149:837-49.
 11. Crystal YO, Janal MN, Hamilton DS, Niederman R. Parental perceptions and acceptance of silver diamine fluoride staining. *JADA*. 2017;148:510-8.
-12. Ruff RR, Barry-Godín T, Niederman R. Effect of silver diamine fluoride on caries prevention in a school-based program (CariedAway). *JAMA Network Open*. 2023.
+12. Ruff RR, Barry-Godín T, Niederman R. Effect of silver diamine fluoride on caries arrest and prevention: the CariedAway school-based randomized clinical trial. *JAMA Netw Open*. 2023;6(2):e2255458.
 13. World Health Organization. [WHO Model List of Essential Medicines, 22nd list](https://www.who.int/groups/expert-committee-on-selection-and-use-of-essential-medicines/essential-medicines-lists). 2021.
 14. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera común de servicios de salud bucodental). *BOE*. 2024.
 

@@ -40,7 +40,7 @@ The link is not only theoretical: there are **clinical trials** in which improvi
 |---|---|---|
 | Yoneyama et al., *J Am Geriatr Soc* 2002 | 366 residents of 11 Japanese care homes, 2 years | Daily brushing by carers, povidone-iodine and weekly professional cleaning: pneumonia in about **11% versus 19%** in the control group, and fewer pneumonia deaths |
 | Sjögren et al., *J Am Geriatr Soc* 2008 (systematic review) | Care homes and hospitals | Mechanical oral hygiene might prevent about **1 in 10 pneumonia deaths** in care homes |
-| Liu et al., Cochrane review, 2018 | Residents of long-term care facilities | **Low-certainty** evidence: professional oral care may reduce pneumonia mortality; uncertain effect on pneumonia incidence |
+| Cao et al., Cochrane review, 2022 (update of Liu 2018) | Residents of long-term care facilities | **Low-certainty** evidence: professional oral care may reduce mortality (measured at 24 months) compared with usual care; inconclusive results on pneumonia incidence |
 | Iinuma et al., *J Dent Res* 2015 | 524 very old people (Japan) | **Sleeping with dentures in** was associated with roughly **twice the risk** of pneumonia |
 | Ehrenzeller and Klompas, *JAMA Intern Med* 2024 (meta-analysis) | Hospital patients, mostly in intensive care | **Daily toothbrushing** was associated with less hospital-acquired pneumonia and lower ICU mortality |
 
@@ -140,10 +140,10 @@ The **GP and practice or community nurse** see these people far more often than 
 1. Mandell LA, Niederman MS. Aspiration pneumonia. *N Engl J Med*. 2019;380:651-63.
 2. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3.
 3. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30.
-4. Liu C, Cao Y, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2018;(11):CD012416.
+4. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416.
 5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
 6. Ehrenzeller S, Klompas M. Association between daily toothbrushing and hospital-acquired pneumonia: a systematic review and meta-analysis. *JAMA Intern Med*. 2024;184:131-42.
-7. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024.
+7. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024;24(9):974-1002.
 8. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). 2016.
 9. Care Quality Commission. *Smiling matters: oral health care in care homes*. London: CQC; 2019.
 10. Consejo General de Dentistas de España. *Encuesta de Salud Oral en España 2020*.

@@ -30,7 +30,7 @@ El problema afecta también a los **profesionales** (dentistas, higienistas, aux
 ## Cuánto afecta
 
 - **Alergia de contacto en general:** un metanálisis de estudios en población general europea y norteamericana (Alinaghi y colaboradores, *Contact Dermatitis*, 2019) estimó que en torno al **20 %** de los adultos tiene al menos una alergia de contacto, y que el **níquel** es la más frecuente (alrededor del **11 %**), más en mujeres.
-- **Látex:** una revisión sistemática (Wu y colaboradores, *Journal of Occupational Health*, 2016) estimó una prevalencia de alergia al látex del **4,3 %** en la población general y del **9,7 %** en el personal sanitario. Los guantes sin polvo y sin látex han reducido las nuevas sensibilizaciones.
+- **Látex:** una revisión de la literatura (Wu y colaboradores, *Journal of Occupational Health*, 2016) estimó una prevalencia de alergia al látex del **4,3 %** en la población general y del **9,7 %** en el personal sanitario. Los guantes sin polvo y sin látex han reducido las nuevas sensibilizaciones.
 - **Anestésicos locales:** las reacciones adversas son relativamente frecuentes (desmayo vasovagal, efectos de la adrenalina), pero la **alergia IgE verdadera es muy rara**: en los pacientes estudiados por sospecha solo se confirma en una pequeña minoría (Bhole y colaboradores, *British Journal of Anaesthesia*, 2012; Trautmann y colaboradores, 2018).
 - **Titanio:** la alergia al titanio de los implantes es excepcional; un estudio español en 1.500 pacientes consecutivos con implantes encontró reacciones compatibles en el **0,6 %** (Sicilia y colaboradores, *Clinical Oral Implants Research*, 2008).
 - **Clorhexidina:** las reacciones graves son raras, pero el estudio británico **NAP6** (2018) la situó entre las causas de anafilaxia perioperatoria y la FDA emitió en **2017** un aviso de seguridad.
@@ -189,8 +189,8 @@ El pronóstico es **muy bueno** cuando el alérgeno se identifica y se evita: la
 
 ## Fuentes
 
-1. Alinaghi F, Bennike NH, Egeberg A, Thyssen JP, Johansen JD. Prevalence of contact allergy in the general population: a systematic review and meta-analysis. *Contact Dermatitis*. 2019;80:77-85.
-2. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58:138-44.
+1. Alinaghi F, Bennike NH, Egeberg A, Thyssen JP, Johansen JD. Prevalence of contact allergy in the general population: a systematic review and meta-analysis. *Contact Dermatitis*. 2019;80(2):77-85.
+2. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58(2):138-44.
 3. Johansen JD, et al. European Society of Contact Dermatitis guideline for diagnostic patch testing: recommendations on best practice. *Contact Dermatitis*. 2015;73:195-221.
 4. Muraro A, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
 5. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment). 2021.

@@ -1,33 +1,16 @@
-Lote 107 – datos no verificados (el cupo compartido de búsqueda web estaba agotado: no se pudo hacer ninguna búsqueda; todo se escribió de memoria y de forma prudente)
+Verificado con búsqueda el 6-12-2026
+Lote 107 (preguntas frecuentes 09-12). Búsquedas: 1 propia (FiCTION) y 2 compartidas con los lotes 062 y 080 (ADA 2024 radioprotección; Lockhart 2019).
 
-09 ¿Un antibiótico quita el dolor de muelas? / Will an antibiotic cure toothache?
-- Lockhart PB et al., JADA 2019;150(11):906-921 (volumen/páginas sin comprobar).
-- Revisión Cochrane Agnihotry 2019 (pulpitis irreversible) y Cope 2018 (periodontitis apical/absceso): año y autores de memoria; sin DOI.
-- Guía ADA 2024 sobre manejo farmacológico del dolor dental agudo (JADA 2024): citada sin autores ni páginas.
-- SDCEP Drug Prescribing for Dentistry: no se comprobó si la edición vigente es la 3.ª o posterior ("edición vigente").
-- PRAN: existencia y título exacto de una guía específica de terapéutica antimicrobiana en odontología sin comprobar.
-- "La odontología genera una parte apreciable de las recetas de antibióticos": sin cifra a propósito (no verificada).
+Corregido
+- 12 (ES/EN): la referencia vaga «ADA; AAOMR. Recomendaciones… JADA 2023-2024» se sustituyó por la verificada: Benavides E, Krecioch JR, Connolly RT y cols., J Am Dent Assoc 2024;155(4):280-293.e4; el texto atribuye ahora la recomendación al panel de expertos de la ADA (2024), que la extiende a todos los pacientes, incluidas embarazadas y niños.
+- 11 (ES/EN): FiCTION completado: Innes NPT y cols., J Dent Res 2020;99(1):36-43; Maguire A y cols., Health Technol Assess 2020;24(1).
+- 09 (ES/EN): Lockhart 2019, paginación completada (906-921.e12).
 
-10 ¿Cuándo llevar al niño al dentista por primera vez? / When should my child first see a dentist?
-- Recomendación SEOP de primera visita con el primer diente y antes de los 12 meses: sin URL ni documento concreto verificado.
-- OMS GOHSR 2022: 514 millones de niños con caries en dientes temporales (cifra de memoria).
-- EAPD 2019 (Toumba et al., Eur Arch Paediatr Dent 2019;20(6):507-516): volumen/páginas sin comprobar.
-- Ampliación de la cartera común de salud bucodental "a partir de 2022": año y alcance sin comprobar.
-- NICE CG19 (2004), intervalos 3-12 meses en menores de 18: sin comprobar si sigue vigente sin cambios.
-- Campaña "Dental Check by One" (BSPD): no verificada su vigencia.
-- No se incluyó ninguna cifra de la Encuesta de Salud Oral en España 2020 por no poder comprobarla.
+Confirmado
+- Lockhart 2019 (JADA 150(11)) y su recomendación central; Benavides 2024; las dos publicaciones de FiCTION.
 
-11 ¿Los dientes de leche hay que tratarlos? / Do baby teeth need treating?
-- Ensayo FiCTION (Innes/Maguire, J Dent Res 2020 y HTA 2020): resultados descritos de memoria; volumen y páginas eliminados.
-- Innes, Evans, Stirrups. Hall Technique, BMC Oral Health 2007;7:18: referencia de memoria.
-- Public Health England: extracción por caries entre los motivos más frecuentes de ingreso programado en niños de edad escolar (redactado sin cifra; no verificado).
-- SDCEP Prevention and Management of Dental Caries in Children, 2.ª ed. 2018: edición sin comprobar.
-
-12 ¿Las radiografías dentales son peligrosas? / Are dental X-rays dangerous?
-- Tabla de dosis (intraoral ≤0,005 mSv; panorámica 0,01-0,03; cefalometría <0,01; CBCT 0,02->0,5; tórax ~0,02; vuelo transatlántico ~0,05; fondo natural 2-3 mSv/año): valores orientativos de memoria, no contrastados con la fuente concreta.
-- Recomendación AAOMR/ADA sobre retirar el delantal y collarín de rutina: citada como JADA 2023-2024 sin autores ni páginas.
-- Guía británica de protección del paciente (2020) sobre no usar blindaje de rutina: sin cita exacta.
-- FGDP Selection Criteria 3.ª ed. 2018 e intervalo de 2 años en adultos de bajo riesgo: de memoria.
-- UKHSA/PHE Guidance notes for dental practitioners, 2.ª ed. 2020: edición sin comprobar.
-- RD 601/2019 y Directiva 2013/59/Euratom: títulos de memoria.
-- Estudios de casos y controles sobre meningioma y cáncer de tiroides: mencionados sin cita concreta.
+Sigue sin confirmar
+- 09: Agnihotry 2019, Cope 2018, guía ADA 2024 de dolor, edición SDCEP, guía PRAN de odontología.
+- 10: SEOP primera visita, OMS 514 millones, Toumba 2019 (EAPD), NICE CG19, «Dental Check by One».
+- 11: resultados de FiCTION tal como se resumen (no se leyó el resumen completo), Innes 2007, dato de PHE, SDCEP niños 2.ª ed.
+- 12: tabla de dosis, intervalos FGDP (la búsqueda no halló edición posterior a la 3.ª), UKHSA 2020, RD 601/2019, estudios de meningioma y tiroides.

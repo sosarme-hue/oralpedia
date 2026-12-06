@@ -109,7 +109,7 @@ The **dental hygienist** plays a central role here: excellent oral hygiene reduc
 ## Prevention: what protects most
 
 - **Brush twice a day** with fluoride toothpaste and clean between the teeth daily.
-- **Dental check-ups** at least once or twice a year for people at high risk, as advised by the dentist.
+- **Dental check-ups** twice a year for people at high risk and once a year for others (ESC guideline), or as often as the dentist advises.
 - **Treat caries, periodontitis and infections early**, without waiting for pain.
 - **Avoid tattoos and piercings** (including oral piercings) if you are at high risk, as the ESC advises.
 - **Do not self-medicate with antibiotics**: unnecessary use selects resistant bacteria and does not prevent endocarditis.

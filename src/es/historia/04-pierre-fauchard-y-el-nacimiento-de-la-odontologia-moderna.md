@@ -11,7 +11,7 @@ rel: personajes/pierre-fauchard, historia/barberos-y-sacamuelas, historia/histor
 
 - **Qué pasó:** El cirujano francés **Pierre Fauchard** publicó en 1728 *Le Chirurgien Dentiste, ou Traité des Dents* («El cirujano dentista o tratado de los dientes»), el primer libro que reunió de forma sistemática la anatomía, las enfermedades y los tratamientos de la boca: empastes, endodoncia rudimentaria, periodoncia, ortodoncia y prótesis.
 - **Cuándo y dónde:** En París, en plena Ilustración, después de un edicto de 1699 que exigía examen a los «expertos para los dientes». Segunda edición en 1746 y tercera, póstuma, en 1786.
-- **Quiénes:** Fauchard (1678-1761), su maestro Alexandre Poteleret, cirujano de la Marina, y la generación de dentistas franceses que lo siguió (Bourdet, Mouton, Lécluse, Jourdain).
+- **Quiénes:** Fauchard (1679-1761; muchas fuentes antiguas dan 1678), su maestro Alexandre Poteleret, cirujano de la Marina, y la generación de dentistas franceses que lo siguió (Bourdet, Mouton, Lécluse, Jourdain).
 - **Qué cambió:** El dentista dejó de ser un sacamuelas para ser un **cirujano especializado** que intentaba **conservar** los dientes, rechazaba los secretos y los remedios mágicos y compartía sus técnicas. Por eso se le llama el **padre de la odontología moderna**.
 
 ## Contexto: Francia, la cirugía y los «expertos para los dientes»
@@ -24,7 +24,7 @@ La medicina de la época seguía dominada por la teoría de los humores y por cr
 
 | Fecha | Hecho |
 |---|---|
-| 1678 | Nace Pierre Fauchard en el oeste de Francia (tradicionalmente se dice Bretaña; investigaciones posteriores apuntan a Saint-Denis-de-Gastines, en Mayenne) |
+| 1679 | Nace Pierre Fauchard en el oeste de Francia, según la mayoría de las fuentes actuales en Saint-Denis-de-Gastines (Mayenne), a comienzos de 1679 (la tradición decía Bretaña y 1678) |
 | Hacia 1693 | Entra muy joven en la Marina real como aprendiz del cirujano mayor Alexandre Poteleret, que se interesaba por las enfermedades de la boca de los marineros, como el escorbuto |
 | Hacia 1696-1718 | Ejerce como cirujano dentista en ciudades del oeste de Francia, como Angers, Nantes, Rennes y Tours |
 | 1699 | Edicto que exige examen a los «expertos para los dientes» en Francia |
@@ -45,7 +45,7 @@ La medicina de la época seguía dominada por la teoría de los humores y por cr
 
 Poco se sabe de la infancia de **[Pierre Fauchard](../../personajes/pierre-fauchard/)**. Siendo adolescente entró en la Marina real francesa, donde aprendió con **Alexandre Poteleret**, cirujano mayor. En los barcos, el **escorbuto** (por falta de vitamina C) inflamaba y hacía sangrar las encías hasta que los dientes se aflojaban, y Poteleret prestaba especial atención a la boca. Fauchard contaría después que allí descubrió lo poco que sabían los cirujanos sobre los dientes y lo mucho que se dejaba en manos de ignorantes.
 
-Durante más de veinte años ejerció en ciudades del oeste de Francia antes de instalarse en París en 1719. Allí se convirtió en un dentista de prestigio, con pacientes de la nobleza y la burguesía. Hacia el final de su vida adquirió una propiedad en Grand-Mesnil y añadió ese nombre al suyo. Murió en París en marzo de 1761.
+Durante más de veinte años ejerció en ciudades del oeste de Francia antes de instalarse en París en 1719. Allí se convirtió en un dentista de prestigio, con pacientes de la nobleza y la burguesía. Hacia el final de su vida adquirió una propiedad en Grand-Mesnil y añadió ese nombre al suyo. Murió en París el 21 de marzo de 1761.
 
 ### Un libro escrito para compartir
 

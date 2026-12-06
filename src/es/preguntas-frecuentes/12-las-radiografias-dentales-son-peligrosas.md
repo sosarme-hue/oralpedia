@@ -43,7 +43,7 @@ Algunos estudios de casos y controles (por ejemplo, sobre tumores cerebrales ben
 
 - **Embarazo**: el haz se dirige a la boca y la dosis que llega al útero es prácticamente nula. Una radiografía necesaria para diagnosticar dolor o infección **puede hacerse** en cualquier trimestre; las de rutina pueden posponerse. Véase [salud oral en el embarazo](../../boca-y-salud-general/salud-oral-en-el-embarazo/) y [¿puedo ir al dentista embarazada?](../puedo-ir-al-dentista-embarazada/).
 - **Niños**: se usan protocolos pediátricos con menos dosis y se espacian según el riesgo de caries.
-- **Delantal y collarín de plomo**: las recomendaciones más recientes de organismos de radiología (la Academia Americana de Radiología Oral y Maxilofacial junto con la ADA, y las guías británicas sobre protección del paciente desde 2020) consideran que **no son necesarios de rutina** en radiografía dental, porque la dosis fuera del haz es mínima y el collarín puede tapar la zona a estudiar y obligar a repetir. En España se sigue la normativa vigente y el criterio de cada servicio, por lo que algunas consultas todavía lo usan.
+- **Delantal y collarín de plomo**: las recomendaciones más recientes (el panel de expertos de la Asociación Dental Americana, ADA, en 2024, que lo extiende a todos los pacientes, incluidas embarazadas y niños, y las guías británicas sobre protección del paciente desde 2020) consideran que **no son necesarios de rutina** en radiografía dental, porque la dosis fuera del haz es mínima y el collarín puede tapar la zona a estudiar y obligar a repetir. En España se sigue la normativa vigente y el criterio de cada servicio, por lo que algunas consultas todavía lo usan.
 
 ## Cada cuánto hacer radiografías
 
@@ -64,7 +64,7 @@ No hay una periodicidad fija igual para todos. Se decide tras la exploración y 
 1. European Commission. Radiation Protection 136: European guidelines on radiation protection in dental radiology. Luxemburgo; 2004.
 2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxemburgo; 2012.
 3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3.ª ed. Londres: FGDP; 2018.
-4. American Dental Association; American Academy of Oral and Maxillofacial Radiology. Recomendaciones sobre seguridad radiológica y protección del paciente en radiología dentomaxilofacial. *J Am Dent Assoc*. 2023-2024.
+4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
 5. Consejo de la Unión Europea. Directiva 2013/59/Euratom, por la que se establecen normas de seguridad básicas para la protección contra los peligros derivados de la exposición a radiaciones ionizantes.
 6. Real Decreto 601/2019, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. BOE.
 7. Consejo de Seguridad Nuclear. Información sobre la radiación natural y las dosis en España.

@@ -53,7 +53,7 @@ Las guías indican antibiótico **solo** cuando hay **diseminación** o **afecta
 
 ### Situaciones discutidas
 
-- **Muelas del juicio**: según la revisión Cochrane de Lodi y cols. (2021), el antibiótico preventivo reduce infecciones y alveolitis tras extracciones, pero hay que tratar a unas **19 personas** para evitar una infección, con más efectos adversos. No se recomienda de forma sistemática en personas sanas.
+- **Muelas del juicio**: según la revisión Cochrane de Lodi y cols. (2021), el antibiótico preventivo reduce infecciones y alveolitis tras extracciones, pero hay que tratar a **bastantes personas** (del orden de una o dos decenas) para evitar una infección, con más efectos adversos. No se recomienda de forma sistemática en personas sanas.
 - **Implantes**: una dosis preoperatoria reduce algo los fracasos precoces (Cochrane, Esposito y cols., 2013); prolongarla después no ha demostrado beneficio.
 - **Periodontitis avanzada**: **amoxicilina + metronidazol** como complemento del raspado mejora algo la reducción de bolsas; la [guía S3 de la EFP (2020)](../../guias/guia-s3-de-la-efp-para-la-periodontitis/) no la recomienda de rutina y la reserva para casos concretos, como la periodontitis generalizada estadio III en adultos jóvenes.
 

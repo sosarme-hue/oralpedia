@@ -12,7 +12,7 @@ rel: enfermedades/agenesias-dentales, boca-y-salud/desarrollo-y-erupcion-de-los-
 
 - **What it is:** A **monoclonal antibody** that neutralises the protein **USAG-1**, a natural brake on tooth development. Releasing that brake might allow tooth germs that stalled to finish forming. The candidate in clinical testing is known as **TRG-035**.
 - **What it has shown:** In **mice** with congenitally missing teeth and in **ferrets** (which, like us, have two sets of teeth), a single injection of the antibody allowed complete teeth to form (Murashima-Suginami and colleagues, *Science Advances*, 2021). In people it has **not yet shown any benefit**.
-- **Current status:** In **September 2024** the **first-in-human (phase 1) trial** began at Kyoto University Hospital, Japan, focused on **safety** in healthy adults. The researchers plan to move on to children with **multiple missing teeth** and have mentioned possible clinical use around **2030**. It is **not approved** anywhere.
+- **Current status:** In **autumn 2024** the **first-in-human (phase 1) trial** began at Kyoto University Hospital, Japan, focused on **safety** in healthy adults. The company has reported that phase 1 ended without relevant safety problems (no detailed data published), and in 2026 a phase 2 trial in children with **multiple missing teeth** was announced; there is talk of possible clinical use around **2030**. It is **not approved** anywhere.
 - **What we still do not know:** Whether it is safe in people, whether it works in humans, what shape, size and position any new teeth would have, and whether it could ever help people who lost teeth to decay or gum disease rather than those born without them.
 
 ## What it is and why it matters
@@ -55,11 +55,12 @@ The authors stressed that these were animal studies and that efficacy, dose and 
 
 ### The first human trial (2024)
 
-In **September 2024** the first clinical trial of the antibody began at **Kyoto University Hospital**, developed by the Japanese start-up **Toregem BioPharma** under the code **TRG-035**. According to information released by the investigators:
+In **autumn 2024** (September or October, depending on the source) the first clinical trial of the antibody began at **Kyoto University Hospital**, developed by the Japanese start-up **Toregem BioPharma** under the code **TRG-035**. According to information released by the investigators:
 
 - It is a **phase 1** trial: its aim is to check **safety** and how the drug behaves in the body, **not** whether it grows teeth.
 - Around **thirty healthy adults** (men missing at least one tooth) are taking part, receiving the drug **intravenously**.
-- If safety is acceptable, the plan is to test it in **young children with congenital absence of several teeth**, in whom the potential benefit better justifies the risk.
+- If safety is acceptable, the plan is to test it in **children with congenital absence of several teeth**, in whom the potential benefit better justifies the risk.
+- According to the company, phase 1 **ended without serious adverse events**, but detailed results have not been published. In 2026 the dental press reported preparations for a **phase 2** trial in children with **severe congenital hypodontia** (six or more permanent teeth missing).
 - The investigators have mentioned **2030** as a horizon for possible clinical use. That is an aim, not a guaranteed date: most drugs that enter phase 1 never reach approval.
 
 As of writing (December 2026) **we are not aware of efficacy results published in a peer-reviewed journal**.
@@ -70,7 +71,7 @@ As of writing (December 2026) **we are not aware of efficacy results published i
 |---|---|
 | Approval in Japan, the USA (FDA) or Europe (EMA) | **None** |
 | Availability in Spain or the UK | **Not available**, and we know of no open trials in either country |
-| Stage of development | First-in-human (phase 1) trial started in 2024 |
+| Stage of development | Phase 1 (started 2024) completed according to the company; phase 2 in children in preparation (2026) |
 | First target population | Children with **multiple congenitally missing teeth** (oligodontia, anodontia) |
 | Tooth loss from decay or gum disease | **Not** the initial aim; no data |
 
@@ -102,7 +103,7 @@ Anti-USAG-1 is not the only route. Other **experimental** lines include:
 
 ## What we still do not know
 
-- **Safety** in people: the phase 1 results.
+- **Safety** in people: the detailed phase 1 results, not yet published.
 - **Efficacy** in humans: whether teeth form, and in what proportion of patients.
 - **Dose, timing and route**: how many injections, and at what age.
 - **Quality** of any resulting tooth: enamel, root, ligament and eruption, and how long it lasts.
@@ -118,5 +119,5 @@ Until there are answers, the best strategy is still to **keep the teeth we have*
 3. Murashima-Suginami A, Takahashi K, Kawabata T, et al. Rudiment incisors survive and erupt as supernumerary teeth as a result of USAG-1 abrogation. *Biochemical and Biophysical Research Communications*. 2007;359:549-555.
 4. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dentistry and Oral Epidemiology*. 2004;32:217-226.
 5. Ikeda E, Morita R, Nakao K, et al. Fully functional bioengineered tooth replacement as an organ replacement therapy. *Proceedings of the National Academy of Sciences USA*. 2009;106:13475-13480.
-6. Kyoto University Hospital and Toregem BioPharma. Public information on the phase 1 trial of TRG-035 (started September 2024). Japan Registry of Clinical Trials (jRCT).
+6. Kyoto University Hospital and Toregem BioPharma. Public information on the phase 1 trial of TRG-035 (started autumn 2024). Japan Registry of Clinical Trials (jRCT).
 7. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. Elsevier, current edition.

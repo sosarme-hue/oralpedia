@@ -49,10 +49,12 @@ The best-defined indication is preventing [endocarditis](../../boca-y-salud-gene
 | **Prosthetic valve**, surgical or transcatheter (including TAVI), and material used for valve repair | Recommended |
 | Unrepaired **cyanotic congenital heart disease** | Recommended |
 | Congenital heart disease repaired with **prosthetic material**: for **6 months** afterwards, or lifelong if a residual shunt or regurgitation remains | Recommended |
-| **Ventricular assist device** | May be considered (high risk according to ESC 2023) |
+| **Ventricular assist device** | Should be considered on an individual basis (ESC 2023) |
+| **Transcatheter mitral or tricuspid valve repair** | Should be considered (ESC 2023) |
+| **Heart transplant** | May be considered (ESC 2023) |
 | Other valve disease, mitral valve prolapse, innocent murmurs, pacemakers, defibrillators, coronary stents, bypass grafts, ischaemic heart disease | **Not** routinely recommended |
 
-The AHA 2021 statement agrees on the essentials and adds **heart transplant** recipients who develop valve disease. When in doubt, the cardiologist and the dentist decide together; it helps to carry a letter that states it.
+The AHA 2021 statement agrees on the essentials and also includes **heart transplant** recipients who develop valve disease. When in doubt, the cardiologist and the dentist decide together; it helps to carry a letter that states it.
 
 ### Which procedures need it
 

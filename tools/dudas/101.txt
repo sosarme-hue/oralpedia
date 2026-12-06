@@ -1,45 +1,17 @@
-Lote 101 – Datos que no pude verificar (personajes 13-16)
-Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria y de obras de referencia generales; no se cita ningún DOI. Las URL son portadas de dominio o páginas de biografía de Britannica cuyo formato exacto no comprobé.
+Verificado con búsqueda el 6-12-2026
+Lote 101 (personajes 13-16). Búsquedas usadas en este lote: 3.
 
-13 Edward Angle (ES y EN)
-- Fechas y lugares: nacimiento 1-06-1855 en Herrick (Pensilvania); muerte 11-08-1930 en Pasadena; graduación en el Pennsylvania College of Dental Surgery en 1878: de memoria.
-- Docencia en Minnesota y Northwestern; primer sistema de aparatos en 1886-1887; folleto de 1887 y 7.ª edición de 1907 (editorial S. S. White): de memoria.
-- Angle School of Orthodontia en San Luis (1900), traslados a New London y Pasadena; American Society of Orthodontists 1901: de memoria.
-- Fechas aproximadas de los aparatos (arco E ~1907, pin and tube ~1910, ribbon arch ~1915, edgewise 1925-1928): de memoria.
-- Uso del Apolo del Belvedere como modelo; papel de Anna Hopkins Angle y primer número de The Angle Orthodontist en 1931: de memoria.
-- Debate con Calvin Case y reintroducción de extracciones por Charles Tweed en los años cuarenta: de memoria.
-- Referencias: Angle 1899 Dental Cosmos 41:248-264, 350-357 (páginas no comprobadas); Wahl N, Am J Orthod Dentofacial Orthop 2005;127(4):510-515 (volumen/páginas no comprobados); Proffit 6.ª ed. 2019 (año no comprobado).
+CORREGIDO
+- 14 Lucy Hobbs Taylor (ES/EN): la fecha exacta de graduación «21 de febrero de 1866» no aparece en Britannica ni en Kansapedia (dan «febrero de 1866»); suavizada a «febrero de 1866» en el resumen y la cronología. Lugar de nacimiento precisado: Constable, condado de Franklin (Nueva York). URL de Kansapedia cambiada de la portada a la página concreta (kshs.org/kansapedia/lucy-hobbs-taylor/15500).
+- 16 McKay y Dean (ES/EN): añadido el número de la revisión Cochrane 2024 (CD010856).
 
-14 Lucy Hobbs Taylor (ES y EN)
-- Nacimiento 14-03-1833 en el condado de Franklin (Nueva York); huérfana de niña; maestra unos diez años en Brooklyn (Míchigan): de memoria.
-- Rechazo en escuela de medicina de Cincinnati (~1859) y en el Ohio College of Dental Surgery (1861); aprendizaje con Samuel Wardle; consulta en Bellevue y McGregor (Iowa): de memoria.
-- Admisión en la Iowa State Dental Society (1865), apoyo ante la ADA, ingreso en noviembre de 1865 en el último curso, graduación el 21-02-1866: de memoria.
-- Tema de su tesis («la odontología como profesión»): no comprobado.
-- Matrimonio con James Myrtle Taylor en 1867, Lawrence (Kansas), muerte de él en 1886, actividad sufragista; muerte de ella el 3-10-1910: de memoria.
-- Emeline Roberts Jones (década de 1850), Ida Gray (Michigan, 1890), Lilian Lindsay (Edimburgo, 1895): de memoria.
-- Premio Lucy Hobbs Taylor de la American Association of Women Dentists: de memoria.
-- «Mujeres mayoría entre los dentistas colegiados en España y en el alumnado» (INE, profesionales sanitarios colegiados): cifra y año no comprobados; no se da porcentaje. No se nombra a la primera mujer dentista española por no poder verificarlo.
-- URL de Kansapedia (kshs.org/kansapedia) citada a nivel de sección, no comprobada la página concreta.
+CONFIRMADO
+- Lucy Hobbs Taylor: nacimiento 14-3-1833, muerte 3-10-1910 en Lawrence (Kansas); admitida en el último curso en noviembre de 1865 tras un rechazo previo; primera mujer graduada en una facultad de odontología.
+- Otto Walkhoff: 1860 (Braunschweig)-1934 (23-4-1860 a 8-6-1934); radiografía intraoral en enero de 1896 con placa de vidrio en su propia boca y unos 25 minutos de exposición; colaboración con Friedrich Giesel (1852-1927).
+- Wahl N, Orthodontics in 3 millennia: la serie existe en Am J Orthod Dentofacial Orthop vol. 127 (2005), capítulo 1 en el n.º 2 y capítulo 3 en el n.º 6; el capítulo 2 en el n.º 4 (510-515) es coherente pero no se encontró su registro.
 
-15 Otto Walkhoff y la radiografía dental (ES y EN)
-- Años de nacimiento (1860, Braunschweig) y muerte (1934): de memoria; no doy día ni lugar de muerte.
-- Primera radiografía dental en enero de 1896, ~14 días tras el anuncio de Röntgen, 25 minutos de exposición, placa de vidrio envuelta en papel negro y goma: de memoria (dato muy citado).
-- Colaboración con Friedrich Giesel; Wilhelm König en Fráncfort (febrero 1896); Kells y W. J. Morton en EE. UU. (1896); muerte de Kells en 1928 tras amputaciones: de memoria.
-- Cátedra en Múnich y dirección del instituto dental de Würzburg: de memoria, sin fechas.
-- Experimentos con radio en la piel hacia 1900 con Giesel: de memoria.
-- Paraclorofenol alcanforado (finales del s. XIX) y pasta de yodoformo «de Walkhoff»: de memoria, sin año exacto.
-- Teoría del mentón ligada a la musculatura: de memoria.
-- Referencia Langland OE, Langlais RP, OOOOE 1995;80(5):496-511: volumen/páginas no comprobados. White and Pharoah 8.ª ed. 2019: no comprobado.
-- Dosis intraoral «pocos microsievert» (SEDENTEXCT 2012) y RD 601/2019 / IR(ME)R 2017: de memoria.
-
-16 Frederick McKay y H. Trendley Dean (ES y EN)
-- McKay: nacimiento 1874 en Lawrence (Massachusetts), graduación en Pensilvania 1900, llegada a Colorado Springs 1901, muerte 1959: de memoria.
-- Dean: nacimiento 1893 en East St. Louis, graduación en Saint Louis University 1916, USPHS 1921, encargo de 1931, muerte 1962; director del NIDR 1948-1953: de memoria.
-- Colaboración con G. V. Black desde 1909 y publicación de 1916 (Dental Cosmos 58:129-156, páginas no comprobadas).
-- Oakley (Idaho) 1925; Churchill y Bauxite (Arkansas) 1931; confirmación en Arizona 1931: de memoria.
-- Índice de Dean 1934/1942 y categorías; estudio de las 21 ciudades (1942); Grand Rapids 25-01-1945 frente a Muskegon: de memoria.
-- Cochrane 2024 (autores y conclusión «beneficio menor hoy»): no comprobado en el texto; cito sin volumen ni DOI.
-- NTP 2024 (>1,5 mg/l asociado a menor CI, confianza moderada): de memoria.
-- Prohibiciones de fluoración en Utah y Florida en 2025: de memoria.
-- «Uno de cada diez habitantes de Inglaterra recibe agua fluorada» (solo EN) y «fluoración minoritaria en España»: no comprobados, sin cifra exacta para España.
-- Referencias PHR 1942;57:1155-1179, MMWR 1999;48(41):933-940 y PHR 2015;130(4):318-331: páginas no comprobadas.
+SIGUE SIN CONFIRMAR CON BÚSQUEDA (de memoria; no se tocaron)
+- 13 Angle: fechas y lugares (1855 Herrick-1930 Pasadena, graduación 1878), escuelas, ASO 1901, fechas de los aparatos, Angle 1899 (páginas), Proffit 6.ª ed.
+- 14: aprendizaje con Samuel Wardle, Iowa State Dental Society 1865, matrimonio 1867, Emeline Roberts Jones, Ida Gray, Lilian Lindsay, premio de la AAWD, datos españoles de colegiación.
+- 15: König (febrero de 1896), Kells y Morton, cátedras en Múnich y Würzburg, experimentos con radio, paraclorofenol alcanforado y pasta de Walkhoff, Langland y Langlais 1995, White y Pharoah 8.ª ed., SEDENTEXCT y RD 601/2019. Una fuente secundaria fecha el experimento el 28-12-1895; la mayoría dice enero de 1896 (se mantiene).
+- 16: fechas biográficas de McKay y Dean, Black y McKay 1916, Oakley/Bauxite/Arizona, índice de Dean y estudio de las 21 ciudades, Grand Rapids 1945, NTP 2024, prohibiciones de Utah y Florida en 2025, «1 de cada 10 en Inglaterra», PHR 1942, MMWR 1999, PHR 2015.

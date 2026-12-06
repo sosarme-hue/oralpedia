@@ -27,7 +27,7 @@ The **European Federation of Periodontology (EFP)** brings together the national
 | Stage IV periodontitis | 2022 | Complex cases needing rehabilitation: orthodontics, prostheses, implants |
 | Prevention and treatment of peri-implant diseases | 2023 | Peri-implant mucositis and peri-implantitis |
 
-As of December 2026, these three guidelines remain the European reference. Many societies have **adapted** them to their own countries using the ADOLOPMENT method (adoption, adaptation or de novo development); for example, the BSP published its UK implementation in 2021.
+As of December 2026, these three guidelines remain the European reference for periodontitis and peri-implant diseases. In November 2025 the EFP held a further European Workshop (the 21st) at La Granja to develop, with the same method, a guideline on **gingival diseases and acute periodontal conditions**; check the EFP website to see whether it has been published. Many societies have **adapted** them to their own countries using the ADOLOPMENT method (adoption, adaptation or de novo development); for example, the BSP published its UK implementation in 2021.
 
 ## The four steps of therapy
 
@@ -54,7 +54,7 @@ The guideline sets a **measurable end point**: no remaining **pockets of 4 mm or
 - Subgingival instrumentation is **recommended** to reduce pockets and bleeding. Hand or powered (ultrasonic) instruments, and quadrant-wise or full-mouth delivery within 24 hours, give similar results.
 - **Systemic antibiotics:** **should not be used routinely**, because of the public health threat of resistance. They may be **considered** for specific groups, such as generalised stage III periodontitis in young adults. See [antibiotic guidelines in dentistry](../guias-de-antibioticos-en-odontologia/).
 - Locally delivered sustained-release **chlorhexidine** may be considered. [Chlorhexidine](../../farmacos/clorhexidina/) mouthwashes may be used for limited periods in specific cases.
-- The guideline **recommends against** the following adjuncts: **lasers**, **antimicrobial photodynamic therapy**, **probiotics**, **sub-antimicrobial-dose doxycycline**, **bisphosphonates** and systemic or local **NSAIDs**, omega-3 fatty acids and other host modulators, owing to lack of evidence or to their risks.
+- The guideline **recommends or suggests against** (depending on the strength of each recommendation) the following adjuncts: **lasers**, **antimicrobial photodynamic therapy**, **probiotics**, **sub-antimicrobial-dose doxycycline**, **bisphosphonates** and systemic or local **NSAIDs**, omega-3 fatty acids and other host modulators, owing to lack of evidence or to their risks.
 
 ### Step 3
 

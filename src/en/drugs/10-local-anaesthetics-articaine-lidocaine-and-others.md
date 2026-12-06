@@ -82,7 +82,7 @@ The techniques (infiltration, inferior alveolar nerve block, intraligamentary, i
 - **Severe liver disease**: amides are cleared more slowly; lower doses are used. Articaine depends less on the liver.
 - **Congenital methaemoglobinaemia or G6PD deficiency**: avoid prilocaine, benzocaine and high doses of articaine.
 - **Plasma cholinesterase deficiency**: caution with esters.
-- **Children**: the maximum dose depends on weight; the product information for articaine **does not recommend it under 4 years of age**.
+- **Children**: the maximum dose depends on weight; the product information for articaine states that **its safety has not been established in children under 4 years of age** and, from that age, sets a maximum of about 7 mg/kg of articaine.
 - **Cardiovascular disease**: the anaesthetic itself is rarely the issue; the question is the vasoconstrictor. See the corresponding article and [the heart, endocarditis and antibiotic prophylaxis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/).
 - **Interactions**: drugs that reduce hepatic metabolism of lidocaine (some antiarrhythmics or beta-blockers) and other central nervous system depressants; see [drug interactions in the dental surgery](../interacciones-de-farmacos-en-la-consulta-dental/).
 

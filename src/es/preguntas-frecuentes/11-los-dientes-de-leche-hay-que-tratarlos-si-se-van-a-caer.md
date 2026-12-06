@@ -71,8 +71,8 @@ El ensayo británico **FiCTION** (Innes, Maguire y cols., publicado en 2020 en *
 ## Fuentes
 
 1. American Academy of Pediatric Dentistry. Pediatric restorative dentistry; Pulp therapy for primary and immature permanent teeth. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente.
-2. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice (FiCTION). *J Dent Res*. 2020.
-3. Maguire A, Clarkson JE, Douglas GV, et al. Best-practice prevention alone or with conventional or biological caries management for 3- to 7-year-olds: the FiCTION three-arm RCT. *Health Technol Assess*. 2020.
+2. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice (FiCTION). *J Dent Res*. 2020;99(1):36-43.
+3. Maguire A, Clarkson JE, Douglas GV, et al. Best-practice prevention alone or with conventional or biological caries management for 3- to 7-year-olds: the FiCTION three-arm RCT. *Health Technol Assess*. 2020;24(1).
 4. Innes NPT, Evans DJP, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18.
 5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Prevention and Management of Dental Caries in Children. 2.ª ed. 2018.
 6. Organización Mundial de la Salud. Global Oral Health Status Report. Ginebra: OMS; 2022.

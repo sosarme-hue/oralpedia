@@ -45,7 +45,7 @@ Mucositis is the forerunner: just as gingivitis precedes periodontitis, most cas
 
 - **Worldwide:** the systematic review by **Derks and Tomasi** (*J Clin Periodontol*, 2015) estimated a weighted mean prevalence of mucositis of **43%** and of peri-implantitis of **22%** of patients, with a very wide range (1% to 47%) because of the different definitions used.
 - **Sweden:** in a random sample of people treated with implants in 2003 and examined nine years later (Derks and colleagues, *J Dent Res*, 2016), **45%** had peri-implantitis and **14.5%** a moderate or severe form (more than 2 mm of bone loss).
-- **Spain:** the cross-sectional study by **Rodrigo and colleagues** (*J Clin Periodontol*, 2018), in practices across the country, found some peri-implant disease in **just over half** of patients: mucositis in about **27%** and peri-implantitis in about **24%**.
+- **Spain:** the cross-sectional study by **Rodrigo and colleagues** (*J Clin Periodontol*, 2018), in practices across the country (275 patients with implants placed at least 5 years earlier; peri-implantitis defined as bleeding on probing with bone level ≥2 mm), found some peri-implant disease in **just over half** of patients: mucositis in about **27%** and peri-implantitis in about **24%**.
 - As more people keep implants for decades, the absolute number of cases is rising. There are no UK national survey figures specific to this disease.
 
 ## Causes and risk factors
@@ -193,7 +193,7 @@ After treatment, reviews include probing and periodic X-rays. Many treated impla
 4. Renvert S, Persson GR, Pirih FQ, Camargo PM. Peri-implant health, peri-implant mucositis, and peri-implantitis: case definitions and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S278-S285.
 5. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42(Suppl 16):S158-S171.
 6. Derks J, Schaller D, Håkansson J, et al. Effectiveness of implant therapy analyzed in a Swedish population: prevalence of peri-implantitis. *J Dent Res*. 2016;95:43-49.
-7. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45:1510-1520. doi:10.1111/jcpe.13017.
+7. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45(12):1510-1520. doi:10.1111/jcpe.13017.
 8. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-181.
 9. Carcuac O, Derks J, Charalampakis G, et al. Adjunctive systemic and local antimicrobial therapy in the surgical treatment of peri-implantitis: a randomized controlled clinical trial. *J Dent Res*. 2016;95:50-57.
 10. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-1392.

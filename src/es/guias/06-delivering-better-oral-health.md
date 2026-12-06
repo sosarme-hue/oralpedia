@@ -11,7 +11,7 @@ rel: guias/guia-de-fluor-y-prevencion-de-la-caries, guias/guias-nice-en-salud-or
 **En resumen**
 
 - **Qué es:** *Delivering Better Oral Health: an evidence-based toolkit for prevention* (DBOH) es la guía oficial de prevención en odontología de **Inglaterra**, pensada para todo el equipo dental y útil también para médicos, enfermeras y otros profesionales.
-- **Quién la publica:** La **Office for Health Improvement and Disparities (OHID)**, con el Department of Health and Social Care (DHSC) y NHS England. La **4.ª edición** se publicó en **septiembre de 2021**; las anteriores son de 2007, 2009 y 2014.
+- **Quién la publica:** La **Office for Health Improvement and Disparities (OHID)**, con el Department of Health and Social Care (DHSC) y NHS England. También la suscriben el Gobierno de Gales y el Departamento de Salud de Irlanda del Norte. La **4.ª edición** se publicó en **septiembre de 2021** y sus capítulos en línea constan como actualizados por última vez en septiembre de 2025; las anteriores son de 2007, 2009 y 2014.
 - **Qué recomienda:** Mensajes preventivos para **todos** y medidas reforzadas para quienes tienen **más riesgo**, en caries, enfermedad periodontal, cáncer oral, desgaste dental, dieta, tabaco y alcohol, con un capítulo sobre **cambio de conducta**.
 - **Por qué interesa en España:** Es una de las guías preventivas más completas y gratuitas; sus cifras de flúor coinciden casi del todo con las europeas.
 

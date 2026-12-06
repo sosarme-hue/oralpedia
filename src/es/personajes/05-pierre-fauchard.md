@@ -19,9 +19,9 @@ rel: historia/pierre-fauchard-y-el-nacimiento-de-la-odontologia-moderna, histori
 
 ## Quién fue
 
-**Pierre Fauchard** nació en **1679** en el oeste de Francia. Las biografías clásicas lo hacen bretón; estudios de archivo más recientes sitúan su bautismo en la región de Mayenne, en el límite con Bretaña, y su origen exacto sigue siendo objeto de discusión entre historiadores. Muy joven (hacia los 15 años) se enroló en la **Marina Real francesa**, donde aprendió junto a **Alexandre Poteleret**, cirujano mayor, que se interesaba especialmente por las enfermedades de la boca. En los barcos vio de cerca el **escorbuto**, con sus encías sangrantes e hinchadas y sus dientes que se movían y caían.
+**Pierre Fauchard** nació en **1679** (algunas fuentes dan 1678) en el oeste de Francia. Las biografías clásicas lo hacen bretón; estudios de archivo más recientes sitúan su bautismo en la región de Mayenne, en el límite con Bretaña, y su origen exacto sigue siendo objeto de discusión entre historiadores. Muy joven (hacia los 15 años) se enroló en la **Marina Real francesa**, donde aprendió junto a **Alexandre Poteleret**, cirujano mayor, que se interesaba especialmente por las enfermedades de la boca. En los barcos vio de cerca el **escorbuto**, con sus encías sangrantes e hinchadas y sus dientes que se movían y caían.
 
-Tras dejar la Marina ejerció como cirujano especializado en los dientes en varias ciudades del oeste (Angers, Nantes, Rennes, Tours) y hacia **1719** se instaló en **París**, donde alcanzó gran prestigio y una clientela acomodada. Murió en París el **22 de marzo de 1761**.
+Tras dejar la Marina ejerció como cirujano especializado en los dientes en varias ciudades del oeste (Angers, Nantes, Rennes, Tours) y hacia **1719** se instaló en **París**, donde alcanzó gran prestigio y una clientela acomodada. Murió en París en **marzo de 1761** (las fuentes dudan entre el 21 y el 22).
 
 En su tiempo, la mayoría de los problemas dentales los atendían **barberos y sacamuelas** de feria (ver [barberos y sacamuelas](../../historia/barberos-y-sacamuelas/)), sin formación y con espectáculo incluido. Los cirujanos, por su parte, consideraban la boca un terreno menor. Fauchard quiso demostrar que tratar los dientes exigía **conocimientos, técnica y ética propias**.
 

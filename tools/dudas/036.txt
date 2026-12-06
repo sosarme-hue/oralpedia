@@ -1,4 +1,14 @@
-Lote 036 – Datos que no pude verificar con fuente primaria (enfermedades 69-72: cirugía oral y patología de los maxilares)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 72 Alveolitis seca (ES/EN): la Cochrane de Daly 2022 (CD006968.pub3) abarca tratamiento Y prevención (no solo tratamiento): texto corregido; autores completos añadidos (Daly BJM, Sharif MO, Jones K, Worthington HV, Beattie A; 2022, número 9).
+
+CONFIRMADO
+- Daly 2022, Cochrane 2022;9:CD006968, publicada el 26-9-2022, actualiza la de 2012.
+- Carter y Worthington, J Dent Res 2016;95(3):267-76: prevalencia mundial de impactación 24,40 % (IC 95 % 18,97-30,80; 49 estudios, 83.484 personas) y mesioangular 41,17 %: confirmado.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 
 Aviso general: en este lote la búsqueda web no estuvo disponible (cupo compartido de búsquedas agotado). Todo lo siguiente procede de memoria y de manuales; no se comprobó en línea ninguna cifra, volumen, página ni DOI. No se ha citado ningún DOI.
 

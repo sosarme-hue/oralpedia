@@ -101,7 +101,7 @@ These are appliances that **hold the gap open** until the adult tooth arrives. T
 | **Removable maintainer** (plate with or without teeth) | Several teeth lost, including incisors for appearance | Restores appearance and chewing; relies on the child wearing it |
 | **Fixed anterior cosmetic appliance** | Loss of primary incisors in young children, for appearance or speech | Individual decision; no proven benefit for space |
 
-Systematic reviews of space maintainers, including a **Cochrane** review in 2018, found **very few good-quality trials**: maintainers are used on biological grounds and observational evidence, but trials have not shown how much they reduce later orthodontic need. The most common failures are loss of cement, breakage, and decay or gum inflammation around the bands. The American Academy of Pediatric Dentistry (AAPD) guidance on managing the developing dentition recommends individual decisions and regular review of the appliance.
+Systematic reviews of space maintainers, including a 2018 review from University College London (Ahmad et al.: 20 studies, most of low or very low quality, with no strong evidence favouring any particular type), found **very few good-quality trials**: maintainers are used on biological grounds and observational evidence, but trials have not shown how much they reduce later orthodontic need. The most common failures are loss of cement, breakage, and decay or gum inflammation around the bands. The American Academy of Pediatric Dentistry (AAPD) guidance on managing the developing dentition recommends individual decisions and regular review of the appliance.
 
 ### Regaining space and interceptive orthodontics
 
@@ -168,7 +168,7 @@ With timely assessment, most early losses **leave no lasting problem**: either t
 1. American Academy of Pediatric Dentistry. Management of the developing dentition and occlusion in pediatric dentistry. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition).
 2. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar tooth. *Cochrane Database Syst Rev*. 2018.
+4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar: a review. *Eur Arch Paediatr Dent*. 2018;19:311-320.
 5. Northway WM, Wainright RL, Demirjian A. Effects of premature loss of deciduous molars. *Angle Orthod*. 1984;54:295-329.
 6. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-59.
 7. Whyte MP. Hypophosphatasia: aetiology, nosology, pathogenesis, diagnosis and treatment. *Nat Rev Endocrinol*. 2016;12:233-46.

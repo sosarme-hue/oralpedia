@@ -19,9 +19,9 @@ rel: historia/pierre-fauchard-y-el-nacimiento-de-la-odontologia-moderna, histori
 
 ## Who he was
 
-**Pierre Fauchard** was born in **1679** in western France. Classic biographies make him a Breton; more recent archival work places his baptism in the Mayenne area, on the border with Brittany, and his exact birthplace is still debated by historians. As a young man (at about 15) he joined the **French Royal Navy**, where he trained under **Alexandre Poteleret**, a surgeon-major with a particular interest in diseases of the mouth. On board ship he saw **scurvy** at close quarters, with its bleeding, swollen gums and teeth that loosened and fell out.
+**Pierre Fauchard** was born in **1679** (some sources give 1678) in western France. Classic biographies make him a Breton; more recent archival work places his baptism in the Mayenne area, on the border with Brittany, and his exact birthplace is still debated by historians. As a young man (at about 15) he joined the **French Royal Navy**, where he trained under **Alexandre Poteleret**, a surgeon-major with a particular interest in diseases of the mouth. On board ship he saw **scurvy** at close quarters, with its bleeding, swollen gums and teeth that loosened and fell out.
 
-After leaving the navy he worked as a surgeon specialising in teeth in several western towns (Angers, Nantes, Rennes, Tours) and around **1719** settled in **Paris**, where he built a fine reputation and a wealthy clientele. He died in Paris on **22 March 1761**.
+After leaving the navy he worked as a surgeon specialising in teeth in several western towns (Angers, Nantes, Rennes, Tours) and around **1719** settled in **Paris**, where he built a fine reputation and a wealthy clientele. He died in Paris in **March 1761** (sources differ between the 21st and the 22nd).
 
 At the time most dental problems were dealt with by **barber-surgeons and fairground tooth-pullers** (see [barber-surgeons and tooth-pullers](../../historia/barberos-y-sacamuelas/)), untrained and often performing as a show. Surgeons, for their part, considered the mouth a minor field. Fauchard set out to show that treating teeth required **its own knowledge, technique and ethics**.
 

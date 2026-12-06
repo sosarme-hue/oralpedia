@@ -1,38 +1,14 @@
-Lote 040 – Datos que no pude verificar con fuente primaria (enfermedades 85-88: apiñamiento, mordida cruzada, mordida abierta, sobremordida y resalte)
-Búsquedas web: 0 realizadas con éxito. El cupo compartido de búsquedas web ya estaba agotado al empezar el lote, así que no pude comprobar nada en línea. Todas las cifras y referencias proceden de mi memoria; las he citado de forma prudente (redondeadas o sin cifra cuando no estaba seguro). Conviene verificarlas.
+Verificado con búsqueda el 6-12-2026
+Lote 040 (enfermedades 85-88: apiñamiento, mordida cruzada, mordida abierta, sobremordida y resalte). Búsquedas usadas en este lote: 4 (una compartida con el lote 076).
 
-Comunes a las cuatro fichas
-- Alhammadi MS y cols., Dental Press J Orthod 2018;23(6):40.e1-40.e10: las cifras de dentición permanente que uso (resalte aumentado ~20 % [20,14 %], sobremordida profunda ~22 % [21,98 %], mordida cruzada posterior ~9 % [9,39 %], mordida abierta ~5 % [4,93 %]) son de memoria y no las he podido comprobar en el resumen. Las clases de Angle (74,7/19,6/5,9 %) se verificaron en el lote 039.
-- Proffit WR y cols., Contemporary Orthodontics, 6.ª ed., 2019: edición y año de memoria.
-- Proffit, Fields y Moray 1998 (NHANES III), Int J Adult Orthodon Orthognath Surg 13(2):97-106: la frase «solo alrededor de un tercio de los adultos con incisivos inferiores bien alineados» y la mayor frecuencia de mordida abierta en población de origen africano (y de sobremordida profunda en la de origen europeo) son de memoria.
-- Brook y Shaw 1989 (IOTN), Eur J Orthod 11(3):309-20: umbrales de resalte >6 mm (grado 4) y >9 mm (grado 5) de memoria.
-- España: no he citado ningún dato nacional de prevalencia porque no conozco uno fiable; la afirmación de que la Encuesta de Salud Oral en España 2020 se centra en caries y periodonto es de memoria.
-- Recomendación de la AAO de una primera valoración ortodóncica hacia los 7 años: dato conocido, sin comprobar en la web en esta sesión.
+CORREGIDO
+- 85 Apiñamiento (ES/EN): la revisión Cochrane de retención vigente es Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Cochrane 2023;5:CD002283 (pub5, 22-5-2023). Sustituida la cita de 2016 por la de 2023 y el texto menciona ambas; conclusión (sin pruebas suficientes para preferir un retenedor) se mantiene.
+- 86 Mordida cruzada (ES/EN): la Cochrane de Agostino 2014 fue actualizada por Ugolini A, Agostino P, Silvestrini-Biavati A, Harrison JE, Batista KBSL. Cochrane 2021;12:CD000979 (pub3, 24-12-2021; solo ECA). Referencia cambiada y conclusión redactada con prudencia («puede ser más eficaz», certeza baja-moderada).
 
-85 Apiñamiento dental
-- Little RM 1975 (Am J Orthod 68(5):554-63) y Little, Wallen y Riedel 1981 (Am J Orthod 80(4):349-65): volúmenes y páginas de memoria.
-- Littlewood SJ y cols., Cochrane 2016;(1):CD002283: año y conclusión (sin pruebas de calidad suficientes para preferir un retenedor) de memoria; puede existir una actualización posterior.
-- Harradine NW y cols., Br J Orthod 1998;25(2):117-22: de memoria.
-- NICE TA1 (2000), extracción de muelas del juicio: de memoria.
-- Umbrales orientativos de discrepancia (leve ≤3-4 mm, moderada 4-8 mm, grave >8 mm): valores habituales de manual, no ligados a una fuente concreta.
-- Duración típica con brackets 18-24 meses y uso de alineadores 20-22 h/día: cifras habituales, sin fuente concreta.
-- Rango de prevalencia del apiñamiento («de menos del 20 % a más de la mitad de los escolares»): estimación general sin fuente única.
+CONFIRMADO
+- Alhammadi MS y cols., Dental Press J Orthod 2018;23(6):40.e1-40.e10: sobremordida profunda 21,98 %, mordida cruzada posterior 9,39 %, mordida abierta 4,93 %, clases de Angle 74,7/19,56/5,93 %.
+- Lentini-Oliveira DA y cols., Cochrane 2014;(9):CD005515 (pub3): sigue siendo la versión vigente; conclusión (pruebas insuficientes) correcta.
 
-86 Mordida cruzada
-- Agostino P y cols., Cochrane 2014;(8):CD000979: año, autores y conclusión (quad-hélix probablemente más eficaz que la placa removible; calidad baja-moderada) de memoria; no comprobé si hay una actualización.
-- Doğramacı EJ y Rossi-Fedele G, JADA 2016;147(12):926-34: de memoria.
-- Dean JA (ed.), McDonald and Avery's Dentistry for the Child and Adolescent, 11.ª ed.: año (2022) no comprobado (podría ser 2021).
-- Predominio de las mordidas cruzadas unilaterales con desplazamiento funcional y corrección espontánea de una parte en dentición temporal: descrito sin cifras.
-- Posible crecimiento mandibular asimétrico si persiste el desplazamiento: presentado como hipótesis con evidencia limitada.
-
-87 Mordida abierta
-- Lentini-Oliveira DA y cols., Cochrane 2014;(9):CD005515: autores, año y conclusión (pruebas insuficientes) de memoria.
-- Greenlee GM y cols., Am J Orthod Dentofacial Orthop 2011;139(2):154-69: recuerdo una estabilidad en torno al 75 % (no quirúrgico) y 82 % (quirúrgico); en el texto lo he dejado como «alrededor de las tres cuartas partes», algo mejor con cirugía.
-- Causas raras (fallo primario de erupción con base genética, acromegalia, reabsorción condilar idiopática): de conocimiento general, sin fuente específica citada.
-
-88 Sobremordida profunda y resalte aumentado
-- Batista KB y cols., Cochrane 2018;(3):CD003452: conclusión (menos traumatismos con tratamiento temprano, sin otras ventajas) verificada en parte en el lote 039; no comprobé si existe actualización posterior.
-- O'Brien K y cols., AJODO 2003;124(5):488-94 (efectos psicosociales del Twin-block) y AJODO 2009;135(5):573-9 (resultados finales): volúmenes, páginas y autores de memoria.
-- Petti S, Dent Traumatol 2015;31(1):1-8: título y datos de memoria; en el texto no doy la cifra de traumatismos atribuibles.
-- Nguyen QV y cols., Eur J Orthod 1999: «aproximadamente el doble» de riesgo con resalte >3 mm (verificado parcialmente en el lote 039).
-- Valores normales de resalte y sobremordida (2-3 mm) y umbrales de sobremordida profunda (>4-5 mm o más de la mitad de la corona): valores de manual.
+SIGUE SIN CONFIRMAR (no verificado con búsqueda; sin cambios)
+- Resalte aumentado ~20 % (20,14 %) en Alhammadi: no aparece en los resúmenes consultados (se mantiene como «alrededor del 20 %»).
+- Proffit, Contemporary Orthodontics 6.ª ed. 2019; Proffit, Fields y Moray 1998 (NHANES III); Brook y Shaw 1989 (IOTN, umbrales 6 y 9 mm); Little 1975/1981; Harradine 1998; NICE TA1; Doğramacı 2016; Dean (McDonald and Avery) 11.ª ed.; Greenlee 2011 (~75 %/82 %); Batista 2018; O'Brien 2003/2009; Petti 2015; Nguyen 1999; recomendación AAO a los 7 años.

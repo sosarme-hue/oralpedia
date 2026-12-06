@@ -12,7 +12,7 @@ rel: boca-y-salud/la-salud-oral-en-el-mundo, tratamientos/amalgama-de-plata-uso-
 
 - **Qué son:** Dos marcos internacionales. Por un lado, los documentos de la **Organización Mundial de la Salud (OMS)** que convierten la salud bucodental en una prioridad de salud pública: la resolución **WHA74.5** (2021), el **informe mundial sobre la situación de la salud bucodental** (2022) y la **estrategia y plan de acción mundial 2023-2030**. Por otro, el **Convenio de Minamata sobre el Mercurio** (2013), un tratado ambiental de Naciones Unidas que regula, entre otras cosas, la **amalgama dental**.
 - **Por qué importan:** Las enfermedades orales afectan a unos **3.500 millones de personas** (OMS, 2022) y son las enfermedades no transmisibles más frecuentes. Minamata ha impulsado la transición hacia **empastes sin mercurio** y la prevención de la caries.
-- **Qué recomiendan:** Integrar la salud oral en la **atención primaria** y en la **cobertura sanitaria universal**, reducir el **azúcar**, garantizar el acceso al **flúor**, formar equipos que incluyan a higienistas y terapeutas dentales, y reducir progresivamente la amalgama. En la Unión Europea, la amalgama está prohibida desde el **1 de enero de 2025** salvo necesidad médica estricta.
+- **Qué recomiendan:** Integrar la salud oral en la **atención primaria** y en la **cobertura sanitaria universal**, reducir el **azúcar**, garantizar el acceso al **flúor**, formar equipos que incluyan a higienistas y terapeutas dentales, y reducir progresivamente la amalgama, que el Convenio de Minamata acordó en 2025 eliminar en todo el mundo en **2034**. En la Unión Europea, la amalgama está prohibida desde el **1 de enero de 2025** salvo necesidad médica estricta.
 - **Cuándo consultar:** Estos documentos orientan políticas, no tratamientos individuales. Si tienes empastes de amalgama en buen estado, **no hace falta quitarlos**; consulta con el dentista si se rompen o duelen.
 
 *Este texto resume documentos internacionales con fines divulgativos y formativos. No sustituye la valoración individual por un profesional.*
@@ -73,7 +73,7 @@ El **Convenio de Minamata sobre el Mercurio** toma el nombre de la bahía japone
 |---|---|
 | Texto original (2013) | **Reducción gradual** («phase down»): cada país adopta al menos dos de nueve medidas, como objetivos nacionales de prevención de la caries, promoción de alternativas sin mercurio, formación de los profesionales, uso solo de amalgama encapsulada y buenas prácticas ambientales (separadores de amalgama) |
 | COP-4 (2022) | Excluir la amalgama en **dientes temporales, menores de 15 años y embarazadas o en lactancia**, salvo necesidad clínica |
-| Conferencias siguientes | Debate sobre una fecha mundial para la eliminación completa |
+| COP-6 (Ginebra, noviembre de 2025) | Enmienda del anexo A que fija **2034** como fecha mundial de eliminación: a partir de entonces no se permitirá fabricar, importar ni exportar amalgama dental; hasta entonces, medidas de reducción progresiva |
 
 ### La Unión Europea y España
 

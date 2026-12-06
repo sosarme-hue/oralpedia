@@ -1,40 +1,20 @@
-Lote 052 – Datos que no pude verificar con fuente primaria (boca-y-salud-general 09-12)
-Nota general: el cupo de búsquedas web estaba agotado al empezar el lote (límite compartido); no pude hacer ninguna búsqueda. Todas las cifras y referencias son de memoria y conviene contrastarlas.
+Verificado con búsqueda el 6-12-2026
+Lote 052 (boca-y-salud-general 09-12). Búsquedas usadas en este lote: 1 (cupo total del encargo agotado: 20). WebFetch no disponible en la sesión (PubMed/Europe PMC fuera de los dominios permitidos).
 
-09 Reflujo gastroesofágico y dientes / Acid reflux and the teeth
-- El-Serag 2014 (Gut 63:871-80): rango europeo 8,8-25,9 % de ERGE semanal, de memoria.
-- Díaz-Rubio 2004 (Aliment Pharmacol Ther 19:95-105): 31,6 % anual y 9,8 % semanal en España, de memoria.
-- Pace 2008 (Aliment Pharmacol Ther 27:1179-86): medianas 24 % (erosión en ERGE) y 32,5 % (ERGE en erosión), de memoria.
-- Bartlett 2013 (J Dent 41:1007-13): 29 % de BEWE 2-3 en 18-35 años de siete países (incluido el Reino Unido), de memoria.
-- Wilder-Smith 2009 (Am J Gastroenterol 104:2788-95): diseño (tres semanas, OCT) y resultado, de memoria.
-- Gyawali 2024 (Lyon 2.0, Gut 73:361-71), Carvalho 2015 (Clin Oral Investig 19:1557-61), Schlueter y Luka 2018 (BDJ 224:364-70), Lussi y Ganss 2014 (Monogr Oral Sci 25): volumen y páginas de memoria.
-- Mayor protección del fluoruro de estaño frente a la erosión: formulación general, sin estudio concreto citado.
+CORREGIDO
+- Nada que corregir en lo verificado.
 
-10 Trastornos de la conducta alimentaria y salud oral / Eating disorders and oral health
-- Galmiche 2019 (Am J Clin Nutr 109:1402-13): 8,4 % mujeres y 2,2 % hombres; «la prevalencia puntual se duplicó 2000-2018», de memoria.
-- Kisely 2015 (Br J Psychiatry 207:299-305) y Hermont 2014 (PLoS One 9:e111123): resultados descritos solo cualitativamente; referencias (sobre todo Hermont) de memoria.
-- NICE NG69 (2017, actualizada 2020): contenido de la recomendación de salud oral (revisiones, no cepillar tras vomitar, colutorio no ácido, evitar ácidos) de memoria.
-- GPC TCA del SNS (2009): sin comprobar si sigue vigente o hay actualización.
-- «Aumento de consultas tras la COVID-19» en España y en el NHS: afirmación general sin cifra ni fuente concreta.
-- Treasure 2020 (Lancet 395:899-911): de memoria.
-- Uso de férulas con flúor o neutralizante: práctica descrita en la literatura, sin estudio concreto.
+CONFIRMADO CON BÚSQUEDA
+- 11 Ruospo M y cols., Nephrol Dial Transplant 2014;29(2):364-75: 88 estudios, 11.340 adultos; periodontitis 56,8 % (IC 39,3-72,8) en diálisis frente a 31,6 % en ERC menos avanzada; boca seca 48,4 % (IC 37,5-59,5); edentulismo 20,6 %. Las expresiones de la ficha («más de la mitad», «en torno a la mitad») son correctas.
 
-11 Enfermedad renal crónica y diálisis / Chronic kidney disease, dialysis and oral health
-- GBD CKD 2020 (Lancet 395:709-33): ~700 millones y 9,1 % en 2017, de memoria; no comprobé si hay una estimación GBD 2021/2023 más reciente que debería citarse.
-- Kovesdy 2022 (>850 millones): de memoria.
-- EPIRCE (9,2 %; Nefrología 2010;30:78-86) y ENRICA-Renal (15,1 %; Nefrología 2018;38:606-15): referencias de memoria.
-- Ruospo 2014 (NDT 29:364-75): «más de la mitad con periodontitis» y «en torno a la mitad con boca seca» en diálisis, de memoria (cifras recordadas: 56,8 % y 48,4 %).
-- Palmer 2015 ORAL-D (Am J Kidney Dis 66:666-76): asociación edentulismo-mortalidad, de memoria.
-- REER: no di cifra absoluta («decenas de miles»); sin comprobar el informe más reciente.
-- Ausencia de recomendación de profilaxis antibiótica por fístula: consenso general, sin guía concreta citada.
-- Little and Falace: edición vigente no comprobada (citado como «última edición»). Burket 13.ª ed. 2021 de memoria.
+COHERENTE CON CONOCIMIENTO PREVIO, NO BUSCADO (se deja como está)
+- 09 El-Serag 2014 (8,8-25,9 % en Europa); Díaz-Rubio 2004 (31,6 % anual; 9,8 % semanal).
+- 10 Galmiche 2019 (8,4 % mujeres, 2,2 % hombres; la prevalencia puntual pasó de ~3,5 % a ~7,8 % entre 2000-2006 y 2013-2018).
+- 11 GBD CKD 2020 (Lancet 395:709-33; ~700 millones y 9,1 % en 2017).
+- 12 EASL 2022 (J Hepatol 76:1151-84), O'Leary/AGA 2019 (Gastroenterology 157:34-43), Iorio 2019 (~25 y ~5 por 100.000 varones al nacer), clasificación de gravedad de la hemofilia (WFH 2020: <1 %, 1-5 %, >5-<40 %), SDCEP anticoagulantes 2.ª ed. 2022.
 
-12 Hepatopatías y trastornos de la coagulación / Liver disease and bleeding disorders in dentistry
-- EASL 2022 (J Hepatol 76:1151-84) y AGA 2019 (O'Leary, Gastroenterology 157:34-43): referencias de memoria.
-- Umbral de ~50.000 plaquetas/µl para extracciones simples: práctica habitual en protocolos, no comprobado en una guía concreta.
-- Iorio 2019 (Ann Intern Med 171:540-6): ~25 y ~5 por 100.000 varones al nacer, de memoria.
-- Von Willebrand: «hasta el 1 % de laboratorio, sintomática ~1/1.000», cifras clásicas sin fuente primaria citada; Connell 2021 (Blood Adv 5:301-25) de memoria.
-- Clasificación de la hemofilia (<1 %, 1-5 %, 5-40 %) según WFH 2020: de memoria.
-- GBD 2017 Cirrhosis (1,32 millones de muertes) y Younossi 2023 (~30 % MASLD): de memoria.
-- SDCEP anticoagulantes 2.ª ed. 2022: edición y año de memoria.
-- Asociación liquen plano oral-hepatitis C: descrita «en algunos estudios», sin cita.
+SIGUE SIN CONFIRMAR
+- 09 Pace 2008, Bartlett 2013 (29 % BEWE 2-3), Wilder-Smith 2009, Lyon 2.0 (Gut 73:361-71), Carvalho 2015, Schlueter y Luka 2018, Lussi y Ganss 2014 (volumen y páginas).
+- 10 Kisely 2015, Hermont 2014, Treasure 2020; contenido literal de NICE NG69 sobre salud oral; vigencia de la GPC TCA del SNS (2009); aumento de consultas tras la COVID-19.
+- 11 Kovesdy 2022; EPIRCE y ENRICA-Renal (referencias); Palmer 2015 ORAL-D; edición vigente de Little and Falace y Burket.
+- 12 Umbral de ~50.000 plaquetas/µl; cifras de von Willebrand; GBD 2017 cirrosis; Younossi 2023; Connell 2021.

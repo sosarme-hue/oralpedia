@@ -1,4 +1,14 @@
-Lote 045 – Datos que no pude verificar con fuente primaria (enfermedades 105-108: prótesis, hueso maxilar y ATM)
+Verificado con búsqueda el 6-12-2026
+(20 búsquedas WebSearch compartidas entre los lotes 036-108; PubMed/eutils no accesibles por red, así que solo se verificó lo prioritario.)
+
+CORREGIDO
+- 108 TTM (ES/EN): la guía BMJ 2023 (Busse) emite recomendaciones condicionales EN CONTRA de las férulas oclusales reversibles, la artrocentesis y el láser de baja intensidad en el dolor crónico por TTM; añadido en el apartado de tratamiento y en el de férulas.
+
+CONFIRMADO
+- Busse JW y cols., BMJ 2023;383:e076227: confirmado; recomendaciones fuertes a favor de TCC, movilización por terapeuta, terapia manual de puntos gatillo, ejercicio postural y mandibular supervisados.
+- Zieliński, Pająk-Zielińska, Ginszt, J Clin Med 2024;13(5):1365: prevalencia global 34 % y Europa 29 % (74 estudios): confirmado.
+
+SIGUE SIN CONFIRMAR (lista original, salvo lo indicado arriba)
 Búsquedas web: 0 realizadas. El cupo compartido de búsquedas estaba agotado al empezar (límite de la sesión alcanzado), así que no pude comprobar nada en la web. Todo lo siguiente procede de mi memoria o de datos ya citados en otras fichas de Oralpedia (que tampoco he podido contrastar). Conviene verificarlo antes de publicar.
 
 General (todas las fichas)
