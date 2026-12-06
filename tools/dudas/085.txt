@@ -1,0 +1,28 @@
+Lote 085 — datos no verificados (la búsqueda web no estaba disponible: cupo agotado; todo se redactó con conocimiento previo)
+
+farmacos/21 antirresortivos-y-riesgo-de-osteonecrosis (y EN drugs/21)
+- Cifras AAOMS 2022: osteoporosis con bifosfonatos orales <0,05 %; denosumab semestral <0,3 %; romosozumab "del orden de los bifosfonatos"; cáncer 1-5 %. Rangos tomados de memoria y coherentes con las fichas 04 y 66 ya publicadas; comprobar en el texto original.
+- Vida media del alendronato en el hueso "más de 10 años".
+- Aumento del riesgo con bifosfonatos orales "a partir de unos 4 años".
+- Plazo de 2-3 semanas para la cicatrización antes de iniciar dosis oncológicas (AAOMS 2022).
+- HORIZON: -70 % vertebrales, ~-40 % cadera; FREEDOM: -68 % vertebrales, -40 % cadera (cifras de memoria, muy citadas).
+- ARCH (Saag 2017): señal de más eventos cardiovasculares graves; páginas 1417-27.
+- "Biosimilares de denosumab ya disponibles" (sin fecha exacta de autorización EMA/AEMPS).
+- Tarjeta de información al paciente para denosumab y bifosfonatos intravenosos (exigida por la EMA hacia 2015): no se dio fecha en el texto.
+- Osteonecrosis del conducto auditivo externo como efecto muy raro de los antirresortivos.
+- Referencia SEIOMM: Riancho JA et al. Rev Clin Esp 2022;222:432-9 (revista, volumen y páginas sin verificar).
+- Suplemento SDCEP MRONJ de 2024 (citado como en la ficha 66) y que SDCEP no recomienda la pausa de rutina.
+- Inclusión de pacientes oncológicos en la ampliación de la cartera común de salud bucodental (formulado de forma genérica).
+- EN: mención a la guía NOGG (Reino Unido) sin referencia propia.
+
+farmacos/22 interacciones-de-farmacos-en-la-consulta-dental (y EN drugs/22)
+- Lapi F et al. BMJ 2013;346:e8525: riesgo mayor en los primeros 30 días (no se dieron cifras).
+- Ray WA et al. NEJM 2004;351:1089-96: eritromicina + inhibidores CYP3A (no se dio la cifra, ~5 veces).
+- MHRA Drug Safety Update sobre miconazol tópico/gel oral y warfarina: año 2016 y título exacto sin verificar.
+- FSRH, Drug interactions with hormonal contraception: edición 2017 y fecha de la última actualización sin verificar.
+- FDA Drug Safety Communication opioides + benzodiacepinas: 2016 (título aproximado).
+- AGS Beers Criteria 2023: J Am Geriatr Soc 2023;71:2052-81 (páginas sin verificar).
+- Hersh EV, Moore PA. Periodontol 2000 2008;46:109-42 y Becker DE. Anesth Prog 2011;58:31-41 (volumen y páginas de memoria).
+- SDCEP Drug Prescribing for Dentistry 3.ª ed. 2016 y existencia de actualizaciones posteriores.
+- Afirmación de que la interacción adrenalina-IMAO no es clínicamente relevante (consenso de revisiones; comprobar fuente concreta).
+- Recomendación de no tomar alcohol con metronidazol "durante y unos días después" (ficha técnica; la evidencia del efecto disulfiram es discutida).

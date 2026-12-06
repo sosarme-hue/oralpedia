@@ -1,0 +1,46 @@
+Lote 081 – Datos que no pude verificar (fármacos 05-08)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+05 Amoxicilina y amoxicilina-clavulánico (ES y EN)
+- Lockhart PB y cols., JADA 2019;150(11):906-921 (guía ADA): volumen y páginas de memoria; que proponga 3-7 días, reevaluar a los 3 días y suspender 24 h tras la resolución, y que la segunda línea sea amoxicilina-clavulánico o añadir metronidazol, de memoria.
+- SDCEP Drug Prescribing for Dentistry: citada como «3.ª ed. y actualizaciones»; no comprobé la edición/actualización vigente ni la URL exacta.
+- FGDP(UK) Antimicrobial Prescribing in Dentistry, 3.ª ed. 2020: edición y año de memoria.
+- Cope AL y cols., Cochrane 2018;9:CD010136; Agnihotry A y cols., Cochrane 2019;5:CD004969; Lodi G y cols., Cochrane 2021;2:CD003811 (NNT ≈ 19 para evitar una infección); Esposito M y cols., Cochrane 2013;7:CD004152: números, años y conclusiones de memoria.
+- Andrade RJ y cols., Gastroenterology 2005;129:512-521 (461 casos del registro español; amoxicilina-clavulánico como primera causa): de memoria.
+- Shenoy ES y cols., JAMA 2019;321:188-199; Llewelyn MJ y cols., BMJ 2017;358:j3418; Sanz M y cols., J Clin Periodontol 2020;47 Suppl 22:4-60: de memoria.
+- Afirmaciones sobre España: consumo comunitario de antibióticos entre los más altos de la UE (ECDC) con peso alto del clavulánico; recetas de dentistas privados no financiadas por el SNS; PRAN con la odontología como prioridad: generales, no comprobadas con el último informe.
+- Factores de riesgo de hepatotoxicidad (edad, sexo masculino, tratamientos largos, HLA) y momento de aparición (semanas tras terminar): conocimiento general.
+- Interacciones (INR, metotrexato, alopurinol) y que los antibióticos no inductores no reducen la eficacia anticonceptiva: conocimiento general; esto último se suprimió de la versión final, revisar coherencia si se amplía.
+- EN: inclusión de amoxicilina y penicilina V en el Dental Practitioners' Formulary; URLs de NHS (nhs.uk/medicines/amoxicillin/ y /co-amoxiclav/) no comprobadas.
+
+06 Alergia a la penicilina en el dentista (ES y EN)
+- Prevalencia de la etiqueta (~10 %) y confirmación < 10 % (a menudo < 5 %): Shenoy 2019 y Khan DA y cols., J Allergy Clin Immunol 2022;150:1333-1393, de memoria.
+- Anafilaxia en torno a 1-5 por 10.000 tratamientos; pérdida de sensibilización de ~50 % a los 5 años y la mayoría a los 10: cifras de memoria (Shenoy 2019).
+- Blumenthal KG y cols., BMJ 2018;361:k2400: +69 % SARM y +26 % C. difficile, de memoria.
+- PEN-FAST (Trubiano, JAMA Intern Med 2020;180:745-752): puntuación y VPN 96 %, de memoria. PALACE (Copaescu, JAMA Intern Med 2023;183:944-952): de memoria.
+- Reactividad cruzada con cefalosporinas ~1-2 % y carbapenémicos < 1 %; cadena lateral común amoxicilina/ampicilina con cefalexina y cefadroxilo: conocimiento general.
+- ADA 2019: cefalexina si no hubo anafilaxia/angioedema/urticaria; azitromicina o clindamicina si la hubo: de memoria (comprobar el orden exacto).
+- AHA 2021 (Wilson WR, Circulation 2021;143:e963-e978): retirada de la clindamicina y alternativas (azitromicina, claritromicina, doxiciclina, cefalexina): de memoria.
+- Existencia de programas de desetiquetado en comunidades españolas, papel de SEAIC y PRAN, vías BSACI de desetiquetado directo en el Reino Unido, NICE CG183: generales, no comprobados.
+
+07 Metronidazol (ES y EN)
+- Shinn DLS, Lancet 1962;1:1191 (descubrimiento casual en la GUNA): referencia de memoria.
+- Herrera D y cols., J Periodontol 2018;89 Suppl 1:S85-S102; Teughels W y cols., J Clin Periodontol 2020;47 Suppl 22:257-281: de memoria.
+- Williams CS, Woodcock KR, Ann Pharmacother 2000;34:255-257; Visapää JP y cols., Ann Pharmacother 2002;36:971-974: de memoria.
+- Plazo de abstinencia de alcohol: «al menos 48 horas» en la información británica; no comprobé el plazo exacto de la ficha técnica española (por eso se dice «unos días»).
+- Contraindicación en síndrome de Cockayne por hepatotoxicidad grave (advertencia EMA/AEMPS): fecha de la alerta no comprobada.
+- Interacciones (warfarina/acenocumarol, litio, disulfiram, busulfán, fluorouracilo, fenitoína, QT): conocimiento general.
+- Recomendación sobre embarazo (evitar en el primer trimestre si hay alternativa) y lactancia: general; conviene comprobar la ficha técnica vigente.
+- Comercialización en España de la asociación metronidazol + espiramicina: de memoria, no comprobada en CIMA.
+- Que SDCEP proponga metronidazol como alternativa en la pericoronaritis: de memoria.
+
+08 Clindamicina y sus riesgos (ES y EN)
+- Deshpande A y cols., J Antimicrob Chemother 2013;68:1951-1961: OR ~20 (recuerdo 20,43) para clindamicina en ICD comunitaria; de memoria.
+- Thornhill MH y cols., J Antimicrob Chemother 2015;70:2382-2388: cifras por millón de prescripciones (amoxicilina 0 mortales y ~22,6 no mortales; clindamicina ~13 mortales y ~149 no mortales) de memoria; se presentan como «del orden de».
+- Advertencia de recuadro negro de la FDA y plazo de «hasta dos meses»: de memoria; URL genérica de Drugs@FDA.
+- Estudios de vigilancia en EE. UU. con proporción relevante de ICD comunitaria tras antibiótico dental (recuerdo Bye y cols., Open Forum Infect Dis 2017, Minnesota): no citado con cifra ni en fuentes por no poder verificarlo.
+- Aumento de resistencias de estreptococos orales y Prevotella a clindamicina: general, sin cifras.
+- Delgado V y cols., 2023 ESC Guidelines for endocarditis, Eur Heart J 2023;44:3948-4042: páginas de memoria.
+- Posición de SDCEP/FGDP/NICE CG64 sobre clindamicina y su inclusión en el Dental Practitioners' Formulary: de memoria.
+- Efectos adversos (esofagitis, potenciación de relajantes musculares, discrasias) y factores de riesgo de ICD (IBP, edad > 65): conocimiento general.
+- URL nhs.uk/medicines/clindamycin/ no comprobada.

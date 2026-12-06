@@ -1,0 +1,50 @@
+Lote 080 – Datos que no pude verificar (fármacos 01-04)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+01 Analgésicos para el dolor dental (ES y EN)
+- Carrasco-Labra A y cols., guía ADA adolescentes/adultos/mayores, JADA 2024;155(2):102-17, y guía ADA en niños, JADA 2023;154(9):814-25: volumen y páginas de memoria.
+- NNT aproximados (ibuprofeno 400 + paracetamol 1.000 ≈ 1,5; ibuprofeno 400 ≈ 2,5; paracetamol 1.000 ≈ 3,6; codeína 60 ≈ 12) de la revisión Cochrane de Moore RA y cols. 2015 (CD008659): cifras redondeadas de memoria.
+- Moore PA y cols., JADA 2018;149(4):256-65: lista de autores completa de memoria.
+- Suda KJ y cols., JAMA Netw Open 2019;2(5):e194303 (opioides EE. UU. frente a Inglaterra): número de artículo de memoria; no se da la cifra (recuerdo ~37 veces más).
+- Metamizol: nota de la AEMPS de 2018 y revisión del PRAC de la EMA en 2024 (refuerzo de advertencias): fechas y contenido de memoria; no comprobé el código de la nota.
+- EMA 2013, restricciones de la codeína (menores de 12 años, amigdalectomía, lactancia): de memoria.
+- FDA 2018, advertencia sobre benzocaína en menores de 2 años (metahemoglobinemia): de memoria.
+- Ibuprofeno hasta 400 mg sin receta y 600 mg con receta en España; dexketoprofeno con receta «en muchas presentaciones»: conocimiento general, no comprobado en CIMA.
+- Bupivacaína y corticoides en cirugía del tercer molar: afirmaciones generales sin fuente concreta citada.
+- SDCEP Drug Prescribing for Dentistry, 3.ª ed. 2016 «con actualizaciones posteriores»: no comprobé la edición vigente.
+- EN: «metamizol no comercializado en el Reino Unido ni en EE. UU.» y Dental Practitioners' Formulary: de memoria.
+
+02 Paracetamol en odontología (ES y EN)
+- Toms L y cols., Cochrane 2008;(4):CD004602 (NNT ≈ 3,6) y Derry CJ y cols., Cochrane 2013;(6):CD010210: de memoria.
+- Hawton K y cols., BMJ 2013;346:f403: reducción de ~43 % de muertes en 11 años tras limitar envases en 1998: cifra de memoria.
+- Ahlqvist VH y cols., JAMA 2024;331(14):1205-14 (~2,4 millones de niños suecos, sin asociación en el análisis de hermanos): volumen, páginas y tamaño muestral de memoria.
+- Declaraciones de EE. UU. (septiembre de 2025) y respuesta de la EMA y la MHRA: fechas y título del comunicado de la EMA de memoria.
+- Interacción paracetamol-flucloxacilina (acidosis por ácido piroglutámico) y elevación del INR con warfarina/acenocumarol: conocimiento general; no comprobé la nota de seguridad concreta.
+- Umbral de riesgo «menos de unos 50 kg» y ventana de 8 horas para la acetilcisteína: conocimiento general.
+- Contenido de sodio de las formas efervescentes: general, sin fuente citada.
+- EN: tamaño de envases en el Reino Unido (16 en comercio general, hasta 32 en farmacias): de memoria.
+
+03 Ibuprofeno y otros AINE (ES y EN)
+- Derry C y cols., Cochrane 2009;(3):CD001548 (ibuprofeno 400 mg NNT ≈ 2,5; duración ~8 h): de memoria.
+- CNT Collaboration, Lancet 2013;382(9894):769-79: de memoria.
+- EMA: diclofenaco 2013 y ibuprofeno ≥2.400 mg/día 2015 (sin aumento hasta 1.200 mg/día): de memoria.
+- FDA 2020 sobre AINE desde la semana 20 (oligohidramnios): de memoria; posición de las fichas técnicas europeas resumida de forma general.
+- Elad S y cols., MASCC/ISOO, Cancer 2020;126(19):4423-31 (bencidamina en radioterapia de cabeza y cuello a dosis moderadas): de memoria.
+- Interacción ibuprofeno-aspirina a dosis bajas, varicela e ibuprofeno, criterios STOPP/START y Beers: conocimiento general sin fuente citada.
+- «Algunos ensayos» sobre ibuprofeno preoperatorio en endodoncia: sin estudio concreto citado.
+- Situación de receta en España (ibuprofeno 600, naproxeno, diclofenaco oral, coxibs) y en el Reino Unido: general, no comprobada en CIMA/BNF.
+
+04 Antibióticos en odontología (ES y EN)
+- Lockhart PB y cols., JADA 2019;150(11):906-21: duración 3-7 días con revisión a los 2-3 días y desaconsejar la «prescripción para retrasar la cita» en infecciones localizadas, de memoria; conviene comprobar la redacción exacta.
+- Cope AL y cols., Cochrane 2018;9:CD010136; Agnihotry A y cols., Cochrane 2019;5:CD004969: de memoria.
+- Lodi G y cols., Cochrane 2021;2:CD003811: NNT ≈ 19 para evitar una infección, de memoria.
+- Esposito M y cols., Cochrane 2013;(7):CD004152: ~1 fracaso evitado por cada 25 pacientes, de memoria.
+- Delgado V y cols., ESC 2023, Eur Heart J 2023;44(39):3948-4042; Wilson WR y cols., AHA, Circulation 2021;143(20):e963-78: de memoria.
+- Thornhill MH y cols., J Dent Res 2019;98(10):1081-7: conclusión (más reacciones graves con clindamicina) de memoria; no se dan cifras.
+- Murray CJL y cols., Lancet 2022;399(10325):629-55 (1,27 millones de muertes atribuibles en 2019): de memoria.
+- Cassini A y cols., Lancet Infect Dis 2019 (más de 30.000 muertes anuales en la UE/EEE): citado en el texto pero no en la lista de fuentes; volumen y páginas no comprobados.
+- Proporción de recetas de antibióticos firmadas por dentistas y porcentaje de prescripciones no indicadas: se dejó sin cifra a propósito porque no pude comprobarla.
+- Prótesis articulares (ADA 2015, Sollecito TP y cols.): citado sin referencia completa.
+- OMS, AWaRe antibiotic book 2022: título y año de memoria, sin URL.
+- URL del PRAN (resistenciaantibioticos.es) y que incluya la odontología como ámbito: no comprobados.
+- EN: fenoximetilpenicilina como primera elección habitual en el Reino Unido, Dental Practitioners' Formulary, kits de la FGDP y la BDA: generales, no comprobados.

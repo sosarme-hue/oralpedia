@@ -1,0 +1,27 @@
+Lote 089 – Datos que no pude verificar (guías 13-14)
+Búsquedas web: 0 efectivas (cupo compartido agotado en el primer intento). Sí leí directamente en el BOE el texto de la Orden SND/606/2024 (BOE-A-2024-12290) y de la Orden SND/454/2025 (BOE-A-2025-9277): título, fechas, entrada en vigor y contenido de los apartados 9.1-9.7 están comprobados. Lo demás procede de memoria. No se cita ningún DOI.
+
+13 Cartera de servicios de salud bucodental en España (ES y EN)
+- Real Decreto 1030/2006: BOE núm. 222 de 16-09-2006 y que sustituyó al RD 63/1995: de memoria.
+- «Plan para la ampliación de la cartera común de servicios de salud bucodental» (2022), aprobado con las comunidades y con financiación finalista en los PGE: título exacto, fecha y financiación no comprobados (no doy cifra en euros).
+- Modelo PADI iniciado en el País Vasco «a comienzos de los noventa»: de memoria.
+- Que varias comunidades cubrían a niños hasta 14-15 años antes de 2024 y que el despliegue ha sido desigual: general, sin fuente concreta.
+- Implantes/prótesis dentro de la prestación ortoprotésica «por ejemplo, en reconstrucciones tras cirugía oncológica, según cada comunidad»: ejemplo no comprobado en el anexo VI.
+- Requisito de certificado de discapacidad o informe médico para acceder a 9.4/9.5: inferido de la norma, no comprobado en los procedimientos autonómicos.
+- Encuesta de Salud Oral 2020 (Bravo Pérez y cols., RCOE 2020;25(4)) y «solo unas 3 de cada 10 caries en dientes temporales tratadas»: tomado de la ficha ya publicada boca-y-salud/24, no recomprobado.
+- Reino Unido: NHS gratuito para menores de 18, embarazadas y hasta 12 meses tras el parto, copago por bandas: de memoria; no doy importes. URL de nhs.uk sobre costes no comprobada.
+- Países nórdicos (servicio público amplio para niños y jóvenes, subvención parcial en adultos): general.
+- URL del Ministerio de Sanidad (…/CarteraDeServicios/home.htm) no comprobada.
+- WHO Global strategy and action plan on oral health 2023–2030 fechado en 2024 (publicación); resolución WHA74.5 de 2021: de memoria.
+
+14 Sociedades científicas de odontología (ES y EN)
+- Nombres completos de las sociedades españolas (SEPA, SEOP, SEDO «y Ortopedia Dentofacial», AEDE, SECIB, SECOM CyC, SEMO, SESPO, SEPES, SEGER, SEDCYDO, SEOC, SEOENE, HIDES «Federación Española de Higienistas Bucodentales»): de memoria; conviene comprobarlos en sus webs. Las traducciones inglesas de los nombres son mías, no oficiales.
+- Áreas de referencia atribuidas a cada sociedad (p. ej., «adaptación española de la guía S3 de la EFP» por SEPA, alertas de SEDO sobre ortodoncia sin control presencial): generales, no comprobadas una a una.
+- Años de fundación: FDI París 1900, ADA 1859, IADR 1920, BDA 1880: de memoria (no doy años para EFP ni para las sociedades españolas).
+- Día Mundial de la Salud Bucodental el 20 de marzo (FDI): de memoria.
+- Guías S3 de la EFP: estadio IV (2022) y enfermedades periimplantarias (2023): años de memoria.
+- Que en España no existen especialidades odontológicas oficiales y que el GDC del Reino Unido mantiene listas de especialistas: de memoria; debería confirmarse que no ha habido cambios normativos en 2025-2026.
+- Que el Consejo General de Dentistas es corporación de derecho público con colegiación obligatoria: conocimiento general.
+- Diferencias entre sociedades (AHA 2021 / ESC 2023 / NICE en endocarditis; NICE CG19 intervalo 3-24 meses; ADA 2019 antibióticos): de memoria, coherentes con el resto del catálogo.
+- Referencias bibliográficas (Sanz 2020; Caton 2018; Bourguignon 2020; Lockhart 2019; Ruggiero 2022; Guyatt 2008; Brouwers 2010): volumen y páginas de memoria.
+- URL de webs oficiales (sepa.es, efp.org, iadt-dentaltrauma.org, oralhealth.cochrane.org, etc.) no comprobadas en esta sesión.

@@ -1,0 +1,41 @@
+Lote 087 – Datos que no pude verificar (guías 05-08)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento y gov.uk no es accesible desde la sesión; todo procede de memoria y de la coherencia con otras fichas de Oralpedia (dentífricos, revisiones, anticoagulantes). Conviene contrastarlo con la fuente primaria. No se cita ningún DOI.
+
+05 Guía de flúor y prevención de la caries (ES y EN)
+- EAPD 2019 (Toumba y cols., Eur Arch Paediatr Dent 2019;20:507-16): cortes de edad (2 años / 3 años) y cantidades (0,125 g / 0,25 g) de memoria; las fichas españolas del sitio usan «hasta 3 años, grano de arroz».
+- Recomendaciones de la SEOP «revisadas tras la EAPD 2019» y la participación del Consejo General de Dentistas y SESPO: no comprobadas; la URL de la SEOP es la página de inicio.
+- Cochrane: Marinho 2013 (barniz, 43 % y 37 %), Marinho 2016 (colutorios, 27 %), Marinho 2015 (geles), Walsh 2019 (CD007868): cifras y números de memoria.
+- Iheozor-Ejiofor y cols., actualización Cochrane 2024 sobre fluoración del agua: autores, año y conclusión cualitativa («beneficio menor en estudios posteriores a 1975») de memoria; no se citan cifras.
+- Weyant 2013 (JADA 144:1279-91) y Slayton 2018 (JADA 149:837-49): páginas de memoria.
+- Inclusión de la pasta fluorada en la Lista Modelo de Medicamentos Esenciales de la OMS en 2021: de memoria.
+- GOHSR 2022: 2.000 millones con caries no tratada en permanentes y 514 millones de niños en temporales: de memoria.
+- NTP monograph (agosto de 2024), confianza moderada para > 1,5 mg/L: de memoria.
+- «Varias jurisdicciones de EE. UU. han retirado la fluoración del agua desde 2025» (pienso en Utah y Florida, 2025): no comprobado.
+- EN: «In England about one in ten people receive fluoridated water»: aproximación de memoria (unos 5-6 millones).
+- Barniz para todos los niños desde los 2 años en Escocia (Childsmile): de memoria.
+
+06 Delivering Better Oral Health (ES y EN)
+- Fecha exacta de la 4.ª edición (9 de septiembre de 2021) y organismos firmantes (OHID, DHSC, NHS England, NHS Improvement): de memoria. No sé si ha habido actualizaciones parciales en 2024-2026.
+- Ediciones previas (2007 con BASCD, 2009, 2014 por PHE): de memoria.
+- La tabla de «Contenido de la 4.ª edición» es una reconstrucción temática; no reproduce la numeración ni los títulos exactos de los capítulos. La «gradación de la evidencia» se menciona sin detallar la escala.
+- Tablas por edad (barniz dos veces al año desde 3 años, colutorio desde 8 años, 2.800 ppm desde 10, 5.000 ppm desde 16; vaso de boca abierta hacia los 12 meses): de memoria.
+- Encuesta de niños de 5 años de Inglaterra 2024: 22,4 % con caries evidente; año de publicación (2025) de memoria.
+- Extracción dental como causa frecuente de ingreso a los 6-10 años: de memoria.
+- SACN 2015 (azúcares libres < 5 %) y límite de 14 unidades de alcohol semanales: conocimiento general.
+
+07 Guías del SDCEP (ES y EN)
+- Año de creación (2004), promotores (Scottish Dental Practice Board, Gobierno escocés) y acreditación de NICE del proceso: de memoria.
+- Programa TRiaDS: de memoria.
+- Ediciones: Drug Prescribing 3.ª ed. 2016; MADP 2013; anticoagulantes 2.ª ed. 2022; MRONJ 2017 («con actualización posterior», sin fecha); caries en niños 2.ª ed. 2018; periodontal 2014 (no sé si se ha publicado una versión adaptada a la guía S3 de la EFP); OHAR 2011; endocarditis 2018; sedación 3.ª ed. 2017. Todo de memoria.
+- Umbral de INR < 4 y medición en las 24 h previas (72 h si estable): de memoria, coherente con otras fichas del sitio.
+- Clasificación del riesgo de ONMM (denosumab para osteoporosis como bajo riesgo): de memoria.
+- Categorías de urgencia de la MADP (emergencia / 24 h / rutina): simplificadas, de memoria.
+- Lockhart 2019 (JADA 150:906-21) y Ruggiero 2022 (J Oral Maxillofac Surg 80:920-43): páginas de memoria.
+
+08 Guías NICE en salud oral (ES y EN)
+- Años y códigos: TA1 2000, CG19 2004, CG64 2008/2016, PH55 2014, NG30 2015, NG48 2016, QS139 2016, QS151 2017, NG12 2015, NG209 2021: de memoria.
+- No sé si NICE ha actualizado o sustituido CG19 en 2024-2026; se presenta como vigente.
+- Lista de indicaciones de extracción de TA1: de memoria.
+- Criterios de NG12 para cáncer oral (tabla): de memoria; redacción simplificada.
+- Cambio de nombre de NICE en 2013: de memoria.
+- Delgado 2023 (Eur Heart J 44:3948-4042) y Wilson 2021 (Circulation 143:e963-78): páginas de memoria.

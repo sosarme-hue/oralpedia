@@ -1,0 +1,49 @@
+Lote 082 – Datos que no pude verificar (fármacos 09-12)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+09 Profilaxis antibiótica en odontología (ES y EN)
+- ESC 2023 (Delgado V y cols., Eur Heart J 2023;44:3948-4042): lista exacta de alto riesgo, en particular el grado de recomendación para los dispositivos de asistencia ventricular («puede considerarse») y la inclusión explícita de la endodoncia/instrumentación periapical entre los procedimientos de riesgo; alternativas en alérgicos (cefalexina, cefazolina/ceftriaxona) y retirada de la clindamicina: de memoria.
+- AHA 2021 (Wilson WR y cols., Circulation 2021;143:e963-78): alternativas (azitromicina, claritromicina, doxiciclina), retirada de la clindamicina, inclusión del trasplante cardiaco con valvulopatía y administración hasta 2 horas después si se olvidó la dosis: de memoria.
+- NICE CG64 «2008, actualizada en 2016» y SDCEP implementation advice 2018 (recomendación de valorar individualmente, en general manteniéndola, en alto riesgo): de memoria.
+- Dayer MJ y cols., Lancet 2015;385:1219-28: sin cifras; conclusión general de memoria.
+- Thornhill MH y cols., J Am Coll Cardiol 2022;80:1029-41: autores y conclusión de memoria.
+- Thornhill MH y cols., J Antimicrob Chemother 2015;70:2382-8 (reacciones adversas a amoxicilina y clindamicina en profilaxis): título, volumen y páginas de memoria.
+- Esposito M y cols., Cochrane 2013;(7):CD004152 (antibióticos en implantes): número y conclusión (reducción del fracaso precoz con dosis preoperatoria) de memoria.
+- Lodi G y cols., Cochrane 2021;(2):CD003811: número de la actualización y conclusión de memoria; NNT no citado a propósito.
+- Sollecito TP y cols., JADA 2015;146:11-6: de memoria.
+- «Más del 90 % de las etiquetas de alergia a la penicilina no se confirman»: cifra general habitual, sin fuente concreta citada.
+- Proporción de antibióticos ambulatorios prescritos por dentistas en Europa: formulado sin cifra; no comprobado.
+- URL del PRAN (resistenciaantibioticos.es): no comprobada.
+
+10 Anestésicos locales (ES y EN)
+- St George G y cols., Cochrane 2018;(7):CD006487: número y conclusión (articaína superior en infiltración, certeza moderada) de memoria.
+- Vida media de la articaína (20-30 min), presentaciones comerciales (articaína 4 % 1:100.000/1:200.000; lidocaína 2 % 1:80.000/1:100.000; mepivacaína 3 % y 2 %; prilocaína 3 % con felipresina 0,03 UI/ml; bupivacaína 0,5 %): conocimiento general, no comprobado en CIMA.
+- Ficha técnica de articaína: «no recomendada en menores de 4 años»: de memoria.
+- Haas y Lennon 1995 y Garisto y cols. 2010: datos bibliográficos de memoria.
+- FDA 2018 sobre benzocaína en la dentición (título del comunicado y URL genérica): de memoria.
+- Fentolamina para revertir la anestesia: «autorizada en EE. UU., disponibilidad limitada en Europa»: no comprobado.
+- Que los higienistas no infiltran anestesia en España (RD 1594/1994) y sí en el Reino Unido (GDC Scope of Practice): de memoria.
+- Duración del adormecimiento (1-5 h): orden de magnitud general.
+
+11 Vasoconstrictores (ES y EN)
+- Bader JD, Bonito AJ, Shugars DA, Oral Surg Oral Med Oral Pathol Oral Radiol Endod 2002;93:647-53: datos bibliográficos y conclusión de memoria.
+- «Dosis cardiaca» clásica de unos 40 µg de adrenaline por sesión (informe ADA/AHA de los años sesenta): referencia de manual, no comprobada en la fuente original.
+- Volumen de los cartuchos (1,7-2,2 ml; 2,2 ml habitual en el Reino Unido) y cálculo de microgramos: conocimiento general.
+- Duraciones (pulpar con lidocaína sola «pocos minutos», con adrenalina ~1 h; mepivacaína 3 % 20-40 min): de memoria (Malamed).
+- Felipresina 0,03 UI/ml; levonordefrina 1:20.000 no comercializada en España ni Reino Unido: no comprobado.
+- Productos más usados en el Reino Unido (lidocaína 1:80.000, articaína, prilocaína con felipresina): conocimiento general.
+- Interacciones (betabloqueantes no selectivos, tricíclicos, IMAO, halogenados, cocaína): conocimiento general de manual.
+
+12 Clorhexidina (ES y EN)
+- James P y cols., Cochrane 2017;(3):CD008676: magnitud de los efectos («reducción grande de la placa, pequeña a moderada de la gingivitis», «más de cincuenta ensayos») de memoria, sin cifras.
+- Löe H, Schiøtt CR, J Periodontal Res 1970;5:79-83: de memoria.
+- Walsh T y cols., Cochrane 2015;(4):CD008457: autores de memoria.
+- Hua F y cols., Cochrane 2016;(10):CD008367 y Klompas M y cols., JAMA Intern Med 2014;174:751-61: de memoria.
+- Daly BJ y cols., Cochrane 2022;(9):CD006968: no estoy seguro del año, número ni título exacto de la actualización (podría ser «management» o «prevention»); conclusión sobre clorhexidina de memoria.
+- Hong CHL y cols., Support Care Cancer 2019;27:3949-67 (MASCC/ISOO, recomendación en contra de la clorhexidina para prevenir la mucositis en radioterapia de cabeza y cuello): de memoria.
+- Kapil V y cols., Free Radic Biol Med 2013;55:93-100: de memoria.
+- Comunicado FDA 2017 sobre alergia a la clorhexidina y alerta de la MHRA: título y URL genérica no comprobados.
+- Síntesis en el Reino Unido a comienzos de los cincuenta (ICI): de memoria.
+- Sustantividad ~12 h; separación de al menos 30 min del cepillado: recomendaciones generales, sin fuente concreta citada.
+- Registros en España (medicamento, producto sanitario o cosmético) de los colutorios: no comprobado.
+- Disponibilidad en receta NHS del colutorio al 0,2 %: de memoria.

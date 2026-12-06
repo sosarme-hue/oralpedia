@@ -1,0 +1,44 @@
+Lote 086 – Datos que no pude verificar (guías 01-04)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI. Se afirma «a fecha de diciembre de 2026 sigue siendo la edición vigente» para la clasificación 2017, las guías S3 de la EFP, las guías IADT 2020 y la guía ADA 2019 sin haber comprobado si existen actualizaciones posteriores (p. ej., posibles guías S3 de la EFP sobre prevención o gingivitis de 2024-2026).
+
+01 Clasificación de enfermedades periodontales (ES y EN)
+- Workshop en Chicago, noviembre de 2017, «más de cien expertos», publicación simultánea en junio de 2018: de memoria.
+- Umbrales (salud: sangrado <10 % y sondaje ≤3 mm; gingivitis localizada 10-30 %, generalizada >30 %; definición de caso de periodontitis; tablas de estadios y grados; criterios de periimplantitis ≥3 mm de hueso y/o ≥6 mm de sondaje): de memoria, contrastar con Tonetti 2018 y Berglundh 2018.
+- Volúmenes y páginas de Caton 2018, Papapanou 2018, Tonetti 2018, Chapple 2018, Jepsen 2018, Berglundh 2018, Tonetti y Sanz 2019 (J Clin Periodontol 2019;46:398-405) y Armitage 1999: de memoria.
+- Periodontitis grave en ~19 % de los adultos y >1.000 millones de casos (OMS, GOHSR 2022): de memoria.
+- Concordancia «aceptable en el estadio y menor en el grado»: afirmación general, sin estudio concreto citado.
+- EN: diagrama de implementación de la BSP para práctica general (Dietrich y cols., Br Dent J 2019): citado sin referencia; no comprobado.
+- URL de la EFP y SEPA apuntan a la página principal; URL de la OMS (who.int/publications/i/item/9789240061484) de memoria.
+
+02 Guía S3 de la EFP (ES y EN)
+- XVI Taller Europeo en La Granja (Segovia), noviembre de 2019; 15 revisiones sistemáticas; «primera guía S3 en odontología»: de memoria.
+- Herrera 2022 (estadio IV, J Clin Periodontol 2022;49 Suppl 24:4-71) y Herrera 2023 (periimplantarias, 2023;50 Suppl 26:4-76): volumen y páginas de memoria.
+- Suvan 2020 (pp. 155-175) y Teughels 2020 (pp. 257-281): páginas de memoria.
+- Lista de coadyuvantes desaconsejados (láser, aPDT, probióticos, doxiciclina subantimicrobiana, bisfosfonatos, AINE, omega-3): de memoria; la fuerza exacta («recomendamos no» frente a «sugerimos no») de cada una no está comprobada, en especial omega-3 y clorhexidina local.
+- Antibióticos «pueden considerarse» en periodontitis generalizada estadio III en adultos jóvenes: redacción de memoria.
+- Recomendaciones de la etapa 4 (pastas antiplaca, no probióticos ni antioxidantes) y reevaluación a las 6-8 semanas: de memoria.
+- Adaptación británica: West N y cols., J Dent 2021;106:103562 (BSP): de memoria. Metodología ADOLOPMENT: general.
+- SDCEP «Prevention and Treatment of Periodontal Diseases in Primary Care» 2014: año de memoria.
+- Afirmación de que la cartera pública española no cubre en general el tratamiento periodontal del adulto: general, no comprobada con la normativa vigente.
+- Postura de la AAP «conclusiones parecidas»: general.
+
+03 Guía IADT (ES y EN)
+- Ediciones previas 2001, 2007 y 2012: de memoria.
+- Autores, volumen y páginas de los cuatro artículos de Dent Traumatol 2020;36:309-359: de memoria.
+- Petti, Glendor y Andersson 2018 (Dent Traumatol 2018;34:71-86): prevalencias ~15 % permanente y ~23 % temporal (recuerdo 15,2 % y 22,7 %) de memoria.
+- Kenny KP y cols. 2018 (core outcome set), Dent Traumatol 2018;34:4-11: autores y páginas no comprobados.
+- Tiempos de ferulización (avulsión y extrusión 2 semanas; lateral, intrusión y fractura radicular 4 semanas; cervical hasta 4 meses), endodoncia a las 2 semanas, calendario de seguimiento de la avulsión y >60 min en seco: de memoria.
+- «Qué cambió respecto a 2012»: resumen general de memoria, no comprobado punto por punto.
+- Que la AAPD remite a las guías IADT y que SEOP/AEDE/BSPD las difunden: general, no comprobado. Dental Trauma Guide desarrollada en Copenhague: de memoria.
+- URL de la IADT (iadt-dentaltrauma.org) y dentaltraumaguide.org de memoria; enlace NHS (EN) apunta a la página principal.
+
+04 Guías de antibióticos en odontología (ES y EN)
+- Lockhart PB y cols., JADA 2019;150(11):906-921.e12: referencia de memoria; tabla de recomendaciones (en especial la receta diferida en necrosis con periodontitis apical sintomática o absceso localizado cuando el tratamiento se retrasa, y «no antibiótico» en pulpitis irreversible aunque se retrase) de memoria; apoyo de los CDC de memoria.
+- Alternativas en alergia a la penicilina y desaconsejar la clindamicina como preferente; reevaluación a los 3 días: de memoria.
+- Segura-Egea JJ y cols., Int Endod J 2018;51:20-25 (ESE): de memoria. Documento de la AAE: citado sin año.
+- FGDP(UK)/BSAC Antimicrobial Prescribing in Dentistry, 3.ª ed. 2020; SDCEP Drug Prescribing for Dentistry 3.ª ed.: de memoria.
+- Wilson 2021 (Circulation 143:e963-e978), Delgado 2023 (Eur Heart J 44:3948-4042), NICE CG64 actualizada en 2016, Sollecito 2015 (JADA 146:11-16.e8): de memoria.
+- Lodi G y cols., Cochrane 2021;2:CD003811 y Cope AL y cols., Cochrane 2018;9:CD010136: números y años de memoria; no se dan cifras de NNT.
+- «Dosis preoperatoria única en implantes»: afirmación general sin estudio citado.
+- Afirmación de que los dentistas prescriben «una parte importante» de los antibióticos extrahospitalarios y que muchas prescripciones no están indicadas: general, sin cifra.
+- PRAN: que incluye la odontología entre sus ámbitos y URL resistenciaantibioticos.es: de memoria.

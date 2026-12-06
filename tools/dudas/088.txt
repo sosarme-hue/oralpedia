@@ -1,0 +1,32 @@
+Dudas del lote 088 (guías 09-12). No se pudo usar la búsqueda web (cupo de búsquedas agotado en esta sesión); todo se redactó con conocimiento previo y contrastando con fichas ya existentes de Oralpedia. Datos sin verificación externa:
+
+09 Profilaxis de endocarditis: AHA, ESC y NICE
+- Vigencia de NICE CG64 (2008, actualizada 2016) a diciembre de 2026: no comprobado si NICE la ha revisado o sustituido.
+- Documento de aplicación del SDCEP 2018: título exacto no comprobado.
+- ESC 2023: frecuencia de revisión dental (2 veces/año alto riesgo, 1 vez/año riesgo intermedio) y la posibilidad de dar la dosis hasta 2 h después del procedimiento: de memoria.
+- Inclusión de «prolapso mitral con insuficiencia» y «dispositivos electrónicos implantados» en riesgo intermedio de la ESC 2023: de memoria.
+- Que la ESC 2023 haya retirado la clindamicina (seguro para la AHA 2021; razonablemente seguro para la ESC).
+- Paginación de Wilson 2021 (Circulation 143:e963-e978), Thornhill 2022 (JACC 80:1029-41) y Lockhart 2008 (Circulation 117:3118-25); número de la revisión Cochrane 2022 (CD003813, n.º 5).
+
+10 Posicionamientos sobre osteonecrosis de los maxilares
+- Cifras de riesgo AAOMS 2022 (<0,05 % bisfosfonatos, <0,3 % denosumab en osteoporosis; 1-5 % oncológico): tomadas de la ficha enfermedades/66, no verificadas en el original.
+- Que la AAOMS 2014 propusiera la pausa tras >4 años de bisfosfonato: de memoria.
+- SDCEP MRONJ 2017: no comprobado si existe una actualización o suplemento posterior (la ficha enfermedades/66 menciona un «suplemento de 2024» que no he podido confirmar y no he incluido).
+- Posicionamiento japonés 2017 (Yoneda, J Bone Miner Metab 35:6-19): no comprobado si hay una actualización de 2023.
+- Cochrane Beth-Tasdogan 2022 (n.º 7, CD012432) y Marx 2003 (61:1115-7): paginación de memoria.
+- Tabla «Diferencias entre documentos»: la caracterización de la postura de cada documento sobre la pausa del fármaco es una síntesis general, no cita literal.
+
+11 Criterios DC/TMD
+- Valores de sensibilidad y especificidad de la tabla (Schiffman 2014): de memoria; conviene cotejarlos con la tabla del artículo original.
+- Prevalencia de Valesan 2021 (31 % adultos, 11 % niños) y paginación (Clin Oral Investig 25:441-53).
+- Incidencia anual de TTM de ~4 % en OPPERA (Slade 2016).
+- URL de INfORM (https://inform-iadr.com/) y disponibilidad de la traducción española oficial.
+- Presiones de palpación (1 kg músculos, 0,5 kg ATM) y umbral de apertura limitada <40 mm: de memoria.
+
+12 OMS y Convenio de Minamata
+- Meta mundial del plan de acción 2023-2030 sobre cobertura de servicios esenciales: no he puesto porcentaje porque no pude confirmar si es el 75 % (como dice la ficha boca-y-salud/23) o el 80 %; tampoco el porcentaje exacto de la meta sobre amalgama.
+- Productos de salud oral añadidos a la Lista Modelo de Medicamentos Esenciales de 2021 (dentífrico fluorado, SDF, ionómero): lista exacta no verificada.
+- Decisiones de la COP-5 (2023) y COP-6 (2025) del Convenio de Minamata: creo que la COP-6 acordó una fecha de eliminación de la amalgama (posiblemente 2034), pero no pude verificarlo y lo he dejado como «debate sobre una fecha mundial».
+- Gasto directo mundial de 387.000 millones de dólares (2019) y 380.000 casos de cáncer de labio y cavidad oral (2020): tomados del informe OMS 2022 de memoria y de la ficha boca-y-salud/23.
+- Ficha inglesa: situación del Reino Unido (Gran Bretaña mantiene las restricciones de 2018 y no aplica la prohibición UE de 2025; no he mencionado Irlanda del Norte por no poder confirmarlo).
+- Fechas de la Declaración de Bangkok (noviembre de 2024).
