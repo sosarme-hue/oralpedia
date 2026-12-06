@@ -453,7 +453,7 @@ S.append(("personajes", "people", [
   ("Harald Löe", "Harald Löe"),
   ("Florestán Aguilar", "Florestán Aguilar"),
   ("Bernhard Gottlieb", "Bernhard Gottlieb"),
-  ("Robert Bowen y el composite", "Robert Bowen and composite resin"),
+  ("Rafael L. Bowen y el composite", "Rafael L. Bowen and composite resin"),
   ("Alan Wilson y el ionómero de vidrio", "Alan Wilson and glass ionomer"),
   ("Hugo Obwegeser", "Hugo Obwegeser"),
   ("Paul Keyes y la tríada de la caries", "Paul Keyes and the caries triad"),

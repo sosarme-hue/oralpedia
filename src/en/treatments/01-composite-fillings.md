@@ -23,7 +23,7 @@ A **composite** (resin composite) is a plastic material that is placed soft in t
 - **Inorganic filler**: glass, silica or ceramic particles that add strength, reduce shrinkage and make the material visible on radiographs.
 - **Coupling agent** (silane) between filler and matrix, and a **photoinitiator** (mainly camphorquinone) activated by blue light of about 450-470 nm.
 
-Composite **does not stick by itself**. It needs an **adhesive system**: the enamel is conditioned with phosphoric acid (the acid-etch technique described by Michael **Buonocore** in 1955) and an adhesive is applied that penetrates the etched surface and the dentine, where it forms the so-called **hybrid layer**. See [adhesive dentistry](../../historia/la-odontologia-adhesiva/) and [Robert Bowen](../../personajes/robert-bowen-y-el-composite/).
+Composite **does not stick by itself**. It needs an **adhesive system**: the enamel is conditioned with phosphoric acid (the acid-etch technique described by Michael **Buonocore** in 1955) and an adhesive is applied that penetrates the etched surface and the dentine, where it forms the so-called **hybrid layer**. See [adhesive dentistry](../../historia/la-odontologia-adhesiva/) and [Robert Bowen](../../personajes/rafael-l-bowen-y-el-composite/).
 
 Because it does not need mechanical retention, it allows **smaller cavities**, limited to the decay, in line with [minimally invasive dentistry](../odontologia-minimamente-invasiva/).
 

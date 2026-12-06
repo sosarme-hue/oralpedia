@@ -1,0 +1,28 @@
+Lote 105 - preguntas frecuentes 01-04. Datos no verificados (sin búsqueda web: el cupo de búsquedas del turno estaba agotado; las cifras se tomaron de fichas ya existentes de Oralpedia y de conocimiento previo).
+
+01 ¿Cada cuánto hay que ir al dentista? / How often should I see the dentist?
+- NICE CG19: «revisada en 2020 sin cambios» tras INTERVAL (tomado de la ficha boca-y-salud/16; no comprobado en nice.org.uk).
+- Ensayo INTERVAL (Clarkson et al., Health Technol Assess 2020;24(60)): resultado «sin diferencias relevantes a 4 años» y referencia exacta no comprobados en la fuente.
+- Fee PA et al., Cochrane 2020;10:CD004346: año/número no comprobados.
+- Afirmación genérica sobre la Encuesta de Salud Oral en España 2020 (mejora progresiva; parte de la población va solo con dolor): no comprobada en el texto original.
+- EN: mención a la Adult Dental Health Survey y a problemas de acceso a dentista del NHS, sin cifras; no comprobado.
+
+02 ¿Cuántas veces al día hay que cepillarse? / How many times a day should I brush?
+- Kumar 2016 (J Dent Res), Creeth 2009 (J Dent Hyg, 2 min vs 45 s), Yaacob 2014 (Cochrane), Mazhari 2018 (J Periodontol, hilo antes del cepillado): datos tomados de fichas existentes; resultados concretos no releídos en los originales.
+- Cambio de cepillo cada 3 meses: recomendación habitual (ADA/NHS), sin fuente específica citada.
+- Consejo de esperar tras alimentos ácidos o vómito antes de cepillarse: formulado de forma prudente («muchos profesionales aconsejan»); la guía DBOH 2021 no se ha comprobado en este punto.
+
+03 ¿Hay que enjuagarse después de cepillarse? / Should I rinse after brushing?
+- Sjögren K, Birkhed D. Caries Res 1993;27(6):474-7: título, volumen y páginas citados de memoria; no verificados.
+- Chestnutt IG et al. Community Dent Oral Epidemiol 1998;26(6):406-11: referencia y hallazgo (más caries con enjuague con vaso) citados de memoria; no verificados.
+- Pitts N et al. Br Dent J 2012;212(7):315-20: referencia citada de memoria; no verificada.
+- Intervalo entre pasta y clorhexidina: no se dio cifra (las recomendaciones varían, 30 min a 2 h).
+- SEOP 2019 «Uso de compuestos fluorados en odontopediatría»: título tomado de ficha existente; no verificado.
+
+04 ¿El flúor es peligroso? / Is fluoride dangerous?
+- Dosis tóxica probable ~5 mg F/kg (Whitford 2011): valor clásico, no releído en el original. El cálculo (guisante 0,25 g x 1.450 ppm ~ 0,36-0,4 mg; niño de 10 kg ~ 35 g de pasta) es aritmético propio.
+- NTP agosto 2024 y Taylor et al. JAMA Pediatr 2025;179(3):282-92: tomados de la ficha boca-y-salud/18; no comprobados.
+- 2025: prohibición de la fluoración en Utah y Florida y restricción de la FDA a los suplementos de flúor ingeribles (octubre de 2025, URL de la FDA): tomados de la ficha boca-y-salud/18; no comprobados.
+- OMS 2021: inclusión del dentífrico fluorado en la Lista Modelo de Medicamentos Esenciales: no comprobado en la fuente.
+- Límite 1,5 mg/L en el Reino Unido (versión inglesa): no comprobado en la normativa británica.
+- DBOH 2021 para menores de 3 años en la versión inglesa («al menos 1.000 ppm, smear»): de memoria; no verificado.

@@ -23,7 +23,7 @@ Un **composite** (resina compuesta) es un material plástico que se coloca bland
 - **Relleno inorgánico**: partículas de vidrio, sílice o cerámica que aportan resistencia, reducen la contracción y hacen el material visible en la radiografía.
 - **Agente de unión** (silano) entre relleno y matriz, y un **fotoiniciador** (sobre todo canforquinona) que se activa con luz azul de unos 450-470 nm.
 
-El composite **no se pega solo**. Necesita un **sistema adhesivo**: se acondiciona el esmalte con ácido fosfórico (la técnica de grabado ácido que describió Michael **Buonocore** en 1955) y se aplica un adhesivo que penetra en la superficie grabada y en la dentina, donde forma la llamada **capa híbrida**. Ver [la odontología adhesiva](../../historia/la-odontologia-adhesiva/) y [Robert Bowen](../../personajes/robert-bowen-y-el-composite/).
+El composite **no se pega solo**. Necesita un **sistema adhesivo**: se acondiciona el esmalte con ácido fosfórico (la técnica de grabado ácido que describió Michael **Buonocore** en 1955) y se aplica un adhesivo que penetra en la superficie grabada y en la dentina, donde forma la llamada **capa híbrida**. Ver [la odontología adhesiva](../../historia/la-odontologia-adhesiva/) y [Robert Bowen](../../personajes/rafael-l-bowen-y-el-composite/).
 
 Al no necesitar retenciones mecánicas, permite cavidades **más pequeñas**, limitadas a la caries, según la [odontología mínimamente invasiva](../odontologia-minimamente-invasiva/).
 

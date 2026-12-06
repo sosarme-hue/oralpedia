@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/la-saliva-y-las-glandulas-salivales/|parálisis facial junto a un bulto parotídeo
+Q: Hombre de 58 años con un bulto duro delante de la oreja desde hace dos meses y, desde hace una semana, debilidad en la mitad de la cara del mismo lado. ¿Cómo debe interpretarse?
+= Como un signo de alarma que exige derivación por vía rápida a cirugía maxilofacial u ORL
+- Como una parotiditis vírica que se trata con calor local y analgésicos
+- Como un cálculo salival que se resolverá con chicle sin azúcar y agua
+- Como una hipertrofia parotídea benigna que solo requiere control anual
+X: El nervio facial atraviesa la parótida, por lo que un bulto parotídeo con parálisis facial es un signo de alarma que justifica la vía rápida. Pensar en un cálculo es tentador, pero los cálculos son mucho más frecuentes en la submandibular y no paralizan la cara.
+q: A 58-year-old man has had a hard lump in front of his ear for two months and, for the past week, weakness of the same side of his face. How should this be interpreted?
+= As a red flag requiring urgent fast-track referral to maxillofacial surgery or ENT
+- As viral parotitis to be treated with local heat and analgesics
+- As a salivary stone that will resolve with sugar-free gum and water
+- As benign parotid hypertrophy needing only annual review
+x: The facial nerve runs through the parotid, so a parotid lump with facial palsy is a red flag warranting fast-track referral. A stone is a tempting option, but stones are far more common in the submandibular gland and do not paralyse the face.
+
+@boca-higiene|est|boca-y-salud/la-saliva-y-las-glandulas-salivales/|largo y ascendente
+Q: ¿Por qué la mayoría de los cálculos salivales aparecen en la glándula submandibular?
+= Porque su conducto de Wharton es largo y ascendente y su saliva es más espesa y rica en calcio
+- Porque produce una secreción serosa pura, muy rica en amilasa
+- Porque el nervio facial la atraviesa y altera su vaciamiento
+- Porque desemboca frente al segundo molar superior, donde se acumula placa
+X: El conducto de Wharton, largo y ascendente, y una saliva más espesa y rica en calcio favorecen la formación de cálculos. La secreción serosa rica en amilasa y la desembocadura frente al segundo molar superior corresponden a la parótida.
+q: Why do most salivary stones occur in the submandibular gland?
+= Because Wharton's duct is long and runs upwards, and its saliva is thicker and richer in calcium
+- Because it produces a purely serous secretion that is very rich in amylase
+- Because the facial nerve passes through it and impairs its emptying
+- Because it opens opposite the upper second molar, where plaque accumulates
+x: Wharton's long, upward-running duct and thicker, calcium-rich saliva favour stone formation. A serous, amylase-rich secretion and an opening opposite the upper second molar describe the parotid.
+
+@boca-higiene|hig|boca-y-salud/la-saliva-y-las-glandulas-salivales/|estimulan el flujo
+Q: Mujer de 74 años, polimedicada, con sensación persistente de boca seca y dos caries nuevas este año. ¿Qué consejo de higiene y prevención es el adecuado?
+= Masticar chicle sin azúcar, beber agua a sorbos y usar dentífrico fluorado dos veces al día
+- Chupar caramelos de limón para estimular la saliva a lo largo del día
+- Usar a diario un colutorio con alcohol para reducir las bacterias
+- Suspender por su cuenta los fármacos que sospeche que le secan la boca
+X: El chicle sin azúcar estimula el flujo salival, el agua a sorbos alivia la sequedad y el flúor protege frente a la caries, que aumenta cuando falta saliva. Los caramelos azucarados o ácidos causan caries múltiples con poca saliva, y nunca se debe dejar un fármaco sin hablar con el médico.
+q: A 74-year-old woman on multiple medications has persistent dry mouth and two new carious lesions this year. Which hygiene and prevention advice is appropriate?
+= Chew sugar-free gum, sip water and use fluoride toothpaste twice a day
+- Suck lemon sweets throughout the day to stimulate saliva
+- Use an alcohol-containing mouthwash daily to reduce bacteria
+- Stop on her own any medicines she suspects are drying her mouth
+x: Sugar-free gum stimulates salivary flow, sipping water relieves dryness and fluoride protects against caries, which increases when saliva is lacking. Sugary or acidic sweets cause multiple caries when saliva is scarce, and medicines should never be stopped without speaking to the doctor.
+
+@boca-higiene|hig|higiene-bucodental/dentifricos-cuanto-fluor-y-cual-elegir/|grano de arroz
+Q: Una madre pregunta qué pasta y cuánta cantidad usar en su hijo de 2 años. ¿Qué se recomienda?
+= Pasta de 1.000 ppm de flúor, en cantidad de un grano de arroz, cepillando los padres
+- Pasta infantil de 500 ppm, en cantidad de un guisante
+- Pasta sin flúor hasta que el niño aprenda a escupir
+- Pasta de 1.450 ppm cubriendo todo el cabezal del cepillo
+X: Desde el primer diente hasta los 3 años se recomienda 1.000 ppm en cantidad de un grano de arroz, con cepillado por los padres. Las pastas de 500 ppm, tentadoras por ser «infantiles», no han demostrado una prevención adecuada.
+q: A mother asks which toothpaste and how much to use for her 2-year-old child. What is recommended?
+= 1,000 ppm fluoride toothpaste, a smear the size of a grain of rice, with parents brushing
+- 500 ppm children's toothpaste, a pea-sized amount
+- Fluoride-free toothpaste until the child learns to spit
+- 1,450 ppm toothpaste covering the whole brush head
+x: From the first tooth until age 3, 1,000 ppm toothpaste in a rice-grain amount is recommended, with parents brushing. 500 ppm toothpastes, tempting because they are marketed for children, have not shown adequate caries prevention.
+
+@boca-higiene|hig|higiene-bucodental/dentifricos-cuanto-fluor-y-cual-elegir/|escupir sin enjuagar
+Q: ¿Qué debe hacerse justo después de cepillarse con pasta fluorada para aprovechar mejor el flúor?
+= Escupir el exceso de pasta sin enjuagarse con agua
+- Enjuagarse con abundante agua para retirar los abrasivos
+- Enjuagarse con un colutorio sin flúor durante un minuto
+- Comer algo para que el flúor se reparta por la boca
+X: El flúor actúa de forma tópica y queda en la saliva y la placa durante horas, por lo que hay que escupir sin enjuagar. Enjuagarse con agua abundante es un error frecuente que reduce ese efecto.
+q: What should be done immediately after brushing with fluoride toothpaste to make the most of the fluoride?
+= Spit out the excess toothpaste without rinsing with water
+- Rinse thoroughly with water to remove the abrasives
+- Rinse with a fluoride-free mouthwash for one minute
+- Eat something so that the fluoride spreads around the mouth
+x: Fluoride acts topically and remains in saliva and plaque for hours, so patients should spit without rinsing. Rinsing with plenty of water is a common mistake that reduces this effect.
+
+@boca-higiene|hig|higiene-bucodental/dentifricos-cuanto-fluor-y-cual-elegir/|reducen la progresión y favorecen la detención
+Q: Hombre de 71 años con raíces expuestas, boca seca por fármacos y varias caries radiculares incipientes. ¿Qué dentífrico es el más indicado?
+= Una pasta de 5.000 ppm de flúor, prescrita por el dentista
+- Una pasta blanqueadora de carbón activado para retirar las manchas
+- Una pasta de hidroxiapatita sin flúor en lugar de la fluorada
+- Una pasta infantil de 500 ppm por ser menos abrasiva
+X: En adultos con raíces expuestas, las pastas de 5.000 ppm reducen la progresión y favorecen la detención de la caries radicular frente a las de 1.450 ppm; en España requieren receta. La hidroxiapatita tiene ensayos prometedores, pero insuficientes para sustituir al flúor.
+q: A 71-year-old man has exposed roots, drug-induced dry mouth and several early root caries lesions. Which toothpaste is most appropriate?
+= A 5,000 ppm fluoride toothpaste prescribed by the dentist
+- An activated charcoal whitening toothpaste to remove stains
+- A fluoride-free hydroxyapatite toothpaste instead of a fluoride one
+- A 500 ppm children's toothpaste because it is less abrasive
+x: In adults with exposed roots, 5,000 ppm toothpastes reduce progression and promote arrest of root caries compared with 1,450 ppm; in Spain they require a prescription. Hydroxyapatite has promising trials, but they are insufficient to replace fluoride.
+
+@salud-general-urgencias|hig|sintomas/encias-que-sangran/|No dejes de cepillar donde sangra
+Q: Un paciente con gingivitis cuenta que ha dejado de cepillar la zona de las encías que le sangra para no empeorarla. ¿Qué se le debe indicar?
+= Que siga limpiando esa zona con suavidad, dirigiendo las cerdas al borde de la encía
+- Que deje esa zona sin cepillar hasta que deje de sangrar
+- Que sustituya el cepillado de esa zona por un colutorio de clorhexidina
+- Que cambie a un cepillo duro para eliminar mejor la placa
+X: El sangrado indica placa e inflamación, así que precisamente ahí hay que limpiar mejor y con suavidad; en una o dos semanas debería disminuir. La clorhexidina es solo un complemento temporal y no sustituye al cepillado.
+q: A patient with gingivitis says he has stopped brushing the area of his gums that bleeds so as not to make it worse. What should he be told?
+= To keep cleaning that area gently, angling the bristles towards the gum margin
+- To leave that area unbrushed until the bleeding stops
+- To replace brushing in that area with a chlorhexidine mouthwash
+- To switch to a hard toothbrush to remove plaque better
+x: Bleeding indicates plaque and inflammation, so that is exactly where cleaning must be better and gentle; bleeding should decrease within one or two weeks. Chlorhexidine is only a temporary adjunct and does not replace brushing.
+
+@salud-general-urgencias|hig|sintomas/encias-que-sangran/|deja de estar oculta
+Q: Mujer de 50 años, fumadora, que dejó de fumar hace tres semanas y consulta porque ahora le sangran más las encías al cepillarse. ¿Cuál es la explicación más probable?
+= El tabaco reducía el sangrado y ocultaba una enfermedad de las encías que ahora se manifiesta
+- Dejar de fumar ha provocado una periodontitis nueva en pocas semanas
+- La nicotina protegía la encía y su retirada causa un déficit de coagulación
+- Es un efecto pasajero sin relación con la encía que no requiere revisión
+X: El tabaco reduce el riego y el sangrado de la encía, de modo que al dejarlo es frecuente que el sangrado aumente unas semanas porque la enfermedad deja de estar oculta. No es que dejar de fumar empeore la enfermedad, y conviene revisión dental con sondaje.
+q: A 50-year-old woman who stopped smoking three weeks ago reports that her gums now bleed more when she brushes. What is the most likely explanation?
+= Smoking was reducing bleeding and masking gum disease that is now becoming apparent
+- Stopping smoking has caused new periodontitis within a few weeks
+- Nicotine was protecting the gums and its withdrawal causes a clotting deficit
+- It is a temporary effect unrelated to the gums and needs no check-up
+x: Smoking reduces gingival blood flow and bleeding, so after quitting bleeding often increases for a few weeks because the disease is no longer masked. Quitting does not worsen the disease, and a dental check-up with periodontal probing is advisable.
+
+@salud-general-urgencias|est|sintomas/encias-que-sangran/|Analítica urgente
+Q: Mujer de 32 años con sangrado espontáneo de encías desde hace diez días, poca placa visible, moratones sin golpes, petequias y cansancio intenso. ¿Qué actitud es la adecuada en atención primaria?
+= Pedir una analítica urgente y derivar a hematología o urgencias según el resultado
+- Indicar mejor técnica de cepillado y revisar en dos o tres semanas
+- Pautar un antibiótico y un colutorio de clorhexidina durante una semana
+- Derivar al higienista de forma ordinaria para una limpieza profesional
+X: Un sangrado espontáneo desproporcionado a la placa, con petequias, moratones y cansancio, obliga a descartar leucemia u otro trastorno de la sangre con analítica urgente. Mejorar la higiene y esperar es lo adecuado en la gingivitis simple, pero no ante estos signos de alarma.
+q: A 32-year-old woman has had spontaneous gum bleeding for ten days, little visible plaque, bruises without trauma, petechiae and marked tiredness. What is the appropriate primary care approach?
+= Order urgent blood tests and refer to haematology or the emergency department depending on the result
+- Advise better brushing technique and review in two or three weeks
+- Prescribe an antibiotic and chlorhexidine mouthwash for one week
+- Refer routinely to the hygienist for a professional clean
+x: Spontaneous bleeding out of proportion to plaque, with petechiae, bruising and tiredness, requires urgent blood tests to rule out leukaemia or another blood disorder. Improving hygiene and waiting suits simple gingivitis, not these red flags.
+
+@salud-general-urgencias|est|sintomas/dientes-de-leche-que-no-se-caen-o-permanentes-que-no-salen/|Canino superior no palpable
+Q: Niña de 11 años en revisión: no se palpa el abultamiento del canino superior permanente en la encía de ninguno de los dos lados. ¿Qué procede?
+= Derivar de forma preferente al dentista u ortodoncista para estudio radiográfico
+- Esperar sin más hasta los 15 años, porque los caninos salen tarde
+- Extraer de inmediato los incisivos laterales para hacerle sitio
+- Solicitar de entrada una tomografía de haz cónico de toda la boca
+X: Si a los 10-11 años no se palpa el canino superior, hace falta valoración preferente con radiografías, porque puede estar incluido y dañar las raíces vecinas. La tomografía de haz cónico se reserva para localizar con precisión un diente incluido, no como primera prueba.
+q: An 11-year-old girl is seen for a check-up: the bulge of the permanent upper canine cannot be palpated in the gum on either side. What should be done?
+= Refer promptly (priority) to the dentist or orthodontist for radiographic assessment
+- Simply wait until age 15, because canines erupt late
+- Immediately extract the lateral incisors to make room
+- Request a full-mouth cone-beam CT scan as the first test
+x: If the upper canine cannot be palpated by age 10-11, prompt assessment with radiographs is needed, because it may be impacted and damage neighbouring roots. Cone-beam CT is reserved for precisely locating an impacted tooth, not as a first-line test.
+
+@salud-general-urgencias|est|sintomas/dientes-de-leche-que-no-se-caen-o-permanentes-que-no-salen/|segundos premolares inferiores
+Q: En las agenesias dentales, sin contar los terceros molares, ¿qué dientes permanentes faltan con más frecuencia?
+= Los segundos premolares inferiores y los incisivos laterales superiores
+- Los primeros molares superiores y los caninos inferiores
+- Los incisivos centrales inferiores y los primeros premolares superiores
+- Los segundos molares inferiores y los incisivos centrales superiores
+X: Según el metaanálisis de Khalaf y colaboradores, los dientes que más faltan son los segundos premolares inferiores y los incisivos laterales superiores. Un incisivo central superior que no sale orienta más a un supernumerario que a una agenesia.
+q: In dental agenesis, excluding third molars, which permanent teeth are most often missing?
+= The lower second premolars and the upper lateral incisors
+- The upper first molars and the lower canines
+- The lower central incisors and the upper first premolars
+- The lower second molars and the upper central incisors
+x: According to the meta-analysis by Khalaf and colleagues, the most frequently missing teeth are the lower second premolars and the upper lateral incisors. An upper central incisor that fails to erupt suggests a supernumerary tooth rather than agenesis.
+
+@caries-pulpa|est|enfermedades/reabsorcion-radicular-interna-y-externa/|no se desplaza al cambiar el ángulo
+Q: Con la técnica del paralaje (dos radiografías periapicales con distinta angulación), ¿qué hallazgo orienta a reabsorción radicular interna?
+= Un ensanchamiento ovalado y simétrico del conducto que no se desplaza al cambiar el ángulo
+- Una imagen que se desplaza con el ángulo y deja ver el conducto a su través
+- Una línea radiotransparente definida que cruza la raíz de lado a lado
+- Una zona oscura en el cuello que desaparece al cambiar la exposición
+X: La reabsorción interna se ve como un ensanchamiento ovalado del conducto que no se mueve con la angulación y en el que se pierde el contorno del conducto. La imagen que se desplaza y deja ver el conducto corresponde a la reabsorción externa.
+q: Using the parallax technique (two periapical radiographs at different angles), which finding suggests internal root resorption?
+= An oval, symmetrical widening of the canal that does not shift when the angle changes
+- An image that shifts with the angle and through which the canal remains visible
+- A well-defined radiolucent line crossing the root from side to side
+- A dark area at the neck that disappears when the exposure is changed
+x: Internal resorption appears as an oval widening of the canal that does not move with angulation and in which the canal outline is lost. An image that shifts and lets the canal be seen through it corresponds to external resorption.
+
+@caries-pulpa|est|enfermedades/reabsorcion-radicular-interna-y-externa/|en las dos semanas siguientes
+Q: Chico de 17 años al que se reimplantó un incisivo central permanente con el ápice cerrado tras una avulsión. ¿Qué medida previene la reabsorción externa inflamatoria?
+= Iniciar el tratamiento de conductos en las dos semanas siguientes al reimplante
+- Esperar a que aparezca dolor antes de plantear la endodoncia
+- Mantener una férula rígida durante tres meses
+- Hacer pruebas de vitalidad mensuales y tratar solo si son negativas a los 6 meses
+X: Las guías de la IADT (2020) recomiendan iniciar la endodoncia en las dos semanas siguientes al reimplante de un diente maduro para prevenir la reabsorción externa inflamatoria, la forma más rápida y agresiva. Las férulas rígidas favorecen la anquilosis y esperar al dolor permite que la reabsorción avance.
+q: A 17-year-old boy had a permanent upper central incisor with a closed apex replanted after avulsion. Which measure prevents external inflammatory resorption?
+= Starting root canal treatment within two weeks of replantation
+- Waiting for pain to appear before considering endodontic treatment
+- Keeping a rigid splint in place for three months
+- Performing monthly vitality tests and treating only if negative at 6 months
+x: IADT guidelines (2020) recommend starting endodontic treatment within two weeks of replanting a mature tooth to prevent external inflammatory resorption, the fastest and most aggressive form. Rigid splints favour ankylosis, and waiting for pain allows resorption to progress.
+
+@caries-pulpa|est|enfermedades/reabsorcion-radicular-interna-y-externa/|retirar la corona dejando la raíz
+Q: Niño de 12 años con un incisivo avulsionado y reimplantado tras más de una hora en seco que ahora suena metálico a la percusión y está quedando por debajo de los vecinos. ¿Qué opción se valora antes de que la infraoclusión sea importante?
+= La decoronación, que retira la corona y deja la raíz para conservar el volumen de hueso
+- Una endodoncia con hidróxido de calcio que detenga la reabsorción
+- Un implante inmediato tras extraer el diente con toda su raíz
+- La extrusión ortodóncica del diente hasta el nivel de los vecinos
+X: Es una reabsorción de reemplazo (anquilosis), que ningún tratamiento detiene; en niños en crecimiento se valora la decoronación para preservar el hueso con vistas a un implante en la edad adulta. La endodoncia sirve en la reabsorción inflamatoria, no en la anquilosis.
+q: A 12-year-old boy has an incisor that was avulsed and replanted after more than an hour dry; it now sounds metallic on percussion and is sinking below its neighbours. Which option is considered before the infraocclusion becomes significant?
+= Decoronation, which removes the crown and leaves the root to preserve bone volume
+- Endodontic treatment with calcium hydroxide to arrest the resorption
+- An immediate implant after extracting the tooth with its whole root
+- Orthodontic extrusion of the tooth to the level of its neighbours
+x: This is replacement resorption (ankylosis), which no treatment can stop; in growing children decoronation is considered to preserve bone for an implant in adulthood. Endodontic treatment helps in inflammatory resorption, not in ankylosis.
+
+@mucosa-cancer|est|enfermedades/eritroplasia/|diagnóstico clínico de exclusión
+Q: ¿Cuál de estas afirmaciones define correctamente la eritroplasia oral?
+= Una mancha predominantemente roja que no puede caracterizarse como ninguna otra enfermedad definible
+- Una mancha roja que palidece al presionarla con un cristal
+- Una placa blanca que se desprende al rasparla con una gasa
+- Una zona roja con estrías blancas en el borde, bilateral y simétrica
+X: Según el consenso de la OMS, la eritroplasia es un diagnóstico clínico de exclusión: una mancha roja que no se explica por otra enfermedad. La que palidece a la vitropresión sugiere una lesión vascular, y las estrías blancas bilaterales, un liquen plano.
+q: Which of these statements correctly defines oral erythroplakia?
+= A predominantly red patch that cannot be characterised as any other definable disease
+- A red patch that blanches when pressed with a glass slide
+- A white plaque that comes off when scraped with gauze
+- A red area with white striae at its edge, bilateral and symmetrical
+x: According to the WHO consensus, erythroplakia is a clinical diagnosis of exclusion: a red patch not explained by any other disease. A patch that blanches on diascopy suggests a vascular lesion, and bilateral white striae suggest lichen planus.
+
+@mucosa-cancer|est|enfermedades/eritroplasia/|en la primera biopsia
+Q: Según la revisión sistemática de 2022, ¿qué proporción aproximada de eritroplasias ya era un carcinoma en la primera biopsia?
+= Algo más de cuatro de cada diez (en torno al 43 %)
+- Alrededor de una de cada cien (en torno al 1 %)
+- Aproximadamente una de cada diez (en torno al 10 %)
+- Prácticamente ninguna, porque es una lesión benigna
+X: En la revisión de Lorenzo-Pouso y colaboradores, el 42,8 % de las eritroplasias ya era un carcinoma en la primera biopsia y casi todas las demás tenían displasia. Las cifras bajas, en torno al 1-2 %, corresponden al liquen plano oral.
+q: According to the 2022 systematic review, roughly what proportion of erythroplakias were already carcinoma at the first biopsy?
+= Just over four in ten (about 43%)
+- About one in a hundred (about 1%)
+- About one in ten (about 10%)
+- Virtually none, because it is a benign lesion
+x: In the review by Lorenzo-Pouso and colleagues, 42.8% of erythroplakias were already carcinoma at the first biopsy and almost all the rest showed dysplasia. Low figures of around 1-2% correspond to oral lichen planus.
+
+@mucosa-cancer|est|enfermedades/eritroplasia/|vía de sospecha de cáncer oral
+Q: Hombre de 63 años, fumador y bebedor, con una mancha roja aterciopelada, indolora y de bordes netos en el suelo de la boca desde hace un mes. No lleva prótesis. ¿Qué debe hacer su médico de familia?
+= Derivar de forma urgente a cirugía oral y maxilofacial por la vía de sospecha de cáncer oral
+- Pautar un antifúngico y revisar en dos meses si no mejora
+- Recomendar un colutorio antiséptico y autoexploración mensual
+- Esperar a que duela o sangre antes de derivar
+X: Una mancha roja solitaria y persistente en el suelo de la boca de un fumador y bebedor debe considerarse eritroplasia hasta que la biopsia demuestre lo contrario, y se deriva con urgencia. Tratarla semanas con antifúngicos o colutorios sin biopsia solo retrasa el diagnóstico.
+q: A 63-year-old man who smokes and drinks has had a velvety, painless, well-demarcated red patch on the floor of his mouth for a month. He does not wear a denture. What should his GP do?
+= Refer urgently to oral and maxillofacial surgery via the suspected oral cancer pathway
+- Prescribe an antifungal and review in two months if it does not improve
+- Recommend an antiseptic mouthwash and monthly self-examination
+- Wait until it hurts or bleeds before referring
+x: A solitary, persistent red patch on the floor of the mouth in a smoker and drinker should be considered erythroplakia until biopsy proves otherwise, and is referred urgently. Treating it for weeks with antifungals or mouthwashes without biopsy only delays diagnosis.
+
+@mucosa-cancer|est|enfermedades/trastornos-orales-potencialmente-malignos/|el mejor indicador del riesgo
+Q: En un trastorno oral potencialmente maligno, ¿qué dato de la biopsia es el mejor indicador del riesgo de transformación en cáncer?
+= La presencia y el grado de displasia epitelial
+- El grosor de la capa de queratina en superficie
+- La cantidad de bacterias presentes en la muestra
+- El número de vasos sanguíneos en el tejido conjuntivo
+X: La biopsia gradúa la displasia epitelial, que es el mejor indicador del riesgo, aunque no predice con certeza el futuro de cada lesión. La queratinización superficial explica el color blanco de una leucoplasia, pero no estima el riesgo.
+q: In an oral potentially malignant disorder, which biopsy finding is the best indicator of the risk of malignant transformation?
+= The presence and grade of epithelial dysplasia
+- The thickness of the surface keratin layer
+- The number of bacteria present in the specimen
+- The number of blood vessels in the connective tissue
+x: Biopsy grades epithelial dysplasia, which is the best indicator of risk, although it cannot predict with certainty how each lesion will behave. Surface keratinisation explains the white colour of a leukoplakia but does not estimate risk.
+
+@mucosa-cancer|est|enfermedades/trastornos-orales-potencialmente-malignos/|Leucoplasia verrugosa proliferativa
+Q: Mujer de 71 años, no fumadora, con placas blancas múltiples en la encía que se han ido extendiendo y se han vuelto rugosas y verrugosas en los últimos años. ¿Qué diagnóstico debe sospecharse?
+= Leucoplasia verrugosa proliferativa, con un riesgo de cáncer muy alto
+- Liquen plano oral, con un riesgo de cáncer en torno al 1-2 %
+- Leucoedema, que desaparece al estirar la mucosa
+- Queratosis por fricción, que desaparece al eliminar la causa
+X: Las placas blancas múltiples, progresivas y verrugosas en la encía de mujeres mayores, a menudo no fumadoras, son típicas de la leucoplasia verrugosa proliferativa, cuya transformación supera el 40 %. El liquen plano forma estrías blancas en red y tiene un riesgo bajo.
+q: A 71-year-old woman who has never smoked has multiple white plaques on her gingiva that have spread and become rough and warty over recent years. Which diagnosis should be suspected?
+= Proliferative verrucous leukoplakia, with a very high cancer risk
+- Oral lichen planus, with a cancer risk of about 1-2%
+- Leukoedema, which disappears when the mucosa is stretched
+- Frictional keratosis, which disappears when the cause is removed
+x: Multiple, progressive, warty white plaques on the gingiva of older women, often non-smokers, are typical of proliferative verrucous leukoplakia, whose malignant transformation exceeds 40%. Lichen planus forms reticular white striae and carries a low risk.
+
+@periodoncia-implantes|est|enfermedades/mucositis-periimplantaria/|remodelación inicial
+Q: Según la clasificación de 2017, ¿qué combinación define la mucositis periimplantaria?
+= Sangrado o supuración al sondaje suave sin pérdida ósea más allá de la remodelación inicial
+- Pérdida ósea progresiva en la radiografía con bolsas de 6 mm o más
+- Movilidad del implante con dolor al masticar y sin sangrado
+- Ausencia de sangrado con profundidad de sondaje estable
+X: La mucositis cursa con sangrado o supuración al sondaje sin pérdida de hueso más allá de la remodelación ósea inicial. La pérdida ósea progresiva define la periimplantitis, y la movilidad apunta a fracaso del implante.
+q: According to the 2017 classification, which combination defines peri-implant mucositis?
+= Bleeding or suppuration on gentle probing without bone loss beyond initial remodelling
+- Progressive radiographic bone loss with pockets of 6 mm or more
+- Implant mobility with pain on chewing and no bleeding
+- No bleeding with stable probing depth
+x: Mucositis presents with bleeding or suppuration on probing without bone loss beyond initial bone remodelling. Progressive bone loss defines peri-implantitis, and mobility points to implant failure.
+
+@periodoncia-implantes|hig|enfermedades/mucositis-periimplantaria/|Eliminación mecánica profesional del biofilm
+Q: Mujer de 66 años con un implante cuya mucosa sangra al sondaje suave; la radiografía no muestra pérdida ósea. ¿Qué tratamiento recomienda la guía S3 de la EFP?
+= Instrucción en higiene y eliminación mecánica profesional del biofilm, corrigiendo la prótesis si no es limpiable
+- Antibiótico sistémico durante una semana junto con un colutorio
+- Terapia fotodinámica con láser como tratamiento principal
+- Dejar de cepillar la zona hasta que deje de sangrar
+X: La base del tratamiento es mejorar la higiene en casa, la limpieza profesional mecánica y corregir factores locales como restos de cemento o prótesis no limpiables. Los antibióticos sistémicos no se recomiendan en la mucositis, y el láser no ha demostrado beneficio añadido.
+q: A 66-year-old woman has an implant whose mucosa bleeds on gentle probing; the radiograph shows no bone loss. Which treatment does the EFP S3 guideline recommend?
+= Oral hygiene instruction and professional mechanical biofilm removal, correcting the prosthesis if it is not cleansable
+- A one-week course of systemic antibiotics with a mouthwash
+- Laser photodynamic therapy as the main treatment
+- Stopping brushing in that area until the bleeding stops
+x: Treatment is based on improving home hygiene, professional mechanical cleaning and correcting local factors such as residual cement or non-cleansable prostheses. Systemic antibiotics are not recommended for mucositis, and laser has shown no added benefit.
+
+@periodoncia-implantes|hig|enfermedades/mucositis-periimplantaria/|Falta de mantenimiento
+Q: En personas con mucositis periimplantaria, ¿qué factor se asoció con mucha más progresión a periimplantitis a los cinco años en el estudio de Costa y colaboradores?
+= No seguir un programa de mantenimiento periódico
+- Llevar una prótesis atornillada en lugar de cementada
+- Usar cepillos interdentales alrededor del implante
+- Hacerse sondajes suaves en cada revisión
+X: Quienes no siguieron mantenimiento desarrollaron periimplantitis con mucha más frecuencia (43,9 %) que quienes sí lo hicieron (18,0 %). El sondaje suave es seguro y necesario, y las prótesis atornilladas se prefieren porque facilitan el control.
+q: In people with peri-implant mucositis, which factor was associated with much greater progression to peri-implantitis at five years in the study by Costa and colleagues?
+= Not attending a regular maintenance programme
+- Having a screw-retained rather than a cemented prosthesis
+- Using interdental brushes around the implant
+- Undergoing gentle probing at each check-up
+x: Those without maintenance developed peri-implantitis far more often (43.9%) than those who attended it (18.0%). Gentle probing is safe and necessary, and screw-retained prostheses are preferred because they make control easier.
+
+@ortodoncia-infantil|est|enfermedades/traumatismos-en-dientes-permanentes-jovenes/|Dejar que reerupcione solo
+Q: Niño de 8 años con un incisivo central superior permanente inmaduro intruido 4 mm tras una caída. ¿Qué recomienda la guía IADT 2020?
+= Dejar que reerupcione solo y, si no se mueve en unas 4 semanas, recolocarlo con ortodoncia
+- Recolocarlo quirúrgicamente de inmediato y ferulizar con férula rígida
+- Extraerlo para evitar dañar el germen del diente vecino
+- Hacer la endodoncia en las 2 primeras semanas
+X: En dientes inmaduros intruidos, la IADT recomienda permitir la reerupción espontánea sea cual sea el grado y, si no progresa en unas 4 semanas, recolocación ortodóncica. La recolocación quirúrgica se plantea en dientes maduros con intrusiones mayores.
+q: An 8-year-old boy has an immature permanent upper central incisor intruded by 4 mm after a fall. What does the IADT 2020 guideline recommend?
+= Allowing spontaneous re-eruption and, if there is no movement within about 4 weeks, orthodontic repositioning
+- Immediate surgical repositioning with a rigid splint
+- Extraction to avoid damaging the neighbouring tooth germ
+- Root canal treatment within the first 2 weeks
+x: For intruded immature teeth, the IADT recommends allowing spontaneous re-eruption whatever the degree and, if it does not progress within about 4 weeks, orthodontic repositioning. Surgical repositioning is considered for mature teeth with greater intrusion.
+
+@ortodoncia-infantil|est|enfermedades/traumatismos-en-dientes-permanentes-jovenes/|no justifican por sí solas
+Q: Una semana después de una subluxación, un incisivo permanente inmaduro no responde a las pruebas de vitalidad pulpar y no hay otros signos de necrosis. ¿Qué actitud es correcta?
+= Vigilar con controles clínicos y radiográficos, porque la pulpa puede estar viva aunque no responda
+- Iniciar la endodoncia de inmediato porque la pulpa está necrótica
+- Extraer el diente por su mal pronóstico
+- Hacer una apicoformación con tapón de silicato de calcio
+X: Tras un golpe, las pruebas de vitalidad pueden ser negativas aunque la pulpa esté viva, sobre todo en dientes inmaduros, y no justifican por sí solas una endodoncia. El objetivo es conservar la pulpa para que la raíz termine de formarse.
+q: One week after a subluxation, an immature permanent incisor does not respond to pulp sensibility tests and there are no other signs of necrosis. What is the correct approach?
+= Monitor with clinical and radiographic reviews, because the pulp may be alive even if it does not respond
+- Start root canal treatment immediately because the pulp is necrotic
+- Extract the tooth because of its poor prognosis
+- Perform apexification with a calcium silicate apical plug
+x: After trauma, sensibility tests may be negative even though the pulp is alive, especially in immature teeth, and on their own do not justify endodontic treatment. The aim is to keep the pulp alive so that the root can complete its development.
+
+@ortodoncia-infantil|est|enfermedades/traumatismos-en-dientes-permanentes-jovenes/|pulpotomía parcial
+Q: Niña de 9 años con fractura de corona de un incisivo permanente inmaduro y un punto rojo sangrante en la fractura, atendida a las pocas horas. ¿Cuál es el tratamiento de elección?
+= Recubrimiento pulpar o pulpotomía parcial de Cvek con un material de silicato de calcio
+- Extirpación completa de la pulpa y obturación de conductos con gutapercha
+- Pegar el fragmento sin proteger la pulpa expuesta
+- Observar sin tratamiento y revisar a los 6 meses
+X: En dientes inmaduros con exposición pulpar se busca conservar la pulpa viva con un recubrimiento o una pulpotomía parcial de Cvek para que la raíz siga creciendo. La pulpectomía detendría el desarrollo radicular y dejaría una raíz corta y frágil.
+q: A 9-year-old girl has a crown fracture of an immature permanent incisor with a bleeding red spot in the fracture, seen a few hours after injury. What is the treatment of choice?
+= Pulp capping or Cvek partial pulpotomy with a calcium silicate material
+- Complete pulp extirpation and root canal filling with gutta-percha
+- Bonding the fragment without protecting the exposed pulp
+- Observation without treatment and review at 6 months
+x: In immature teeth with pulp exposure the aim is to keep the pulp alive with capping or a Cvek partial pulpotomy so the root continues to grow. Pulpectomy would halt root development and leave a short, fragile root.
+
+@salud-general-urgencias|est|enfermedades/lesiones-dentales-en-el-deporte/|no hay pruebas suficientes
+Q: Sobre el protector bucal en deportes de contacto, ¿qué afirmación es correcta?
+= Reduce las lesiones dentales, pero no hay pruebas suficientes de que prevenga las conmociones cerebrales
+- Previene las conmociones cerebrales tanto como el casco
+- Los de «hervir y morder» se adaptan mejor que los hechos a medida
+- Solo está indicado en el boxeo y las artes marciales
+X: El protector bucal es la medida más eficaz para reducir las lesiones dentales, pero no hay pruebas suficientes de que evite conmociones. Los hechos a medida se adaptan mejor y se toleran más que los genéricos.
+q: Regarding mouthguards in contact sports, which statement is correct?
+= They reduce dental injuries, but there is insufficient evidence that they prevent concussion
+- They prevent concussion as effectively as a helmet
+- Boil-and-bite guards fit better than custom-made ones
+- They are only indicated in boxing and martial arts
+x: A mouthguard is the most effective measure to reduce dental injuries, but there is insufficient evidence that it prevents concussion. Custom-made guards fit better and are better tolerated than generic ones.
+
+@salud-general-urgencias|est|enfermedades/lesiones-dentales-en-el-deporte/|puede dañar el diente permanente que se está formando
+Q: Niño de 4 años que, jugando al fútbol, sufre la avulsión de un incisivo central superior de leche. El entrenador pregunta si debe reimplantarlo. ¿Qué se le indica?
+= No reimplantarlo, guardarlo para enseñarlo y acudir al dentista
+- Reimplantarlo de inmediato y que el niño muerda un pañuelo
+- Guardarlo en leche y reimplantarlo en el plazo de una hora
+- Lavarlo con jabón antes de reimplantarlo para evitar infecciones
+X: El diente de leche avulsionado no se reimplanta porque puede dañar el diente permanente que se está formando. Reimplantar de inmediato es la actitud correcta en un diente permanente, no en uno temporal.
+q: A 4-year-old boy playing football avulses a primary upper central incisor. The coach asks whether he should replant it. What is he told?
+= Do not replant it; keep it to show the dentist and attend the dentist
+- Replant it immediately and have the child bite on a handkerchief
+- Store it in milk and replant it within an hour
+- Wash it with soap before replanting to prevent infection
+x: An avulsed primary tooth is not replanted because it may damage the developing permanent tooth. Immediate replantation is correct for a permanent tooth, not for a primary one.
+
+@salud-general-urgencias|est|boca-y-salud-general/odontogeriatria-la-boca-en-las-personas-mayores/|confusión, caídas o que deja de comer
+Q: Hombre de 86 años con demencia que vive en una residencia y en los últimos días está más confuso, se ha caído dos veces y casi no come. Lleva meses sin revisión dental. ¿Qué debe considerarse?
+= Que una infección dental puede manifestarse en una persona mayor solo como confusión, caídas o rechazo de la comida
+- Que la confusión excluye un origen dental y no es necesario explorar la boca
+- Que la boca solo debe explorarse si el paciente refiere dolor de muelas
+- Que el rechazo de la comida se debe siempre a la evolución de la demencia
+X: En una persona mayor, la infección dental puede manifestarse solo como confusión, caídas o dejar de comer, y el deterioro cognitivo dificulta expresar el dolor. Esperar a que refiera dolor de muelas puede retrasar el diagnóstico.
+q: An 86-year-old man with dementia living in a care home has become more confused over recent days, has fallen twice and is barely eating. He has not had a dental check-up for months. What should be considered?
+= That a dental infection in an older person may present only as confusion, falls or refusing food
+- That confusion rules out a dental cause and the mouth need not be examined
+- That the mouth should only be examined if the patient reports toothache
+- That refusing food is always due to the progression of dementia
+x: In older people, a dental infection may present only as confusion, falls or stopping eating, and cognitive impairment makes it hard to express pain. Waiting for the patient to report toothache may delay diagnosis.
+
+@salud-general-urgencias|hig|boca-y-salud-general/odontogeriatria-la-boca-en-las-personas-mayores/|no dormir con ellas
+Q: ¿Qué consejo sobre las prótesis removibles se debe dar a una persona mayor y a sus cuidadores?
+= Limpiarlas cada día fuera de la boca y no dormir con ellas salvo indicación
+- Dormir con ellas para evitar que se deformen durante la noche
+- Limpiarlas solo una vez por semana con agua caliente y lejía pura
+- Ajustarlas en casa con una lima si rozan la encía
+X: Las prótesis deben limpiarse a diario fuera de la boca y retirarse por la noche salvo indicación, porque su placa es reservorio de bacterias que pueden causar estomatitis y neumonía por aspiración. Nunca deben ajustarse o limarse en casa.
+q: What advice about removable dentures should be given to an older person and their carers?
+= Clean them every day out of the mouth and do not sleep in them unless advised
+- Sleep in them so they do not warp overnight
+- Clean them only once a week with hot water and neat bleach
+- Adjust them at home with a file if they rub the gum
+x: Dentures should be cleaned daily out of the mouth and removed at night unless advised otherwise, because their plaque is a reservoir of bacteria that can cause denture stomatitis and aspiration pneumonia. They should never be adjusted or filed at home.
+
+@salud-general-urgencias|est|urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista/|no se da por tragado
+Q: Durante una endodoncia sin dique de goma en un paciente de 45 años, una lima cae hacia la garganta y no se recupera. El paciente se encuentra bien y no tose. ¿Qué debe hacerse?
+= Localizar el objeto con radiografía de tórax y, si no está ahí, de abdomen, derivando a urgencias hospitalarias
+- Darlo por tragado y citar al paciente para terminar la endodoncia otro día
+- Darle pan o plátano para que el objeto baje al estómago
+- Prescribir un laxante y pedirle que revise sus heces
+X: Un objeto perdido no se da por tragado hasta comprobarlo, porque un objeto en el bronquio puede no dar síntomas al principio; además, una lima es puntiaguda y precisa valoración urgente. El pan o los laxantes no están recomendados.
+q: During root canal treatment without rubber dam on a 45-year-old patient, a file falls towards the throat and is not retrieved. The patient feels well and is not coughing. What should be done?
+= Locate the object with a chest radiograph and, if not there, an abdominal one, referring to hospital emergency care
+- Assume it has been swallowed and book the patient to finish the treatment another day
+- Give bread or banana so the object goes down into the stomach
+- Prescribe a laxative and ask him to check his stools
+x: A lost object is not assumed to be swallowed until confirmed, because an object in a bronchus may cause no symptoms at first; moreover, a file is sharp and needs urgent assessment. Bread and laxatives are not recommended.
+
+@salud-general-urgencias|est|urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista/|bronquio principal derecho
+Q: En un adulto que aspira una pieza dental durante el tratamiento, ¿adónde suele dirigirse con más frecuencia el objeto?
+= Al bronquio principal derecho, por ser más ancho y vertical
+- Al bronquio principal izquierdo, por estar más cerca del corazón
+- Al seno piriforme, donde siempre queda atrapado
+- Al esófago, porque la tráquea está protegida durante la anestesia
+X: En adultos, el objeto aspirado va más a menudo al bronquio principal derecho, más ancho y vertical. La anestesia y la sedación disminuyen los reflejos, por lo que no protegen la vía aérea, sino que aumentan el riesgo de aspiración.
+q: In an adult who aspirates a dental component during treatment, where does the object most often go?
+= To the right main bronchus, because it is wider and more vertical
+- To the left main bronchus, because it is closer to the heart
+- To the piriform fossa, where it is always trapped
+- To the oesophagus, because the trachea is protected during anaesthesia
+x: In adults, aspirated objects most often enter the right main bronchus, which is wider and more vertical. Anaesthesia and sedation reduce reflexes, so they do not protect the airway but increase the risk of aspiration.
+
+@salud-general-urgencias|est|urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista/|es la medida más eficaz
+Q: ¿Qué medida es la más eficaz para prevenir la ingestión o aspiración de instrumentos durante la endodoncia?
+= Usar dique de goma
+- Trabajar con el paciente completamente tumbado
+- Aumentar la sedación para reducir los movimientos
+- Usar instrumentos más pequeños y lisos
+X: El dique de goma es la medida más eficaz y la recomiendan las sociedades de endodoncia; además mejora la calidad del tratamiento. La posición tumbada y la sedación son, al contrario, factores de riesgo.
+q: Which measure is most effective in preventing swallowing or aspiration of instruments during root canal treatment?
+= Using rubber dam
+- Working with the patient fully supine
+- Increasing sedation to reduce movement
+- Using smaller, smoother instruments
+x: Rubber dam is the most effective measure and is recommended by endodontic societies; it also improves treatment quality. The supine position and sedation are, on the contrary, risk factors.
+
+@pruebas-tratamientos-farmacos|est|pruebas/biopsia-oral/|sin fijar en formol
+Q: Ante la sospecha de pénfigo vulgar oral, ¿cómo debe tomarse y conservarse la muestra para inmunofluorescencia directa?
+= De tejido junto a la lesión, sin fijar en formol y en un medio especial o fresca
+- Del centro necrótico de la úlcera, fijada en formol al 10 %
+- Mediante punción con aguja fina guiada por ecografía
+- Con bisturí eléctrico para evitar el sangrado y fijada en alcohol
+X: Para la inmunofluorescencia directa se toma tejido junto a la lesión y no se fija en formol, sino que se envía en un medio especial o fresco. El formol tamponado al 10 % es la fijación habitual de la biopsia convencional, no de esta técnica.
+q: When oral pemphigus vulgaris is suspected, how should the specimen for direct immunofluorescence be taken and preserved?
+= From tissue next to the lesion, not fixed in formalin, sent in a special medium or fresh
+- From the necrotic centre of the ulcer, fixed in 10% formalin
+- By ultrasound-guided fine-needle aspiration
+- With electrosurgery to avoid bleeding, fixed in alcohol
+x: For direct immunofluorescence, tissue next to the lesion is taken and not fixed in formalin, but sent in a special medium or fresh. 10% buffered formalin is the usual fixative for conventional biopsy, not for this technique.
+
+@pruebas-tratamientos-farmacos|est|pruebas/biopsia-oral/|error de muestreo
+Q: Hombre de 66 años con una leucoplasia extensa de la lengua cuya biopsia incisional informó displasia leve; meses después la lesión crece y se endurece. ¿Qué limitación explica la discrepancia y qué procede?
+= El error de muestreo de la biopsia incisional; hay que repetir la biopsia
+- La biopsia «despertó» la lesión; hay que evitar nuevas biopsias
+- La displasia leve nunca progresa; basta con revisar al año
+- El patólogo se equivocó; se debe tratar con corticoides de prueba
+X: En lesiones extensas o heterogéneas, la biopsia incisional puede no recoger la zona peor, y un informe tranquilizador con una lesión que crece o se endurece obliga a repetirla. Que la biopsia extienda un cáncer es un mito sin base.
+q: A 66-year-old man has an extensive leukoplakia of the tongue whose incisional biopsy showed mild dysplasia; months later the lesion is growing and becoming firm. Which limitation explains the discrepancy and what should be done?
+= Sampling error of the incisional biopsy; the biopsy must be repeated
+- The biopsy 'awakened' the lesion; further biopsies should be avoided
+- Mild dysplasia never progresses; annual review is enough
+- The pathologist was wrong; a trial of corticosteroids is indicated
+x: In extensive or heterogeneous lesions, an incisional biopsy may miss the worst area, and a reassuring report with a lesion that grows or hardens requires repeat biopsy. The idea that biopsy spreads cancer is an unfounded myth.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-periodontal-por-etapas/|Ninguna bolsa de 6 mm o más
+Q: En la reevaluación tras la instrumentación subgingival, ¿cuál es el objetivo terapéutico propuesto por la EFP para pasar directamente al mantenimiento?
+= Ninguna bolsa de 4 mm o más que sangre al sondaje y ninguna bolsa de 6 mm o más
+- Ausencia total de placa en todas las superficies dentales
+- Recuperar la inserción perdida hasta el nivel previo a la enfermedad
+- Que la radiografía muestre regeneración completa del hueso
+X: El objetivo de la EFP es no tener bolsas de 4 mm o más con sangrado ni bolsas de 6 mm o más; si se logra, se pasa al mantenimiento. La pérdida de inserción ya ocurrida no se recupera con el raspado.
+q: At re-evaluation after subgingival instrumentation, what is the treatment endpoint proposed by the EFP for moving directly to maintenance?
+= No pockets of 4 mm or more that bleed on probing and no pockets of 6 mm or more
+- Complete absence of plaque on all tooth surfaces
+- Regaining the lost attachment to its pre-disease level
+- Radiographic evidence of complete bone regeneration
+x: The EFP endpoint is no pockets of 4 mm or more with bleeding and no pockets of 6 mm or more; if achieved, the patient moves to maintenance. Attachment already lost is not recovered by scaling.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/tratamiento-periodontal-por-etapas/|Defectos intraóseos de 3 mm o más
+Q: Mujer de 48 años con periodontitis de estadio III que, tras los pasos 1 y 2 y con buen control de placa, mantiene una bolsa de 7 mm en un molar con un defecto intraóseo de 4 mm. ¿Qué opción del paso 3 es la indicada?
+= Cirugía regenerativa del defecto intraóseo
+- Antibiótico sistémico como única medida
+- Repetir indefinidamente el raspado cada mes
+- Pasar a mantenimiento sin tratar la bolsa
+X: En defectos intraóseos de 3 mm o más, la cirugía regenerativa consigue más ganancia de inserción que el colgajo de acceso solo. Repetir la instrumentación se reserva para bolsas residuales de 4-5 mm.
+q: A 48-year-old woman with stage III periodontitis, after steps 1 and 2 and with good plaque control, still has a 7 mm pocket on a molar with a 4 mm intrabony defect. Which step 3 option is indicated?
+= Regenerative surgery of the intrabony defect
+- Systemic antibiotics as the only measure
+- Repeating scaling indefinitely every month
+- Moving to maintenance without treating the pocket
+x: For intrabony defects of 3 mm or more, regenerative surgery achieves greater attachment gain than access flap surgery alone. Repeat instrumentation is reserved for residual pockets of 4-5 mm.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/tratamiento-periodontal-por-etapas/|como primera opción para limpiar entre los dientes
+Q: En el paso 1 del tratamiento periodontal, ¿qué recomienda la guía para la limpieza interdental cuando el espacio lo permite?
+= Los cepillos interdentales como primera opción, dejando el hilo dental para donde no caben
+- El hilo dental en todos los espacios como primera opción
+- Los palillos de madera como única medida interdental
+- Un colutorio diario en lugar de la limpieza interdental
+X: La guía recomienda los cepillos interdentales como primera opción donde caben y el hilo dental donde no. Un colutorio puede ayudar en algunos casos, pero no sustituye al cepillado ni a la limpieza interdental.
+q: In step 1 of periodontal treatment, what does the guideline recommend for interdental cleaning where space allows?
+= Interdental brushes as first choice, with floss reserved for spaces where they do not fit
+- Dental floss in all spaces as first choice
+- Wooden sticks as the only interdental measure
+- A daily mouthwash instead of interdental cleaning
+x: The guideline recommends interdental brushes as first choice where they fit and floss where they do not. A mouthwash may help in some cases but does not replace brushing or interdental cleaning.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortodoncia-con-brackets/|barniz de flúor
+Q: Chico de 14 años con brackets, higiene irregular y primeras manchas blancas alrededor de los brackets. Además de reforzar la higiene, ¿qué medida preventiva respalda la evidencia?
+= Aplicar barniz de flúor, junto con pasta fluorada
+- Retirar los brackets de inmediato y abandonar el tratamiento
+- Pautar enjuagues con agua oxigenada para blanquear las manchas
+- Cambiar los brackets metálicos por cerámicos
+X: Las lesiones de mancha blanca se previenen con higiene meticulosa, pasta con flúor y, en riesgo alto, barniz de flúor (revisión Cochrane de Benson y colaboradores, 2019). Cambiar el tipo de bracket no corrige la acumulación de placa.
+q: A 14-year-old boy with fixed braces, irregular oral hygiene and early white spots around the brackets. Besides reinforcing hygiene, which preventive measure is supported by evidence?
+= Applying fluoride varnish, together with fluoride toothpaste
+- Removing the brackets immediately and abandoning treatment
+- Prescribing hydrogen peroxide rinses to whiten the spots
+- Replacing the metal brackets with ceramic ones
+x: White spot lesions are prevented with meticulous hygiene, fluoride toothpaste and, in high-risk patients, fluoride varnish (Cochrane review by Benson and colleagues, 2019). Changing the bracket type does not address plaque accumulation.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortodoncia-con-brackets/|no han demostrado que acorten el tratamiento
+Q: ¿Qué han concluido las revisiones sistemáticas sobre los brackets autoligables frente a los convencionales?
+= No han demostrado que acorten el tratamiento ni que causen menos dolor
+- Reducen la duración del tratamiento a la mitad
+- Eliminan el riesgo de reabsorción radicular
+- Evitan la necesidad de retenedores al terminar
+X: Los autoligables no necesitan gomas y las citas pueden ser algo más rápidas, pero no acortan el tratamiento ni reducen el dolor según las revisiones. La retención sigue siendo necesaria con cualquier aparato.
+q: What have systematic reviews concluded about self-ligating brackets compared with conventional ones?
+= They have not been shown to shorten treatment or to cause less pain
+- They halve treatment duration
+- They eliminate the risk of root resorption
+- They avoid the need for retainers at the end
+x: Self-ligating brackets need no elastic ties and appointments may be slightly quicker, but reviews show they do not shorten treatment or reduce pain. Retention is still needed with any appliance.
+
+@pruebas-tratamientos-farmacos|est|farmacos/ibuprofeno-y-otros-aine-en-odontologia/|triple whammy
+Q: Mujer de 79 años en tratamiento con un IECA y un diurético que acude con dolor tras una extracción. ¿Qué riesgo supone añadir un AINE y qué analgésico se prefiere?
+= Riesgo de fracaso renal agudo (la llamada «triple whammy»); paracetamol de primera línea
+- Riesgo de agranulocitosis; ibuprofeno a dosis altas
+- Riesgo de hipoglucemia; ácido acetilsalicílico
+- Ningún riesgo relevante; cualquier AINE es adecuado
+X: La combinación de AINE con IECA o ARA II y diuréticos puede causar fracaso renal agudo, sobre todo en mayores, por lo que se prefiere paracetamol. La agranulocitosis es el riesgo característico del metamizol, no de los AINE.
+q: A 79-year-old woman taking an ACE inhibitor and a diuretic presents with pain after an extraction. What risk does adding an NSAID pose, and which analgesic is preferred?
+= Risk of acute kidney injury (the so-called 'triple whammy'); paracetamol first line
+- Risk of agranulocytosis; high-dose ibuprofen
+- Risk of hypoglycaemia; aspirin
+- No relevant risk; any NSAID is suitable
+x: Combining an NSAID with an ACE inhibitor or ARB and a diuretic can cause acute kidney injury, especially in older people, so paracetamol is preferred. Agranulocytosis is the characteristic risk of metamizole, not of NSAIDs.
+
+@pruebas-tratamientos-farmacos|est|farmacos/ibuprofeno-y-otros-aine-en-odontologia/|El analgésico de elección es el paracetamol
+Q: Embarazada de 30 semanas con dolor por una pulpitis mientras espera el tratamiento dental. ¿Qué analgésico es el de elección?
+= Paracetamol, porque los AINE están contraindicados en el tercer trimestre
+- Ibuprofeno, porque es el AINE más estudiado en dolor dental
+- Diclofenaco, por su inicio de acción rápido
+- Ácido acetilsalicílico aplicado sobre la encía
+X: En el tercer trimestre los AINE están contraindicados porque pueden cerrar antes de tiempo el conducto arterioso y reducir el líquido amniótico; el analgésico de elección es el paracetamol. Poner aspirina sobre la encía quema la mucosa y no alivia.
+q: A woman 30 weeks pregnant has pain from pulpitis while awaiting dental treatment. Which analgesic is the drug of choice?
+= Paracetamol, because NSAIDs are contraindicated in the third trimester
+- Ibuprofen, because it is the most studied NSAID for dental pain
+- Diclofenac, because of its rapid onset
+- Aspirin applied to the gum
+x: In the third trimester NSAIDs are contraindicated because they may cause premature closure of the ductus arteriosus and reduce amniotic fluid; the analgesic of choice is paracetamol. Placing aspirin on the gum burns the mucosa and gives no relief.
+
+@guias-historia|est|guias/clasificacion-de-enfermedades-periodontales/|Estadio III
+Q: Hombre de 52 años con pérdida de inserción interproximal de 6 mm, bolsas de 7 mm, defectos óseos verticales de 4 mm y dos dientes perdidos por periodontitis; conserva 26 dientes y mastica bien. ¿Qué estadio le corresponde?
+= Estadio III
+- Estadio I
+- Estadio II
+- Estadio IV
+X: Una pérdida de inserción de 5 mm o más con bolsas de 6 mm o más, defectos verticales y hasta 4 dientes perdidos define el estadio III. El estadio IV exige 5 o más dientes perdidos o factores como disfunción masticatoria o menos de 20 dientes.
+q: A 52-year-old man has 6 mm interproximal attachment loss, 7 mm pockets, 4 mm vertical bone defects and two teeth lost to periodontitis; he has 26 teeth and chews well. Which stage applies?
+= Stage III
+- Stage I
+- Stage II
+- Stage IV
+x: Attachment loss of 5 mm or more with pockets of 6 mm or more, vertical defects and up to 4 teeth lost defines stage III. Stage IV requires 5 or more teeth lost or factors such as masticatory dysfunction or fewer than 20 teeth.
+
+@guias-historia|est|guias/clasificacion-de-enfermedades-periodontales/|10 cigarrillos/día
+Q: Mujer de 45 años con periodontitis que fuma 15 cigarrillos al día y no tiene diabetes; no hay radiografías previas. Partiendo del grado B, ¿cómo modifica el tabaco el grado?
+= Lo eleva a grado C, porque fuma 10 cigarrillos al día o más
+- Lo mantiene en grado B, porque el tabaco no modifica el grado
+- Lo baja a grado A, porque no tiene diabetes
+- Lo eleva a estadio IV, porque el tabaco modifica el estadio
+X: Fumar 10 o más cigarrillos al día es un modificador que sube al grado C. El tabaco y la diabetes modifican el grado (velocidad de progresión), no el estadio (gravedad y complejidad).
+q: A 45-year-old woman with periodontitis smokes 15 cigarettes a day and does not have diabetes; no previous radiographs are available. Starting from grade B, how does smoking modify the grade?
+= It raises it to grade C, because she smokes 10 or more cigarettes a day
+- It keeps it at grade B, because smoking does not modify the grade
+- It lowers it to grade A, because she does not have diabetes
+- It raises it to stage IV, because smoking modifies the stage
+x: Smoking 10 or more cigarettes a day is a modifier that raises the grade to C. Smoking and diabetes modify the grade (rate of progression), not the stage (severity and complexity).
+
+@guias-historia|est|guias/clasificacion-de-enfermedades-periodontales/|crónica y agresiva
+Q: ¿Qué cambio introdujo la clasificación AAP/EFP de 2017 respecto a la de 1999?
+= Eliminó la división entre periodontitis crónica y agresiva y describe la periodontitis por estadio y grado
+- Mantuvo la periodontitis agresiva como enfermedad distinta de la crónica
+- Excluyó las enfermedades periimplantarias de la clasificación
+- Sustituyó el sondaje por biomarcadores salivales para el diagnóstico
+X: Los estudios no demostraron que la periodontitis crónica y la agresiva fueran enfermedades distintas, por lo que se sustituyeron por estadios y grados; lo que antes era «agresiva» suele corresponder hoy a un grado C. Las enfermedades periimplantarias se incluyeron por primera vez.
+q: What change did the 2017 AAP/EFP classification introduce compared with that of 1999?
+= It abolished the distinction between chronic and aggressive periodontitis and describes periodontitis by stage and grade
+- It kept aggressive periodontitis as a disease distinct from chronic periodontitis
+- It excluded peri-implant diseases from the classification
+- It replaced probing with salivary biomarkers for diagnosis
+x: Studies did not show chronic and aggressive periodontitis to be distinct diseases, so they were replaced by stages and grades; what was once 'aggressive' now usually corresponds to grade C. Peri-implant diseases were included for the first time.
+
+@guias-historia|est|novedades/diagnostico-salival-y-biomarcadores/|Cortisol salival nocturno
+Q: ¿Cuál de estas pruebas en saliva tiene ya un uso clínico establecido?
+= El cortisol salival nocturno para el cribado del síndrome de Cushing
+- La glucosa salival para diagnosticar la diabetes
+- El perfil de ARN salival para diagnosticar el cáncer oral
+- Los test de «microbioma» vendidos por internet para el riesgo oral
+X: El cortisol salival nocturno figura en las guías de endocrinología como prueba inicial del síndrome de Cushing. La glucosa en saliva se correlaciona mal con la de la sangre y no sirve para la diabetes, y ningún biomarcador salival está validado para diagnosticar el cáncer oral.
+q: Which of these saliva tests already has an established clinical use?
+= Late-night salivary cortisol for screening for Cushing's syndrome
+- Salivary glucose for diagnosing diabetes
+- Salivary RNA profiling for diagnosing oral cancer
+- 'Microbiome' tests sold online for oral risk
+x: Late-night salivary cortisol appears in endocrine guidelines as an initial test for Cushing's syndrome. Salivary glucose correlates poorly with blood glucose and is useless for diabetes, and no salivary biomarker is validated for diagnosing oral cancer.
+
+@guias-historia|est|novedades/diagnostico-salival-y-biomarcadores/|sobreestima
+Q: ¿Por qué muchos biomarcadores salivales que parecen muy precisos en los estudios rinden peor en la práctica?
+= Porque la mayoría de estudios son de casos y controles, comparando enfermos ya diagnosticados con sanos, lo que sobreestima la precisión
+- Porque la saliva no contiene ADN ni proteínas útiles
+- Porque la recogida de saliva es invasiva y la muestra se contamina con la aguja
+- Porque solo pueden analizarse en laboratorios hospitalarios de referencia
+X: Comparar enfermos ya diagnosticados con personas sanas sobreestima la precisión; en la población real, con muchas situaciones intermedias, rinden peor. La saliva sí contiene ADN y proteínas, y su recogida es no invasiva.
+q: Why do many salivary biomarkers that appear highly accurate in studies perform worse in practice?
+= Because most studies are case-control, comparing already diagnosed patients with healthy people, which overestimates accuracy
+- Because saliva contains no useful DNA or proteins
+- Because saliva collection is invasive and the sample is contaminated by the needle
+- Because they can only be analysed in hospital reference laboratories
+x: Comparing already diagnosed patients with healthy people overestimates accuracy; in the real population, with many intermediate situations, they perform worse. Saliva does contain DNA and proteins, and its collection is non-invasive.
+
+@guias-historia|est|historia/historia-de-la-ortodoncia/|relación de los primeros molares
+Q: ¿En qué se basa la clasificación de las maloclusiones que Edward H. Angle publicó en 1899?
+= En la relación de los primeros molares, a los que llamó «llave de la oclusión»
+- En la posición de los caninos respecto a los premolares
+- En las medidas de la telerradiografía lateral de cráneo
+- En el número de dientes apiñados en la arcada inferior
+X: Angle ordenó las maloclusiones en clases I, II y III según la relación de los primeros molares. La cefalometría radiográfica llegó después, en 1931, con Broadbent y Hofrath.
+q: What is the basis of the classification of malocclusion published by Edward H. Angle in 1899?
+= The relationship of the first molars, which he called the 'key to occlusion'
+- The position of the canines relative to the premolars
+- Measurements from the lateral cephalometric radiograph
+- The number of crowded teeth in the lower arch
+x: Angle grouped malocclusions into Classes I, II and III according to the relationship of the first molars. Radiographic cephalometry came later, in 1931, with Broadbent and Hofrath.
+
+@guias-historia|est|historia/historia-de-la-ortodoncia/|George Newman
+Q: ¿Qué avance introducido en 1965 por George Newman cambió la experiencia del paciente con ortodoncia?
+= La adhesión directa de los brackets al esmalte
+- Los arcos superelásticos de níquel-titanio
+- El aparato de arco recto con brackets preajustados
+- Los alineadores transparentes fabricados por ordenador
+X: La adhesión directa de brackets (1965) evitó tener que poner un anillo metálico alrededor de cada diente. Los arcos de níquel-titanio llegaron en 1971 con George Andreasen, y el arco recto con Lawrence Andrews.
+q: Which advance introduced by George Newman in 1965 changed the patient's experience of orthodontics?
+= Direct bonding of brackets to enamel
+- Superelastic nickel-titanium archwires
+- The straight-wire appliance with preadjusted brackets
+- Computer-manufactured clear aligners
+x: Direct bonding of brackets (1965) removed the need for a metal band around every tooth. Nickel-titanium archwires arrived in 1971 with George Andreasen, and the straight-wire appliance with Lawrence Andrews.
+
+@guias-historia|est|personajes/per-ingvar-branemark/|cámaras ópticas de titanio
+Q: ¿Cómo descubrió Per-Ingvar Brånemark el fenómeno que llamó osteointegración?
+= Al no poder retirar del hueso de conejo las cámaras ópticas de titanio con las que estudiaba la circulación
+- Al observar implantes de concha en cráneos de la Antigüedad
+- Al tratar como dentista a pacientes con implantes de hoja que fracasaban
+- Al estudiar la unión del oro a la mandíbula en perros
+X: Brånemark, médico e investigador y no dentista, estudiaba la microcirculación ósea con cámaras de titanio y comprobó que el hueso había crecido en íntimo contacto con el metal. Los implantes de hoja eran anteriores y solían quedar rodeados de una cápsula fibrosa.
+q: How did Per-Ingvar Brånemark discover the phenomenon he called osseointegration?
+= By being unable to remove from rabbit bone the titanium optical chambers he used to study circulation
+- By observing shell implants in ancient skulls
+- By treating, as a dentist, patients whose blade implants were failing
+- By studying the bonding of gold to the mandible in dogs
+x: Brånemark, a medical researcher rather than a dentist, was studying bone microcirculation with titanium chambers and found that bone had grown in intimate contact with the metal. Blade implants came earlier and were usually surrounded by a fibrous capsule.
+
+@guias-historia|est|personajes/per-ingvar-branemark/|Conferencia de Toronto de 1982
+Q: ¿Qué acontecimiento marcó la aceptación internacional de la osteointegración por el mundo odontológico?
+= La Conferencia de Toronto de 1982, organizada por George Zarb
+- La colocación del primer implante en Gösta Larsson en 1965
+- La concesión del Premio al Inventor Europeo en 2011
+- La publicación de la clasificación AAP/EFP en 2018
+X: El mundo odontológico recibió con desconfianza a un médico que no era dentista, y la aceptación internacional llegó con la Conferencia de Toronto de 1982, donde se presentaron resultados a largo plazo. El primer paciente de 1965 fue el inicio clínico, no la aceptación general.
+q: Which event marked the international acceptance of osseointegration by the dental world?
+= The 1982 Toronto Conference, organised by George Zarb
+- The placement of the first implant in Gösta Larsson in 1965
+- The award of the European Inventor Award in 2011
+- The publication of the AAP/EFP classification in 2018
+x: The dental world was wary of a physician who was not a dentist, and international acceptance came with the 1982 Toronto Conference, where long-term results were presented. The first patient in 1965 was the clinical beginning, not general acceptance.

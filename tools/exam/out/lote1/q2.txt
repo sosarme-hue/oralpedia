@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/esmalte-dentina-y-cemento/|no puede volver a formarse
+Q: ¿Por qué el esmalte perdido no puede regenerarse?
+= Porque los ameloblastos desaparecen al erupcionar el diente y el esmalte es acelular
+- Porque los odontoblastos dejan de producir esmalte a partir de los 18 años
+- Porque los cementoblastos lo reabsorben cuando hay inflamación pulpar
+- Porque el flúor bloquea la actividad de las células que lo forman
+X: El esmalte lo forman los ameloblastos antes de la erupción; después desaparecen y el tejido queda sin células, vasos ni nervios, por lo que solo cabe la remineralización superficial. Los odontoblastos forman dentina, no esmalte, durante toda la vida.
+q: Why can lost enamel not regenerate?
+= Because ameloblasts disappear when the tooth erupts and enamel is acellular
+- Because odontoblasts stop producing enamel after the age of 18
+- Because cementoblasts resorb it when there is pulpal inflammation
+- Because fluoride blocks the activity of the cells that form it
+x: Enamel is formed by ameloblasts before eruption; these cells then disappear, leaving a tissue with no cells, vessels or nerves, so only surface remineralisation is possible. Odontoblasts form dentine, not enamel, throughout life.
+
+@boca-higiene|est|boca-y-salud/esmalte-dentina-y-cemento/|teoría hidrodinámica
+Q: Hombre de 34 años con recesión gingival refiere un dolor agudo y breve en los cuellos de los premolares al beber agua fría. ¿Qué mecanismo explica mejor este dolor?
+= El movimiento del líquido en los túbulos dentinarios abiertos estimula las fibras A-delta de la pulpa
+- La disolución del cemento libera mediadores inflamatorios que activan las fibras C del ligamento
+- La contracción térmica del esmalte comprime directamente los odontoblastos de la corona
+- La necrosis de la pulpa radicular provoca descargas en el nervio dentario inferior
+X: Según la teoría hidrodinámica de Brännström, el frío o el roce mueven el líquido de los túbulos expuestos y ese movimiento activa las fibras A-delta, que producen un dolor agudo y breve. No se trata de una necrosis pulpar, que daría otro tipo de dolor.
+q: A 34-year-old man with gingival recession reports sharp, brief pain at the necks of his premolars when drinking cold water. Which mechanism best explains this pain?
+= Fluid movement in open dentinal tubules stimulates the A-delta fibres of the pulp
+- Dissolution of cementum releases inflammatory mediators that activate C fibres in the ligament
+- Thermal contraction of enamel directly compresses the coronal odontoblasts
+- Necrosis of the radicular pulp triggers discharges in the inferior alveolar nerve
+x: According to Brännström's hydrodynamic theory, cold or touch moves the fluid in exposed tubules and this movement activates A-delta fibres, producing sharp, brief pain. It is not pulp necrosis, which would cause a different type of pain.
+
+@boca-higiene|hig|boca-y-salud/esmalte-dentina-y-cemento/|escupir sin enjuagar
+Q: Al enseñar el cepillado con dentífrico fluorado, ¿qué consejo da la higienista para después del cepillado?
+= Escupir el exceso de pasta sin enjuagarse con agua, para que el flúor siga actuando
+- Enjuagarse varias veces con agua abundante para retirar todo el dentífrico
+- Enjuagarse con un colutorio con alcohol inmediatamente después del cepillado
+- Tragar la espuma residual para prolongar el efecto sistémico del flúor
+X: Las recomendaciones incluyen escupir sin enjuagar con agua tras el cepillado, de modo que el flúor permanezca en contacto con el esmalte. Enjuagarse con agua abundante arrastra el flúor y reduce su efecto.
+q: When teaching brushing with fluoride toothpaste, what advice does the dental hygienist give for after brushing?
+= Spit out the excess toothpaste without rinsing with water, so that the fluoride keeps working
+- Rinse several times with plenty of water to remove all the toothpaste
+- Rinse with an alcohol-containing mouthwash immediately after brushing
+- Swallow the remaining foam to prolong the systemic effect of fluoride
+x: Recommendations include spitting without rinsing with water after brushing, so that fluoride stays in contact with the enamel. Rinsing with plenty of water washes the fluoride away and reduces its effect.
+
+@boca-higiene|est|boca-y-salud/piercings-orales/|retracción gingival
+Q: Según la revisión sistemática de Hennequin-Hoenderdos y colaboradores (2016), ¿qué complicación tardía aparece en cerca de la mitad de los portadores de piercing labial?
+= Retracción gingival
+- Fractura radicular vertical
+- Parálisis facial periférica
+- Osteomielitis mandibular
+X: La revisión encontró retracción gingival en torno al 50 % de los portadores de piercing labial y al 44 % de los de piercing lingual. Las lesiones dentales también son frecuentes, pero no las otras complicaciones citadas.
+q: According to the systematic review by Hennequin-Hoenderdos and colleagues (2016), which late complication occurs in about half of people with a lip piercing?
+= Gingival recession
+- Vertical root fracture
+- Peripheral facial palsy
+- Mandibular osteomyelitis
+x: The review found gingival recession in around 50% of lip piercing wearers and 44% of tongue piercing wearers. Dental damage is also common, but not the other complications listed.
+
+@boca-higiene|est|boca-y-salud/piercings-orales/|Urgencias hospitalarias de inmediato
+Q: Joven de 19 años con un piercing lingual hecho hace cuatro días acude porque la lengua y el suelo de la boca se hinchan cada vez más y le cuesta tragar y hablar. ¿Qué es lo indicado?
+= Derivación a urgencias hospitalarias de inmediato
+- Frío local, dieta blanda y revisión con el dentista en una semana
+- Retirar la joya en casa y tomar un antibiótico que tenga guardado
+- Cita normal con el dentista para valorar la longitud de la barra
+X: Una hinchazón creciente de la lengua o del suelo de la boca con dificultad para tragar o hablar puede comprometer la vía aérea y requiere urgencias hospitalarias de inmediato. Las medidas locales solo valen para la hinchazón moderada de los primeros días.
+q: A 19-year-old with a tongue piercing done four days ago presents because the tongue and floor of the mouth are swelling more and more and it is difficult to swallow and speak. What is indicated?
+= Immediate referral to the hospital emergency department
+- Local cold, soft diet and a dental review in one week
+- Remove the jewellery at home and take leftover antibiotics
+- A routine dental appointment to assess the length of the bar
+x: Increasing swelling of the tongue or floor of the mouth with difficulty swallowing or speaking may compromise the airway and requires immediate hospital emergency care. Local measures are only appropriate for the moderate swelling of the first few days.
+
+@boca-higiene|hig|boca-y-salud/piercings-orales/|es la medida que más protege
+Q: En la revisión, la higienista detecta retracción de la encía vestibular de los incisivos inferiores en una paciente con un piercing labial. ¿Qué medida protege más?
+= Retirar la joya de forma definitiva
+- Cambiar la bola metálica por una de polímero
+- Usar una barra más larga para separarla de la encía
+- Aplicar un colutorio sin alcohol tras cada comida
+X: Si aparece retracción de la encía o daño dental, retirar definitivamente la joya es la medida que más protege. Las bolas de polímero reducen el golpe sobre el esmalte, pero la barra sigue rozando la encía.
+q: At a check-up, the hygienist finds buccal gingival recession of the lower incisors in a patient with a lip piercing. Which measure is most protective?
+= Removing the jewellery permanently
+- Replacing the metal ball with a polymer one
+- Using a longer bar to keep it away from the gum
+- Using an alcohol-free mouthwash after every meal
+x: If gingival recession or dental damage appears, permanently removing the jewellery is the most protective measure. Polymer balls reduce impact on enamel, but the bar still rubs against the gum.
+
+@boca-higiene|hig|higiene-bucodental/selladores-de-fosas-y-fisuras/|principal enemigo de la adhesión
+Q: Durante la aplicación de un sellador de resina, ¿cuál se considera el principal enemigo de la adhesión?
+= La saliva que contamina el esmalte grabado
+- La luz azul de la lámpara de polimerizar
+- El ácido fosfórico empleado en el grabado
+- La pasta sin flúor usada en la limpieza
+X: El aislamiento con rollos de algodón, aspiración o dique es clave porque la saliva es el principal enemigo de la adhesión del sellador de resina. El grabado con ácido fosfórico y la luz azul son pasos necesarios de la técnica.
+q: When applying a resin sealant, what is considered the main enemy of adhesion?
+= Saliva contaminating the etched enamel
+- The blue light from the curing lamp
+- The phosphoric acid used for etching
+- The fluoride-free paste used for cleaning
+x: Isolation with cotton rolls, suction or rubber dam is key because saliva is the main enemy of resin sealant adhesion. Phosphoric acid etching and blue light are necessary steps of the technique.
+
+@boca-higiene|hig|higiene-bucodental/selladores-de-fosas-y-fisuras/|control de la humedad es difícil
+Q: Niño de 6 años, poco colaborador y con riesgo de caries, tiene un primer molar permanente aún en erupción en el que no se puede mantener seco el campo. ¿Qué sellador es más adecuado?
+= Ionómero de vidrio, que tolera algo de humedad
+- Resina sin relleno aplicada sin aislamiento
+- Sellador de resina con flúor por su beneficio añadido
+- Ninguno hasta que el molar presente una cavidad
+X: Delivering Better Oral Health recomienda la resina como primera opción y el ionómero de vidrio cuando el control de la humedad es difícil, como en muelas en erupción o niños poco colaboradores. Los selladores con flúor no han demostrado un beneficio añadido claro.
+q: A 6-year-old child, not very cooperative and at risk of caries, has a first permanent molar still erupting where the field cannot be kept dry. Which sealant is most suitable?
+= Glass ionomer, which tolerates some moisture
+- Unfilled resin applied without isolation
+- Fluoride-releasing resin sealant for its added benefit
+- None until the molar develops a cavity
+x: Delivering Better Oral Health recommends resin as first choice and glass ionomer when moisture control is difficult, as in erupting molars or uncooperative children. Fluoride-releasing sealants have not shown a clear added benefit.
+
+@boca-higiene|est|higiene-bucodental/selladores-de-fosas-y-fisuras/|detener su avance
+Q: En un surco oclusal se observa una mancha blanca sin rotura del esmalte ni afectación de la dentina. ¿Qué actitud respalda la guía ADA/AAPD de 2016?
+= Sellar la lesión para detener su avance
+- Abrir el surco con fresa y obturar con composite
+- Esperar a que forme cavidad antes de intervenir
+- Realizar una endodoncia preventiva del molar
+X: Las lesiones iniciales sin cavidad en los surcos pueden sellarse para detener su avance, según la guía ADA/AAPD de 2016. Si ya hay cavidad o la caries llega a la dentina, lo indicado es otro tratamiento restaurador.
+q: An occlusal fissure shows a white spot with no enamel breakdown and no dentine involvement. Which approach does the 2016 ADA/AAPD guideline support?
+= Sealing the lesion to arrest its progression
+- Opening the fissure with a bur and restoring with composite
+- Waiting for a cavity to form before intervening
+- Performing preventive root canal treatment of the molar
+x: Non-cavitated initial fissure lesions can be sealed to arrest their progression, according to the 2016 ADA/AAPD guideline. If there is already a cavity or the caries reaches the dentine, another restorative treatment is indicated.
+
+@salud-general-urgencias|est|sintomas/lengua-blanca-negra-o-depapilada/|no se desprende
+Q: Mujer de 58 años, fumadora, presenta en el borde lateral de la lengua una mancha blanca que no se desprende al rasparla y que persiste desde hace cinco semanas pese a retirar irritantes. ¿Qué es lo correcto?
+= Derivación preferente para valorar biopsia por sospecha de lesión potencialmente maligna
+- Tratamiento antifúngico empírico y nueva revisión en tres meses
+- Limpieza diaria de la lengua con limpiador lingual y control anual
+- Enjuagues con peróxido de hidrógeno hasta que desaparezca
+X: Una mancha blanca que no se desprende y dura más de 3 semanas, sobre todo en el borde de la lengua, es un signo de alarma que exige derivación preferente para valorar biopsia. La candidiasis, en cambio, forma placas que sí se desprenden.
+q: A 58-year-old woman who smokes has a white patch on the lateral border of her tongue that does not rub off and has persisted for five weeks despite removing irritants. What is the correct approach?
+= Urgent referral to assess biopsy for a suspected potentially malignant lesion
+- Empirical antifungal treatment and a further review in three months
+- Daily tongue cleaning with a tongue scraper and annual follow-up
+- Hydrogen peroxide mouthwashes until it disappears
+x: A white patch that does not rub off and lasts more than 3 weeks, particularly on the tongue border, is a red flag requiring urgent referral for biopsy assessment. Candidiasis, by contrast, forms plaques that do rub off.
+
+@salud-general-urgencias|est|sintomas/lengua-blanca-negra-o-depapilada/|subsalicilato de bismuto
+Q: Varón de 45 años consulta porque su lengua se ha vuelto negra de forma superficial dos días después de empezar a tomar subsalicilato de bismuto para el estómago. ¿Cuál es el diagnóstico más probable?
+= Seudolengua negra, benigna y transitoria
+- Lengua vellosa negra por papilas filiformes alargadas
+- Glositis romboidal media por Candida
+- Eritroplasia del dorso lingual
+X: El color negro solo superficial tras tomar subsalicilato de bismuto corresponde a una seudolengua negra, benigna, que se va en días. La lengua vellosa negra implica alargamiento de las papilas filiformes y se asocia a tabaco, café, antibióticos o mala higiene.
+q: A 45-year-old man consults because his tongue has turned superficially black two days after starting bismuth subsalicylate for his stomach. What is the most likely diagnosis?
+= Pseudo-black tongue, benign and transient
+- Black hairy tongue due to elongated filiform papillae
+- Median rhomboid glossitis due to Candida
+- Erythroplakia of the dorsum of the tongue
+x: A purely superficial black colour after taking bismuth subsalicylate is pseudo-black tongue, which is benign and clears within days. Black hairy tongue involves elongation of filiform papillae and is associated with smoking, coffee, antibiotics or poor hygiene.
+
+@salud-general-urgencias|hig|sintomas/lengua-blanca-negra-o-depapilada/|de atrás hacia delante
+Q: ¿Cómo enseña la higienista a limpiar una lengua saburral?
+= A diario, de atrás hacia delante, con limpiador lingual o cepillo y sin raspar con fuerza
+- Una vez por semana, raspando con fuerza hasta que la superficie quede roja
+- Con enjuagues diarios de peróxido de hidrógeno durante varios meses
+- De delante hacia atrás con un cepillo de filamentos duros tras cada comida
+X: La limpieza de la lengua se hace a diario, de atrás hacia delante, con un limpiador lingual o el propio cepillo y sin raspar con fuerza. Raspar hasta sangrar o usar oxidantes de forma prolongada puede irritar y favorecer la lengua vellosa.
+q: How does the hygienist teach cleaning of a coated tongue?
+= Daily, from back to front, with a tongue cleaner or toothbrush and without scraping hard
+- Once a week, scraping hard until the surface turns red
+- With daily hydrogen peroxide mouthwashes for several months
+- From front to back with a hard-bristled brush after every meal
+x: The tongue should be cleaned daily, from back to front, with a tongue cleaner or the toothbrush and without scraping hard. Scraping until it bleeds or prolonged use of oxidising agents can irritate and promote hairy tongue.
+
+@caries-pulpa|est|enfermedades/diente-fisurado/|La radiografía suele ser normal
+Q: Mujer de 50 años con un molar inferior con un empaste extenso refiere dolor agudo y breve al morder algo duro, sobre todo al soltar la mordida, y sensibilidad al frío. La radiografía periapical es normal. ¿Cuál es la sospecha principal?
+= Diente fisurado
+- Periodontitis apical
+- Hipersensibilidad dentinaria generalizada
+- Neuralgia del trigémino
+X: El dolor breve al morder y típicamente al soltar, con sensibilidad al frío y radiografía normal, es característico del diente fisurado. La periodontitis apical da dolor a la percusión de todo el diente e imagen periapical.
+q: A 50-year-old woman with a large filling in a lower molar reports sharp, brief pain when biting something hard, especially on releasing the bite, and sensitivity to cold. The periapical radiograph is normal. What is the main suspicion?
+= Cracked tooth
+- Apical periodontitis
+- Generalised dentine hypersensitivity
+- Trigeminal neuralgia
+x: Brief pain on biting, typically on release, with cold sensitivity and a normal radiograph is characteristic of a cracked tooth. Apical periodontitis causes pain on percussion of the whole tooth and a periapical image.
+
+@caries-pulpa|est|enfermedades/diente-fisurado/|abrace las cúspides
+Q: ¿Cuál es el tratamiento de elección de un diente fisurado con síntomas y pulpa sana o con pulpitis reversible?
+= Una restauración que abrace las cúspides, como un onlay o una corona
+- Una endodoncia inmediata para sellar la grieta desde dentro
+- Un tratamiento antibiótico y vigilancia del dolor
+- La extracción, porque la grieta progresará siempre
+X: Cubrir las cúspides con un onlay o una corona reparte las fuerzas y evita que la grieta se abra. La endodoncia no suelda la grieta y se reserva para la pulpitis irreversible o la necrosis; los antibióticos no sirven para este dolor.
+q: What is the treatment of choice for a symptomatic cracked tooth with a healthy pulp or reversible pulpitis?
+= A restoration that encircles the cusps, such as an onlay or a crown
+- Immediate root canal treatment to seal the crack from inside
+- Antibiotic treatment and monitoring of the pain
+- Extraction, because the crack will always progress
+x: Covering the cusps with an onlay or a crown distributes forces and stops the crack from opening. Root canal treatment does not weld the crack and is reserved for irreversible pulpitis or necrosis; antibiotics do not help this pain.
+
+@caries-pulpa|est|enfermedades/diente-fisurado/|estrecha y profunda
+Q: En un diente con sospecha de fisura y sin enfermedad periodontal, el sondaje revela una bolsa estrecha y profunda en un solo punto. ¿Qué sugiere este hallazgo?
+= Que la grieta ha llegado a la raíz y el pronóstico es malo
+- Que se trata de simples líneas de fisura del esmalte
+- Que hay una periodontitis generalizada de estadio inicial
+- Que la pulpa está sana y basta con vigilar
+X: Una bolsa estrecha y profunda localizada en un diente sin enfermedad de las encías sugiere que la fractura se extiende a la raíz, lo que empeora mucho el pronóstico. Las líneas de fisura del esmalte son superficiales y no producen bolsas.
+q: In a tooth with a suspected crack and no periodontal disease, probing reveals a narrow, deep pocket at a single site. What does this finding suggest?
+= That the crack has reached the root and the prognosis is poor
+- That these are simple enamel craze lines
+- That there is early-stage generalised periodontitis
+- That the pulp is healthy and monitoring is enough
+x: A narrow, deep isolated pocket in a tooth without gum disease suggests that the fracture extends into the root, which greatly worsens the prognosis. Enamel craze lines are superficial and do not produce pockets.
+
+@periodoncia-implantes|est|enfermedades/periodontitis-y-enfermedad-cardiovascular/|no encontró pruebas suficientes
+Q: ¿Qué concluyó la revisión Cochrane de 2022 sobre el tratamiento periodontal y los eventos cardiovasculares?
+= Que no hay pruebas suficientes de que prevenga infartos, ictus o muerte
+- Que reduce a la mitad la incidencia de infarto en dos años
+- Que sustituye al tratamiento con estatinas en la periodontitis grave
+- Que aumenta el riesgo de ictus por la bacteriemia del raspado
+X: La revisión Cochrane de Ye y colaboradores (2022) no encontró pruebas suficientes para afirmar que el tratamiento periodontal prevenga eventos cardiovasculares, con un solo ensayo pequeño y certeza muy baja. Tratar la periodontitis está justificado por sí mismo, pero no sustituye ningún tratamiento cardiovascular.
+q: What did the 2022 Cochrane review conclude about periodontal treatment and cardiovascular events?
+= That there is insufficient evidence that it prevents heart attack, stroke or death
+- That it halves the incidence of myocardial infarction within two years
+- That it replaces statin therapy in severe periodontitis
+- That it increases stroke risk through bacteraemia from scaling
+x: The Cochrane review by Ye and colleagues (2022) found insufficient evidence that periodontal treatment prevents cardiovascular events, with only one small trial and very low certainty. Treating periodontitis is justified in its own right but does not replace any cardiovascular treatment.
+
+@periodoncia-implantes|hig|enfermedades/periodontitis-y-enfermedad-cardiovascular/|sin cribado cardiovascular
+Q: Durante el mantenimiento, la higienista atiende a un fumador de 55 años con periodontitis grave que nunca se ha medido la tensión ni el colesterol. Además de reforzar la higiene interdental, ¿qué conviene recomendarle?
+= Consultar a su médico de familia para el cribado de factores de riesgo cardiovascular
+- Acudir a urgencias hospitalarias para un electrocardiograma ese mismo día
+- Tomar un antibiótico antes de cada sesión de mantenimiento
+- Esperar a terminar el tratamiento periodontal antes de cualquier valoración médica
+X: Ante una persona con periodontitis grave sin cribado cardiovascular, se recomienda derivar al médico de familia (tensión, lípidos, glucosa, riesgo). La profilaxis antibiótica se reserva para la endocarditis en pacientes de alto riesgo, no para este caso.
+q: During maintenance, the hygienist sees a 55-year-old smoker with severe periodontitis who has never had his blood pressure or cholesterol checked. Besides reinforcing interdental cleaning, what should be recommended?
+= To see his GP for screening of cardiovascular risk factors
+- To attend the hospital emergency department for an ECG the same day
+- To take an antibiotic before each maintenance session
+- To wait until periodontal treatment is finished before any medical assessment
+x: A person with severe periodontitis and no cardiovascular screening should be referred to the GP (blood pressure, lipids, glucose, risk score). Antibiotic prophylaxis is reserved for endocarditis in high-risk patients, not for this case.
+
+@mucosa-cancer|est|enfermedades/xerostomia-e-hiposalivacion/|la causa más frecuente de boca seca
+Q: ¿Qué grupo de fármacos es la causa más frecuente de boca seca?
+= Los anticolinérgicos, que bloquean la vía parasimpática de la secreción salival
+- Los betalactámicos, que alteran la microbiota de las glándulas salivales
+- Los anticoagulantes orales, que reducen el riego de las parótidas
+- Los antiácidos, que modifican el pH de la saliva estimulada
+X: La secreción salival depende de la vía parasimpática (receptores muscarínicos M3); por eso los anticolinérgicos son la causa más frecuente de boca seca. El riesgo aumenta con el número de fármacos que toma la persona.
+q: Which group of drugs is the most common cause of dry mouth?
+= Anticholinergics, which block the parasympathetic pathway of salivary secretion
+- Beta-lactams, which alter the microbiota of the salivary glands
+- Oral anticoagulants, which reduce parotid blood supply
+- Antacids, which change the pH of stimulated saliva
+x: Salivary secretion depends on the parasympathetic pathway (M3 muscarinic receptors); this is why anticholinergics are the most common cause of dry mouth. The risk increases with the number of drugs a person takes.
+
+@mucosa-cancer|est|enfermedades/xerostomia-e-hiposalivacion/|anti-Ro/SSA positivo
+Q: Mujer de 52 años con boca seca y ojos secos, cansancio, dolores articulares y parótidas aumentadas, sin fármacos nuevos. ¿Qué hallazgo apoyaría más la causa sospechada?
+= Anticuerpos anti-Ro/SSA positivos
+- Flujo salival normal en la sialometría
+- Glucemia en ayunas elevada
+- Antecedente de radioterapia cervical
+X: Ojos secos, cansancio, artralgias y parótidas aumentadas orientan a una enfermedad de Sjögren, en la que el anti-Ro/SSA positivo y la biopsia labial con infiltrado linfocitario apoyan el diagnóstico. Un flujo normal orientaría más a ansiedad o respiración oral.
+q: A 52-year-old woman has dry mouth and dry eyes, fatigue, joint pain and enlarged parotid glands, with no new medicines. Which finding would best support the suspected cause?
+= Positive anti-Ro/SSA antibodies
+- Normal salivary flow on sialometry
+- Raised fasting blood glucose
+- History of neck radiotherapy
+x: Dry eyes, fatigue, arthralgia and enlarged parotids suggest Sjögren's disease, in which positive anti-Ro/SSA and a labial biopsy with lymphocytic infiltrate support the diagnosis. Normal flow would point more to anxiety or mouth breathing.
+
+@mucosa-cancer|hig|enfermedades/xerostomia-e-hiposalivacion/|dentífrico de 5.000 ppm
+Q: Varón de 68 años con boca seca tras radioterapia de cabeza y cuello presenta caries nuevas en los cuellos de los dientes. ¿Qué medida preventiva es la que más cambia el pronóstico?
+= Flúor intensivo: dentífrico de alta concentración con receta, barniz en consulta y revisiones frecuentes
+- Caramelos con azúcar a lo largo del día para estimular la saliva
+- Enjuagues diarios con alcohol para controlar la placa
+- Revisiones dentales cada dos años si no hay dolor
+X: En la hiposalivación, proteger los dientes con flúor de alta concentración (como el dentífrico de 5.000 ppm con receta), barniz y revisiones cada 3-6 meses es lo que más cambia el pronóstico. Chupar caramelos con azúcar para «hacer saliva» es una trampa que aumenta la caries.
+q: A 68-year-old man with dry mouth after head and neck radiotherapy has new caries at the necks of his teeth. Which preventive measure most changes the prognosis?
+= Intensive fluoride: prescription high-concentration toothpaste, in-surgery varnish and frequent check-ups
+- Sugary sweets throughout the day to stimulate saliva
+- Daily alcohol-containing mouthwashes to control plaque
+- Dental check-ups every two years if there is no pain
+x: In hyposalivation, protecting the teeth with high-concentration fluoride (such as prescription 5,000 ppm toothpaste), varnish and check-ups every 3-6 months is what most changes the prognosis. Sucking sugary sweets to "make saliva" is a trap that increases caries.
+
+@cirugia-atm|est|enfermedades/infecciones-odontogenas-y-celulitis-facial/|eliminando el foco y drenando el pus
+Q: ¿Cuál es el principio fundamental del tratamiento de una infección odontógena?
+= Drenar el pus y eliminar el foco dental; el antibiótico es un complemento
+- Iniciar antibiótico y retrasar el drenaje hasta que baje la hinchazón
+- Aplicar calor local para que el absceso madure antes de tratarlo
+- Mantener antibiótico prolongado sin tocar el diente causal
+X: Todas las guías coinciden en que la infección se cura eliminando el foco y drenando el pus; el antibiótico solo complementa cuando hay extensión o afectación general. El calor local está desaconsejado porque favorece la extensión.
+q: What is the fundamental principle in treating an odontogenic infection?
+= Drain the pus and remove the dental source; antibiotics are an adjunct
+- Start antibiotics and delay drainage until the swelling goes down
+- Apply local heat so the abscess matures before treating it
+- Give prolonged antibiotics without treating the causative tooth
+x: All guidelines agree that the infection is cured by removing the source and draining the pus; antibiotics are only an adjunct when there is spread or systemic involvement. Local heat is discouraged because it favours spread.
+
+@cirugia-atm|est|enfermedades/infecciones-odontogenas-y-celulitis-facial/|los antibióticos no añaden beneficio
+Q: Hombre de 35 años con un flemón localizado en la encía de un molar con caries profunda, sin fiebre ni extensión y con buen estado general. ¿Cuál es el manejo adecuado?
+= Tratar el diente y drenar el absceso, sin antibiótico
+- Antibiótico durante dos semanas y luego valorar el diente
+- Derivación urgente al hospital para antibiótico intravenoso
+- Analgesia sola y revisión cuando desaparezca la hinchazón
+X: En el absceso localizado sin fiebre ni extensión, la guía de la ADA (2019) y la revisión Cochrane de 2024 concluyen que los antibióticos no añaden beneficio cuando se trata el diente. Sin tratar el foco, la infección vuelve.
+q: A 35-year-old man has a localised gingival abscess on a molar with deep caries, with no fever or spread and good general condition. What is the appropriate management?
+= Treat the tooth and drain the abscess, without antibiotics
+- Antibiotics for two weeks and then assess the tooth
+- Urgent hospital referral for intravenous antibiotics
+- Analgesia alone and review once the swelling has gone
+x: In a localised abscess without fever or spread, the 2019 ADA guideline and the 2024 Cochrane review conclude that antibiotics add no benefit when the tooth is treated. Without treating the source, the infection returns.
+
+@cirugia-atm|est|enfermedades/infecciones-odontogenas-y-celulitis-facial/|angina de Ludwig
+Q: Varón de 40 años con caries en molares inferiores presenta hinchazón bilateral bajo la mandíbula y la barbilla, suelo de la boca duro y elevado, babeo y voz apagada. ¿Qué cuadro sugiere y qué hacer?
+= Angina de Ludwig; urgencias hospitalarias o 112 con prioridad en la vía aérea
+- Sialoadenitis submandibular; masaje glandular y sialogogos en casa
+- Absceso vestibular; drenaje en la consulta dental al día siguiente
+- Angioedema por fármacos; antihistamínico oral y observación domiciliaria
+X: La afectación bilateral de los espacios submandibulares, sublinguales y submentonianos es la angina de Ludwig, una celulitis rápidamente progresiva que puede cerrar la vía aérea. Requiere urgencias hospitalarias o 112, asegurando primero la vía aérea.
+q: A 40-year-old man with caries in his lower molars presents with bilateral swelling under the jaw and chin, a firm raised floor of the mouth, drooling and a muffled voice. What does this suggest and what should be done?
+= Ludwig's angina; hospital emergency department or 112 with priority on the airway
+- Submandibular sialadenitis; gland massage and sialogogues at home
+- Vestibular abscess; drainage at the dental surgery the next day
+- Drug-induced angio-oedema; oral antihistamine and observation at home
+x: Bilateral involvement of the submandibular, sublingual and submental spaces is Ludwig's angina, a rapidly progressive cellulitis that can close the airway. It requires the hospital emergency department or 112, securing the airway first.
+
+@ortodoncia-infantil|est|enfermedades/anomalias-de-forma-y-tamano-de-los-dientes/|Infección de la pulpa sin caries visible
+Q: Niño de 11 años con un flemón en un incisivo lateral superior sin caries; en la cara palatina se observa un hoyo profundo. ¿Qué anomalía es más probable?
+= Dens invaginatus
+- Taurodontismo
+- Concrescencia
+- Macrodoncia generalizada
+X: El dens invaginatus es un pliegue del esmalte hacia el interior, típico del incisivo lateral superior, que deja un canal cerca de la pulpa y se presenta como infección pulpar sin caries visible. El taurodontismo afecta a molares y no produce ese hoyo.
+q: An 11-year-old boy has an abscess on an upper lateral incisor with no caries; a deep pit is visible on the palatal surface. Which anomaly is most likely?
+= Dens invaginatus
+- Taurodontism
+- Concrescence
+- Generalised macrodontia
+x: Dens invaginatus is an infolding of enamel, typical of the upper lateral incisor, that leaves a channel close to the pulp and presents as pulp infection without visible caries. Taurodontism affects molars and does not produce such a pit.
+
+@ortodoncia-infantil|est|enfermedades/anomalias-de-forma-y-tamano-de-los-dientes/|en la fusión falta uno
+Q: Ante un incisivo temporal de corona «doble», ¿qué dato clínico orienta a fusión en lugar de geminación?
+= Al contar los dientes de la arcada, falta uno
+- La corona presenta una muesca en el borde incisal
+- La radiografía muestra una sola raíz y un solo conducto
+- El diente tiene una cúspide extra en la cara palatina
+X: En la fusión se unen dos gérmenes, de modo que al contar falta un diente; en la geminación un germen intenta dividirse y el número de dientes es normal, a menudo con una sola raíz y un conducto. La cúspide palatina extra es la cúspide en garra.
+q: Faced with a primary incisor with a "double" crown, which clinical finding points to fusion rather than gemination?
+= When the teeth in the arch are counted, one is missing
+- The crown has a notch in the incisal edge
+- The radiograph shows a single root and a single canal
+- The tooth has an extra cusp on the palatal surface
+x: In fusion two tooth germs join, so one tooth is missing when counting; in gemination one germ tries to divide and the tooth count is normal, often with a single root and canal. An extra palatal cusp is a talon cusp.
+
+@cirugia-atm|est|enfermedades/bruxismo/|no debe considerarse un trastorno
+Q: Según el consenso internacional de 2018 (Lobbezoo y colaboradores), ¿cómo debe considerarse el bruxismo en personas por lo demás sanas?
+= Como una conducta que puede ser inocua, dañina o incluso protectora, no como un trastorno
+- Como una enfermedad causada por contactos oclusales prematuros
+- Como un trastorno psiquiátrico que requiere siempre medicación
+- Como un signo patognomónico de trastorno temporomandibular
+X: El consenso de 2018 establece que en personas sanas el bruxismo no debe considerarse un trastorno, sino una conducta que puede tener o no consecuencias. La teoría de la «mala mordida» no se ha confirmado.
+q: According to the 2018 international consensus (Lobbezoo and colleagues), how should bruxism be regarded in otherwise healthy people?
+= As a behaviour that may be harmless, harmful or even protective, not as a disorder
+- As a disease caused by premature occlusal contacts
+- As a psychiatric disorder that always requires medication
+- As a pathognomonic sign of temporomandibular disorder
+x: The 2018 consensus states that in healthy people bruxism should not be considered a disorder but a behaviour that may or may not have consequences. The "bad bite" theory has not been confirmed.
+
+@cirugia-atm|est|enfermedades/bruxismo/|Polisomnografía con audio y vídeo
+Q: ¿Qué prueba se requiere para un diagnóstico «definitivo» de bruxismo del sueño según los grados de certeza del consenso de 2018?
+= Polisomnografía con audio y vídeo
+- Exploración de facetas de desgaste y maseteros
+- Cuestionario respondido por la pareja
+- Ortopantomografía con registro de la ATM
+X: El bruxismo es «posible» con el autoinforme, «probable» con la exploración clínica y «definitivo» con un registro instrumental, que en el del sueño es la polisomnografía con audio y vídeo. Las facetas de desgaste solo permiten un diagnóstico probable.
+q: Which test is required for a "definite" diagnosis of sleep bruxism according to the grading system of the 2018 consensus?
+= Polysomnography with audio and video
+- Examination of wear facets and masseter muscles
+- A questionnaire completed by the bed partner
+- A panoramic radiograph with TMJ recording
+x: Bruxism is "possible" with self-report, "probable" with clinical examination and "definite" with instrumental recording, which for sleep bruxism is polysomnography with audio and video. Wear facets only allow a probable diagnosis.
+
+@cirugia-atm|est|enfermedades/bruxismo/|valorar estudio del sueño
+Q: Varón de 47 años, obeso e hipertenso, consulta por rechinar nocturno; su pareja refiere ronquido fuerte con pausas respiratorias y él tiene somnolencia diurna. ¿Qué conviene antes de indicar una férula superior?
+= Derivar al médico de familia para valorar un estudio del sueño por posible apnea
+- Ajustar la oclusión tallando los contactos prematuros
+- Prescribir una férula blanda de farmacia y revisar en un año
+- Iniciar toxina botulínica en maseteros como primera opción
+X: Ronquido con pausas y somnolencia diurna obligan a descartar apnea obstructiva del sueño; una férula que cubre solo la arcada superior podría empeorar la respiración en algunos casos. El tallado oclusal es irreversible y no elimina el bruxismo.
+q: A 47-year-old obese, hypertensive man consults about night-time grinding; his partner reports loud snoring with breathing pauses and he has daytime sleepiness. What should be done before prescribing an upper splint?
+= Refer to the GP to consider a sleep study for possible apnoea
+- Adjust the occlusion by grinding down premature contacts
+- Prescribe a soft over-the-counter splint and review in a year
+- Start botulinum toxin in the masseters as first-line treatment
+x: Snoring with pauses and daytime sleepiness require obstructive sleep apnoea to be ruled out; a splint covering only the upper arch could worsen breathing in some cases. Occlusal grinding is irreversible and does not eliminate bruxism.
+
+@salud-general-urgencias|est|boca-y-salud-general/hepatopatias-y-trastornos-de-la-coagulacion-en-odontologia/|no predice bien el sangrado
+Q: En una persona con cirrosis que va a someterse a una extracción simple, ¿qué afirmación sobre el INR es correcta?
+= Un INR alto no predice bien el sangrado; importan más las plaquetas y el fibrinógeno
+- Un INR alto obliga siempre a corregirlo con plasma antes de la extracción
+- Un INR normal descarta cualquier riesgo de sangrado en la cirrosis
+- El INR es el único parámetro que debe solicitarse antes de extraer
+X: En la cirrosis la hemostasia está reequilibrada: el INR alto no predice bien el sangrado ni se corrige de forma útil con plasma. Influyen más las plaquetas bajas, el fibrinógeno y la fibrinólisis aumentada.
+q: In a person with cirrhosis about to undergo a simple extraction, which statement about the INR is correct?
+= A high INR does not predict bleeding well; platelets and fibrinogen matter more
+- A high INR must always be corrected with plasma before the extraction
+- A normal INR rules out any bleeding risk in cirrhosis
+- The INR is the only parameter to request before an extraction
+x: In cirrhosis haemostasis is rebalanced: a high INR does not predict bleeding well and is not usefully corrected with plasma. Low platelets, fibrinogen and increased fibrinolysis matter more.
+
+@salud-general-urgencias|est|boca-y-salud-general/hepatopatias-y-trastornos-de-la-coagulacion-en-odontologia/|espacio pterigomandibular
+Q: Varón de 28 años con hemofilia A grave necesita tratamiento en un molar inferior. ¿Por qué hay que planificar con cuidado la anestesia troncular del nervio dentario inferior?
+= Puede producir un hematoma en el espacio pterigomandibular que comprometa la vía aérea
+- Provoca con frecuencia una parálisis facial permanente en la hemofilia
+- La articaína está contraindicada en todos los trastornos de la coagulación
+- Desencadena una encefalopatía por acumulación del anestésico
+X: En hemofilia grave o moderada, el bloqueo troncular puede causar un hematoma pterigomandibular que comprometa la vía aérea; se hace con cobertura de factor o se sustituye por técnicas infiltrativas, intraligamentosas o con articaína. La encefalopatía preocupa con opioides y benzodiacepinas en la cirrosis.
+q: A 28-year-old man with severe haemophilia A needs treatment on a lower molar. Why must an inferior alveolar nerve block be carefully planned?
+= It can cause a haematoma in the pterygomandibular space that compromises the airway
+- It frequently causes permanent facial palsy in haemophilia
+- Articaine is contraindicated in all clotting disorders
+- It triggers encephalopathy through accumulation of the anaesthetic
+x: In severe or moderate haemophilia, a nerve block can cause a pterygomandibular haematoma that compromises the airway; it is done with factor cover or replaced by infiltration, intraligamentary techniques or articaine. Encephalopathy is a concern with opioids and benzodiazepines in cirrhosis.
+
+@salud-general-urgencias|hig|boca-y-salud-general/hepatopatias-y-trastornos-de-la-coagulacion-en-odontologia/|evitar extracciones
+Q: ¿Cuál es la principal aportación del higienista dental en personas con hemofilia, enfermedad de von Willebrand o cirrosis?
+= La prevención y el control de la placa, para reducir el sangrado y evitar extracciones
+- La retirada de los concentrados de factor antes de cada limpieza
+- La indicación de ibuprofeno tras las tartrectomías para el dolor
+- La corrección del INR con plasma antes de la instrucción de higiene
+X: La prevención es crucial para evitar extracciones: las tartrectomías y la instrucción de higiene reducen la inflamación y, con ella, el sangrado. Los AINE deben evitarse y no se modifican los tratamientos sin indicación del especialista.
+q: What is the main contribution of the dental hygienist in people with haemophilia, von Willebrand disease or cirrhosis?
+= Prevention and plaque control, to reduce bleeding and avoid extractions
+- Withdrawing factor concentrates before each cleaning session
+- Recommending ibuprofen for pain after scaling
+- Correcting the INR with plasma before oral hygiene instruction
+x: Prevention is crucial to avoid extractions: scaling and hygiene instruction reduce inflammation and, with it, bleeding. NSAIDs should be avoided and treatments are not changed without the specialist's instruction.
+
+@salud-general-urgencias|est|urgencias/golpes-en-los-dientes-de-leche/|No se reimplanta
+Q: Niño de 3 años se cae en el parque y se le sale entero un incisivo central superior de leche; los padres llegan con el diente en leche. Está consciente y bien. ¿Qué se hace con el diente?
+= No se reimplanta; se guarda para comprobar que ha salido entero
+- Se reimplanta de inmediato y se feruliza dos semanas
+- Se reimplanta solo si han pasado menos de 60 minutos
+- Se conserva en suero para reimplantarlo al día siguiente
+X: Según la guía IADT de 2020, el diente de leche avulsionado no se reimplanta, porque la raíz puede dañar o contaminar el germen del permanente. Se guarda solo para enseñarlo y confirmar que salió completo.
+q: A 3-year-old boy falls in the park and a primary upper central incisor comes out whole; his parents arrive with the tooth in milk. He is conscious and well. What is done with the tooth?
+= It is not replanted; it is kept to check that it came out whole
+- It is replanted immediately and splinted for two weeks
+- It is replanted only if less than 60 minutes have passed
+- It is stored in saline to be replanted the next day
+x: According to the 2020 IADT guideline, an avulsed primary tooth is not replanted, because the root may damage or contaminate the permanent tooth germ. It is kept only to show the dentist and confirm it came out complete.
+
+@salud-general-urgencias|est|urgencias/golpes-en-los-dientes-de-leche/|Esperar a que vuelva a salir sola
+Q: Niña de 2 años tiene, tras una caída, un incisivo de leche hundido en la encía (intrusión), sin otros problemas. ¿Qué recomienda en general la guía IADT de 2020?
+= Esperar a que vuelva a salir solo, lo que suele ocurrir en unos meses
+- Extraerlo siempre el mismo día para proteger el germen
+- Tirar de él para recolocarlo en su posición original
+- Reimplantarlo tras extraerlo y ferulizarlo
+X: En la intrusión de un diente de leche, la IADT favorece esperar a la reerupción espontánea, que suele ocurrir en unos meses; la extracción se reserva para situaciones concretas. Nunca se debe tirar de un diente hundido.
+q: After a fall, a 2-year-old girl has a primary incisor pushed into the gum (intrusion), with no other problems. What does the 2020 IADT guideline generally recommend?
+= Wait for it to re-erupt on its own, which usually happens within a few months
+- Always extract it the same day to protect the tooth germ
+- Pull it back into its original position
+- Extract it, replant it and splint it
+x: For intrusion of a primary tooth, the IADT favours waiting for spontaneous re-eruption, which usually occurs within a few months; extraction is reserved for specific situations. A pushed-in tooth must never be pulled.
+
+@salud-general-urgencias|est|urgencias/golpes-en-los-dientes-de-leche/|protección de la infancia
+Q: Bebé de 8 meses que todavía no se desplaza solo acude con el frenillo del labio superior roto; el relato de los padres cambia durante la consulta. ¿Qué debe hacerse?
+= Sospechar maltrato y activar el protocolo de protección de la infancia
+- Tranquilizar a la familia, porque es una lesión habitual al aprender a andar
+- Suturar el frenillo y citar en un año sin más actuaciones
+- Indicar clorhexidina y revisión dental a los 6 años
+X: El frenillo labial roto en un bebé que no se desplaza solo, con un relato cambiante, debe hacer sospechar maltrato y activar el protocolo de protección de la infancia. Las caídas al aprender a andar ocurren en niños que ya caminan.
+q: An 8-month-old baby who is not yet mobile is brought in with a torn upper lip frenum; the parents' account changes during the consultation. What should be done?
+= Suspect abuse and activate the child protection protocol
+- Reassure the family, as this is a common injury when learning to walk
+- Suture the frenum and arrange a review in a year with no further action
+- Prescribe chlorhexidine and a dental check-up at age 6
+x: A torn lip frenum in a baby who is not yet mobile, with a changing account, should raise suspicion of abuse and trigger the child protection protocol. Falls while learning to walk occur in children who already walk.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ortopantomografia/|poco sensible para la caries interproximal
+Q: ¿Para qué hallazgo es poco fiable la ortopantomografía y conviene otra proyección?
+= La caries interproximal, para la que están las aletas de mordida
+- La relación de las muelas del juicio con el conducto dentario
+- La presencia de agenesias o dientes supernumerarios
+- La visión global de una pérdida ósea generalizada
+X: La panorámica tiene menos resolución que las intraorales y es poco sensible para la caries interproximal y la caries inicial; para ello se usan las aletas de mordida. Sí es útil para cordales, agenesias y pérdida ósea generalizada.
+q: For which finding is the panoramic radiograph unreliable, so that another projection is advisable?
+= Interproximal caries, for which bitewings are used
+- The relationship of wisdom teeth to the mandibular canal
+- The presence of missing or supernumerary teeth
+- An overall view of generalised bone loss
+x: The panoramic radiograph has lower resolution than intraoral films and is insensitive for interproximal and early caries; bitewings are used for this. It is useful for wisdom teeth, missing teeth and generalised bone loss.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ortopantomografia/|Posible calcificación de la carótida
+Q: En la ortopantomografía de un hombre de 66 años, hecha para valorar unos implantes, aparece una calcificación en el cuello junto a las vértebras C3-C4. ¿Qué actitud es la adecuada?
+= Considerarla una posible calcificación carotídea y comunicarla al médico de familia
+- Ignorarla, porque las calcificaciones en la panorámica siempre son artefactos
+- Repetir la panorámica cada mes hasta que desaparezca
+- Atribuirla a un cálculo salival y pautar sialogogos
+X: Una calcificación junto a C3-C4 puede corresponder a una calcificación de la carótida, un hallazgo casual que se comunica al médico de familia para valorarlo según el riesgo cardiovascular. No debe ignorarse ni repetirse la radiación sin indicación.
+q: On the panoramic radiograph of a 66-year-old man, taken to assess implants, a calcification appears in the neck next to the C3-C4 vertebrae. What is the appropriate approach?
+= Regard it as a possible carotid calcification and inform the GP
+- Ignore it, because calcifications on panoramic films are always artefacts
+- Repeat the panoramic radiograph every month until it disappears
+- Attribute it to a salivary stone and prescribe sialogogues
+x: A calcification next to C3-C4 may be a carotid calcification, an incidental finding to be passed on to the GP for assessment in the context of cardiovascular risk. It should not be ignored, nor should radiation be repeated without indication.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/incrustaciones-inlays-y-onlays/|cubre una o varias cúspides
+Q: ¿Qué diferencia un onlay de un inlay?
+= El onlay cubre una o varias cúspides; el inlay queda dentro de la muela entre ellas
+- El onlay se hace en boca capa a capa; el inlay se fabrica en laboratorio
+- El onlay solo se fabrica en oro; el inlay solo en cerámica
+- El onlay entra en la cámara pulpar; el inlay cubre toda la corona
+X: Ambas son restauraciones indirectas: el inlay es intracoronal, sin cubrir cúspides, y el onlay cubre una o varias cúspides. La restauración que se extiende a la cámara pulpar es la endocorona.
+q: What distinguishes an onlay from an inlay?
+= An onlay covers one or more cusps; an inlay sits within the tooth between them
+- An onlay is built up in the mouth layer by layer; an inlay is made in a laboratory
+- An onlay is only made of gold; an inlay only of ceramic
+- An onlay extends into the pulp chamber; an inlay covers the whole crown
+x: Both are indirect restorations: an inlay is intracoronal and does not cover cusps, while an onlay covers one or more cusps. The restoration that extends into the pulp chamber is the endocrown.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/incrustaciones-inlays-y-onlays/|una endocorona suelen bastar
+Q: Hombre de 42 años con un primer molar inferior recién endodonciado que ha perdido bastante tejido, pero conserva paredes para adherir. Según la Sociedad Europea de Endodoncia (2021), ¿qué opción suele bastar?
+= Proteger las cúspides con un onlay o una endocorona, sin necesidad de perno
+- Un empaste directo pequeño sin cubrir cúspides
+- Un perno metálico colado y una corona completa en todos los casos
+- Dejarlo sin restauración definitiva y vigilar
+X: La ESE (2021) recomienda proteger las cúspides de molares y premolares endodonciados con pérdida de tejido; un onlay o una endocorona suelen bastar sin perno ni corona completa. Dejar las cúspides sin proteger aumenta el riesgo de fractura.
+q: A 42-year-old man has a recently root-filled lower first molar that has lost considerable tissue but still has walls suitable for bonding. According to the European Society of Endodontology (2021), which option is usually enough?
+= Protect the cusps with an onlay or an endocrown, without the need for a post
+- A small direct filling without cusp coverage
+- A cast metal post and full crown in every case
+- Leave it without a definitive restoration and monitor
+x: The ESE (2021) recommends protecting the cusps of root-filled molars and premolars with tissue loss; an onlay or an endocrown is usually enough without a post or full crown. Leaving the cusps unprotected increases the risk of fracture.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/coronas-dentales/|técnica de Hall
+Q: Niño de 6 años, poco colaborador, con caries en un molar de leche. El odontopediatra propone la técnica de Hall. ¿En qué consiste?
+= Colocar una corona preformada de acero sin anestesia, sin quitar la caries y sin tallar
+- Extraer el molar y colocar un mantenedor de espacio fijo
+- Hacer una pulpotomía y obturar con amalgama bajo anestesia
+- Tallar el molar y cementar una corona de disilicato de litio
+X: La técnica de Hall sella la caries dentro de una corona preformada de acero, sin anestesia ni tallado; los ensayos y la revisión Cochrane de 2015 muestran menos fracasos y menos dolor que los empastes convencionales en molares temporales.
+q: A 6-year-old child, not very cooperative, has caries in a primary molar. The paediatric dentist proposes the Hall technique. What does it involve?
+= Fitting a preformed stainless steel crown without anaesthesia, caries removal or tooth preparation
+- Extracting the molar and fitting a fixed space maintainer
+- Performing a pulpotomy and restoring with amalgam under anaesthesia
+- Preparing the molar and cementing a lithium disilicate crown
+x: The Hall technique seals the caries inside a preformed stainless steel crown, without anaesthesia or preparation; trials and the 2015 Cochrane review show fewer failures and less pain than conventional fillings in primary molars.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/coronas-dentales/|el diente que hay debajo sí
+Q: Un paciente con una corona nueva cree que ya no necesita limpieza interdental en esa zona porque «la funda no se carea». ¿Qué le explica la higienista?
+= La corona no tiene caries, pero el diente de debajo sí, sobre todo en el margen donde se acumula placa
+- Tiene razón: la corona protege también la raíz frente a la caries
+- Solo necesita enjuagues con flúor, porque el hilo despega la corona
+- Debe limpiar la corona con pasta blanqueadora abrasiva para evitar manchas
+X: La placa se acumula en el margen de la corona, y el diente que queda debajo puede desarrollar caries; por eso se recomienda cepillado con dentífrico fluorado y limpieza interdental. Olvidar la higiene interdental por llevar una funda es un error frecuente.
+q: A patient with a new crown believes he no longer needs interdental cleaning there because "the cap cannot decay". What does the hygienist explain?
+= The crown cannot decay, but the tooth underneath can, especially at the margin where plaque builds up
+- He is right: the crown also protects the root from caries
+- He only needs fluoride rinses, because floss loosens the crown
+- He should clean the crown with abrasive whitening toothpaste to prevent staining
+x: Plaque accumulates at the crown margin and the underlying tooth can develop caries; brushing with fluoride toothpaste and interdental cleaning are therefore recommended. Neglecting interdental cleaning because of a crown is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/dispositivos-de-avance-mandibular/|no garantiza que la apnea esté controlada
+Q: Varón de 52 años con apnea obstructiva del sueño moderada que no tolera la CPAP lleva un dispositivo de avance mandibular ya titulado y su pareja dice que ya no ronca. ¿Cuál es el siguiente paso?
+= Un estudio del sueño de control con el dispositivo puesto, solicitado por el médico
+- Ninguno: la desaparición del ronquido confirma que la apnea está controlada
+- Sustituir el dispositivo por una férula de descarga convencional
+- Retirar el dispositivo y repetir la titulación desde cero
+X: Las guías insisten en el estudio del sueño de control, porque la desaparición del ronquido no garantiza que la apnea esté controlada. Una férula de descarga no adelanta la mandíbula y no trata la apnea.
+q: A 52-year-old man with moderate obstructive sleep apnoea who cannot tolerate CPAP uses a mandibular advancement device that has already been titrated, and his partner says he no longer snores. What is the next step?
+= A follow-up sleep study with the device in place, requested by the doctor
+- None: the disappearance of snoring confirms that the apnoea is controlled
+- Replace the device with a conventional occlusal splint
+- Remove the device and repeat the titration from scratch
+x: Guidelines stress the follow-up sleep study, because the disappearance of snoring does not guarantee that the apnoea is controlled. An occlusal splint does not advance the mandible and does not treat apnoea.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/dispositivos-de-avance-mandibular/|jabón neutro y agua fría
+Q: ¿Qué instrucciones de limpieza da la higienista a un usuario de dispositivo de avance mandibular?
+= Cepillarse los dientes antes de ponérselo y limpiar a diario el aparato con jabón neutro y agua fría, secarlo y guardarlo en estuche ventilado
+- Hervir el aparato cada noche para desinfectarlo y guardarlo húmedo en un recipiente cerrado
+- Limpiarlo solo una vez al mes con lejía diluida y dejarlo secar al sol
+- Ponérselo justo después de cenar sin cepillarse para no retrasar el sueño
+X: El aparato se cepilla a diario con jabón neutro y agua fría, se seca y se guarda en un estuche ventilado, y los dientes se cepillan antes de ponérselo. El calor puede deformar los polímeros con los que se fabrica.
+q: What cleaning instructions does the hygienist give to a mandibular advancement device user?
+= Brush the teeth before inserting it and clean the device daily with mild soap and cold water, dry it and store it in a ventilated case
+- Boil the device every night to disinfect it and store it wet in a closed container
+- Clean it only once a month with diluted bleach and leave it to dry in the sun
+- Put it in straight after dinner without brushing so as not to delay sleep
+x: The device is brushed daily with mild soap and cold water, dried and stored in a ventilated case, and the teeth are brushed before inserting it. Heat can deform the polymers it is made from.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-topicos-en-la-mucosa-oral/|lesiones sin diagnóstico
+Q: Mujer de 63 años con una úlcera en el borde de la lengua desde hace cinco semanas, sin diagnóstico, pide una pomada de corticoide porque le molesta. ¿Cuál es la actitud correcta?
+= No pautar el corticoide y derivar de forma preferente para valorar biopsia
+- Pautar clobetasol durante dos meses y revisar después
+- Pautar triamcinolona y derivar solo si no mejora en otras cinco semanas
+- Indicar un enjuague de dexametasona para tragar tras cada comida
+X: Los corticoides tópicos no deben usarse en lesiones sin diagnóstico: una úlcera que no cura en 3 semanas requiere derivación preferente para valorar biopsia, y el corticoide podría enmascarar un cáncer oral. Además, los enjuagues de corticoide se escupen, no se tragan.
+q: A 63-year-old woman with an ulcer on the border of her tongue for five weeks, without a diagnosis, asks for a steroid ointment because it is uncomfortable. What is the correct approach?
+= Do not prescribe the steroid and refer urgently to assess biopsy
+- Prescribe clobetasol for two months and review afterwards
+- Prescribe triamcinolone and refer only if no better after another five weeks
+- Prescribe a dexamethasone mouthwash to swallow after each meal
+x: Topical steroids should not be used on undiagnosed lesions: an ulcer that has not healed in 3 weeks needs urgent referral for biopsy assessment, and a steroid could mask oral cancer. Moreover, steroid mouthwashes are spat out, not swallowed.
+
+@pruebas-tratamientos-farmacos|est|farmacos/corticoides-topicos-en-la-mucosa-oral/|Seca la zona
+Q: Para que una pasta adhesiva de corticoide funcione sobre un afta, ¿cómo debe aplicarse?
+= Secar la zona, aplicar una capa fina sin frotar y no comer ni beber durante unos 30 minutos
+- Aplicar una capa gruesa sobre la mucosa húmeda y enjuagarse a continuación
+- Frotar con fuerza hasta que desaparezca y comer enseguida
+- Mezclarla con el dentífrico y cepillar la lesión con cepillo duro
+X: La saliva diluye el fármaco y la pasta no se pega a la mucosa mojada, por lo que hay que secar la zona, aplicar una capa fina sin frotar y no comer, beber ni enjuagarse unos 30 minutos. Aplicarlo sobre mucosa húmeda y comer enseguida es un error frecuente.
+q: For an adhesive corticosteroid paste to work on a mouth ulcer, how should it be applied?
+= Dry the area, apply a thin layer without rubbing and do not eat or drink for about 30 minutes
+- Apply a thick layer to the wet mucosa and rinse straight afterwards
+- Rub it in vigorously until it disappears and eat straight away
+- Mix it with toothpaste and brush the lesion with a hard toothbrush
+x: Saliva dilutes the drug and the paste does not stick to wet mucosa, so the area must be dried, a thin layer applied without rubbing, and no eating, drinking or rinsing for about 30 minutes. Applying it to wet mucosa and eating immediately is a common mistake.
+
+@guias-historia|est|guias/sociedades-cientificas-de-odontologia/|el colegio regula el ejercicio
+Q: ¿Qué diferencia a un colegio profesional de dentistas de una sociedad científica como SEPA o SEOP?
+= El colegio regula el ejercicio y la deontología; la sociedad genera y difunde conocimiento
+- El colegio publica las guías clínicas; la sociedad concede la licencia para ejercer
+- La colegiación es voluntaria; pertenecer a una sociedad científica es obligatorio
+- El colegio es un organismo de la OMS; la sociedad depende del Ministerio de Sanidad
+X: Los colegios son corporaciones de derecho público, con colegiación obligatoria para ejercer, que se ocupan de la ordenación profesional y la deontología; las sociedades científicas elaboran guías, congresos y formación. Confundirlos es un error frecuente.
+q: What distinguishes a professional college of dentists from a scientific society such as SEPA or SEOP?
+= The college regulates practice and ethics; the society generates and disseminates knowledge
+- The college publishes clinical guidelines; the society grants the licence to practise
+- College membership is voluntary; belonging to a scientific society is compulsory
+- The college is a WHO body; the society depends on the Ministry of Health
+x: Colleges are public-law corporations, with compulsory membership to practise, that deal with professional regulation and ethics; scientific societies produce guidelines, congresses and training. Confusing the two is a common error.
+
+@guias-historia|est|guias/sociedades-cientificas-de-odontologia/|no existen especialidades odontológicas oficiales
+Q: Sobre las especialidades en España, ¿qué afirmación es correcta?
+= No existen especialidades odontológicas oficiales; la cirugía oral y maxilofacial es una especialidad médica vía MIR
+- La ortodoncia y la periodoncia son especialidades odontológicas oficiales desde 2002
+- Los másteres de las sociedades científicas otorgan el título de especialista oficial
+- La cirugía oral y maxilofacial es una especialidad odontológica por vía de máster
+X: En España no hay especialidades odontológicas reconocidas por ley, a diferencia de otros países europeos; los másteres indican formación adicional. La cirugía oral y maxilofacial sí es una especialidad médica, a la que se accede por el MIR.
+q: Regarding specialties in Spain, which statement is correct?
+= There are no official dental specialties; oral and maxillofacial surgery is a medical specialty accessed through the MIR
+- Orthodontics and periodontics have been official dental specialties since 2002
+- Scientific society master's degrees confer an official specialist title
+- Oral and maxillofacial surgery is a dental specialty accessed through a master's degree
+x: Spain has no dental specialties recognised by law, unlike other European countries; master's degrees indicate additional training. Oral and maxillofacial surgery is a medical specialty, accessed through the MIR.
+
+@guias-historia|est|historia/la-anestesia-nacio-en-el-dentista/|Horace Wells
+Q: ¿Quién se hizo extraer una muela bajo óxido nitroso en Hartford en diciembre de 1844, tras ver una exhibición del «gas de la risa»?
+= Horace Wells
+- William Morton
+- Crawford Long
+- Carl Koller
+X: El dentista Horace Wells se hizo extraer una muela bajo óxido nitroso el 11 de diciembre de 1844, administrado por Gardner Colton. Morton demostró el éter en 1846 y Koller la anestesia local con cocaína en 1884.
+q: Who had a tooth extracted under nitrous oxide in Hartford in December 1844, after seeing a demonstration of "laughing gas"?
+= Horace Wells
+- William Morton
+- Crawford Long
+- Carl Koller
+x: The dentist Horace Wells had a tooth extracted under nitrous oxide on 11 December 1844, administered by Gardner Colton. Morton demonstrated ether in 1846 and Koller local anaesthesia with cocaine in 1884.
+
+@guias-historia|est|historia/la-anestesia-nacio-en-el-dentista/|nervio dentario inferior
+Q: En 1884, poco después de que Koller anestesiara el ojo con cocaína, ¿qué lograron William Halsted y Richard Hall en Nueva York?
+= Anestesiar media mandíbula inyectando cocaína junto al nervio dentario inferior
+- Sintetizar la procaína como alternativa no adictiva a la cocaína
+- Diseñar la jeringa de cartuchos de vidrio precargados
+- Introducir el cloroformo para las extracciones dentales
+X: Halsted y Hall inyectaron cocaína junto al nervio dentario inferior y anestesiaron media mandíbula, el origen del bloqueo troncular. La procaína la sintetizó Einhorn (1904-1905) y la jeringa de cartuchos la ideó Harvey Cook (1917).
+q: In 1884, shortly after Koller anaesthetised the eye with cocaine, what did William Halsted and Richard Hall achieve in New York?
+= Anaesthetising half the mandible by injecting cocaine next to the inferior alveolar nerve
+- Synthesising procaine as a non-addictive alternative to cocaine
+- Designing the pre-filled glass cartridge syringe
+- Introducing chloroform for dental extractions
+x: Halsted and Hall injected cocaine next to the inferior alveolar nerve and anaesthetised half the mandible, the origin of the nerve block. Procaine was synthesised by Einhorn (1904-1905) and the cartridge syringe was devised by Harvey Cook (1917).
+
+@guias-historia|est|personajes/willoughby-d-miller/|ácidos producidos por bacterias
+Q: ¿Qué sostiene la teoría quimioparasitaria de la caries formulada por Willoughby D. Miller?
+= Que la caries se debe a ácidos producidos por bacterias al fermentar los hidratos de carbono
+- Que la caries la causa un gusano que perfora el esmalte desde dentro
+- Que la caries es una inflamación interna del diente por desequilibrio de humores
+- Que la caries se debe exclusivamente a Streptococcus mutans, sin papel de la dieta
+X: Miller demostró, incubando dientes con saliva y pan o azúcar, que se formaba ácido (sobre todo láctico) que descalcificaba el esmalte. Él pensaba que cualquier bacteria productora de ácido podía causar caries; el protagonismo de S. mutans se identificó después.
+q: What does the chemo-parasitic theory of caries put forward by Willoughby D. Miller state?
+= That caries is due to acids produced by bacteria fermenting carbohydrates
+- That caries is caused by a worm boring through the enamel from inside
+- That caries is an internal inflammation of the tooth due to an imbalance of humours
+- That caries is caused exclusively by Streptococcus mutans, with no role for diet
+x: By incubating teeth with saliva and bread or sugar, Miller showed that acid (mainly lactic acid) formed and decalcified the enamel. He believed any acid-producing bacterium could cause caries; the role of S. mutans was identified later.
+
+@guias-historia|est|personajes/willoughby-d-miller/|foco de infección
+Q: ¿Qué consecuencia negativa tuvo el uso que otros autores hicieron del artículo de Miller sobre la boca como «foco de infección»?
+= Se justificaron miles de extracciones de dientes sanos o tratables y se rechazó la endodoncia
+- Se abandonó durante décadas el uso del flúor en la prevención de la caries
+- Se prohibió la anestesia local en las consultas dentales europeas
+- Se dejaron de usar los antisépticos en la higiene oral
+X: William Hunter y otros llevaron al extremo la idea de la infección focal y atribuyeron a los dientes enfermedades diversas, lo que llevó a extraer dientes sanos o tratables y a rechazar la endodoncia. La teoría se abandonó a mediados del siglo XX por falta de pruebas.
+q: What negative consequence followed from the way other authors used Miller's paper on the mouth as a "focus of infection"?
+= Thousands of extractions of healthy or treatable teeth were justified and root canal treatment was rejected
+- The use of fluoride for caries prevention was abandoned for decades
+- Local anaesthesia was banned in European dental surgeries
+- Antiseptics stopped being used in oral hygiene
+x: William Hunter and others took the idea of focal infection to extremes and blamed the teeth for various diseases, leading to extraction of healthy or treatable teeth and rejection of root canal treatment. The theory was abandoned in the mid-20th century for lack of evidence.

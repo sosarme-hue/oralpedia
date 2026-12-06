@@ -1,0 +1,700 @@
+@boca-higiene|est|boca-y-salud/la-mucosa-oral/|Encía adherida y paladar duro
+Q: ¿Qué tipo de mucosa oral reviste la encía adherida y el paladar duro?
+= Mucosa masticatoria, queratinizada y unida al hueso
+- Mucosa de revestimiento, no queratinizada y móvil
+- Mucosa especializada, con papilas y botones gustativos
+- Mucosa de transición, como el bermellón del labio
+X: La mucosa masticatoria (encía adherida y paladar duro) está queratinizada y forma un mucoperiostio firme que resiste el roce de la comida. La de revestimiento, no queratinizada y móvil, cubre mejillas, labios, suelo de la boca y paladar blando.
+q: Which type of oral mucosa lines the attached gingiva and the hard palate?
+= Masticatory mucosa, keratinised and bound to bone
+- Lining mucosa, non-keratinised and mobile
+- Specialised mucosa, with papillae and taste buds
+- Transitional mucosa, such as the vermilion of the lip
+x: Masticatory mucosa (attached gingiva and hard palate) is keratinised and forms a firm mucoperiosteum that withstands friction from food. Lining mucosa, non-keratinised and mobile, covers the cheeks, lips, floor of the mouth and soft palate.
+
+@boca-higiene|est|boca-y-salud/la-mucosa-oral/|desaparece al estirar la mucosa
+Q: Mujer de 45 años de piel oscura consulta por un velo blanco-grisáceo en ambas mejillas, asintomático, que desaparece al estirar la mucosa. ¿Cuál es la actitud más adecuada?
+= Tranquilizar: es un leucoedema, una variante benigna
+- Derivar por vía rápida por sospecha de leucoplasia
+- Pautar un antifúngico tópico por candidiasis
+- Solicitar biopsia por posible liquen plano oral
+X: El leucoedema es un velo blanco-grisáceo, más visible en piel oscura, que desaparece al estirar la mucosa; es benigno y no precisa derivación. La leucoplasia, en cambio, no se desprende ni desaparece y no tiene otra causa.
+q: A 45-year-old woman with dark skin presents with an asymptomatic greyish-white veil on both cheeks that disappears when the mucosa is stretched. What is the most appropriate approach?
+= Reassure: it is leukoedema, a benign variant
+- Refer urgently for suspected leukoplakia
+- Prescribe a topical antifungal for candidiasis
+- Request a biopsy for possible oral lichen planus
+x: Leukoedema is a greyish-white veil, more visible in dark skin, that disappears when the mucosa is stretched; it is benign and needs no referral. Leukoplakia, by contrast, does not rub off or disappear and has no other cause.
+
+@boca-higiene|hig|boca-y-salud/la-mucosa-oral/|Vía rápida de sospecha de cáncer
+Q: Durante una limpieza, la higienista observa en un hombre fumador de 62 años una úlcera indolora e indurada en el borde lateral de la lengua que, según el paciente, lleva más de un mes. ¿Qué debe hacerse?
+= Derivar por vía rápida de sospecha de cáncer
+- Revisarla en la próxima limpieza dentro de seis meses
+- Recomendar un colutorio y volver a valorarla en tres meses
+- Tranquilizar, porque el cáncer oral inicial suele doler
+X: Toda úlcera, mancha o bulto que no cura en 3 semanas, o una lesión indurada, debe derivarse por vía rápida de sospecha de cáncer. El cáncer oral inicial suele ser indoloro, por lo que la ausencia de dolor no tranquiliza.
+q: During a scale and polish, the hygienist notices a painless, indurated ulcer on the lateral border of the tongue in a 62-year-old male smoker, who says it has been present for over a month. What should be done?
+= Refer via the urgent suspected cancer pathway
+- Review it at the next clean in six months
+- Recommend a mouthwash and reassess in three months
+- Reassure him, because early oral cancer is usually painful
+x: Any ulcer, patch or lump that has not healed in 3 weeks, or an indurated lesion, should be referred via the urgent suspected cancer pathway. Early oral cancer is usually painless, so the absence of pain is not reassuring.
+
+@boca-higiene|hig|higiene-bucodental/irrigadores-bucales/|Cepillos interdentales como primera opción
+Q: Según la guía S3 de la EFP (2020), ¿qué lugar ocupa el irrigador bucal en la limpieza interdental?
+= Alternativa a considerar si los cepillos interdentales no son viables
+- Primera opción en todos los pacientes con espacios interdentales
+- Sustituto del cepillado en personas con poca destreza
+- Método desaconsejado por falta de cualquier evidencia
+X: La guía S3 de la EFP sitúa los cepillos interdentales como primera opción donde quepan; si no son viables pueden considerarse otros dispositivos, como los irrigadores. El irrigador complementa el cepillado y nunca lo sustituye.
+q: According to the EFP S3 guideline (2020), what is the place of the oral irrigator in interdental cleaning?
+= An alternative to consider when interdental brushes are not feasible
+- The first choice for all patients with interdental spaces
+- A substitute for toothbrushing in people with poor dexterity
+- A method advised against owing to a complete lack of evidence
+x: The EFP S3 guideline places interdental brushes as first choice where they fit; if they are not feasible, other devices such as oral irrigators may be considered. The irrigator complements toothbrushing and never replaces it.
+
+@boca-higiene|hig|higiene-bucodental/irrigadores-bucales/|riesgo de aspiración
+Q: Una auxiliar de una residencia pregunta si puede usar un irrigador bucal en un residente dependiente con dificultad para tragar. ¿Qué se le debe responder?
+= Está desaconsejado por el riesgo de aspiración
+- Es la técnica de elección porque no requiere destreza
+- Puede usarse a presión máxima para acortar la sesión
+- Es adecuado si se añade clorhexidina al depósito
+X: En personas dependientes con problemas para tragar el irrigador se desaconseja por riesgo de aspiración; se prefieren otras técnicas con la orientación de enfermería. Aunque facilita la higiene cuando hay poca destreza, la disfagia lo contraindica.
+q: A care assistant in a nursing home asks whether she may use an oral irrigator for a dependent resident who has difficulty swallowing. What should she be told?
+= It is not advised because of the risk of aspiration
+- It is the technique of choice because it requires no dexterity
+- It can be used at maximum pressure to shorten the session
+- It is suitable if chlorhexidine is added to the reservoir
+x: In dependent people with swallowing problems the irrigator is not advised because of the risk of aspiration; other techniques are preferred with guidance from nursing staff. Although it helps when dexterity is poor, dysphagia rules it out.
+
+@boca-higiene|hig|higiene-bucodental/irrigadores-bucales/|Empieza con la presión más baja
+Q: ¿Cuál de estas instrucciones sobre el uso del irrigador bucal es correcta?
+= Empezar con la presión más baja y subirla en días sucesivos
+- Usar la presión máxima desde el primer día para arrastrar más placa
+- Dirigir el chorro con fuerza hacia las bolsas profundas o con pus
+- Sustituir con él el cepillado nocturno para no arrastrar el flúor
+X: Se aconseja empezar con la presión más baja y subirla hasta un nivel cómodo, dirigiendo el chorro a unos 90 grados siguiendo la encía. La presión excesiva o dirigirlo a una bolsa profunda o un absceso puede lesionar la encía.
+q: Which of these instructions on using an oral irrigator is correct?
+= Start at the lowest pressure and increase it over successive days
+- Use maximum pressure from the first day to remove more plaque
+- Aim the jet forcefully at deep or suppurating pockets
+- Use it instead of night-time brushing so as not to wash away fluoride
+x: Users should start at the lowest pressure and increase it to a comfortable level, aiming the jet at about 90 degrees along the gum line. Excessive pressure or aiming it at a deep pocket or abscess can injure the gingiva.
+
+@salud-general-urgencias|hig|sintomas/mal-aliento/|saburra lingual
+Q: En la mayor serie de pacientes con mal aliento atendidos en una consulta especializada, ¿cuál fue la causa aislada más frecuente?
+= La saburra del tercio posterior de la lengua
+- El reflujo gastroesofágico
+- Las amígdalas con cálculos
+- Las enfermedades metabólicas generales
+X: En la serie de Lovaina, unas tres de cada cuatro personas tenían una causa en la boca y la saburra lingual fue la causa aislada más frecuente; por eso se enseña la limpieza del dorso de la lengua. El reflujo, aunque se cita a menudo, es una causa aislada poco frecuente.
+q: In the largest series of patients with bad breath seen at a specialist clinic, what was the most common single cause?
+= Coating on the posterior third of the tongue
+- Gastro-oesophageal reflux
+- Tonsil stones
+- Systemic metabolic diseases
+x: In the Leuven series about three in four people had an oral cause, and tongue coating was the most common single cause; hence tongue cleaning is taught. Reflux, although often mentioned, is an uncommon isolated cause.
+
+@salud-general-urgencias|est|sintomas/mal-aliento/|posible cetoacidosis diabética
+Q: Joven de 19 años con diabetes tipo 1 acude por aliento afrutado, sed intensa, orina abundante, vómitos y somnolencia. ¿Cuál es la actitud correcta?
+= Remitir a urgencias el mismo día por posible cetoacidosis diabética
+- Citarlo con el higienista para limpieza de la lengua
+- Recomendar un colutorio de clorhexidina y revisar en dos semanas
+- Derivar al otorrinolaringólogo por posible origen amigdalar
+X: El aliento afrutado con sed, orina abundante, vómitos, respiración rápida o somnolencia sugiere cetoacidosis diabética y requiere urgencias el mismo día. No es una halitosis de origen oral que se corrija con higiene.
+q: A 19-year-old with type 1 diabetes presents with fruity breath, intense thirst, polyuria, vomiting and drowsiness. What is the correct course of action?
+= Send to the emergency department the same day for possible diabetic ketoacidosis
+- Book him with the hygienist for tongue cleaning
+- Recommend a chlorhexidine mouthwash and review in two weeks
+- Refer to ENT for a possible tonsillar origin
+x: Fruity breath with thirst, polyuria, vomiting, rapid breathing or drowsiness suggests diabetic ketoacidosis and requires same-day emergency care. It is not an oral halitosis that can be corrected with hygiene.
+
+@salud-general-urgencias|hig|sintomas/mal-aliento/|enmascaran
+Q: Un paciente con mal aliento pregunta si basta con usar a diario un colutorio con cloruro de cetilpiridinio. ¿Qué información es correcta?
+= Reduce los compuestos sulfurados durante horas, pero enmascara el problema si no se trata la causa
+- Elimina de forma definitiva la causa del mal aliento en pocos días
+- Sustituye la limpieza de la lengua y la limpieza interdental
+- Debe combinarse con antibióticos para tratar la causa bacteriana
+X: Los colutorios con clorhexidina, cetilpiridinio o zinc reducen los compuestos sulfurados durante horas, pero enmascaran el problema si no se trata la causa (lengua, encías, caries). Los antibióticos por cuenta propia no tratan la causa y generan resistencias.
+q: A patient with bad breath asks whether daily use of a cetylpyridinium chloride mouthwash is enough. Which information is correct?
+= It reduces volatile sulphur compounds for hours but masks the problem if the cause is not treated
+- It permanently eliminates the cause of bad breath within a few days
+- It replaces tongue cleaning and interdental cleaning
+- It should be combined with antibiotics to treat the bacterial cause
+x: Mouthwashes containing chlorhexidine, cetylpyridinium or zinc reduce sulphur compounds for hours but mask the problem if the cause (tongue, gums, caries) is not treated. Self-prescribed antibiotics do not treat the cause and promote resistance.
+
+@caries-pulpa|hig|enfermedades/caries-de-la-primera-infancia/|grano de arroz
+Q: ¿Qué cantidad de dentífrico de 1.000 ppm de flúor se recomienda para un niño menor de 2 años según la EAPD (2019)?
+= La cantidad de un grano de arroz
+- La cantidad de un guisante
+- Una tira que cubra todo el cabezal
+- Ninguna, el flúor se evita hasta los 3 años
+X: La EAPD recomienda dentífrico de 1.000 ppm desde el primer diente, con la cantidad de un grano de arroz en menores de 2 años y de un guisante de 2 a 6 años, escupiendo sin enjuagar. Retrasar el flúor es un mito.
+q: What amount of 1,000 ppm fluoride toothpaste is recommended for a child under 2 years according to the EAPD (2019)?
+= A smear the size of a grain of rice
+- A pea-sized amount
+- A strip covering the whole brush head
+- None, as fluoride should be avoided until age 3
+x: The EAPD recommends 1,000 ppm toothpaste from the first tooth, a rice-grain amount under 2 years and a pea-sized amount from 2 to 6 years, spitting without rinsing. Delaying fluoride is a myth.
+
+@caries-pulpa|hig|enfermedades/caries-de-la-primera-infancia/|Manchas blancas o caries sin dolor
+Q: En la revisión del niño sano, la enfermera levanta el labio de una niña de 2 años y ve manchas blancas mates junto a la encía de los incisivos superiores. La niña come y duerme bien. ¿Qué es lo más adecuado?
+= Derivar al dentista de forma normal, con consejo y barniz de flúor si está disponible
+- Remitir a urgencias hospitalarias el mismo día
+- Esperar a la erupción de los dientes permanentes
+- Recomendar suspender el dentífrico fluorado
+X: Las manchas blancas mates junto a la encía son la fase inicial de la caries de la primera infancia; sin dolor se derivan al dentista de forma normal, con consejo y barniz. Las urgencias se reservan para hinchazón que se extiende, fiebre o rechazo a beber.
+q: At a well-child check, the nurse lifts the lip of a 2-year-old girl and sees chalky white spots next to the gum on the upper incisors. She is eating and sleeping well. What is most appropriate?
+= Routine referral to the dentist, with advice and fluoride varnish if available
+- Same-day referral to hospital emergency services
+- Wait for the permanent teeth to erupt
+- Advise stopping fluoride toothpaste
+x: Chalky white spots near the gum are the initial stage of early childhood caries; without pain they are referred routinely to the dentist with advice and varnish. Emergency care is for spreading swelling, fever or refusal to drink.
+
+@caries-pulpa|est|enfermedades/caries-de-la-primera-infancia/|Sin anestesia ni torno
+Q: Niño de 4 años poco colaborador con caries en un molar temporal sin afectación pulpar. ¿Qué técnica permite restaurarlo sin anestesia ni torno?
+= Corona de acero preformada con técnica de Hall
+- Pulpotomía con corona de acero convencional
+- Empaste de composite tras tallado convencional
+- Extracción y mantenedor de espacio
+X: La técnica de Hall cementa una corona de acero preformada sin anestesia ni torno en molares temporales con caries sin afectación pulpar, con menos fracasos que los empastes convencionales a 5 años. La pulpotomía se reserva para la afectación pulpar.
+q: A 4-year-old with poor cooperation has caries in a primary molar without pulpal involvement. Which technique allows it to be restored without local anaesthesia or drilling?
+= Preformed metal crown using the Hall technique
+- Pulpotomy with a conventional stainless steel crown
+- Composite filling after conventional preparation
+- Extraction and a space maintainer
+x: The Hall technique cements a preformed metal crown without anaesthesia or drilling on primary molars with caries and no pulpal involvement, with fewer failures than conventional fillings at 5 years. Pulpotomy is reserved for pulpal involvement.
+
+@caries-pulpa|est|enfermedades/diente-endodonciado-que-vuelve-a-doler/|bolsa estrecha profunda
+Q: Hombre de 55 años con un premolar endodonciado y restaurado con poste que refiere dolor al morder. Al sondaje se encuentra una bolsa estrecha y profunda aislada con una fístula cerca del cuello del diente. ¿Qué diagnóstico es más probable?
+= Fractura radicular vertical
+- Dolor posoperatorio normal tras la endodoncia
+- Sinusitis maxilar de origen odontógeno
+- Dolor miofascial masticatorio
+X: Una bolsa estrecha y profunda aislada, con fístula cerca del cuello en un diente con poste, sugiere fractura radicular vertical, que suele requerir extracción. El dolor posoperatorio normal ocurre en los primeros días y va a menos.
+q: A 55-year-old man with a root-filled premolar restored with a post reports pain on biting. Probing reveals an isolated narrow, deep pocket with a sinus tract near the neck of the tooth. What is the most likely diagnosis?
+= Vertical root fracture
+- Normal post-operative pain after root canal treatment
+- Odontogenic maxillary sinusitis
+- Myofascial masticatory pain
+x: An isolated narrow, deep pocket with a sinus tract near the neck of a tooth with a post suggests a vertical root fracture, which usually requires extraction. Normal post-operative pain occurs in the first few days and subsides.
+
+@caries-pulpa|est|enfermedades/diente-endodonciado-que-vuelve-a-doler/|Primera opción cuando se puede acceder
+Q: Ante una periodontitis apical persistente en un diente endodonciado cuyos conductos son accesibles y cuya restauración lo permite, ¿cuál es la primera opción terapéutica?
+= Retratamiento endodóntico
+- Cirugía apical directamente
+- Antibiótico oral prolongado
+- Extracción y colocación de un implante
+X: El retratamiento es la primera opción cuando se puede acceder a los conductos; la cirugía apical se reserva para postes o coronas difíciles de retirar, retratamientos fallidos o sospecha de infección extrarradicular. El antibiótico no cura una periodontitis apical persistente.
+q: For persistent apical periodontitis in a root-filled tooth whose canals are accessible and whose restoration allows it, what is the first treatment option?
+= Non-surgical root canal retreatment
+- Apical surgery straight away
+- A prolonged course of oral antibiotics
+- Extraction and placement of an implant
+x: Retreatment is the first option when the canals can be accessed; apical surgery is reserved for posts or crowns that are hard to remove, failed retreatment or suspected extraradicular infection. Antibiotics do not cure persistent apical periodontitis.
+
+@caries-pulpa|est|enfermedades/diente-endodonciado-que-vuelve-a-doler/|sin causa visible, a menudo quemante
+Q: Mujer de 50 años con dolor continuo y quemante desde hace 5 meses en un molar endodonciado. La exploración, la radiografía y la tomografía no muestran causa dental. ¿Qué actitud es la más adecuada?
+= Orientarlo como dolor orofacial y derivar a una unidad especializada
+- Repetir la endodoncia para asegurar la curación
+- Extraer el diente para eliminar el foco del dolor
+- Pautar ciclos repetidos de antibiótico
+X: Un dolor continuo de más de 3 meses, quemante y sin causa visible sugiere un dolor dentoalveolar persistente; se trata como dolor orofacial. Repetir tratamientos en el diente o extraerlo no suele mejorar este dolor y puede empeorarlo.
+q: A 50-year-old woman has had continuous burning pain for 5 months in a root-filled molar. Examination, radiographs and cone beam CT show no dental cause. What is the most appropriate approach?
+= Manage it as orofacial pain and refer to a specialist unit
+- Repeat the root canal treatment to ensure healing
+- Extract the tooth to remove the source of pain
+- Prescribe repeated courses of antibiotics
+x: Continuous burning pain for more than 3 months with no visible cause suggests persistent dentoalveolar pain and is managed as orofacial pain. Repeating treatment on the tooth or extracting it usually does not help and may make it worse.
+
+@mucosa-cancer|est|enfermedades/eritema-multiforme-oral/|costras hemorrágicas
+Q: Hombre de 28 años que, dos semanas después de un herpes labial, presenta de forma brusca erosiones extensas en mejillas y lengua, costras hemorrágicas gruesas en los labios y lesiones en diana en el dorso de las manos. ¿Cuál es el diagnóstico más probable?
+= Eritema multiforme desencadenado por el herpes
+- Gingivoestomatitis herpética primaria
+- Pénfigo vulgar
+- Liquen plano oral erosivo
+X: El comienzo brusco, las costras labiales hemorrágicas y las lesiones en diana tras un herpes 1-3 semanas antes son típicos del eritema multiforme. La gingivoestomatitis herpética primaria afecta sobre todo a niños, con fiebre y encía muy afectada; el pénfigo tiene curso crónico.
+q: A 28-year-old man, two weeks after a cold sore, suddenly develops extensive erosions on the cheeks and tongue, thick haemorrhagic crusts on the lips and target lesions on the backs of the hands. What is the most likely diagnosis?
+= Herpes-triggered erythema multiforme
+- Primary herpetic gingivostomatitis
+- Pemphigus vulgaris
+- Erosive oral lichen planus
+x: Abrupt onset, haemorrhagic lip crusts and target lesions 1-3 weeks after a herpes episode are typical of erythema multiforme. Primary herpetic gingivostomatitis mainly affects children, with fever and marked gingival involvement; pemphigus has a chronic course.
+
+@mucosa-cancer|est|enfermedades/eritema-multiforme-oral/|pauta continua
+Q: En una paciente con eritema multiforme recurrente asociado al herpes, ¿qué papel tienen los antivirales?
+= En pauta continua durante al menos 6 meses reducen las recaídas
+- Administrados en el brote establecido lo curan en pocos días
+- No tienen ningún papel porque la causa es bacteriana
+- Solo se usan asociados a antibióticos de amplio espectro
+X: En el eritema multiforme recurrente, los antivirales en pauta continua durante al menos 6 meses reducen el número de brotes en muchas personas. Darlos cuando el brote ya está en marcha no lo acorta claramente, porque es una reacción inmunitaria y no una infección activa.
+q: In a patient with recurrent herpes-associated erythema multiforme, what role do antivirals play?
+= Given continuously for at least 6 months, they reduce recurrences
+- Given during an established flare, they cure it within days
+- They have no role because the cause is bacterial
+- They are only used together with broad-spectrum antibiotics
+x: In recurrent erythema multiforme, continuous antivirals for at least 6 months reduce the number of flares in many people. Starting them once a flare is under way does not clearly shorten it, because it is an immune reaction rather than an active infection.
+
+@mucosa-cancer|est|enfermedades/eritema-multiforme-oral/|sospecha de SSJ/NET
+Q: Mujer de 40 años que, tras empezar un anticonvulsivo nuevo, presenta erosiones orales, máculas oscuras y ampollas en el tronco con despegamiento de la piel y mal estado general. ¿Qué debe hacerse?
+= Remitir a urgencias hospitalarias por sospecha de síndrome de Stevens-Johnson o NET
+- Tratar como eritema multiforme menor con corticoide tópico
+- Pautar un antiviral oral y revisar en una semana
+- Derivar a dermatología de forma preferente para biopsia
+X: Un fármaco nuevo con máculas oscuras, ampollas en el tronco y despegamiento de la piel sugiere SSJ/NET, una urgencia hospitalaria con mortalidad apreciable. El eritema multiforme, en cambio, se asocia a infecciones y predomina en extremidades.
+q: A 40-year-old woman who has recently started a new anticonvulsant presents with oral erosions, dark macules and blisters on the trunk with skin detachment, and is generally unwell. What should be done?
+= Send to hospital emergency services for suspected Stevens-Johnson syndrome or TEN
+- Treat as erythema multiforme minor with a topical corticosteroid
+- Prescribe an oral antiviral and review in a week
+- Refer to dermatology on a priority basis for biopsy
+x: A new drug with dark macules, truncal blisters and skin detachment suggests SJS/TEN, a hospital emergency with appreciable mortality. Erythema multiforme, by contrast, is associated with infections and predominates on the limbs.
+
+@mucosa-cancer|est|enfermedades/cancer-de-labio/|vía de sospecha de cáncer
+Q: Agricultor de 68 años con una costra en el bermellón del labio inferior que se cae, sangra un poco y vuelve a formarse desde hace dos meses. Al palparla entre dos dedos está endurecida. ¿Qué es lo más adecuado?
+= Derivar a cirugía oral y maxilofacial o dermatología por vía de sospecha de cáncer para biopsia
+- Pautar una crema con corticoide y revisar en tres meses
+- Tratarlo como un herpes labial con un antiviral tópico
+- Tranquilizar porque es una queilitis por sequedad
+X: Una costra, úlcera o mancha del labio que no cura en 3 semanas, sobre todo si está indurada, debe derivarse por vía de sospecha de cáncer para valorar biopsia. No deben aplicarse corticoides sobre una lesión sin diagnóstico, y un herpes cura en 7-10 días.
+q: A 68-year-old farmer has had a crust on the vermilion of the lower lip for two months that falls off, bleeds slightly and re-forms. When palpated between two fingers it feels hard. What is most appropriate?
+= Refer to oral and maxillofacial surgery or dermatology via the suspected cancer pathway for biopsy
+- Prescribe a corticosteroid cream and review in three months
+- Treat it as a cold sore with a topical antiviral
+- Reassure him that it is cheilitis due to dryness
+x: A crust, ulcer or patch on the lip that has not healed in 3 weeks, especially if indurated, should be referred via the suspected cancer pathway for biopsy. Corticosteroids should not be applied to an undiagnosed lesion, and a cold sore heals in 7-10 days.
+
+@mucosa-cancer|est|enfermedades/cancer-de-labio/|queilitis actínica
+Q: ¿Qué trastorno potencialmente maligno precede con frecuencia, durante años, al carcinoma escamoso del bermellón?
+= La queilitis actínica por exposición solar acumulada
+- La queilitis angular de las comisuras
+- El mucocele del labio inferior
+- El herpes labial recurrente
+X: La queilitis actínica (labio seco, pálido o moteado, con límite borroso con la piel) es un trastorno oral potencialmente maligno según la OMS y puede mostrar displasia. El herpes labial recurrente no es precursor y cura en 7-10 días.
+q: Which potentially malignant disorder often precedes squamous cell carcinoma of the vermilion by several years?
+= Actinic cheilitis due to cumulative sun exposure
+- Angular cheilitis at the corners of the mouth
+- A mucocele of the lower lip
+- Recurrent herpes labialis
+x: Actinic cheilitis (a dry, pale or mottled lip with a blurred border with the skin) is classed by the WHO as an oral potentially malignant disorder and may show dysplasia. Recurrent herpes labialis is not a precursor and heals in 7-10 days.
+
+@mucosa-cancer|est|enfermedades/cancer-de-labio/|hidroclorotiazida
+Q: Un hombre hipertenso de 70 años, que trabaja al aire libre, toma un diurético que se ha asociado a mayor riesgo de cáncer de labio. ¿De qué fármaco se trata y qué se le debe aconsejar?
+= Hidroclorotiazida; no suspenderla por su cuenta y protegerse del sol
+- Hidroclorotiazida; suspenderla de inmediato sin consultar
+- Furosemida; cambiarla por otro diurético sin más
+- Espironolactona; no requiere ninguna medida especial
+X: La hidroclorotiazida, fotosensibilizante, se ha asociado en estudios daneses a más cáncer de labio con dosis acumuladas altas. No hay que suspenderla por cuenta propia: se comenta con el médico y se refuerza la protección solar labial.
+q: A 70-year-old hypertensive man who works outdoors takes a diuretic that has been associated with an increased risk of lip cancer. Which drug is it and what should he be advised?
+= Hydrochlorothiazide; do not stop it on his own and protect himself from the sun
+- Hydrochlorothiazide; stop it immediately without consulting
+- Furosemide; simply switch it to another diuretic
+- Spironolactone; no special measures are needed
+x: Hydrochlorothiazide, a photosensitising drug, has been associated in Danish studies with more lip cancer at high cumulative doses. It should not be stopped on one's own: it is discussed with the doctor and lip sun protection is reinforced.
+
+@periodoncia-implantes|est|enfermedades/fracaso-de-implantes-dentales/|Falta de estabilidad primaria
+Q: Un implante colocado hace seis semanas, todavía sin prótesis, aparece móvil y rodeado de una línea oscura en la radiografía. ¿Cómo se clasifica este fracaso y cuál es una de sus causas típicas?
+= Fracaso temprano; falta de estabilidad primaria al colocarlo
+- Fracaso tardío; periimplantitis por mala higiene
+- Fracaso protésico; tornillo del pilar aflojado
+- Fracaso estético; implante en mala posición
+X: El fracaso temprano ocurre antes de la carga, cuando el hueso no integra el implante; entre sus causas típicas están la falta de estabilidad inicial, el sobrecalentamiento del hueso, la infección y el tabaco. La periimplantitis es la causa más común de fracaso tardío, tras la prótesis.
+q: An implant placed six weeks ago, not yet restored, is mobile and surrounded by a dark line on the radiograph. How is this failure classified and what is one of its typical causes?
+= Early failure; lack of primary stability at placement
+- Late failure; peri-implantitis due to poor oral hygiene
+- Prosthetic failure; a loosened abutment screw
+- Aesthetic failure; implant in a poor position
+x: Early failure occurs before loading, when bone does not integrate the implant; typical causes include lack of initial stability, overheating of the bone, infection and smoking. Peri-implantitis is the commonest cause of late failure, after the prosthesis is fitted.
+
+@periodoncia-implantes|est|enfermedades/fracaso-de-implantes-dentales/|cuanto antes
+Q: Mujer de 58 años que, al día siguiente de colocarle un implante en la mandíbula posterior, nota el labio inferior y la barbilla dormidos. ¿Qué actitud es la correcta?
+= Valoración por el dentista o cirugía oral en 24-48 horas, retirando o desenroscando el implante cuanto antes si comprime el nervio
+- Esperar varios meses a que el adormecimiento se pase solo
+- Iniciar un antibiótico y revisar al cabo de un mes
+- Cargar el implante de inmediato para estabilizarlo
+X: El adormecimiento del labio o la barbilla tras la cirugía sugiere lesión del nervio dentario inferior y requiere valoración en 24-48 horas; si el implante comprime el nervio, retirarlo o desenroscarlo cuanto antes mejora la recuperación. No hay que esperar a que se pase.
+q: A 58-year-old woman notices numbness of the lower lip and chin the day after an implant was placed in the posterior mandible. What is the correct approach?
+= Assessment by the dentist or oral surgeon within 24-48 hours, removing or unscrewing the implant as soon as possible if it compresses the nerve
+- Wait several months for the numbness to resolve on its own
+- Start an antibiotic and review in a month
+- Load the implant immediately to stabilise it
+x: Numbness of the lip or chin after surgery suggests inferior alveolar nerve injury and requires assessment within 24-48 hours; if the implant compresses the nerve, removing or unscrewing it as soon as possible improves recovery. One should not wait for it to pass.
+
+@periodoncia-implantes|est|enfermedades/fracaso-de-implantes-dentales/|Se mueve la corona
+Q: Hombre de 65 años con una corona sobre implante de hace ocho años que nota «que se mueve». En la radiografía el hueso alrededor del implante está conservado y el implante está firme. ¿Cuál es la causa más probable?
+= Tornillo o pilar flojo o roto, con el implante sano
+- Fracaso tardío por pérdida de la osteointegración
+- Periimplantitis con pérdida ósea en cráter
+- Osteonecrosis de los maxilares por medicamentos
+X: A menudo lo que se mueve es la corona o el tornillo, no el implante, y eso tiene arreglo; si el implante y el hueso están bien se trata de un problema técnico. La movilidad del propio implante sí es el signo más fiable de fracaso.
+q: A 65-year-old man with an eight-year-old implant-supported crown says it "feels loose". On the radiograph the bone around the implant is preserved and the implant is firm. What is the most likely cause?
+= A loose or broken screw or abutment, with a healthy implant
+- Late failure due to loss of osseointegration
+- Peri-implantitis with crater-shaped bone loss
+- Medication-related osteonecrosis of the jaw
+x: Often it is the crown or screw that moves, not the implant, and this can be fixed; if the implant and bone are sound, it is a technical problem. Mobility of the implant itself is the most reliable sign of failure.
+
+@ortodoncia-infantil|hig|enfermedades/ninos-con-necesidades-especiales-y-salud-oral/|retirar el exceso con una gasa
+Q: La madre de un niño de 6 años con parálisis cerebral, que no sabe escupir y tiene riesgo de aspiración, pregunta cómo cepillarle con dentífrico fluorado. ¿Qué consejo es el adecuado?
+= Poca cantidad de pasta, cabeza algo inclinada hacia delante y retirar el exceso con una gasa
+- Suprimir el dentífrico fluorado y cepillar solo con agua abundante
+- Usar mucha agua para enjuagar bien la pasta tras el cepillado
+- Sustituir el cepillado por un irrigador bucal a baja presión
+X: Si el niño no puede escupir o hay riesgo de aspiración, se usa poca pasta, con la cabeza ligeramente inclinada hacia delante, y se retira el exceso con una gasa. El flúor a las dosis del dentífrico es seguro y especialmente útil; en la parálisis cerebral se recomienda poca agua al cepillar.
+q: The mother of a 6-year-old boy with cerebral palsy, who cannot spit and is at risk of aspiration, asks how to brush his teeth with fluoride toothpaste. What advice is appropriate?
+= A small amount of paste, head tilted slightly forward, and remove the excess with gauze
+- Stop fluoride toothpaste and brush only with plenty of water
+- Use plenty of water to rinse the paste away after brushing
+- Replace toothbrushing with a low-pressure oral irrigator
+x: If the child cannot spit or is at risk of aspiration, a small amount of paste is used with the head tilted slightly forward and the excess removed with gauze. Fluoride at toothpaste doses is safe and especially useful; in cerebral palsy little water should be used when brushing.
+
+@ortodoncia-infantil|est|enfermedades/ninos-con-necesidades-especiales-y-salud-oral/|Sospecha de dolor dental
+Q: Niño de 8 años con trastorno del espectro autista y sin lenguaje verbal que, desde hace una semana, se golpea la mandíbula, rechaza los alimentos fríos y duerme mal. No tiene fiebre. ¿Qué es lo más adecuado?
+= Pensar en un origen dental y derivar al dentista en pocos días
+- Atribuirlo a su trastorno de base y no derivar
+- Iniciar un antibiótico empírico y esperar la evolución
+- Programar directamente una anestesia general dentro de un año
+X: Muchos niños con necesidades especiales no pueden decir que les duele; autolesiones, rechazo de la comida y alteraciones del sueño deben hacer sospechar dolor dental, con derivación al dentista en pocos días (antes si hay fiebre). Atribuirlo sin más al trastorno de base retrasa el diagnóstico.
+q: An 8-year-old boy with autism spectrum disorder and no verbal language has, for the past week, been hitting his jaw, refusing cold food and sleeping poorly. He has no fever. What is most appropriate?
+= Consider a dental cause and refer to the dentist within a few days
+- Attribute it to his underlying condition and not refer
+- Start an empirical antibiotic and await progress
+- Schedule a general anaesthetic directly for a year's time
+x: Many children with special needs cannot say that they are in pain; self-injury, food refusal and sleep disturbance should raise suspicion of dental pain, with referral to the dentist within a few days (sooner if there is fever). Simply attributing it to the underlying condition delays diagnosis.
+
+@ortodoncia-infantil|est|enfermedades/ninos-con-necesidades-especiales-y-salud-oral/|pese a no comer por boca
+Q: Niña de 10 años alimentada por gastrostomía. Su padre cree que, como no come por la boca, no necesita cepillarse los dientes. ¿Qué es correcto?
+= Debe cepillarse a diario, porque acumula mucho sarro y placa y puede aspirarla
+- No necesita cepillado porque sin comida no se forma placa
+- Basta con revisiones anuales sin higiene diaria en casa
+- Solo necesita enjuagues de clorhexidina de forma indefinida
+X: Los niños con gastrostomía o alimentación por sonda acumulan mucho sarro pese a no comer por boca, con gingivitis y riesgo de aspiración; necesitan cepillado diario y limpiezas profesionales periódicas. La clorhexidina se usa solo en periodos concretos y tiñe los dientes.
+q: A 10-year-old girl is fed via a gastrostomy. Her father believes that, since she does not eat by mouth, she does not need her teeth brushed. What is correct?
+= She needs daily brushing, because she builds up a lot of calculus and plaque and may aspirate it
+- She needs no brushing because plaque does not form without food
+- Annual check-ups are enough without daily home hygiene
+- She only needs chlorhexidine rinses indefinitely
+x: Children with a gastrostomy or tube feeding build up a lot of calculus despite not eating by mouth, with gingivitis and a risk of aspiration; they need daily brushing and periodic professional cleaning. Chlorhexidine is used only for limited periods and stains the teeth.
+
+@salud-general-urgencias|est|boca-y-salud-general/diabetes-y-salud-oral/|segundo fármaco oral
+Q: Según la revisión Cochrane de 2022, ¿qué efecto tiene el tratamiento de la periodontitis en personas con diabetes?
+= Reduce la HbA1c unos 0,4 puntos a los 3-4 meses, un efecto comparable a añadir un segundo fármaco oral
+- No modifica la HbA1c, aunque mejora el sangrado de las encías
+- Normaliza la HbA1c y permite retirar los fármacos para la diabetes
+- Aumenta transitoriamente la HbA1c durante los primeros seis meses
+X: Con certeza moderada, tratar la periodontitis reduce la HbA1c unos 0,43 puntos a los 3-4 meses y 0,30 a los 6 meses, comparable a añadir un segundo fármaco oral. Suma al tratamiento de la diabetes, pero no lo sustituye.
+q: According to the 2022 Cochrane review, what is the effect of treating periodontitis in people with diabetes?
+= It lowers HbA1c by about 0.4 points at 3-4 months, an effect comparable to adding a second oral drug
+- It does not change HbA1c, although it improves gingival bleeding
+- It normalises HbA1c and allows diabetes medication to be withdrawn
+- It transiently raises HbA1c during the first six months
+x: With moderate certainty, treating periodontitis lowers HbA1c by about 0.43 points at 3-4 months and 0.30 at 6 months, comparable to adding a second oral drug. It adds to diabetes treatment but does not replace it.
+
+@salud-general-urgencias|est|boca-y-salud-general/diabetes-y-salud-oral/|azúcar de absorción rápida
+Q: Hombre de 63 años con diabetes tratada con insulina que, durante una extracción, presenta sudor frío, temblor, palpitaciones y conducta extraña. Está consciente y puede tragar. ¿Cuál es la actuación inicial?
+= Darle azúcar de absorción rápida y volver a medir la glucosa a los 15 minutos
+- Administrar más anestesia local y terminar la extracción
+- Pautar un antibiótico por posible bacteriemia
+- Tumbarlo y esperar sin dar nada por boca hasta que se recupere
+X: Son síntomas de hipoglucemia; si la persona está consciente y puede tragar se da azúcar de absorción rápida (azúcar, zumo, glucosa) y se remide a los 15 minutos. Si está inconsciente o no puede tragar, se llama al 112 y se aplica el protocolo con glucagón.
+q: A 63-year-old man with insulin-treated diabetes develops cold sweats, tremor, palpitations and odd behaviour during an extraction. He is conscious and can swallow. What is the initial management?
+= Give him fast-acting sugar and recheck his glucose after 15 minutes
+- Give more local anaesthetic and finish the extraction
+- Prescribe an antibiotic for possible bacteraemia
+- Lay him down and give nothing by mouth until he recovers
+x: These are symptoms of hypoglycaemia; if the person is conscious and can swallow, fast-acting sugar (sugar, juice, glucose) is given and glucose rechecked after 15 minutes. If unconscious or unable to swallow, call 112 and follow the protocol including glucagon.
+
+@salud-general-urgencias|hig|boca-y-salud-general/diabetes-y-salud-oral/|Revisión periodontal al menos una vez al año
+Q: Una higienista atiende a una mujer de 52 años con diabetes tipo 2 y encías sanas. ¿Qué recomendación de seguimiento periodontal le corresponde según la EFP y la IDF?
+= Revisión periodontal al menos una vez al año, más a menudo si ya hay periodontitis
+- Revisión periodontal solo si aparecen dientes con movilidad
+- Revisión cada cinco años mientras la HbA1c esté controlada
+- No precisa revisiones mientras no tenga dolor en las encías
+X: La EFP y la IDF recomiendan una revisión periodontal al menos anual en las personas con diabetes, y más frecuente si ya hay periodontitis, junto con cepillado con flúor y limpieza interdental diaria. Esperar a la movilidad dental supone detectar la enfermedad tarde.
+q: A hygienist sees a 52-year-old woman with type 2 diabetes and healthy gums. What periodontal follow-up should she be advised according to the EFP and IDF?
+= A periodontal check-up at least once a year, more often if periodontitis is already present
+- A periodontal check-up only if teeth become mobile
+- A check-up every five years while HbA1c is controlled
+- No check-ups as long as she has no gum pain
+x: The EFP and IDF recommend a periodontal check-up at least yearly for people with diabetes, more often if periodontitis is present, together with fluoride toothbrushing and daily interdental cleaning. Waiting for tooth mobility means detecting the disease late.
+
+@salud-general-urgencias|est|boca-y-salud-general/ansiedad-y-fobia-dental/|exposición gradual
+Q: ¿Qué tratamiento tiene mejor evidencia para reducir de forma duradera la fobia dental en adultos?
+= Terapia cognitivo-conductual con exposición gradual
+- Sedación intravenosa en todas las citas
+- Anestesia general para completar el tratamiento
+- Hipnosis o acupuntura antes de cada visita
+X: La TCC con exposición gradual tiene la mejor evidencia: reduce la ansiedad y la mayoría de los pacientes tratados vuelve al dentista, a menudo con pocas sesiones. La sedación y la anestesia general permiten tratar, pero sin abordaje psicológico no reducen el miedo futuro.
+q: Which treatment has the best evidence for producing a lasting reduction in dental phobia in adults?
+= Cognitive behavioural therapy with graded exposure
+- Intravenous sedation at every appointment
+- General anaesthesia to complete treatment
+- Hypnosis or acupuncture before each visit
+x: CBT with graded exposure has the best evidence: it reduces anxiety and most treated patients return to the dentist, often after a few sessions. Sedation and general anaesthesia allow treatment but, without a psychological approach, do not reduce future fear.
+
+@salud-general-urgencias|est|boca-y-salud-general/ansiedad-y-fobia-dental/|ansiedad extrema
+Q: Mujer de 34 años que lleva ocho años sin ir al dentista por miedo. En la escala MDAS obtiene 21 puntos. ¿Cómo se interpreta y qué es lo más adecuado?
+= Ansiedad extrema; primera cita solo para hablar, señal de parada pactada y valorar TCC o sedación
+- Ansiedad leve; tratar con normalidad sin cambios en la consulta
+- Diagnóstico psiquiátrico de fobia que contraindica el tratamiento dental
+- Ansiedad moderada; prescribir un antibiótico para aplazar la visita
+X: En la MDAS, de 5 a 25 puntos, a partir de 19 se considera ansiedad extrema. El cuestionario sirve para cribar y comunicarse, no es un diagnóstico psiquiátrico; se adapta la consulta (cita para hablar, señal de parada) y se valoran TCC o sedación.
+q: A 34-year-old woman has not seen a dentist for eight years because of fear. She scores 21 on the MDAS. How is this interpreted and what is most appropriate?
+= Extreme anxiety; a first appointment just to talk, an agreed stop signal and consider CBT or sedation
+- Mild anxiety; treat as normal without changes in the surgery
+- A psychiatric diagnosis of phobia that contraindicates dental treatment
+- Moderate anxiety; prescribe an antibiotic to postpone the visit
+x: On the MDAS, scored 5 to 25, a score of 19 or more indicates extreme anxiety. The questionnaire is for screening and communication, not a psychiatric diagnosis; the appointment is adapted (a talking visit, stop signal) and CBT or sedation is considered.
+
+@pruebas-tratamientos-farmacos|est|pruebas/la-primera-visita-al-dentista-historia-y-exploracion/|entre 3 y 24 meses en adultos
+Q: Según la guía NICE CG19, ¿cómo debe fijarse el intervalo entre revisiones dentales en un adulto?
+= Según su riesgo, entre 3 y 24 meses
+- Siempre cada 6 meses, sin excepciones
+- Siempre cada 12 meses, coincidiendo con la radiografía anual
+- Solo cuando aparezcan síntomas
+X: NICE CG19 recomienda un intervalo personalizado según el riesgo: entre 3 y 12 meses en menores de 18 años y entre 3 y 24 meses en adultos. Una revisión Cochrane no encontró diferencias claras entre revisar cada 6 meses o según el riesgo en adultos de bajo riesgo.
+q: According to NICE guideline CG19, how should the interval between dental check-ups be set for an adult?
+= According to risk, between 3 and 24 months
+- Always every 6 months, without exception
+- Always every 12 months, alongside an annual radiograph
+- Only when symptoms appear
+x: NICE CG19 recommends a personalised interval based on risk: between 3 and 12 months for under-18s and between 3 and 24 months for adults. A Cochrane review found no clear difference between 6-monthly and risk-based recall in low-risk adults.
+
+@pruebas-tratamientos-farmacos|est|pruebas/la-primera-visita-al-dentista-historia-y-exploracion/|Lleva la lista de tus medicamentos
+Q: Mujer de 72 años que acude a su primera visita dental para valorar una extracción. Al preguntarle por fármacos dice que no toma nada «relacionado con los dientes», aunque recibe una inyección semestral para la osteoporosis. ¿Qué enseñanza se deriva de este caso?
+= La lista completa de fármacos, incluidos los inyectables periódicos, es la información más importante de la historia
+- Los fármacos para la osteoporosis no tienen relevancia en odontología
+- La historia clínica puede sustituirse por una ortopantomografía
+- Debe suspender por su cuenta la inyección antes de acudir
+X: La lista de medicamentos, incluidos los de inyección cada cierto tiempo como los antirresortivos, es lo más importante que aporta el paciente; los fármacos olvidados son causa clásica de complicaciones evitables, como la osteonecrosis. Nunca debe suspenderse un fármaco por cuenta propia.
+q: A 72-year-old woman attends her first dental visit to assess an extraction. Asked about medication, she says she takes nothing "related to teeth", although she receives a six-monthly injection for osteoporosis. What lesson does this case teach?
+= A complete medication list, including periodic injections, is the most important information in the history
+- Osteoporosis drugs have no relevance in dentistry
+- The clinical history can be replaced by a panoramic radiograph
+- She should stop the injection on her own before attending
+x: The medication list, including periodic injections such as antiresorptives, is the most important information the patient provides; forgotten drugs are a classic cause of avoidable complications such as osteonecrosis. No drug should be stopped on the patient's own initiative.
+
+@pruebas-tratamientos-farmacos|est|pruebas/sialometria-y-estudio-de-la-saliva/|0,1 ml/min o menos
+Q: ¿Qué flujo de saliva total en reposo se considera hiposalivación y suma un punto en los criterios ACR/EULAR 2016 del síndrome de Sjögren?
+= 0,1 ml/min o menos
+- 0,5 ml/min o menos
+- 1 ml/min o menos
+- 2 ml/min o menos
+X: Un flujo total en reposo de 0,1 ml/min o menos indica hiposalivación y suma 1 punto en los criterios ACR/EULAR 2016. Las cifras de 0,5-0,7 ml/min corresponden al umbral de la saliva estimulada, no a la de reposo.
+q: Which unstimulated whole saliva flow rate is considered hyposalivation and scores one point in the 2016 ACR/EULAR criteria for Sjögren's syndrome?
+= 0.1 ml/min or less
+- 0.5 ml/min or less
+- 1 ml/min or less
+- 2 ml/min or less
+x: An unstimulated whole saliva flow of 0.1 ml/min or less indicates hyposalivation and scores 1 point in the 2016 ACR/EULAR criteria. Values of 0.5-0.7 ml/min are the threshold for stimulated saliva, not unstimulated saliva.
+
+@pruebas-tratamientos-farmacos|est|pruebas/sialometria-y-estudio-de-la-saliva/|60-90 minutos
+Q: Mujer de 56 años citada para una sialometría en reposo por boca seca. Llega diciendo que acaba de tomar un café, mascar chicle y cepillarse los dientes hace 15 minutos. ¿Qué es lo correcto?
+= Reprogramar la prueba, porque se requieren al menos 60-90 minutos sin comer, beber, mascar chicle ni cepillarse
+- Hacer la prueba de inmediato, porque estos factores no influyen
+- Sustituir la sialometría por una sialografía con contraste
+- Hacer la prueba y restar un 50 % al resultado obtenido
+X: Comer, beber, fumar, mascar chicle o cepillarse estimulan la saliva y falsean la medida, por lo que se pide abstenerse al menos 60-90 minutos, preferiblemente por la mañana y a hora fija. No existe una corrección numérica válida.
+q: A 56-year-old woman is booked for unstimulated sialometry for dry mouth. She arrives saying she had a coffee, chewed gum and brushed her teeth 15 minutes ago. What is correct?
+= Reschedule the test, as at least 60-90 minutes without eating, drinking, chewing gum or brushing are required
+- Perform the test immediately, as these factors have no influence
+- Replace sialometry with contrast sialography
+- Perform the test and subtract 50 % from the result
+x: Eating, drinking, smoking, chewing gum or brushing stimulate saliva and distort the measurement, so patients are asked to abstain for at least 60-90 minutes, preferably in the morning at a fixed time. There is no valid numerical correction.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/injertos-de-encia-y-cirugia-mucogingival/|Técnica de referencia para cubrir raíces
+Q: ¿Qué técnica de cirugía mucogingival tiene más probabilidad de conseguir la cobertura radicular completa y estable en recesiones RT1?
+= Colgajo de avance coronal con injerto de tejido conectivo
+- Injerto gingival libre con epitelio del paladar
+- Colgajo de avance coronal sin injerto
+- Matriz dérmica acelular como sustituto del injerto
+X: Las revisiones de Cairo (2014) y Cochrane (2018) sitúan el colgajo de avance coronal con injerto de tejido conectivo como técnica de referencia. El injerto gingival libre aumenta bien la encía queratinizada, pero cubre peor la raíz y deja distinto color y textura.
+q: Which mucogingival surgical technique is most likely to achieve complete and stable root coverage in RT1 recessions?
+= Coronally advanced flap with a connective tissue graft
+- Free gingival graft with palatal epithelium
+- Coronally advanced flap without a graft
+- Acellular dermal matrix as a graft substitute
+x: The reviews by Cairo (2014) and Cochrane (2018) identify the coronally advanced flap with a connective tissue graft as the reference technique. The free gingival graft increases keratinised gingiva well but covers roots less effectively and leaves a different colour and texture.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/injertos-de-encia-y-cirugia-mucogingival/|Cobertura completa no previsible
+Q: Hombre de 47 años con una recesión vestibular en un canino inferior y pérdida de inserción interproximal mayor que la vestibular. Pide un injerto para «tapar toda la raíz». ¿Qué se le debe explicar?
+= Es una recesión RT3, en la que la cobertura completa de la raíz no es previsible
+- Es una recesión RT1, en la que la cobertura completa es lo habitual
+- Con un injerto gingival libre la cobertura completa está garantizada
+- La clasificación de la recesión no influye en el pronóstico
+X: En la clasificación de Cairo, la RT3 tiene pérdida interproximal mayor que la vestibular y la cobertura completa no es previsible; esperarla es un error frecuente. En la RT1, sin pérdida interproximal, la cobertura completa es posible y frecuente.
+q: A 47-year-old man has a buccal recession on a lower canine with interproximal attachment loss greater than the buccal loss. He asks for a graft to "cover the whole root". What should he be told?
+= It is an RT3 recession, in which complete root coverage is not predictable
+- It is an RT1 recession, in which complete coverage is the norm
+- With a free gingival graft complete coverage is guaranteed
+- The recession classification has no bearing on prognosis
+x: In the Cairo classification, RT3 has interproximal loss greater than buccal loss and complete coverage is not predictable; expecting it is a common error. In RT1, with no interproximal loss, complete coverage is possible and frequent.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortodoncia-interceptiva-infantil/|Expansión del maxilar
+Q: Niña de 8 años en dentición mixta en la que, al cerrar, la mandíbula se desvía hacia un lado y los molares superiores de ese lado quedan por dentro de los inferiores. ¿Qué tratamiento interceptivo es el habitual?
+= Expansión del maxilar con quad-hélix, disyuntor o placa removible
+- Máscara facial para avanzar el maxilar
+- Extracción del canino de leche superior
+- Esperar a la dentición permanente sin ninguna valoración
+X: La mordida cruzada posterior con desviación mandibular se trata con expansión del maxilar; corregirla pronto evita la adaptación asimétrica de la mandíbula. Pensar que «ya se arreglará solo» es un error frecuente; la máscara facial se reserva para la clase III incipiente.
+q: An 8-year-old girl in the mixed dentition shifts her mandible to one side on closing, and the upper molars on that side occlude inside the lower ones. What is the usual interceptive treatment?
+= Maxillary expansion with a quad-helix, rapid expander or removable plate
+- A facemask to advance the maxilla
+- Extraction of the upper primary canine
+- Waiting for the permanent dentition without any assessment
+x: Posterior crossbite with a mandibular shift is treated with maxillary expansion; early correction prevents asymmetric adaptation of the mandible. Assuming it "will sort itself out" is a common mistake; the facemask is reserved for incipient Class III.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ortodoncia-interceptiva-infantil/|reduce la incidencia de traumatismos en los incisivos
+Q: Según la revisión Cochrane de 2018, ¿qué aporta el tratamiento precoz en dos fases de la clase II con resalte muy aumentado frente a tratar en la adolescencia?
+= No mejora el resultado final, pero reduce la incidencia de traumatismos en los incisivos
+- Mejora claramente el resultado final y acorta el tratamiento total
+- Evita siempre la necesidad de una segunda fase con brackets
+- No aporta ningún beneficio y aumenta los traumatismos
+X: El tratamiento en dos fases no mejora el resultado final frente a tratar en la adolescencia, pero reduce la incidencia de traumatismos en los incisivos. Por eso el tratamiento precoz solo se justifica cuando aporta un beneficio claro, ya que alarga el tiempo total.
+q: According to the 2018 Cochrane review, what does early two-phase treatment of Class II with a markedly increased overjet offer compared with treatment in adolescence?
+= It does not improve the final result but reduces the incidence of incisor trauma
+- It clearly improves the final result and shortens total treatment
+- It always avoids the need for a second phase with fixed appliances
+- It offers no benefit and increases trauma
+x: Two-phase treatment does not improve the final result compared with treatment in adolescence, but it reduces the incidence of incisor trauma. Early treatment is therefore justified only when it offers a clear benefit, as it lengthens total treatment time.
+
+@pruebas-tratamientos-farmacos|est|farmacos/amoxicilina-y-amoxicilina-clavulanico/|Dolor de muelas sin hinchazón ni fiebre
+Q: Hombre de 35 años con dolor intenso de muelas por una pulpitis irreversible, sin hinchazón, sin fiebre y con buen estado general. Pide amoxicilina «para que se le baje la infección». ¿Qué es lo correcto?
+= No recetar antibiótico; tratar el diente y pautar un analgésico
+- Recetar amoxicilina y aplazar el tratamiento del diente una semana
+- Recetar amoxicilina-clavulánico por ser más potente
+- Recetar amoxicilina y metronidazol de forma combinada
+X: En el dolor de muelas sin hinchazón ni fiebre, como la pulpitis, el antibiótico no alivia el dolor (Cochrane 2019) y la ADA desaconseja recetarlo; lo eficaz es tratar el diente y la analgesia. Aplazar el tratamiento esperando que el antibiótico «baje la infección» suele empeorar las cosas.
+q: A 35-year-old man has severe toothache from irreversible pulpitis, with no swelling, no fever and good general health. He asks for amoxicillin "to bring the infection down". What is correct?
+= Do not prescribe an antibiotic; treat the tooth and prescribe an analgesic
+- Prescribe amoxicillin and postpone treating the tooth for a week
+- Prescribe co-amoxiclav because it is more potent
+- Prescribe amoxicillin and metronidazole in combination
+x: In toothache without swelling or fever, such as pulpitis, antibiotics do not relieve pain (Cochrane 2019) and the ADA advises against them; what works is treating the tooth and analgesia. Postponing treatment while waiting for the antibiotic to "bring the infection down" usually makes things worse.
+
+@pruebas-tratamientos-farmacos|est|farmacos/amoxicilina-y-amoxicilina-clavulanico/|Hepatitis colestásica
+Q: ¿Por qué no debe usarse amoxicilina-clavulánico de entrada cuando basta con la amoxicilina en una infección odontógena?
+= Porque causa más diarrea y riesgo de hepatitis colestásica, sin ventaja demostrada
+- Porque el clavulánico anula la acción de la amoxicilina sobre los estreptococos
+- Porque está contraindicada en el embarazo y la lactancia
+- Porque no se absorbe por vía oral y requiere administración intravenosa
+X: El clavulánico aumenta la diarrea, la presión sobre la flora intestinal y el riesgo de hepatitis colestásica, que puede aparecer semanas después y es la primera causa de hepatotoxicidad en el registro español. Queda como segunda línea; la amoxicilina tiene amplia experiencia de uso seguro en el embarazo.
+q: Why should co-amoxiclav not be used first-line when amoxicillin alone is sufficient for an odontogenic infection?
+= Because it causes more diarrhoea and a risk of cholestatic hepatitis, with no proven advantage
+- Because clavulanate cancels the action of amoxicillin on streptococci
+- Because it is contraindicated in pregnancy and breastfeeding
+- Because it is not absorbed orally and requires intravenous administration
+x: Clavulanate increases diarrhoea, pressure on gut flora and the risk of cholestatic hepatitis, which may appear weeks later and is the leading cause of drug-induced liver injury in the Spanish registry. It is second-line; amoxicillin has extensive experience of safe use in pregnancy.
+
+@guias-historia|est|guias/guia-de-la-iadt-para-traumatismos-dentales/|reimplantarse cuanto antes
+Q: Durante un partido, a un niño de 10 años se le sale entero un incisivo central superior permanente. El entrenador llama pidiendo consejo. ¿Qué debe hacer según la IADT?
+= Coger el diente por la corona, enjuagarlo brevemente si está sucio y reimplantarlo cuanto antes
+- Frotar bien la raíz con un pañuelo y guardarlo en seco
+- Guardarlo en un vaso de agua del grifo y acudir al día siguiente
+- Desinfectarlo con alcohol antes de llevarlo al dentista
+X: Un diente permanente avulsionado debe reimplantarse cuanto antes, idealmente en el lugar del accidente, cogiéndolo por la corona y sin frotar la raíz. Si no es posible, se guarda en leche, suero, solución de Hank o saliva, nunca en seco ni en agua.
+q: During a match, a 10-year-old boy completely knocks out a permanent upper central incisor. The coach phones for advice. According to the IADT, what should he do?
+= Hold the tooth by the crown, rinse it briefly if dirty and replant it as soon as possible
+- Rub the root clean with a tissue and keep it dry
+- Store it in a glass of tap water and attend the next day
+- Disinfect it with alcohol before taking it to the dentist
+x: An avulsed permanent tooth should be replanted as soon as possible, ideally at the scene, holding it by the crown and without rubbing the root. If this is not possible, it is stored in milk, saline, Hank's solution or saliva, never dry or in water.
+
+@guias-historia|est|guias/guia-de-la-iadt-para-traumatismos-dentales/|No reimplantar
+Q: Niña de 3 años que se cae en el parque y pierde por completo un incisivo central superior de leche. Los padres traen el diente en leche. ¿Qué indica la guía de la IADT?
+= No reimplantarlo, para minimizar el riesgo sobre el diente permanente
+- Reimplantarlo de inmediato y ferulizarlo cuatro semanas
+- Reimplantarlo solo si ha pasado menos de una hora
+- Reimplantarlo y hacer la endodoncia a las dos semanas
+X: Un diente de leche avulsionado no se reimplanta nunca; el principio rector en la dentición temporal es minimizar el riesgo para el permanente que se forma debajo. Se informa a la familia de los posibles efectos sobre el diente definitivo.
+q: A 3-year-old girl falls in the park and completely loses a primary upper central incisor. Her parents bring the tooth in milk. What does the IADT guideline advise?
+= Do not replant it, to minimise risk to the permanent successor
+- Replant it immediately and splint it for four weeks
+- Replant it only if less than an hour has passed
+- Replant it and perform root canal treatment after two weeks
+x: An avulsed primary tooth is never replanted; the guiding principle in the primary dentition is to minimise risk to the developing permanent tooth. The family is told about possible effects on the permanent tooth.
+
+@guias-historia|est|guias/guia-de-la-iadt-para-traumatismos-dentales/|Con ápice cerrado: iniciar la
+Q: Tras reimplantar un incisivo permanente avulsionado con el ápice cerrado en un adulto, ¿qué recomienda la IADT sobre la ferulización y la pulpa?
+= Férula flexible unas 2 semanas e iniciar la endodoncia a las 2 semanas
+- Férula rígida de alambre durante 3 meses y vigilar la pulpa
+- Sin férula y endodoncia solo si aparece dolor
+- Férula flexible 6 meses y esperar la revascularización
+X: Tras una avulsión se usa una férula flexible unas 2 semanas y, con ápice cerrado, se inicia la endodoncia a las 2 semanas; la revascularización solo cabe con ápice abierto. Las férulas rígidas o prolongadas favorecen la anquilosis.
+q: After replanting an avulsed permanent incisor with a closed apex in an adult, what does the IADT recommend regarding splinting and the pulp?
+= A flexible splint for about 2 weeks and starting root canal treatment at 2 weeks
+- A rigid wire splint for 3 months while monitoring the pulp
+- No splint, and root canal treatment only if pain develops
+- A flexible splint for 6 months while awaiting revascularisation
+x: After avulsion a flexible splint is used for about 2 weeks and, with a closed apex, root canal treatment is started at 2 weeks; revascularisation is only an option with an open apex. Rigid or prolonged splints promote ankylosis.
+
+@guias-historia|est|novedades/implantes-cortos-estrechos-y-de-circonio/|menos complicaciones, dolor y coste
+Q: En un maxilar posterior con poca altura de hueso bajo el seno, ¿qué han mostrado los ensayos al comparar implantes cortos de 6 mm o menos con implantes largos más elevación de seno?
+= Supervivencia algo inferior pero cercana, con menos complicaciones, dolor y coste
+- Supervivencia claramente superior de los implantes cortos a 5 años
+- Mayor número de complicaciones biológicas con los implantes cortos
+- Fracaso sistemático de los implantes cortos por la proporción corona-implante
+X: Según el consenso ITI 2018 y ensayos como el de Thoma (2018), los implantes cortos tienen una supervivencia alta, algo inferior y más variable, pero con menos complicaciones, dolor y coste que los largos con injerto o elevación de seno. La proporción corona-implante no aumenta por sí sola los fracasos.
+q: In the posterior maxilla with limited bone height below the sinus, what have trials shown when comparing short implants of 6 mm or less with longer implants plus sinus lift?
+= Slightly lower but close survival, with fewer complications, less pain and lower cost
+- Clearly higher survival of short implants at 5 years
+- More biological complications with short implants
+- Systematic failure of short implants due to the crown-to-implant ratio
+x: According to the 2018 ITI consensus and trials such as Thoma (2018), short implants have high survival, slightly lower and more variable, but with fewer complications, less pain and lower cost than long implants with grafting or sinus lift. The crown-to-implant ratio alone does not increase failures.
+
+@guias-historia|est|novedades/implantes-cortos-estrechos-y-de-circonio/|no están validadas
+Q: Mujer de 60 años que solicita un implante de circonio porque ha leído que «la alergia al titanio es frecuente» y quiere hacerse una prueba cutánea antes. ¿Qué información es correcta?
+= La hipersensibilidad verdadera al titanio parece muy rara y las pruebas cutáneas para detectarla no están validadas
+- La alergia al titanio es frecuente y obliga a usar circonio en la mayoría de los pacientes
+- El circonio tiene más datos a largo plazo que el titanio y es la primera opción
+- El implante de circonio protege de la periimplantitis por su material
+X: La idea de que el circonio es necesario por alergia al titanio se apoya en pocos datos: la hipersensibilidad verdadera parece muy rara y las pruebas cutáneas no están validadas. El circonio tiene menos datos a largo plazo y ningún implante protege de la periimplantitis.
+q: A 60-year-old woman requests a zirconia implant because she has read that "titanium allergy is common" and wants a skin test first. Which information is correct?
+= True titanium hypersensitivity appears to be very rare and skin tests to detect it are not validated
+- Titanium allergy is common and requires zirconia in most patients
+- Zirconia has more long-term data than titanium and is the first choice
+- A zirconia implant protects against peri-implantitis because of its material
+x: The idea that zirconia is needed because of titanium allergy rests on little evidence: true hypersensitivity appears very rare and skin tests are not validated. Zirconia has less long-term data and no implant protects against peri-implantitis.
+
+@guias-historia|est|historia/el-ratoncito-perez-y-otras-tradiciones/|Luis Coloma
+Q: ¿Quién escribió hacia 1894 el cuento que dio nombre, domicilio y carácter definitivos al Ratón Pérez, y para quién?
+= El jesuita Luis Coloma, para el niño rey Alfonso XIII
+- Madame d'Aulnoy, para la corte de Luis XIV
+- Fernán Caballero, para la reina María Cristina
+- Florestán Aguilar, para sus pacientes de la Casa Real
+X: Luis Coloma escribió el cuento en Madrid para Alfonso XIII (el «rey Buby»), que acababa de perder un diente; el ratón ya existía en la tradición oral. Madame d'Aulnoy publicó en 1697 *La Bonne Petite Souris*, relacionada con la *petite souris* francesa.
+q: Who wrote, around 1894, the tale that gave the Ratón Pérez (the Spanish tooth mouse) his definitive name, home and character, and for whom?
+= The Jesuit Luis Coloma, for the child king Alfonso XIII
+- Madame d'Aulnoy, for the court of Louis XIV
+- Fernán Caballero, for Queen Maria Christina
+- Florestán Aguilar, for his patients in the Royal Household
+x: Luis Coloma wrote the tale in Madrid for Alfonso XIII ("King Buby"), who had just lost a tooth; the mouse already existed in oral tradition. Madame d'Aulnoy published *La Bonne Petite Souris* in 1697, linked to the French *petite souris*.
+
+@guias-historia|est|historia/el-ratoncito-perez-y-otras-tradiciones/|Frecuente en los incisivos inferiores
+Q: Niño de 6 años cuyo incisivo central inferior permanente está saliendo por detrás del de leche, que aún está firme. Los padres preguntan si deben arrancarlo con un hilo. ¿Qué se les aconseja?
+= Es frecuente en los incisivos inferiores; no arrancarlo y consultar al dentista si el de leche no se mueve en unas semanas
+- Arrancarlo en casa con un hilo para que el permanente no se tuerza
+- Acudir a urgencias hospitalarias el mismo día
+- Es signo de una enfermedad general y requiere análisis urgentes
+X: Que el permanente salga por detrás con el de leche firme es frecuente en los incisivos inferiores; se consulta al dentista si el de leche no se mueve en unas semanas. No hace falta arrancar los dientes de leche con hilos u otros «trucos».
+q: A 6-year-old boy's permanent lower central incisor is erupting behind the primary tooth, which is still firm. His parents ask whether they should pull it out with a thread. What should they be advised?
+= It is common with lower incisors; do not pull it out and see the dentist if the primary tooth has not loosened within a few weeks
+- Pull it out at home with a thread so the permanent tooth does not become crooked
+- Go to hospital emergency services the same day
+- It is a sign of systemic disease requiring urgent blood tests
+x: The permanent tooth erupting behind a still-firm primary tooth is common with lower incisors; the dentist should be consulted if the primary tooth has not loosened within a few weeks. There is no need to pull out primary teeth with threads or other "tricks".
+
+@guias-historia|est|personajes/florestan-aguilar/|título de odontólogo
+Q: ¿Qué reforma de 1901, impulsada principalmente por Florestán Aguilar, cambió la titulación de los dentistas en España?
+= La creación del título de odontólogo, que sustituyó al de cirujano-dentista
+- La creación de la licenciatura en Odontología separada de Medicina
+- La colegiación obligatoria de los odontólogos
+- La fundación de la Federación Dental Internacional
+X: En 1901 se creó el título de odontólogo, que sustituyó al de cirujano-dentista (1875), con Aguilar como principal impulsor. La colegiación obligatoria llegó en 1930 y la licenciatura universitaria propia, separada de la medicina, en 1986.
+q: Which 1901 reform, driven mainly by Florestán Aguilar, changed the qualification of dentists in Spain?
+= The creation of the title of odontologist, replacing that of surgeon-dentist
+- The creation of a dentistry degree separate from medicine
+- Compulsory registration of odontologists with professional colleges
+- The founding of the FDI World Dental Federation
+x: In 1901 the title of odontologist was created, replacing that of surgeon-dentist (1875), with Aguilar as its main promoter. Compulsory professional registration came in 1930 and an independent university degree, separate from medicine, in 1986.
+

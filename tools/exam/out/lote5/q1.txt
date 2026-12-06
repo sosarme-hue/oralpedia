@@ -1,0 +1,700 @@
+@boca-higiene|hig|boca-y-salud/azucares-libres-dieta-y-dientes/|cuenta como azúcar libre
+Q: Una madre pregunta en la consulta de higiene si el zumo de naranja natural, sin azúcar añadido, puede darse a su hijo entre horas sin riesgo para los dientes. ¿Qué se le debe explicar?
+= Que el zumo de fruta, aunque sea natural, cuenta como azúcar libre y es cariogénico
+- Que el zumo natural solo contiene azúcares intrínsecos y no produce caries
+- Que el zumo natural es seguro si se toma con pajita durante el día
+- Que el zumo solo es cariogénico si se le añade azúcar de mesa
+X: Al exprimir la fruta se rompe la estructura celular y su azúcar queda tan disponible para las bacterias como el de un refresco, por lo que cuenta como azúcar libre. Los azúcares intrínsecos son los de la fruta entera, no los del zumo.
+q: A mother asks at the dental hygiene appointment whether natural orange juice, with no added sugar, can be given to her child between meals without risk to the teeth. What should she be told?
+= That fruit juice, even if natural, counts as free sugar and is cariogenic
+- That natural juice contains only intrinsic sugars and does not cause caries
+- That natural juice is safe if drunk through a straw during the day
+- That juice is only cariogenic if table sugar is added to it
+x: Juicing breaks down the cell structure and the sugar becomes as available to bacteria as that in a soft drink, so it counts as free sugar. Intrinsic sugars are those in whole fruit, not in juice.
+
+@boca-higiene|hig|boca-y-salud/azucares-libres-dieta-y-dientes/|reducir la frecuencia
+Q: En el consejo dietético para prevenir la caries, ¿qué medida es la que más protege según la ficha?
+= Reducir la frecuencia de azúcares libres, dejándolos para las comidas y sin picoteo
+- Sustituir el azúcar blanco por azúcar moreno o panela en los postres
+- Cepillarse inmediatamente después de cada toma de dulces entre horas
+- Concentrar todo el azúcar diario en una toma antes de acostarse
+X: Desde el estudio de Vipeholm se sabe que la frecuencia de las ocasiones de azúcar pesa tanto como la cantidad; limitar el azúcar a las comidas permite que la saliva recupere el pH. El azúcar moreno o la panela son sacarosa casi pura y producen el mismo ácido.
+q: In dietary advice to prevent caries, which measure is the most protective according to the article?
+= Reducing the frequency of free sugars, keeping them to mealtimes and avoiding snacking
+- Replacing white sugar with brown sugar or panela in desserts
+- Brushing immediately after every sweet snack between meals
+- Concentrating all daily sugar into a single intake before bedtime
+x: Since the Vipeholm study it has been known that the frequency of sugar occasions matters as much as the amount; restricting sugar to mealtimes lets saliva restore the pH. Brown sugar or panela are almost pure sucrose and produce the same acid.
+
+@boca-higiene|est|boca-y-salud/azucares-libres-dieta-y-dientes/|curva de Stephan
+Q: ¿Cómo se denomina el descenso del pH de la placa tras la ingesta de azúcar, que tarda entre 30 y 60 minutos en recuperarse gracias a la saliva?
+= Curva de Stephan
+- Efecto Vipeholm
+- Pendiente de Moynihan
+- Índice de Sheiham
+X: La curva de Stephan, descrita en los años cuarenta, muestra la caída del pH en pocos minutos tras el azúcar y su recuperación lenta. Vipeholm fue un estudio sueco sobre la frecuencia de consumo, no la descripción de la curva de pH.
+q: What is the name given to the fall in plaque pH after sugar intake, which takes 30 to 60 minutes to recover thanks to saliva?
+= Stephan curve
+- Vipeholm effect
+- Moynihan slope
+- Sheiham index
+x: The Stephan curve, described in the 1940s, shows the drop in pH within minutes of sugar intake and its slow recovery. Vipeholm was a Swedish study on frequency of consumption, not the description of the pH curve.
+
+@boca-higiene|hig|higiene-bucodental/cuidado-de-implantes-en-casa/|alambre recubierto
+Q: Al enseñar a un paciente a limpiar los espacios interdentales alrededor de sus implantes, ¿qué tipo de cepillo interdental conviene recomendar?
+= Cepillo interdental con el alambre recubierto de plástico, que entre sin forzar
+- Cepillo interdental de alambre desnudo, el más grueso que quepa
+- Palillo de madera o metal para retirar la placa con precisión
+- Cepillo interdental duro de un único tamaño para todos los espacios
+X: Los cepillos con alambre recubierto son más cómodos alrededor de los pilares y no rayan las superficies pulidas; el tamaño debe entrar sin forzar ni doler. Los palillos de madera o metal y los objetos punzantes no deben usarse alrededor del implante.
+q: When teaching a patient to clean the interdental spaces around their implants, which type of interdental brush should be recommended?
+= An interdental brush with plastic-coated wire, sized to fit without forcing
+- An interdental brush with bare wire, the thickest that will fit
+- A wooden or metal toothpick to remove plaque precisely
+- A hard interdental brush in a single size for every space
+x: Coated-wire brushes are more comfortable around abutments and do not scratch polished surfaces; the size should fit without forcing or pain. Wooden or metal toothpicks and sharp objects should not be used around implants.
+
+@boca-higiene|hig|higiene-bucodental/cuidado-de-implantes-en-casa/|no dormir con ella
+Q: Mujer de 78 años con una sobredentadura retenida por implantes acude a la higienista. ¿Qué pauta de higiene es la adecuada?
+= Retirar la prótesis, cepillar los pilares o barras y limpiar la dentadura aparte, sin dormir con ella
+- Limpiar la prótesis puesta en boca con colutorio de clorhexidina de forma continuada
+- Dormir con la sobredentadura para proteger los pilares durante la noche
+- Cepillar solo la dentadura, ya que los pilares de titanio no acumulan placa
+X: En la sobredentadura hay que quitar la prótesis, cepillar los pilares o barras con cepillo suave y monopenacho, limpiar la dentadura y sus anclajes por separado y no dormir con ella salvo indicación. La clorhexidina se reserva para periodos cortos y no sustituye a la limpieza mecánica.
+q: A 78-year-old woman with an implant-retained overdenture attends the dental hygienist. What hygiene routine is appropriate?
+= Removing the prosthesis, brushing the abutments or bars and cleaning the denture separately, not sleeping in it
+- Cleaning the prosthesis in the mouth with chlorhexidine mouthwash on a continuous basis
+- Sleeping in the overdenture to protect the abutments overnight
+- Brushing only the denture, as titanium abutments do not accumulate plaque
+x: With an overdenture the prosthesis should be removed, the abutments or bars brushed with a soft and single-tuft brush, the denture and its attachments cleaned separately and it should not be worn overnight unless instructed. Chlorhexidine is reserved for short periods and does not replace mechanical cleaning.
+
+@boca-higiene|hig|higiene-bucodental/cuidado-de-implantes-en-casa/|sin pérdida de hueso
+Q: Un paciente con un implante presenta sangrado al sondaje y enrojecimiento de la encía periimplantaria, sin pérdida ósea en la radiografía. ¿Qué cuadro es y cuál es su pronóstico?
+= Mucositis periimplantaria, reversible con buena higiene y limpieza profesional
+- Periimplantitis, que requiere retirar el implante de inmediato
+- Mucositis periimplantaria, irreversible por la falta de ligamento periodontal
+- Periimplantitis inicial, que se controla solo con colutorios antisépticos
+X: La mucositis periimplantaria es inflamación sin pérdida de hueso y es reversible con higiene y limpieza profesional; controlarla previene la periimplantitis. La periimplantitis implica pérdida progresiva de hueso de soporte.
+q: A patient with an implant shows bleeding on probing and redness of the peri-implant mucosa, with no bone loss on the radiograph. What is the condition and its prognosis?
+= Peri-implant mucositis, reversible with good hygiene and professional cleaning
+- Peri-implantitis, requiring immediate removal of the implant
+- Peri-implant mucositis, irreversible owing to the lack of periodontal ligament
+- Early peri-implantitis, controlled with antiseptic mouthwashes alone
+x: Peri-implant mucositis is inflammation without bone loss and is reversible with hygiene and professional cleaning; controlling it prevents peri-implantitis. Peri-implantitis involves progressive loss of supporting bone.
+
+@salud-general-urgencias|est|sintomas/dolor-al-masticar/|arteritis de células gigantes
+Q: Mujer de 72 años refiere que la mandíbula se le cansa y le duele al masticar, obligándola a parar, junto con cefalea de reciente comienzo y visión borrosa. ¿Cuál es la actitud correcta?
+= Sospechar arteritis de células gigantes y valorarla el mismo día por el riesgo de pérdida de visión
+- Sospechar un trastorno temporomandibular y pautar férula de descarga en consulta ordinaria
+- Sospechar una pulpitis y derivar al dentista en las próximas semanas
+- Sospechar sinusitis maxilar y pautar tratamiento sintomático en domicilio
+X: La claudicación mandibular en mayores de 50 años con cefalea nueva o alteraciones visuales sugiere arteritis de células gigantes, que es urgente el mismo día por riesgo de pérdida de visión. Un trastorno temporomandibular no explica la cefalea nueva ni los síntomas visuales.
+q: A 72-year-old woman reports that her jaw tires and aches when chewing, forcing her to stop, together with new-onset headache and blurred vision. What is the correct course of action?
+= Suspect giant cell arteritis and assess it the same day because of the risk of visual loss
+- Suspect a temporomandibular disorder and prescribe an occlusal splint at a routine appointment
+- Suspect pulpitis and refer to the dentist within the next few weeks
+- Suspect maxillary sinusitis and prescribe symptomatic treatment at home
+x: Jaw claudication in people over 50 with new headache or visual disturbance suggests giant cell arteritis, which is a same-day emergency because of the risk of visual loss. A temporomandibular disorder does not explain the new headache or visual symptoms.
+
+@salud-general-urgencias|est|sintomas/dolor-al-masticar/|al soltar
+Q: Varón de 45 años con un molar inferior muy restaurado nota un dolor agudo y breve al morder algo duro, sobre todo al soltar la mordida. ¿Qué diagnóstico orienta y qué limitación tiene la radiografía?
+= Diente fisurado; las fisuras casi nunca se ven en la radiografía
+- Periodontitis apical; siempre se ve una lesión en el ápice
+- Pulpitis irreversible; la radiografía muestra la fisura con claridad
+- Sinusitis maxilar; la radiografía periapical confirma el diagnóstico
+X: El dolor breve al morder, sobre todo al soltar, en molares con empastes grandes orienta a diente fisurado; se diagnostica con prueba de mordida y transiluminación, porque las fisuras casi nunca se ven en la radiografía. La pulpitis irreversible da dolor espontáneo y prolongado.
+q: A 45-year-old man with a heavily restored lower molar notices sharp, brief pain when biting something hard, especially on releasing the bite. What diagnosis is suggested and what limitation does the radiograph have?
+= Cracked tooth; cracks are almost never visible on the radiograph
+- Apical periodontitis; a periapical lesion is always visible
+- Irreversible pulpitis; the radiograph clearly shows the crack
+- Maxillary sinusitis; the periapical radiograph confirms the diagnosis
+x: Brief pain on biting, especially on release, in molars with large fillings suggests a cracked tooth; it is diagnosed with a bite test and transillumination, as cracks are almost never seen on radiographs. Irreversible pulpitis causes spontaneous, prolonged pain.
+
+@caries-pulpa|est|enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion/|planas, brillantes y de bordes nítidos
+Q: En la exploración de un paciente bruxista se observan facetas planas, brillantes y de bordes nítidos que encajan con el diente antagonista. ¿Qué mecanismo de desgaste indican?
+= Atrición
+- Erosión
+- Abfracción
+- Abrasión por cepillado
+X: La atrición, roce diente contra diente, produce facetas planas, brillantes y nítidas que coinciden con el antagonista. La erosión da superficies lisas y redondeadas con «copas» en las cúspides.
+q: On examining a patient who grinds their teeth, flat, shiny, sharply defined facets that match the opposing tooth are seen. Which wear mechanism do they indicate?
+= Attrition
+- Erosion
+- Abfraction
+- Toothbrush abrasion
+x: Attrition, tooth-against-tooth contact, produces flat, shiny, sharply defined facets that match the antagonist. Erosion gives smooth, rounded surfaces with cupping of the cusps.
+
+@caries-pulpa|est|enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion/|técnica de Dahl
+Q: Paciente de 40 años con desgaste localizado de los incisivos superiores sin espacio para restaurar. ¿Qué opción terapéutica conservadora recoge la ficha?
+= Composite directo aditivo, a menudo con la técnica de Dahl, sin tallar diente
+- Coronas de cerámica en todos los dientes anteriores desde el inicio
+- Tallado selectivo de la mordida para ganar espacio interoclusal
+- Endodoncia preventiva de los incisivos antes de restaurarlos
+X: En el desgaste anterior localizado se usa composite directo aditivo, con frecuencia con la técnica de Dahl: los posteriores recuperan el contacto en semanas o meses. Las coronas extensas de entrada y el tallado selectivo no se recomiendan.
+q: A 40-year-old patient has localised wear of the upper incisors with no space to restore them. Which conservative treatment option does the article describe?
+= Direct additive composite, often using the Dahl technique, with no tooth preparation
+- Ceramic crowns on all anterior teeth from the outset
+- Selective occlusal grinding to gain interocclusal space
+- Preventive root canal treatment of the incisors before restoring them
+x: For localised anterior wear, direct additive composite is used, often with the Dahl technique: the posterior teeth regain contact within weeks or months. Extensive crowns from the outset and selective grinding are not recommended.
+
+@caries-pulpa|hig|enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion/|superficies pulidas
+Q: La higienista observa muescas horizontales en el cuello de caninos y premolares, con superficies pulidas, más marcadas en el lado contrario a la mano dominante. ¿Qué consejo es el más adecuado?
+= Cepillo suave sin movimientos horizontales y dentífrico de abrasividad baja o moderada
+- Cepillo duro con movimientos horizontales enérgicos para eliminar mejor la placa
+- Dentífrico blanqueador o con carbón activado de uso diario
+- Restaurar de inmediato todas las muescas aunque no den síntomas
+X: El patrón corresponde a abrasión por cepillado; se corrige con cepillo suave o eléctrico con sensor de presión, sin movimientos horizontales y con dentífrico poco abrasivo. Las lesiones cervicales no se restauran «por si acaso» y un cepillo duro aumenta la abrasión.
+q: The dental hygienist notices horizontal notches at the necks of canines and premolars, with polished surfaces, more marked on the side opposite the dominant hand. What advice is most appropriate?
+= A soft toothbrush without horizontal strokes and a toothpaste of low or moderate abrasivity
+- A hard toothbrush with vigorous horizontal strokes to remove plaque better
+- A whitening or activated charcoal toothpaste for daily use
+- Restoring all the notches immediately even if they cause no symptoms
+x: The pattern corresponds to toothbrush abrasion; it is corrected with a soft or powered brush with a pressure sensor, without horizontal strokes and with a low-abrasivity toothpaste. Cervical lesions are not restored "just in case", and a hard brush increases abrasion.
+
+@periodoncia-implantes|est|enfermedades/absceso-periodontal/|el diente suele responder
+Q: Varón de 55 años con periodontitis presenta un bulto rojo y blando en la encía lateral de un molar, con pus al sondar una bolsa profunda. ¿Qué resultado de la prueba de vitalidad es esperable si se trata de un absceso periodontal?
+= Diente vital, que responde a la prueba
+- Diente no vital, sin respuesta a la prueba
+- Respuesta exagerada y prolongada al frío
+- Prueba no valorable por la presencia de pus
+X: En el absceso periodontal la infección es del periodonto y el diente suele estar vivo. Si no responde a la prueba hay que pensar en un absceso periapical o en una lesión endoperiodontal.
+q: A 55-year-old man with periodontitis presents with a red, soft swelling on the lateral gingiva of a molar, with pus on probing a deep pocket. What pulp vitality test result is expected if this is a periodontal abscess?
+= Vital tooth, responding to the test
+- Non-vital tooth, with no response to the test
+- Exaggerated and prolonged response to cold
+- Test cannot be assessed owing to the presence of pus
+x: In a periodontal abscess the infection is in the periodontium and the tooth is usually vital. If it does not respond, a periapical abscess or an endodontic-periodontal lesion should be considered.
+
+@periodoncia-implantes|est|enfermedades/absceso-periodontal/|afectación general
+Q: En un absceso periodontal localizado, sin fiebre, que el dentista ha drenado y desbridado en un paciente sano, ¿qué papel tienen los antibióticos sistémicos?
+= No se necesitan; se reservan para afectación general, celulitis o inmunodepresión
+- Son obligatorios siempre para evitar la recidiva del absceso
+- Sustituyen al drenaje cuando el paciente prefiere evitar la anestesia
+- Deben iniciarse antes del drenaje y mantenerse hasta la extracción
+X: En un absceso localizado drenado no hacen falta antibióticos; se reservan para afectación general, celulitis, imposibilidad de drenar o personas inmunodeprimidas o con diabetes mal controlada. El antibiótico acompaña al drenaje y la limpieza, nunca los sustituye.
+q: In a localised periodontal abscess without fever, drained and debrided by the dentist in a healthy patient, what role do systemic antibiotics play?
+= They are not needed; they are reserved for systemic involvement, cellulitis or immunosuppression
+- They are always mandatory to prevent recurrence of the abscess
+- They replace drainage when the patient prefers to avoid anaesthesia
+- They should be started before drainage and continued until extraction
+x: A drained localised abscess does not need antibiotics; they are reserved for systemic involvement, cellulitis, inability to drain or people who are immunosuppressed or have poorly controlled diabetes. Antibiotics accompany drainage and debridement and never replace them.
+
+@periodoncia-implantes|hig|enfermedades/absceso-periodontal/|seguida del tratamiento de las bolsas
+Q: Paciente con periodontitis no tratada al que solo se le hizo una limpieza supragingival; días después desarrolla un absceso periodontal. ¿Qué explica este cuadro y cómo se previene?
+= La encía se cierra sobre el sarro profundo; la limpieza supragingival debe ir seguida del tratamiento de las bolsas
+- La limpieza introdujo bacterias externas; debe evitarse cualquier limpieza en la periodontitis
+- La limpieza fue insuficiente en superficie; debe repetirse la tartrectomía supragingival
+- Se debe a un exceso de flúor; hay que suspender el dentífrico fluorado
+X: Tras una limpieza supragingival la encía se desinflama, el orificio de la bolsa se estrecha y el sarro que queda debajo sigue infectado; por eso la limpieza supragingival debe completarse con el tratamiento de las bolsas. Dejar de acudir a las limpiezas no es la solución.
+q: A patient with untreated periodontitis had only a supragingival scale; a few days later a periodontal abscess develops. What explains this and how is it prevented?
+= The gingiva closes over deep calculus; supragingival cleaning must be followed by pocket treatment
+- The cleaning introduced external bacteria; any cleaning should be avoided in periodontitis
+- The surface cleaning was insufficient; the supragingival scale should be repeated
+- It is caused by excess fluoride; fluoride toothpaste should be stopped
+x: After supragingival cleaning the gingiva becomes less inflamed, the pocket opening narrows and the calculus remaining below stays infected; supragingival cleaning must therefore be completed with pocket treatment. Avoiding cleanings is not the solution.
+
+@mucosa-cancer|est|enfermedades/papiloma-y-lesiones-orales-por-vph/|proyecciones en forma de dedos
+Q: Mujer de 35 años con un bulto indoloro de 5 mm en el paladar blando, pediculado y con proyecciones en forma de dedos, de meses de evolución. ¿Cuál es el diagnóstico más probable y el manejo adecuado?
+= Papiloma escamoso oral; extirpación completa con su base y análisis histológico
+- Papiloma escamoso oral; aplicar ácido salicílico tópico de farmacia
+- Carcinoma de orofaringe; radioterapia sin necesidad de biopsia previa
+- Hiperplasia epitelial multifocal; observación sin más estudio
+X: Un bulto único, pediculado, con proyecciones en dedos en paladar blando es típico del papiloma escamoso; se trata con biopsia escisional incluida la base, que confirma que es benigno. No deben aplicarse en la boca productos para verrugas de la piel porque causan quemaduras.
+q: A 35-year-old woman has a painless 5 mm lump on the soft palate, pedunculated and with finger-like projections, present for months. What is the most likely diagnosis and appropriate management?
+= Oral squamous papilloma; complete excision including its base and histological analysis
+- Oral squamous papilloma; application of over-the-counter topical salicylic acid
+- Oropharyngeal carcinoma; radiotherapy without the need for a prior biopsy
+- Multifocal epithelial hyperplasia; observation with no further investigation
+x: A single pedunculated lump with finger-like projections on the soft palate is typical of squamous papilloma; it is treated by excisional biopsy including the base, which confirms it is benign. Skin wart products must not be applied in the mouth as they cause burns.
+
+@mucosa-cancer|est|enfermedades/papiloma-y-lesiones-orales-por-vph/|no se consideran lesiones precancerosas
+Q: Respecto a la relación entre el VPH y el cáncer, ¿qué afirmación es correcta según la ficha?
+= Los papilomas benignos por tipos de bajo riesgo no se consideran lesiones precancerosas
+- El VPH 6 es la principal causa del cáncer de orofaringe en países de ingresos altos
+- El VPH 16 es la causa principal del cáncer de la lengua móvil y el suelo de la boca
+- Todo papiloma escamoso oral debe considerarse un trastorno potencialmente maligno
+X: Los papilomas benignos se deben a tipos de bajo riesgo (6 y 11) y no se consideran precancerosos; el VPH 16 se relaciona sobre todo con el cáncer de orofaringe, y su papel en el cáncer de la cavidad oral es mucho menor. La excepción a vigilar es la leucoplasia verrugosa proliferativa.
+q: Regarding the relationship between HPV and cancer, which statement is correct according to the article?
+= Benign papillomas caused by low-risk types are not considered precancerous lesions
+- HPV 6 is the main cause of oropharyngeal cancer in high-income countries
+- HPV 16 is the main cause of cancer of the mobile tongue and floor of the mouth
+- Every oral squamous papilloma should be considered a potentially malignant disorder
+x: Benign papillomas are caused by low-risk types (6 and 11) and are not considered precancerous; HPV 16 is linked mainly to oropharyngeal cancer, and its role in oral cavity cancer is much smaller. The exception to watch is proliferative verrucous leukoplakia.
+
+@mucosa-cancer|est|enfermedades/mucositis-oral-por-tratamiento-oncologico/|neutropenia febril
+Q: Varón de 60 años en quimioterapia con mucositis oral de grado 2 consulta en su centro de salud por fiebre de 38,4 °C y escalofríos. ¿Qué se debe hacer?
+= Enviarlo a urgencias hospitalarias de inmediato por posible neutropenia febril
+- Pautar enjuagues de bicarbonato y revisar en una semana
+- Derivarlo al dentista para revisión ordinaria de la mucosa
+- Indicar que suspenda por su cuenta el siguiente ciclo de quimioterapia
+X: La fiebre durante la quimioterapia puede indicar neutropenia febril y obliga a acudir a urgencias hospitalarias de inmediato. No se debe reducir ni retrasar el tratamiento oncológico por decisión propia.
+q: A 60-year-old man receiving chemotherapy with grade 2 oral mucositis attends his GP surgery with a fever of 38.4 °C and chills. What should be done?
+= Send him to hospital emergency services immediately because of possible febrile neutropenia
+- Prescribe bicarbonate mouth rinses and review in a week
+- Refer him to the dentist for a routine review of the mucosa
+- Advise him to skip the next chemotherapy cycle on his own initiative
+x: Fever during chemotherapy may indicate febrile neutropenia and requires immediate attendance at hospital emergency services. Cancer treatment should not be reduced or delayed on the patient's own initiative.
+
+@mucosa-cancer|est|enfermedades/mucositis-oral-por-tratamiento-oncologico/|Crioterapia oral
+Q: Según las guías MASCC/ISOO 2020, ¿en qué situación está indicada la crioterapia oral (chupar hielo durante la infusión) para prevenir la mucositis?
+= Quimioterapia con 5-fluorouracilo en bolo y melfalán a dosis altas antes del trasplante
+- Radioterapia de cabeza y cuello a dosis moderadas como única medida
+- Estomatitis por everólimus desde el inicio del tratamiento
+- Cualquier quimioterapia, sustituyendo al cuidado oral básico
+X: La crioterapia oral se recomienda con 5-fluorouracilo en bolo y con melfalán a dosis altas antes del trasplante, ya que el frío reduce la llegada del fármaco a la mucosa durante la infusión. En la radioterapia de cabeza y cuello se recogen la fotobiomodulación y la bencidamina, y en la estomatitis por everólimus el enjuague de dexametasona.
+q: According to the MASCC/ISOO 2020 guidelines, in which situation is oral cryotherapy (sucking ice during the infusion) indicated to prevent mucositis?
+= Chemotherapy with bolus 5-fluorouracil and high-dose melphalan before transplantation
+- Head and neck radiotherapy at moderate doses as the only measure
+- Everolimus-induced stomatitis from the start of treatment
+- Any chemotherapy, replacing basic oral care
+x: Oral cryotherapy is recommended with bolus 5-fluorouracil and with high-dose melphalan before transplantation. For head and neck radiotherapy the guidelines include photobiomodulation and benzydamine, and for everolimus-induced stomatitis a dexamethasone mouth rinse.
+
+@mucosa-cancer|hig|enfermedades/mucositis-oral-por-tratamiento-oncologico/|No dejar de cepillarse
+Q: Una paciente en radioterapia de cabeza y cuello con mucositis dolorosa pregunta a la higienista si debe dejar de cepillarse. ¿Qué se le aconseja?
+= Seguir con cepillado suave con cepillo blando y dentífrico fluorado, y enjuagues frecuentes con agua o suero salino
+- Dejar de cepillarse hasta que acabe la radioterapia y usar solo colutorio con alcohol
+- Usar clorhexidina diaria como medida principal para prevenir la mucositis
+- Cepillarse con cepillo duro para eliminar las pseudomembranas de las úlceras
+X: El cuidado oral básico incluye cepillado suave con cepillo blando y dentífrico fluorado y enjuagues con agua, suero salino o bicarbonato; no hay que dejar de cepillarse por miedo. Las guías MASCC/ISOO recomiendan no usar clorhexidina para prevenir la mucositis en la radioterapia de cabeza y cuello, y los colutorios con alcohol deben evitarse.
+q: A patient undergoing head and neck radiotherapy with painful mucositis asks the dental hygienist whether she should stop brushing. What is she advised?
+= To continue gentle brushing with a soft brush and fluoride toothpaste, with frequent rinses of water or saline
+- To stop brushing until radiotherapy ends and use only an alcohol-containing mouthwash
+- To use daily chlorhexidine as the main measure to prevent mucositis
+- To brush with a hard brush to remove the pseudomembranes from the ulcers
+x: Basic oral care includes gentle brushing with a soft brush and fluoride toothpaste and rinses with water, saline or bicarbonate; brushing should not be stopped out of fear. MASCC/ISOO guidelines recommend against chlorhexidine to prevent mucositis in head and neck radiotherapy, and alcohol-containing mouthwashes should be avoided.
+
+@ortodoncia-infantil|est|enfermedades/sobremordida-profunda-y-resalte-aumentado/|reduce la incidencia de traumatismos nuevos
+Q: Niño de 9 años con resalte aumentado y clase II división 1. Según la revisión Cochrane de 2018, ¿qué beneficio principal aporta el tratamiento temprano con aparatos funcionales frente a esperar a la adolescencia?
+= Reduce la incidencia de traumatismos nuevos en los incisivos
+- Elimina la necesidad de cualquier tratamiento posterior en la adolescencia
+- Consigue un resultado esquelético final claramente mejor
+- Acorta el tiempo total que el niño lleva aparatos
+X: La revisión Cochrane concluyó que el tratamiento temprano reduce los traumatismos nuevos en los incisivos, pero no aporta otras ventajas claras en el resultado final. El ensayo Twin-block mostró además que el tratamiento temprano supone más tiempo total con aparatos.
+q: A 9-year-old boy has an increased overjet and a Class II division 1 malocclusion. According to the 2018 Cochrane review, what is the main benefit of early treatment with functional appliances compared with waiting until adolescence?
+= It reduces the incidence of new incisor trauma
+- It removes the need for any further treatment in adolescence
+- It achieves a clearly better final skeletal result
+- It shortens the total time the child wears appliances
+x: The Cochrane review concluded that early treatment reduces new incisor trauma but offers no other clear advantage in the final outcome. The Twin-block trial also showed that early treatment involves more total time in appliances.
+
+@ortodoncia-infantil|est|enfermedades/sobremordida-profunda-y-resalte-aumentado/|inclinados hacia atrás
+Q: Adolescente con incisivos centrales superiores inclinados hacia atrás, resalte pequeño, sobremordida muy profunda y cara con poca altura inferior, con antecedentes familiares similares. ¿Qué maloclusión presenta?
+= Clase II división 2
+- Clase II división 1
+- Clase III compensada
+- Mordida abierta anterior
+X: La clase II división 2 se caracteriza por incisivos centrales superiores retroinclinados, resalte normal o pequeño y sobremordida muy profunda, con componente hereditario y cara corta. En la división 1 los incisivos están proinclinados y el resalte aumentado.
+q: An adolescent has retroclined upper central incisors, a small overjet, a very deep overbite and reduced lower facial height, with a similar family history. Which malocclusion is present?
+= Class II division 2
+- Class II division 1
+- Compensated Class III
+- Anterior open bite
+x: Class II division 2 is characterised by retroclined upper central incisors, a normal or small overjet and a very deep overbite, with a hereditary component and a short face. In division 1 the incisors are proclined and the overjet is increased.
+
+@cirugia-atm|est|enfermedades/trastornos-temporomandibulares/|papel pequeño o nulo
+Q: Mujer de 32 años con dolor en ambos maseteros que empeora al masticar y chasquido al abrir, sin bloqueo. Pide que le «ajusten la mordida» tallando los dientes. ¿Qué responde la evidencia?
+= No se recomienda: la oclusión tiene un papel pequeño o nulo y el ajuste oclusal no trata ni previene los TTM
+- Es el tratamiento de primera línea porque la oclusión es la causa principal del TTM
+- Está indicado si la ortodoncia previa no logró corregir el dolor muscular
+- Es útil solo si se combina con una férula de reposicionamiento permanente
+X: Las revisiones sistemáticas indican que la oclusión tiene un papel pequeño o nulo, y una revisión Cochrane no encontró pruebas de que el ajuste oclusal trate o prevenga los TTM; es irreversible. El tratamiento inicial es conservador y reversible.
+q: A 32-year-old woman has pain in both masseters that worsens on chewing and a click on opening, without locking. She asks to have her "bite adjusted" by grinding her teeth. What does the evidence say?
+= It is not recommended: occlusion plays a small or no role and occlusal adjustment neither treats nor prevents TMDs
+- It is first-line treatment because occlusion is the main cause of TMD
+- It is indicated if previous orthodontics failed to correct the muscle pain
+- It is only useful when combined with a permanent repositioning splint
+x: Systematic reviews indicate that occlusion plays a small or no role, and a Cochrane review found no evidence that occlusal adjustment treats or prevents TMDs; it is irreversible. Initial treatment is conservative and reversible.
+
+@cirugia-atm|est|enfermedades/trastornos-temporomandibulares/|Desplazamiento del disco sin reducción
+Q: Paciente con años de chasquido en la ATM derecha que desaparece de forma brusca, quedando con limitación de la apertura bucal. ¿Qué diagnóstico DC/TMD es el más probable?
+= Desplazamiento del disco sin reducción con limitación de apertura
+- Desplazamiento del disco con reducción sin bloqueo
+- Subluxación de la articulación temporomandibular
+- Enfermedad articular degenerativa con crepitación
+X: El desplazamiento del disco sin reducción produce bloqueo de la apertura, a menudo tras años de chasquido. El desplazamiento con reducción se manifiesta como chasquido al abrir o cerrar, y la subluxación como mandíbula que «se sale» al abrir mucho.
+q: A patient with years of clicking in the right TMJ finds that it suddenly stops, leaving limited mouth opening. Which DC/TMD diagnosis is most likely?
+= Disc displacement without reduction with limited opening
+- Disc displacement with reduction without locking
+- Subluxation of the temporomandibular joint
+- Degenerative joint disease with crepitus
+x: Disc displacement without reduction causes locking of opening, often after years of clicking. Disc displacement with reduction presents as a click on opening or closing, and subluxation as a jaw that "comes out" on wide opening.
+
+@cirugia-atm|est|enfermedades/trastornos-temporomandibulares/|terapia cognitivo-conductual
+Q: Según la guía publicada en el BMJ en 2023 sobre el dolor crónico por TTM, ¿qué tipo de terapias deben priorizarse?
+= Terapia cognitivo-conductual, ejercicios supervisados y terapia manual con fisioterapeuta
+- Artroscopia precoz y cirugía abierta de la articulación
+- Ajuste oclusal y ortodoncia para equilibrar la mordida
+- Opioides y benzodiacepinas de uso prolongado
+X: La guía de Busse y colaboradores prioriza la terapia cognitivo-conductual, los ejercicios supervisados y la terapia manual, y desaconseja las intervenciones irreversibles. Los opioides y las benzodiacepinas prolongadas deben evitarse.
+q: According to the guideline published in the BMJ in 2023 on chronic TMD pain, which therapies should be prioritised?
+= Cognitive behavioural therapy, supervised exercises and manual therapy with a physiotherapist
+- Early arthroscopy and open joint surgery
+- Occlusal adjustment and orthodontics to balance the bite
+- Long-term opioids and benzodiazepines
+x: The guideline by Busse and colleagues prioritises cognitive behavioural therapy, supervised exercises and manual therapy, and advises against irreversible interventions. Opioids and long-term benzodiazepines should be avoided.
+
+@salud-general-urgencias|est|boca-y-salud-general/trasplantes-inmunosupresion-y-boca/|Claritromicina, eritromicina
+Q: Varón de 58 años con trasplante renal en tratamiento con tacrolimus precisa un antibiótico por una infección dental. ¿Qué antibióticos deben evitarse por elevar mucho los niveles del inmunosupresor?
+= Claritromicina y eritromicina
+- Rifampicina e hierba de San Juan
+- Paracetamol y metamizol
+- Clorhexidina tópica y flúor
+X: Claritromicina y eritromicina inhiben el citocromo P450 3A4 y aumentan mucho los niveles de tacrolimus y ciclosporina, con riesgo de toxicidad renal y neurológica. La rifampicina y la hierba de San Juan hacen lo contrario: bajan los niveles y aumentan el riesgo de rechazo.
+q: A 58-year-old man with a kidney transplant on tacrolimus needs an antibiotic for a dental infection. Which antibiotics should be avoided because they greatly raise the immunosuppressant levels?
+= Clarithromycin and erythromycin
+- Rifampicin and St John's wort
+- Paracetamol and metamizole
+- Topical chlorhexidine and fluoride
+x: Clarithromycin and erythromycin inhibit cytochrome P450 3A4 and greatly increase tacrolimus and ciclosporin levels, with a risk of renal and neurological toxicity. Rifampicin and St John's wort do the opposite: they lower levels and increase the risk of rejection.
+
+@salud-general-urgencias|hig|boca-y-salud-general/trasplantes-inmunosupresion-y-boca/|Protección solar del labio
+Q: En la educación sanitaria a una persona trasplantada estable, ¿qué recomendación de cuidado en casa recoge la ficha como la medida más sencilla frente al cáncer de labio?
+= Protección solar del labio con barra de factor alto
+- Colutorio de clorhexidina diario de forma indefinida
+- Cepillado con pasta sin flúor para evitar irritación
+- Aplicar gel de miconazol en los labios cada noche
+X: Las personas trasplantadas tienen varias veces más cáncer cutáneo, incluido el de labio, y la protección solar con barra de factor alto es la medida más sencilla; se completa con autoexploración mensual y derivación si una costra no cura en 3 semanas. El gel de miconazol se absorbe e interacciona con los inmunosupresores.
+q: In health education for a stable transplant recipient, which home-care recommendation does the article describe as the simplest measure against lip cancer?
+= Sun protection of the lips with a high-factor lip balm
+- Daily chlorhexidine mouthwash indefinitely
+- Brushing with fluoride-free toothpaste to avoid irritation
+- Applying miconazole gel to the lips every night
+x: Transplant recipients have several times more skin cancer, including lip cancer, and sun protection with a high-factor lip balm is the simplest measure; it is complemented by monthly self-examination and referral if a crust does not heal within 3 weeks. Miconazole gel is absorbed and interacts with immunosuppressants.
+
+@salud-general-urgencias|est|urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/|milohioideo
+Q: ¿Por qué los segundos y terceros molares inferiores son la causa más frecuente de infecciones dentales graves con compromiso de la vía aérea?
+= Sus raíces terminan por debajo de la inserción del milohioideo y la infección entra en el espacio submandibular
+- Sus raíces se abren al seno maxilar y la infección pasa directamente a la órbita
+- Tienen menos esmalte que los incisivos y se necrosan con mayor rapidez
+- Sus raíces terminan por encima del buccinador y drenan siempre al vestíbulo
+X: Las raíces de los segundos y terceros molares inferiores quedan por debajo del músculo milohioideo; si la infección perfora la cortical interna, entra en el espacio submandibular y puede extenderse al sublingual, parafaríngeo y retrofaríngeo. El drenaje al vestíbulo corresponde a infecciones de bajo riesgo.
+q: Why are the lower second and third molars the most frequent cause of severe dental infections compromising the airway?
+= Their roots end below the mylohyoid attachment, so infection enters the submandibular space
+- Their roots open into the maxillary sinus, so infection passes directly to the orbit
+- They have less enamel than the incisors and become necrotic more quickly
+- Their roots end above the buccinator and always drain into the vestibule
+x: The roots of the lower second and third molars lie below the mylohyoid muscle; if infection perforates the lingual cortex it enters the submandibular space and may spread to the sublingual, parapharyngeal and retropharyngeal spaces. Drainage into the vestibule corresponds to low-risk infections.
+
+@salud-general-urgencias|est|urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/|inclinado hacia delante
+Q: Varón de 40 años con una muela del juicio inferior infectada acude al centro de salud con babeo, voz apagada y estridor. ¿Cuál es la actuación correcta?
+= Mantenerlo sentado e inclinado hacia delante, activar el 112 y no darle sedantes
+- Tumbarlo boca arriba y explorar a fondo la garganta con depresor
+- Pautar antibiótico oral y citarlo con el dentista en 24-48 horas
+- Aplicar calor en el cuello y administrar un ansiolítico para calmarlo
+X: Babeo, voz apagada y estridor indican una vía aérea en peligro: hay que mantener al paciente sentado e inclinado hacia delante, activar el 112 y no sedarlo. No se debe forzar la exploración de la garganta ni confiar en un antibiótico oral.
+q: A 40-year-old man with an infected lower wisdom tooth attends the health centre drooling, with a muffled voice and stridor. What is the correct course of action?
+= Keep him sitting up and leaning forward, call 112 and give no sedatives
+- Lay him flat on his back and examine the throat thoroughly with a tongue depressor
+- Prescribe an oral antibiotic and book him with the dentist within 24-48 hours
+- Apply heat to the neck and give an anxiolytic to calm him
+x: Drooling, a muffled voice and stridor indicate an airway at risk: the patient should be kept sitting up and leaning forward, 112 called and no sedation given. Examination of the throat should not be forced and an oral antibiotic should not be relied upon.
+
+@salud-general-urgencias|est|urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/|TC con contraste de cuello
+Q: En urgencias hospitalarias, una vez asegurada la vía aérea, ¿cuál es la prueba de referencia para valorar los espacios afectados en una infección odontógena cervical profunda?
+= TC con contraste de cuello
+- Ortopantomografía aislada
+- Radiografía periapical del diente causante
+- Ecografía de glándulas salivales
+X: La TC con contraste de cuello es la prueba de referencia: muestra los espacios afectados, colecciones de pus o gas y el desplazamiento de la vía aérea, aunque no debe retrasar la protección de la vía aérea. La ortopantomografía sirve para localizar el diente causante.
+q: In hospital emergency services, once the airway has been secured, what is the reference investigation to assess the spaces involved in a deep cervical odontogenic infection?
+= Contrast-enhanced CT of the neck
+- Panoramic radiograph alone
+- Periapical radiograph of the causative tooth
+- Ultrasound of the salivary glands
+x: Contrast-enhanced neck CT is the reference investigation: it shows the spaces involved, collections of pus or gas and displacement of the airway, although it must not delay airway protection. The panoramic radiograph helps locate the causative tooth.
+
+@pruebas-tratamientos-farmacos|est|pruebas/deteccion-de-caries-visual-icdas-y-dispositivos/|Sombra oscura de la dentina
+Q: Al explorar un molar se observa una sombra oscura de la dentina bajo un esmalte aparentemente intacto. ¿Qué código ICDAS y qué categoría ICCMS le corresponden?
+= Código 4, lesión moderada
+- Código 2, lesión inicial
+- Código 5, lesión extensa
+- Código 1, lesión inicial
+X: El código ICDAS 4 corresponde a la sombra oscura de la dentina bajo esmalte intacto o con microcavidad, y el ICCMS lo agrupa como lesión moderada. El código 5 exige una cavidad clara con dentina visible.
+q: On examining a molar, a dark shadow from the dentine beneath apparently intact enamel is seen. Which ICDAS code and ICCMS category does it correspond to?
+= Code 4, moderate lesion
+- Code 2, initial lesion
+- Code 5, extensive lesion
+- Code 1, initial lesion
+x: ICDAS code 4 corresponds to an underlying dark shadow from the dentine beneath intact enamel or with a microcavity, which ICCMS groups as a moderate lesion. Code 5 requires a distinct cavity with visible dentine.
+
+@pruebas-tratamientos-farmacos|est|pruebas/deteccion-de-caries-visual-icdas-y-dispositivos/|brillante
+Q: Niño de 12 años con una mancha marrón, brillante, lisa y dura al pasar la sonda roma en la fisura de un molar que se limpia bien. ¿Qué actitud es la adecuada?
+= Lesión detenida: no necesita empaste, solo seguimiento
+- Lesión activa: requiere restauración inmediata con composite
+- Lesión activa: hay que confirmarla clavando una sonda afilada
+- Lesión extensa: precisa radiografía y endodoncia
+X: Una mancha marrón, brillante, lisa y dura en una zona que se limpia bien es una lesión inactiva o detenida, que se vigila sin empastar. Clavar una sonda afilada puede cavitar una superficie que podía remineralizarse.
+q: A 12-year-old boy has a brown, shiny spot that feels smooth and hard with a ball-ended probe in the fissure of a molar that is cleaned well. What is the appropriate approach?
+= Arrested lesion: it needs no filling, only monitoring
+- Active lesion: it requires immediate composite restoration
+- Active lesion: it should be confirmed by pressing a sharp explorer into it
+- Extensive lesion: it requires a radiograph and root canal treatment
+x: A brown, shiny, smooth, hard spot in an area that is cleaned well is an inactive or arrested lesion, which is monitored without filling. Pressing a sharp explorer in can cavitate a surface that could have remineralised.
+
+@pruebas-tratamientos-farmacos|hig|pruebas/deteccion-de-caries-visual-icdas-y-dispositivos/|se seca con aire
+Q: La higienista prepara las superficies para que el dentista realice la exploración visual de caries con el sistema ICDAS. ¿Qué paso es imprescindible para ver bien las lesiones iniciales?
+= Retirar la placa y secar el diente con aire unos 5 segundos
+- Mantener el diente húmedo con saliva para ver mejor el esmalte
+- Aplicar barniz de flúor antes de la exploración visual
+- Teñir la superficie con revelador de placa y no retirarlo
+X: Las lesiones iniciales solo se ven bien con el diente limpio y seco, porque el esmalte desmineralizado pierde translucidez; se seca con aire unos 5 segundos. La placa oculta las lesiones y debe retirarse antes.
+q: The dental hygienist prepares the surfaces so that the dentist can carry out a visual caries examination with the ICDAS system. Which step is essential to see initial lesions properly?
+= Removing plaque and air-drying the tooth for about 5 seconds
+- Keeping the tooth moist with saliva to see the enamel better
+- Applying fluoride varnish before the visual examination
+- Staining the surface with disclosing agent and leaving it in place
+x: Initial lesions can only be seen properly on a clean, dry tooth, because demineralised enamel loses translucency; the tooth is air-dried for about 5 seconds. Plaque hides lesions and must be removed first.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/amalgama-de-plata-uso-actual-y-retirada/|Convenio de Minamata
+Q: ¿Cuál es el motivo principal por el que la Unión Europea prohibió desde el 1 de enero de 2025 el uso de amalgama dental salvo necesidad estricta?
+= El mercurio que llega al medio ambiente, conforme al Convenio de Minamata
+- La toxicidad demostrada en ensayos clínicos en niños
+- Su relación probada con la esclerosis múltiple y el alzhéimer
+- Su menor duración en muelas frente al composite
+X: El motivo es ambiental: el mercurio llega al agua, los lodos y el aire y puede transformarse en metilmercurio. Los ensayos en niños publicados en 2006 no encontraron diferencias en memoria, inteligencia ni función renal frente al composite.
+q: What is the main reason why the European Union banned the use of dental amalgam from 1 January 2025 except when strictly necessary?
+= Mercury reaching the environment, in line with the Minamata Convention
+- Toxicity demonstrated in clinical trials in children
+- Its proven link with multiple sclerosis and Alzheimer's disease
+- Its shorter lifespan in molars compared with composite
+x: The reason is environmental: mercury reaches water, sludge and air and can be converted into methylmercury. Trials in children published in 2006 found no differences in memory, intelligence or renal function compared with composite.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/amalgama-de-plata-uso-actual-y-retirada/|no deben retirarse
+Q: Mujer de 45 años con varias amalgamas antiguas en buen estado, sin caries secundaria ni lesiones en la mucosa, solicita retirarlas todas para «desintoxicarse». ¿Qué se le debe aconsejar?
+= Que las amalgamas en buen estado no deben retirarse por no haber beneficio demostrado
+- Que deben retirarse todas ya que su uso está prohibido desde 2025
+- Que deben retirarse con un protocolo de quelantes y suplementos
+- Que deben retirarse solo tras un análisis de mercurio en orina con provocación
+X: La prohibición afecta a colocar nuevas amalgamas, no a quitar las existentes; retirarlas libera más vapor de mercurio y agranda la cavidad. Se cambian si están fracturadas, tienen caries secundaria o causan lesión liquenoide; los quelantes y las pruebas de provocación no son válidos.
+q: A 45-year-old woman with several old amalgam fillings in good condition, without secondary caries or mucosal lesions, asks to have them all removed to "detoxify". What should she be advised?
+= That amalgams in good condition should not be removed, as there is no proven benefit
+- That they must all be removed because their use has been banned since 2025
+- That they should be removed using a chelation and supplement protocol
+- That they should be removed only after a provoked urine mercury test
+x: The ban applies to placing new amalgams, not removing existing ones; removing them releases more mercury vapour and enlarges the cavity. They are replaced if fractured, if they have secondary caries or cause a lichenoid lesion; chelators and provocation tests are not valid.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/regeneracion-osea-e-injertos/|pared vestibular
+Q: Tras la extracción de un premolar, ¿qué parte del reborde alveolar se pierde más y por qué, según los estudios de Araújo y Lindhe?
+= La pared vestibular, porque está formada casi solo por hueso dependiente del diente
+- La pared lingual, porque es la más gruesa y recibe menos vascularización
+- El suelo del alveolo, porque se reabsorbe antes que las paredes laterales
+- La cresta interproximal, porque pierde el contacto con los dientes vecinos
+X: La fina pared vestibular está formada casi solo por hueso dependiente del diente y es la que más se reabsorbe tras la extracción. Por eso la anchura del reborde puede reducirse en torno a un 50 % en 12 meses, sobre todo en los 3 primeros.
+q: After extraction of a premolar, which part of the alveolar ridge is lost most and why, according to the studies by Araújo and Lindhe?
+= The buccal wall, because it consists almost entirely of tooth-dependent bone
+- The lingual wall, because it is the thickest and has less blood supply
+- The socket floor, because it resorbs before the lateral walls
+- The interproximal crest, because it loses contact with the neighbouring teeth
+x: The thin buccal wall consists almost entirely of tooth-dependent bone and is the part that resorbs most after extraction. This is why ridge width can fall by around 50% within 12 months, mostly in the first 3.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/regeneracion-osea-e-injertos/|implantes cortos
+Q: Varón de 60 años con falta de altura ósea en la mandíbula posterior desea implantes. Según la revisión Cochrane de Esposito (2009), ¿qué opción podía ser preferible al aumento vertical?
+= Implantes cortos, con menos complicaciones y un tratamiento más rápido y barato
+- Injerto en bloque de cresta ilíaca como primera elección
+- Distracción osteogénica del segmento alveolar
+- Elevación del seno maxilar con xenoinjerto
+X: En la mandíbula posterior, los implantes cortos podían ser preferibles al aumento vertical porque tenían menos complicaciones y el tratamiento era más rápido y barato. La elevación de seno se aplica al maxilar posterior, no a la mandíbula.
+q: A 60-year-old man with insufficient bone height in the posterior mandible wants implants. According to the Cochrane review by Esposito (2009), which option could be preferable to vertical augmentation?
+= Short implants, with fewer complications and quicker, cheaper treatment
+- An iliac crest block graft as first choice
+- Distraction osteogenesis of the alveolar segment
+- Maxillary sinus floor elevation with a xenograft
+x: In the posterior mandible, short implants could be preferable to vertical augmentation as they had fewer complications and treatment was quicker and cheaper. Sinus elevation applies to the posterior maxilla, not the mandible.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/microabrasion-y-tratamiento-de-manchas-del-esmalte/|Fluorosis leve o moderada
+Q: Joven de 18 años con líneas y nubes blancas simétricas y algunas manchas pardas superficiales en los incisivos por fluorosis leve-moderada. ¿Qué técnica es de primera línea?
+= Microabrasión del esmalte, sola o combinada con blanqueamiento
+- Carillas de cerámica en todos los incisivos
+- Endodoncia y blanqueamiento interno
+- Coronas de circonio en el sector anterior
+X: La fluorosis leve o moderada con manchas superficiales es la indicación típica de la microabrasión, que puede combinarse con blanqueamiento o infiltración. Las carillas se reservan para defectos graves o extensos.
+q: An 18-year-old has symmetrical white lines and clouding with some superficial brown spots on the incisors due to mild to moderate fluorosis. Which technique is first-line?
+= Enamel microabrasion, alone or combined with bleaching
+- Ceramic veneers on all the incisors
+- Root canal treatment and internal bleaching
+- Zirconia crowns on the anterior teeth
+x: Mild or moderate fluorosis with superficial stains is the typical indication for microabrasion, which can be combined with bleaching or resin infiltration. Veneers are reserved for severe or extensive defects.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/microabrasion-y-tratamiento-de-manchas-del-esmalte/|esperar varios meses
+Q: Adolescente al que acaban de retirar los brackets presenta manchas blancas mate alrededor de donde estaban, y pide quitarlas cuanto antes. ¿Qué se aconseja?
+= Esperar varios meses con buena higiene y flúor antes de valorar microabrasión o infiltración
+- Microabrasión inmediata con ciclos repetidos hasta que desaparezcan
+- Carillas de composite en la misma semana de retirar los brackets
+- Blanqueamiento casero con productos ácidos comprados por internet
+X: Tras la ortodoncia suele aconsejarse esperar varios meses con buena higiene y flúor, porque una parte de las manchas mejora sola al recuperar la saliva el control. Repetir la microabrasión muchas veces provoca pérdida de esmalte.
+q: An adolescent whose brackets have just been removed has matt white spots around where they were and wants them removed as soon as possible. What is advised?
+= Waiting several months with good hygiene and fluoride before considering microabrasion or infiltration
+- Immediate microabrasion with repeated cycles until they disappear
+- Composite veneers in the same week the brackets are removed
+- Home bleaching with acidic products bought online
+x: After orthodontics it is usually advisable to wait several months with good hygiene and fluoride, as some spots improve on their own once saliva regains control. Repeating microabrasion many times causes enamel loss.
+
+@pruebas-tratamientos-farmacos|est|farmacos/vasoconstrictores-en-anestesia-dental/|Betabloqueantes no selectivos
+Q: Varón de 66 años tratado con propranolol necesita una extracción con anestesia local con adrenalina. ¿Qué interacción hay que prever?
+= Subida de la tensión arterial con bradicardia refleja, porque la adrenalina actúa solo sobre receptores alfa
+- Hipotensión grave por potenciación del efecto beta de la adrenalina
+- Ninguna, porque el propranolol es un betabloqueante cardioselectivo
+- Anafilaxia por reacción cruzada entre el propranolol y el anestésico
+X: Con betabloqueantes no selectivos como el propranolol, la adrenalina actúa solo sobre receptores alfa y produce subida de tensión con bajada refleja de la frecuencia; se usa dosis mínima, inyección lenta y control de tensión. Los cardioselectivos (bisoprolol, atenolol) interaccionan poco.
+q: A 66-year-old man on propranolol needs an extraction under local anaesthesia with adrenaline. What interaction should be anticipated?
+= A rise in blood pressure with reflex bradycardia, because adrenaline acts only on alpha receptors
+- Severe hypotension from potentiation of the beta effect of adrenaline
+- None, because propranolol is a cardioselective beta-blocker
+- Anaphylaxis from cross-reaction between propranolol and the anaesthetic
+x: With non-selective beta-blockers such as propranolol, adrenaline acts only on alpha receptors, causing a rise in blood pressure with a reflex fall in heart rate; a minimal dose, slow injection and blood pressure monitoring are used. Cardioselective agents (bisoprolol, atenolol) interact little.
+
+@pruebas-tratamientos-farmacos|est|farmacos/vasoconstrictores-en-anestesia-dental/|sensibilidad a los sulfitos
+Q: Mujer asmática de 30 años con sensibilidad conocida a los sulfitos necesita un empaste con anestesia local. ¿Qué anestésico es el más adecuado?
+= Un anestésico sin vasoconstrictor, que no lleva metabisulfito
+- Articaína con adrenalina 1:100.000 a dosis habitual
+- Lidocaína con adrenalina 1:80.000 para mayor hemostasia
+- Cualquier anestésico con vasoconstrictor si se aspira antes de inyectar
+X: Los cartuchos con vasoconstrictor llevan metabisulfito como antioxidante, que puede provocar reacciones en personas sensibles a los sulfitos, sobre todo asmáticas; los anestésicos sin vasoconstrictor no lo llevan. Aspirar previene la inyección intravascular, no la reacción al sulfito.
+q: A 30-year-old asthmatic woman with known sulphite sensitivity needs a filling under local anaesthesia. Which anaesthetic is most appropriate?
+= An anaesthetic without vasoconstrictor, which contains no metabisulphite
+- Articaine with adrenaline 1:100,000 at the usual dose
+- Lidocaine with adrenaline 1:80,000 for greater haemostasis
+- Any anaesthetic with vasoconstrictor provided aspiration is performed first
+x: Cartridges with vasoconstrictor contain metabisulphite as an antioxidant, which can cause reactions in sulphite-sensitive people, especially asthmatics; plain anaesthetics do not contain it. Aspiration prevents intravascular injection, not the reaction to sulphite.
+
+@pruebas-tratamientos-farmacos|est|farmacos/vasoconstrictores-en-anestesia-dental/|Consumo reciente de cocaína
+Q: Un paciente de 28 años reconoce en la consulta dental haber consumido cocaína unas horas antes de una cita programada para empaste. ¿Qué se debe hacer?
+= No usar adrenalina y aplazar el tratamiento por riesgo de crisis hipertensiva y arritmias
+- Usar adrenalina 1:50.000 para asegurar una anestesia profunda
+- Realizar el tratamiento con normalidad si la tensión es normal al llegar
+- Sustituir la adrenalina por noradrenalina, que es más segura
+X: Con consumo reciente de cocaína o anfetaminas no se usa adrenalina y se aplaza el tratamiento, por riesgo de crisis hipertensiva y arritmias. La noradrenalina ya no se recomienda porque se asoció a crisis hipertensivas y necrosis.
+q: A 28-year-old patient admits at the dental surgery to having used cocaine a few hours before a booked filling appointment. What should be done?
+= Avoid adrenaline and postpone treatment because of the risk of hypertensive crisis and arrhythmias
+- Use adrenaline 1:50,000 to ensure profound anaesthesia
+- Carry out the treatment as normal if blood pressure is normal on arrival
+- Replace adrenaline with noradrenaline, which is safer
+x: After recent cocaine or amphetamine use adrenaline is not used and treatment is postponed, because of the risk of hypertensive crisis and arrhythmias. Noradrenaline is no longer recommended as it was associated with hypertensive crises and necrosis.
+
+@guias-historia|est|guias/profilaxis-de-endocarditis-aha-esc-y-nice/|válvula protésica
+Q: ¿En cuál de los siguientes pacientes recomienda la guía ESC 2023 profilaxis antibiótica de endocarditis antes de una extracción dental?
+= Mujer de 70 años con una válvula aórtica protésica
+- Varón de 62 años con un stent coronario reciente
+- Mujer de 25 años con un soplo inocente
+- Varón de 55 años con hipertensión y bypass coronario
+X: La válvula protésica, quirúrgica o percutánea, es una situación de alto riesgo en la que la ESC recomienda profilaxis en los procedimientos dentales de riesgo. El stent, el bypass coronario, la hipertensión y el soplo inocente no aumentan el riesgo de endocarditis.
+q: In which of the following patients does the ESC 2023 guideline recommend antibiotic prophylaxis against endocarditis before a dental extraction?
+= A 70-year-old woman with a prosthetic aortic valve
+- A 62-year-old man with a recent coronary stent
+- A 25-year-old woman with an innocent murmur
+- A 55-year-old man with hypertension and a coronary bypass
+x: A prosthetic valve, surgical or transcatheter, is a high-risk condition in which the ESC recommends prophylaxis for at-risk dental procedures. A stent, coronary bypass, hypertension and an innocent murmur do not increase the risk of endocarditis.
+
+@guias-historia|est|guias/profilaxis-de-endocarditis-aha-esc-y-nice/|ya no recomiendan la
+Q: En un paciente de alto riesgo de endocarditis alérgico a la penicilina, ¿qué antibiótico ya no recomiendan la AHA 2021 ni la ESC 2023 como alternativa para la profilaxis?
+= Clindamicina
+- Azitromicina
+- Doxiciclina
+- Claritromicina
+X: La AHA 2021 y la ESC 2023 ya no recomiendan la clindamicina por sus efectos adversos; las alternativas en alérgicos son una cefalosporina si la alergia no fue grave, la azitromicina o la claritromicina, o la doxiciclina. Seguir usando clindamicina figura entre los errores frecuentes.
+q: In a patient at high risk of endocarditis who is allergic to penicillin, which antibiotic is no longer recommended as an alternative for prophylaxis by either the AHA 2021 or the ESC 2023?
+= Clindamycin
+- Azithromycin
+- Doxycycline
+- Clarithromycin
+x: The AHA 2021 and ESC 2023 no longer recommend clindamycin because of its adverse effects; alternatives in allergic patients are a cephalosporin if the allergy was not severe, azithromycin or clarithromycin, or doxycycline. Continuing to use clindamycin is listed among common errors.
+
+@guias-historia|est|guias/profilaxis-de-endocarditis-aha-esc-y-nice/|no recomendada de forma rutinaria
+Q: ¿Cuál es la postura de la guía NICE CG64 del Reino Unido sobre la profilaxis antibiótica de endocarditis antes del tratamiento dental?
+= Profilaxis no recomendada de forma rutinaria, con decisión individual en alto riesgo según el SDCEP
+- Profilaxis recomendada en todos los pacientes con cualquier soplo cardiaco
+- Profilaxis obligatoria en todas las cardiopatías de riesgo intermedio
+- Profilaxis de varios días tras cualquier procedimiento con anestesia local
+X: NICE no recomienda la profilaxis de forma rutinaria desde la actualización de 2016, y el SDCEP (2018) aclaró que en alto riesgo cabe una decisión compartida caso a caso. Dar profilaxis a todo el que tiene un soplo es un error frecuente.
+q: What is the position of the UK NICE CG64 guideline on antibiotic prophylaxis against endocarditis before dental treatment?
+= Prophylaxis not recommended routinely, with an individual decision in high-risk patients according to SDCEP
+- Prophylaxis recommended in all patients with any heart murmur
+- Prophylaxis mandatory in all intermediate-risk heart conditions
+- Several days of prophylaxis after any procedure under local anaesthesia
+x: Since its 2016 update NICE has not recommended prophylaxis routinely, and SDCEP (2018) clarified that a shared, case-by-case decision is possible in high-risk patients. Giving prophylaxis to everyone with a murmur is a common error.
+
+@guias-historia|est|historia/la-odontologia-en-la-antiguedad/|brocas de sílex
+Q: ¿Qué se encontró en el cementerio neolítico de Mehrgarh (actual Pakistán), de hace 7.500-9.000 años?
+= Coronas de molares taladradas en vida, probablemente con brocas de sílex montadas en un taladro de arco
+- Una mandíbula con incisivos sustituidos por fragmentos de concha
+- Prótesis de bandas de oro que sujetaban dientes sustitutos
+- Un canino recubierto con una capa de cera de abeja sobre una fisura
+X: En Mehrgarh, el equipo de Coppa halló molares con perforaciones cónicas hechas en vida, atribuidas a brocas de sílex con taladro de arco. La cera de abeja corresponde a la cueva de Lonche (Eslovenia) y las bandas de oro a etruscos y fenicios.
+q: What was found in the Neolithic cemetery of Mehrgarh (present-day Pakistan), dating from 7,500-9,000 years ago?
+= Molar crowns drilled during life, probably with flint drill heads mounted on a bow drill
+- A mandible with incisors replaced by fragments of shell
+- Gold band prostheses holding replacement teeth
+- A canine covered with a layer of beeswax over a crack
+x: At Mehrgarh, Coppa's team found molars with conical perforations made during life, attributed to flint drill heads on a bow drill. The beeswax comes from Lonche cave (Slovenia) and the gold bands from the Etruscans and Phoenicians.
+
+@guias-historia|est|historia/la-odontologia-en-la-antiguedad/|rellenar la cavidad con hilas o plomo
+Q: ¿Qué recomendaba Aulo Cornelio Celso en el siglo I d. C., en De Medicina, sobre el diente cariado y doloroso?
+= Probar primero los remedios, dejar la extracción como último recurso y rellenar la cavidad con hilas o plomo antes de extraer
+- Extraer de inmediato cualquier diente con caries para evitar el gusano dental
+- Taladrar el diente con un arco de sílex y sellarlo con betún
+- Sustituir el diente por otro de animal sujeto con bandas de oro
+X: Celso aconsejaba intentar primero los remedios y extraer solo como último recurso, rellenando antes la cavidad con hilas o plomo para que la corona no se rompiera con la tenaza; es un antecedente de la idea de conservar antes que extraer. Las bandas de oro son aportación etrusca y fenicia.
+q: What did Aulus Cornelius Celsus recommend in the 1st century AD, in De Medicina, regarding a painful carious tooth?
+= To try remedies first, leave extraction as a last resort and fill the cavity with lint or lead before extracting
+- To extract any carious tooth immediately to get rid of the tooth worm
+- To drill the tooth with a flint bow drill and seal it with bitumen
+- To replace the tooth with an animal tooth held by gold bands
+x: Celsus advised trying remedies first and extracting only as a last resort, first filling the cavity with lint or lead so that the crown would not break under the forceps; it foreshadows the idea of conserving before extracting. Gold bands were an Etruscan and Phoenician contribution.
+
+@guias-historia|est|personajes/john-hunter-y-la-denticion/|rubia
+Q: ¿Qué demostró John Hunter con sus experimentos en animales alimentados con rubia (madder)?
+= Que el hueso de la mandíbula crece por aposición en unas zonas y reabsorción en otras
+- Que los dientes se remodelan y reparan igual que el resto de los huesos
+- Que la erupción dental es la causa de la fiebre alta y la diarrea infantil
+- Que un diente trasplantado de otra persona se integra de forma permanente
+X: La rubia tiñe el hueso que se forma mientras se ingiere, lo que permitió a Hunter demostrar que el hueso crece añadiendo tejido en unas zonas y reabsorbiéndolo en otras, base de la remodelación ósea y del movimiento ortodóncico. Hunter sostuvo, al contrario, que los dientes no son huesos y no se remodelan como ellos.
+q: What did John Hunter demonstrate with his experiments on animals fed with madder?
+= That the mandible grows by apposition in some areas and resorption in others
+- That teeth remodel and repair in the same way as other bones
+- That tooth eruption is the cause of high fever and diarrhoea in children
+- That a tooth transplanted from another person integrates permanently
+x: Madder stains bone formed while it is ingested, which allowed Hunter to show that bone grows by adding tissue in some areas and resorbing it in others, the basis of bone remodelling and orthodontic tooth movement. Hunter held, on the contrary, that teeth are not bones and do not remodel as they do.
+
+@guias-historia|est|personajes/john-hunter-y-la-denticion/|trasplante de dientes
+Q: ¿Cuál es la principal controversia odontológica asociada a John Hunter?
+= Promover el trasplante de dientes de personas vivas, a menudo pobres, con malos resultados y riesgo de contagio
+- Introducir la amalgama de mercurio en los empastes de Londres
+- Rechazar la clasificación de los dientes en incisivos, caninos y molares
+- Oponerse a la extracción de dientes temporales en los niños
+X: Hunter defendió el trasplante de dientes comprados a personas pobres para colocarlos a clientes ricos; los dientes se reabsorbían o caían y se sospecharon contagios como la sífilis. Por otra parte, popularizó la clasificación en incisivos, caninos, premolares y molares.
+q: What is the main dental controversy associated with John Hunter?
+= Promoting the transplantation of teeth from living people, often poor, with poor results and a risk of infection
+- Introducing mercury amalgam into fillings in London
+- Rejecting the classification of teeth into incisors, canines and molars
+- Opposing the extraction of primary teeth in children
+x: Hunter advocated transplanting teeth bought from poor people into wealthy clients; the teeth resorbed or fell out and infections such as syphilis were suspected. On the other hand, he popularised the classification into incisors, canines, premolars and molars.
+
+@guias-historia|est|personajes/jo-frencken-y-la-restauracion-atraumatica/|instrumentos de mano
+Q: ¿En qué consiste la restauración atraumática (ART) que Jo Frencken desarrolló en Tanzania a mediados de los años ochenta?
+= Retirar la dentina blanda con instrumentos de mano y sellar la cavidad con ionómero de vidrio, sin torno
+- Tallar la cavidad con turbina y obturarla con amalgama encapsulada
+- Extraer el diente cariado y colocar una prótesis inmediata
+- Aplicar fluoruro diamino de plata sin restaurar la cavidad
+X: La ART retira la dentina blanda con excavadores manuales y rellena la cavidad con ionómero de vidrio, que se adhiere químicamente y libera flúor; no necesita sillón ni electricidad. La OMS la presentó en 1994.
+q: What does atraumatic restorative treatment (ART), developed by Jo Frencken in Tanzania in the mid-1980s, consist of?
+= Removing soft dentine with hand instruments and sealing the cavity with glass ionomer, without a drill
+- Preparing the cavity with a turbine and filling it with encapsulated amalgam
+- Extracting the carious tooth and fitting an immediate prosthesis
+- Applying silver diamine fluoride without restoring the cavity
+x: ART removes soft dentine with hand excavators and fills the cavity with glass ionomer, which bonds chemically and releases fluoride; it requires no dental chair or electricity. The WHO presented it in 1994.
+
+@guias-historia|est|personajes/jo-frencken-y-la-restauracion-atraumatica/|dolor espontáneo, absceso
+Q: Niña de 5 años con caries en un molar temporal es valorada para restauración atraumática (ART) en un programa escolar. ¿En qué situación NO está indicada la ART?
+= Si hay dolor espontáneo, absceso o afectación pulpar
+- Si la lesión es de una sola superficie y accesible con instrumental manual
+- Si la niña presenta ansiedad dental ante el torno
+- Si el tratamiento se realiza fuera de una clínica, sin electricidad
+X: La ART no está indicada si hay dolor espontáneo, absceso o afectación pulpar, ni si el instrumental manual no alcanza la lesión. Las restauraciones de una superficie tienen supervivencias altas y la técnica causa menos dolor y ansiedad.
+q: A 5-year-old girl with caries in a primary molar is assessed for atraumatic restorative treatment (ART) in a school programme. In which situation is ART NOT indicated?
+= If there is spontaneous pain, an abscess or pulpal involvement
+- If the lesion involves a single surface and is accessible with hand instruments
+- If the child is anxious about the dental drill
+- If treatment is carried out outside a clinic, without electricity
+x: ART is not indicated if there is spontaneous pain, an abscess or pulpal involvement, or if hand instruments cannot reach the lesion. Single-surface restorations have high survival and the technique causes less pain and anxiety.
+

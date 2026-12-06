@@ -1,0 +1,28 @@
+Lote 106 – Datos que no pude verificar (preguntas frecuentes 05-08)
+Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Las cifras y referencias proceden de memoria y se han alineado con las fichas ya existentes de Oralpedia (tratamientos/blanqueamiento-dental, extraccion-de-las-muelas-del-juicio, implantes-dentales, puentes-fijos, protesis-parcial-removible y boca-y-salud-general/salud-oral-en-el-embarazo), que tampoco he podido contrastar ahora. Ningún DOI citado. Las URL son portadas de dominio o las mismas que ya usan esas fichas.
+
+05 ¿Es malo el blanqueamiento dental? (ES y EN)
+- Directiva 2011/84/UE: páginas L283:36-8 tomadas de la ficha de tratamiento; no comprobadas.
+- Que el Reino Unido mantenga los mismos límites (0,1 %/6 %, no a menores de 18) tras el Brexit y la existencia/título de la «Position statement on tooth whitening» del General Dental Council: de memoria; la GDC no figura en la lista de fuentes de la guía (citada sin enlace).
+- Frecuencia de sensibilidad descrita de forma cualitativa («una parte importante»), sin cifra, porque no pude comprobar porcentajes.
+- Referencias He 2012, Brooks 2017, Joiner 2006, Hasson 2006, SCCP 2007: datos bibliográficos copiados de la ficha de tratamiento, no verificados.
+
+06 ¿Hay que quitar siempre las muelas del juicio? (ES y EN)
+- NICE TA1 (2000) sigue vigente y su criterio de pericoronaritis (un primer episodio no es indicación salvo que sea grave; dos o más sí): de memoria.
+- Conclusiones de Ghaeminia 2020 (Cochrane) y de Renton 2005 sobre coronectomía: de memoria.
+- Papel nulo o escaso de las muelas del juicio en el apiñamiento incisivo: consenso conocido, no comprobado con fuente concreta en la ficha.
+- Posición de la AAOMS (white paper sobre terceros molares): sin título ni año exactos.
+- Indicación «antes de antirresortivos a dosis altas / radioterapia / cirugía ortognática»: criterio clínico general, sin cita específica.
+
+07 ¿Implante, puente o dentadura? (ES y EN)
+- Supervivencias (implante ~95 % a 10 años; puente ~89 % a 10 años; PPR: mitad en uso a 10 años en Vermeulen 1996; periimplantitis 22 % en Derks y Tomasi 2015): tomadas de las fichas de tratamiento, no reverificadas.
+- Cobertura del SNS (implantes solo en procesos oncológicos y malformaciones congénitas): de las fichas existentes; no comprobado en el texto vigente.
+- Reino Unido: puentes y dentaduras en la banda 3 del NHS e implantes solo excepcionalmente: de memoria.
+
+08 ¿Puedo ir al dentista embarazada? (ES y EN)
+- Gingivitis del embarazo 60-75 % (ACOG 2013) y vigencia «reafirmada» de la Committee Opinion 569: de memoria/ficha existente.
+- Contenido exacto de la ampliación de la cartera de 2022 para embarazadas (flúor tópico y tartrectomía): de la ficha existente, no comprobado en el documento del Ministerio.
+- Restricción de AINE desde la semana 20 (advertencias FDA 2020 / EMA-AEMPS) y contraindicación en el tercer trimestre: de memoria; no cito la nota de seguridad concreta.
+- Gratuidad del NHS dental durante el embarazo y 12 meses tras el parto con certificado de exención: de memoria.
+- Recomendación de esperar «alrededor de una hora» para cepillarse tras vomitar: consejo habitual, sin fuente concreta.
+- No mencioné la recomendación ADA de 2023-2024 de abandonar los delantales plomados y collarines tiroideos porque no pude verificar la referencia.

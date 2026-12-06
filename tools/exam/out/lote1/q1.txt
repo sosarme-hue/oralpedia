@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/anatomia-del-diente/|no tiene células ni nervios
+Q: ¿Por qué una caries limitada al esmalte no produce dolor?
+= Porque el esmalte no tiene células ni nervios
+- Porque el esmalte se remineraliza en pocas horas
+- Porque la dentina bloquea los estímulos térmicos
+- Porque el cemento aísla la pulpa de la corona
+X: El esmalte, el tejido más duro del cuerpo, carece de células y de nervios, por lo que la caries que solo lo afecta es indolora. La sensibilidad aparece cuando se expone la dentina, cuyos túbulos comunican con la pulpa.
+q: Why does a caries lesion confined to enamel cause no pain?
+= Because enamel has no cells or nerves
+- Because enamel remineralises within a few hours
+- Because dentine blocks thermal stimuli
+- Because cementum insulates the pulp from the crown
+x: Enamel, the hardest tissue in the body, has no cells or nerves, so caries limited to it is painless. Sensitivity appears once dentine is exposed, as its tubules communicate with the pulp.
+
+@boca-higiene|est|boca-y-salud/anatomia-del-diente/|inferiores: dos (mesial y distal)
+Q: ¿Cuántas raíces tienen habitualmente los molares inferiores permanentes y cómo se disponen?
+= Dos, una mesial y otra distal
+- Tres, dos vestibulares y una palatina
+- Una sola, cónica y larga
+- Dos, una vestibular y otra lingual
+X: Los molares inferiores suelen tener dos raíces, mesial y distal. La disposición de tres raíces (dos vestibulares y una palatina) corresponde a los molares superiores.
+q: How many roots do permanent mandibular molars usually have, and how are they arranged?
+= Two, one mesial and one distal
+- Three, two buccal and one palatal
+- A single long conical root
+- Two, one buccal and one lingual
+x: Mandibular molars usually have two roots, mesial and distal. The three-root arrangement (two buccal and one palatal) belongs to maxillary molars.
+
+@boca-higiene|hig|boca-y-salud/anatomia-del-diente/|lesiones por cepillado agresivo
+Q: Durante una sesión de educación en higiene, ¿qué zona del diente conviene señalar como la más expuesta a la placa, la sensibilidad y las lesiones por cepillado agresivo?
+= El cuello, a nivel de la unión amelocementaria
+- El borde incisal de los incisivos
+- La cara oclusal de los molares
+- El ápice de la raíz
+X: El cuello del diente, en la unión amelocementaria, acumula placa y es donde aparecen la sensibilidad y las lesiones por cepillado agresivo. Por eso se desaconseja cepillarse con fuerza o con cepillo duro.
+q: During an oral hygiene education session, which part of the tooth should be highlighted as most exposed to plaque, sensitivity and lesions from aggressive brushing?
+= The neck, at the cementoenamel junction
+- The incisal edge of the incisors
+- The occlusal surface of the molars
+- The root apex
+x: The neck of the tooth, at the cementoenamel junction, accumulates plaque and is where sensitivity and lesions from aggressive brushing appear. That is why brushing hard or with a hard toothbrush is discouraged.
+
+@boca-higiene|est|boca-y-salud/alcohol-y-salud-oral/|acetaldehído se une al ADN
+Q: ¿Qué metabolito del etanol, producido en parte por bacterias y levaduras de la propia boca, se une al ADN de la mucosa y forma aductos mutagénicos?
+= Acetaldehído
+- Ácido acético
+- Metanol
+- Ácido láctico
+X: Parte del etanol se transforma en acetaldehído en la boca por acción del microbioma y de enzimas de la mucosa; este se une al ADN y forma aductos que provocan mutaciones. La IARC lo considera carcinógeno del grupo 1.
+q: Which ethanol metabolite, produced partly by bacteria and yeasts in the mouth itself, binds to mucosal DNA and forms mutagenic adducts?
+= Acetaldehyde
+- Acetic acid
+- Methanol
+- Lactic acid
+x: Part of the ethanol is converted to acetaldehyde in the mouth by the microbiome and mucosal enzymes; it binds to DNA and forms adducts that cause mutations. IARC classifies it as a group 1 carcinogen.
+
+@boca-higiene|est|boca-y-salud/alcohol-y-salud-oral/|sospecha de cáncer oral
+Q: Hombre de 58 años, fumador y bebedor diario, con una úlcera indolora en el borde lateral de la lengua desde hace 5 semanas. ¿Cuál es la actitud más adecuada en atención primaria?
+= Derivación preferente por sospecha de cáncer oral para valorar biopsia
+- Colutorio antiséptico y revisión en 3 meses
+- Antifúngico tópico y control en 2 semanas
+- Tranquilizar, porque al no doler es benigna
+X: Toda úlcera, mancha o bulto que no cura en 3 semanas, sobre todo en bebedores o fumadores, requiere derivación preferente por sospecha de cáncer oral. Que no duela no tranquiliza: el cáncer oral inicial suele ser indoloro.
+q: A 58-year-old man who smokes and drinks daily has had a painless ulcer on the lateral border of the tongue for 5 weeks. What is the most appropriate approach in primary care?
+= Urgent referral for suspected oral cancer to assess for biopsy
+- Antiseptic mouthwash and review in 3 months
+- Topical antifungal and review in 2 weeks
+- Reassure him, as a painless lesion is benign
+x: Any ulcer, patch or lump that has not healed in 3 weeks, especially in drinkers or smokers, needs urgent referral for suspected oral cancer. Absence of pain is not reassuring: early oral cancer is usually painless.
+
+@boca-higiene|hig|boca-y-salud/alcohol-y-salud-oral/|espera alrededor de una hora
+Q: ¿Qué consejo debe dar el higienista a una persona que suele tomar vino o combinados ácidos por la noche?
+= Enjuagarse con agua y esperar alrededor de una hora antes de cepillarse
+- Cepillarse inmediatamente para retirar el ácido
+- Sustituir el cepillado por un colutorio con alcohol
+- No cepillarse esa noche para no desgastar el esmalte
+X: Tras bebidas ácidas o vómitos, conviene enjuagarse con agua y esperar alrededor de una hora antes del cepillado, pero sin saltarse el cepillado nocturno con pasta fluorada. Cepillarse justo después favorece la erosión.
+q: What advice should the dental hygienist give to someone who often drinks wine or acidic mixed drinks in the evening?
+= Rinse with water and wait about an hour before brushing
+- Brush immediately to remove the acid
+- Replace brushing with an alcohol-containing mouthwash
+- Skip brushing that night to avoid wearing the enamel
+x: After acidic drinks or vomiting, the person should rinse with water and wait about an hour before brushing, without skipping night-time brushing with fluoride toothpaste. Brushing straight away promotes erosion.
+
+@boca-higiene|hig|higiene-bucodental/barniz-de-fluor-y-otros-fluoruros-profesionales/|no se recomienda en menores de 6 años
+Q: Niña de 3 años con manchas blancas en los incisivos superiores y caries previas, atendida en un programa de salud bucodental. ¿Qué fluoruro profesional es el más adecuado?
+= Barniz de fluoruro sódico al 5 % aplicado con pincel
+- Gel de fluorfosfato acidulado en cubetas
+- Pasta de 5.000 ppm para uso diario en casa
+- Colutorio fluorado semanal de 900 ppm
+X: El barniz fragua con la saliva, se traga muy poco y es seguro desde el primer diente. El gel APF en cubetas no se recomienda en menores de 6 años por el riesgo de tragarlo.
+q: A 3-year-old girl with white spot lesions on her upper incisors and previous caries attends a children's oral health programme. Which professional fluoride is most appropriate?
+= 5% sodium fluoride varnish applied with a brush
+- Acidulated phosphate fluoride gel in trays
+- 5,000 ppm toothpaste for daily home use
+- Weekly 900 ppm fluoride mouthrinse
+x: Varnish sets on contact with saliva, very little is swallowed and it is safe from the first tooth. APF gel in trays is not recommended under 6 years of age because of the risk of swallowing.
+
+@boca-higiene|hig|higiene-bucodental/barniz-de-fluor-y-otros-fluoruros-profesionales/|alergia a la colofonia
+Q: ¿Cuál es una contraindicación o precaución específica para aplicar barniz de flúor?
+= Alergia a la colofonia
+- Tener menos de 3 años
+- Llevar ortodoncia fija
+- Vivir en una zona con agua fluorada
+X: Muchos barnices contienen colofonia (resina de pino), por lo que la alergia a ella es una contraindicación, igual que las úlceras extensas en el momento de aplicarlo. La ortodoncia fija es precisamente una indicación.
+q: Which of the following is a specific contraindication or precaution for applying fluoride varnish?
+= Allergy to colophony
+- Being under 3 years old
+- Wearing fixed orthodontic appliances
+- Living in an area with fluoridated water
+x: Many varnishes contain colophony (pine resin), so allergy to it is a contraindication, as are extensive ulcers at the time of application. Fixed orthodontics is actually an indication.
+
+@boca-higiene|hig|higiene-bucodental/barniz-de-fluor-y-otros-fluoruros-profesionales/|no cepillarse hasta la noche
+Q: Tras aplicar barniz de flúor, ¿qué indicación se da habitualmente al paciente?
+= No cepillarse hasta la noche o la mañana siguiente
+- Cepillarse a los 10 minutos para retirar el exceso
+- Ayunar durante 24 horas
+- Enjuagarse enseguida con clorhexidina
+X: Tras el barniz se recomienda comer blando, evitar bebidas muy calientes unas horas y no cepillarse hasta la noche o la mañana siguiente, según el producto. Cepillarse enseguida retiraría el reservorio de flúor.
+q: After fluoride varnish has been applied, what instruction is usually given to the patient?
+= Do not brush until the evening or the next morning
+- Brush after 10 minutes to remove the excess
+- Fast for 24 hours
+- Rinse immediately with chlorhexidine
+x: After varnish, patients are advised to eat soft food, avoid very hot drinks for a few hours and not brush until the evening or the next morning, depending on the product. Brushing straight away would remove the fluoride reservoir.
+
+@salud-general-urgencias|est|sintomas/ardor-o-quemazon-en-la-boca/|durante más de 3 meses
+Q: Según la Clasificación Internacional del Dolor Orofacial (ICOP, 2020), ¿qué patrón exige el diagnóstico de síndrome de boca ardiente?
+= Ardor diario más de 2 horas al día durante más de 3 meses, sin lesiones visibles
+- Ardor diario durante más de 2 semanas con lesiones eritematosas
+- Ardor nocturno al menos 1 hora durante más de 1 mes
+- Ardor tras las comidas durante más de 6 semanas con candidiasis
+X: El síndrome de boca ardiente exige ardor diario de más de 2 horas durante más de 3 meses, sin lesiones visibles y con pruebas normales. Si hay lesiones o una causa como la candidiasis, se trata de un ardor secundario.
+q: According to the International Classification of Orofacial Pain (ICOP, 2020), what pattern is required to diagnose burning mouth syndrome?
+= Daily burning for more than 2 hours a day for over 3 months, with no visible lesions
+- Daily burning for more than 2 weeks with erythematous lesions
+- Night-time burning for at least 1 hour for over 1 month
+- Burning after meals for more than 6 weeks with candidiasis
+x: Burning mouth syndrome requires daily burning for more than 2 hours a day for over 3 months, with no visible lesions and normal tests. If there are lesions or a cause such as candidiasis, it is secondary burning.
+
+@salud-general-urgencias|est|sintomas/ardor-o-quemazon-en-la-boca/|Lengua lisa y roja, boqueras
+Q: Mujer de 66 años, diabética tratada con metformina y omeprazol, con ardor lingual, lengua lisa y roja, boqueras y cansancio. ¿Qué es lo más indicado?
+= Analítica con hemograma, ferritina, vitamina B12 y ácido fólico
+- Diagnosticar síndrome de boca ardiente y pautar clonazepam
+- Pautar un antibiótico de amplio espectro
+- Iniciar suplementos de ácido fólico sin análisis
+X: La lengua lisa y roja con boqueras y cansancio orienta a déficits nutricionales, favorecidos por la metformina y los inhibidores de la bomba de protones; hay que medirlos. El síndrome de boca ardiente solo se diagnostica tras descartar estas causas.
+q: A 66-year-old woman with diabetes treated with metformin and omeprazole has a burning tongue, a smooth red tongue, angular cheilitis and tiredness. What is most appropriate?
+= Blood tests including full blood count, ferritin, vitamin B12 and folate
+- Diagnose burning mouth syndrome and prescribe clonazepam
+- Prescribe a broad-spectrum antibiotic
+- Start folic acid supplements without testing
+x: A smooth red tongue with angular cheilitis and tiredness suggests nutritional deficiencies, favoured by metformin and proton pump inhibitors, which must be measured. Burning mouth syndrome is only diagnosed once these causes are ruled out.
+
+@salud-general-urgencias|est|sintomas/ardor-o-quemazon-en-la-boca/|enmascarar un déficit de B12
+Q: ¿Por qué no se recomienda tomar suplementos de vitaminas o hierro «a ciegas» ante un ardor bucal?
+= Porque el ácido fólico puede enmascarar un déficit de B12
+- Porque las vitaminas empeoran la candidiasis oral
+- Porque los suplementos producen hiposalivación
+- Porque interfieren con los antifúngicos tópicos
+X: Primero hay que medir los niveles: el ácido fólico, por ejemplo, puede enmascarar un déficit de vitamina B12. Tomar suplementos sin análisis retrasa el diagnóstico de la causa.
+q: Why is taking vitamin or iron supplements "blindly" not recommended for a burning mouth?
+= Because folic acid can mask vitamin B12 deficiency
+- Because vitamins worsen oral candidiasis
+- Because supplements cause hyposalivation
+- Because they interfere with topical antifungals
+x: Levels should be measured first: folic acid, for example, can mask vitamin B12 deficiency. Taking supplements without tests delays diagnosis of the cause.
+
+@caries-pulpa|est|enfermedades/dentinogenesis-imperfecta/|autosómica dominante
+Q: ¿Cómo se hereda la dentinogénesis imperfecta aislada por variantes del gen DSPP?
+= De forma autosómica dominante, con un 50 % de riesgo para cada hijo
+- De forma autosómica recesiva, con un 25 % de riesgo para cada hijo
+- De forma recesiva ligada al X, casi solo en varones
+- Por herencia mitocondrial, transmitida solo por la madre
+X: El gen DSPP se hereda de forma autosómica dominante con penetrancia casi completa: cada hijo de una persona afectada tiene un 50 % de probabilidades de heredarla. Por eso el consejo genético es útil.
+q: How is isolated dentinogenesis imperfecta caused by DSPP gene variants inherited?
+= Autosomal dominant, with a 50% risk for each child
+- Autosomal recessive, with a 25% risk for each child
+- X-linked recessive, almost only in males
+- Mitochondrial, transmitted only by the mother
+x: DSPP variants are inherited in an autosomal dominant pattern with almost complete penetrance: each child of an affected person has a 50% chance of inheriting it. Genetic counselling is therefore useful.
+
+@caries-pulpa|est|enfermedades/dentinogenesis-imperfecta/|escleróticas azuladas
+Q: Niño de 5 años con dientes de leche de color ámbar grisáceo y muy desgastados, que ha sufrido tres fracturas óseas con caídas leves y tiene escleróticas azuladas. ¿Qué sospecha y actitud son más adecuadas?
+= Dentinogénesis imperfecta asociada a osteogénesis imperfecta; derivar a pediatría y genética
+- Amelogénesis imperfecta aislada; solo seguimiento dental
+- Tinción por tetraciclinas; blanqueamiento dental
+- Caries de la primera infancia; extracciones múltiples
+X: Dientes opalescentes con desgaste rápido más fracturas con traumatismos leves y escleróticas azuladas sugieren DI asociada a osteogénesis imperfecta, que se deriva a pediatría (unidad ósea) y genética. Aun así, un posible maltrato se valora siempre por los cauces establecidos.
+q: A 5-year-old boy has greyish-amber, severely worn primary teeth, has had three bone fractures from minor falls and has bluish sclerae. What is the most appropriate suspicion and approach?
+= Dentinogenesis imperfecta with osteogenesis imperfecta; refer to paediatrics and genetics
+- Isolated amelogenesis imperfecta; dental follow-up only
+- Tetracycline staining; tooth whitening
+- Early childhood caries; multiple extractions
+x: Opalescent teeth with rapid wear plus fractures from minor trauma and bluish sclerae suggest DI associated with osteogenesis imperfecta, which is referred to paediatrics (bone unit) and genetics. Possible abuse must still be assessed through the established channels.
+
+@periodoncia-implantes|est|enfermedades/periodontitis-y-diabetes/|progresión rápida
+Q: Según la clasificación AAP/EFP de 2017, ¿qué grado se asigna a la periodontitis de una persona con diabetes y una HbA1c del 8,2 %?
+= Grado C, progresión rápida
+- Grado A, progresión lenta
+- Grado B, progresión moderada
+- No modifica el grado, solo el estadio
+X: La diabetes forma parte del grado: con HbA1c igual o superior al 7,0 % corresponde grado C (progresión rápida). Con HbA1c inferior al 7,0 % es grado B como mínimo.
+q: According to the 2017 AAP/EFP classification, what grade is assigned to periodontitis in a person with diabetes and an HbA1c of 8.2%?
+= Grade C, rapid progression
+- Grade A, slow progression
+- Grade B, moderate progression
+- It does not change the grade, only the stage
+x: Diabetes is part of the grade: with HbA1c of 7.0% or higher it is grade C (rapid progression). With HbA1c below 7.0% it is at least grade B.
+
+@periodoncia-implantes|est|enfermedades/periodontitis-y-diabetes/|diabetes no diagnosticada
+Q: Hombre de 52 años con obesidad y sin diabetes conocida presenta una periodontitis generalizada grave que responde mal al tratamiento. ¿Qué debe hacer el dentista?
+= Preguntar por factores de riesgo y derivarlo al médico de familia para valorar glucemia y HbA1c
+- Pautar antibióticos sistémicos de forma prolongada
+- Extraer todos los dientes con movilidad
+- Remitirlo a urgencias hospitalarias el mismo día
+X: Una periodontitis grave, de progresión rápida o con mala respuesta puede ser la primera pista de una diabetes no diagnosticada. Los consensos FID-EFP y EFP-WONCA proponen cribar factores de riesgo y derivar al médico.
+q: A 52-year-old man with obesity and no known diabetes has severe generalised periodontitis that responds poorly to treatment. What should the dentist do?
+= Ask about risk factors and refer him to his GP to assess blood glucose and HbA1c
+- Prescribe prolonged systemic antibiotics
+- Extract all mobile teeth
+- Send him to hospital emergency services the same day
+x: Severe, rapidly progressing or poorly responsive periodontitis may be the first clue to undiagnosed diabetes. The IDF-EFP and EFP-WONCA consensus reports propose screening for risk factors and referring to the doctor.
+
+@periodoncia-implantes|hig|enfermedades/periodontitis-y-diabetes/|cada 3-6 meses de por vida
+Q: Tras completar el tratamiento periodontal activo en una persona con diabetes, ¿con qué frecuencia orientativa se programa el mantenimiento periodontal?
+= Cada 3-6 meses, de por vida
+- Una vez al año, solo durante 2 años
+- Cada mes el primer año y después nunca
+- Solo cuando vuelvan a sangrar las encías
+X: La cuarta etapa del tratamiento es el mantenimiento periodontal cada 3-6 meses de por vida, junto con el control de la glucemia. El mal control aumenta el riesgo de recaídas y abscesos.
+q: After completing active periodontal treatment in a person with diabetes, how often is supportive periodontal care usually scheduled?
+= Every 3 to 6 months, for life
+- Once a year, for 2 years only
+- Monthly in the first year and never afterwards
+- Only when the gums start bleeding again
+x: The fourth step of treatment is supportive periodontal care every 3 to 6 months for life, together with glycaemic control. Poor control increases the risk of relapse and abscesses.
+
+@mucosa-cancer|est|enfermedades/pigmentaciones-de-la-mucosa-oral/|tatuaje de amalgama
+Q: Mujer de 47 años con una mancha gris azulada, plana y bien delimitada en la encía, junto a un diente con espiga y una antigua amalgama, que no ha cambiado en años. ¿Cuál es el diagnóstico más probable?
+= Tatuaje de amalgama
+- Melanoma oral
+- Mácula melanótica
+- Sarcoma de Kaposi
+X: Una mancha gris azulada, plana, estable y junto a amalgamas, espigas o extracciones es típica del tatuaje de amalgama, que es inocuo y a veces se ve en la radiografía. El melanoma suele crecer, tener bordes y colores irregulares y localizarse en paladar o encía superior.
+q: A 47-year-old woman has a flat, well-defined bluish-grey patch on the gingiva next to a tooth with a post and an old amalgam, unchanged for years. What is the most likely diagnosis?
+= Amalgam tattoo
+- Oral melanoma
+- Melanotic macule
+- Kaposi sarcoma
+x: A flat, stable bluish-grey patch next to amalgams, posts or extraction sites is typical of an amalgam tattoo, which is harmless and sometimes visible on radiographs. Melanoma usually grows, has irregular borders and colours and is found on the palate or upper gingiva.
+
+@mucosa-cancer|est|enfermedades/pigmentaciones-de-la-mucosa-oral/|las lesiones vasculares se blanquean
+Q: ¿Qué maniobra sencilla ayuda a diferenciar una lesión pigmentada vascular de una pigmentación por melanina?
+= La diascopia: al presionar con un cristal, las vasculares se blanquean
+- El raspado: las vasculares se desprenden con la gasa
+- El azul de toluidina: las melánicas se tiñen de azul
+- La palpación: las vasculares son duras y fijas
+X: Al presionar con un cristal o un depresor (diascopia), las lesiones vasculares se blanquean y las de melanina o pigmento externo no. Las tinciones superficiales que se quitan al raspar no son verdaderas pigmentaciones.
+q: Which simple manoeuvre helps distinguish a vascular pigmented lesion from melanin pigmentation?
+= Diascopy: on pressing with glass, vascular lesions blanch
+- Scraping: vascular lesions come off with gauze
+- Toluidine blue: melanin lesions stain blue
+- Palpation: vascular lesions are hard and fixed
+x: When pressed with a glass slide or tongue depressor (diascopy), vascular lesions blanch whereas melanin or exogenous pigment lesions do not. Superficial stains that scrape off are not true pigmentations.
+
+@mucosa-cancer|hig|enfermedades/pigmentaciones-de-la-mucosa-oral/|registra los cambios con fotografías
+Q: En la consulta de higiene, ¿qué papel corresponde al higienista dental ante las pigmentaciones de la mucosa oral?
+= Observar la mucosa, registrar los cambios con fotografías y comunicar al dentista toda mancha nueva
+- Retirar las manchas con pulido y ultrasonidos
+- Aplicar productos blanqueadores sobre la mancha
+- Decidir por sí mismo si la lesión necesita biopsia
+X: El higienista observa la mucosa en cada limpieza, registra los cambios con fotografías y avisa al dentista de cualquier mancha nueva; también es clave en el consejo antitabaco. No se debe intentar quitar una mancha sin diagnóstico.
+q: In the hygiene clinic, what is the dental hygienist's role regarding oral mucosal pigmentation?
+= Examine the mucosa, record changes with photographs and report any new patch to the dentist
+- Remove the patches with polishing and ultrasonic scaling
+- Apply whitening products to the patch
+- Decide independently whether the lesion needs a biopsy
+x: The hygienist examines the mucosa at every cleaning, records changes with photographs and alerts the dentist to any new patch; they are also key in smoking cessation advice. No attempt should be made to remove a patch without a diagnosis.
+
+@cirugia-atm|est|enfermedades/alveolitis-seca/|apósito calmante
+Q: Hombre de 31 años, fumador, acude al tercer día tras la extracción de un tercer molar inferior por dolor intenso y pulsátil que irradia al oído, con alveolo vacío, hueso grisáceo y mal olor, sin fiebre. ¿Qué tratamiento es el adecuado?
+= Irrigación suave del alveolo, apósito calmante y analgesia
+- Amoxicilina y control en una semana
+- Legrado enérgico del alveolo para que vuelva a sangrar
+- Drenaje quirúrgico urgente en el hospital
+X: Es una alveolitis seca: se irriga con suavidad, se coloca un apósito calmante (por ejemplo, con eugenol) y se pauta analgesia. No es una infección, por lo que el antibiótico no está indicado, y el legrado agresivo aumenta el dolor.
+q: A 31-year-old male smoker attends on the third day after removal of a lower third molar with severe throbbing pain radiating to the ear, an empty socket with greyish bone and a bad smell, and no fever. What is the appropriate treatment?
+= Gentle irrigation of the socket, a soothing dressing and analgesia
+- Amoxicillin and review in one week
+- Vigorous curettage of the socket to make it bleed again
+- Urgent surgical drainage in hospital
+x: This is dry socket: the socket is gently irrigated, a soothing dressing (for example, with eugenol) is placed and analgesia is given. It is not an infection, so antibiotics are not indicated, and aggressive curettage increases pain.
+
+@cirugia-atm|est|enfermedades/alveolitis-seca/|teoría fibrinolítica
+Q: ¿Qué mecanismo explica clásicamente la desintegración del coágulo en la alveolitis seca?
+= La fibrinolisis mediada por plasmina descrita por Birn
+- La infección del alveolo por bacterias anaerobias
+- La necrosis isquémica del hueso por el vasoconstrictor
+- Una reacción alérgica al anestésico local
+X: Según la teoría fibrinolítica de Birn (1973), el traumatismo óseo y las bacterias liberan activadores que convierten el plasminógeno en plasmina, que disuelve la fibrina; las cininas liberadas explican el dolor. No es, propiamente, una infección.
+q: Which mechanism classically explains the breakdown of the clot in dry socket?
+= Plasmin-mediated fibrinolysis as described by Birn
+- Infection of the socket by anaerobic bacteria
+- Ischaemic bone necrosis caused by the vasoconstrictor
+- An allergic reaction to the local anaesthetic
+x: According to Birn's fibrinolytic theory (1973), bone trauma and bacteria release activators that convert plasminogen into plasmin, which dissolves fibrin; the kinins released explain the pain. It is not, strictly speaking, an infection.
+
+@cirugia-atm|hig|enfermedades/alveolitis-seca/|no enjuagarse con fuerza
+Q: ¿Cuál de estas instrucciones tras una extracción debe reforzar el higienista para reducir el riesgo de alveolitis seca?
+= No fumar y no enjuagarse con fuerza ni escupir el primer día
+- Enjuagarse enérgicamente cada hora el primer día
+- Colocar una aspirina sobre la encía si duele
+- No cepillar ningún diente durante una semana
+X: Las instrucciones habituales incluyen no enjuagarse con fuerza ni escupir el primer día y no fumar, que es la medida modificable más importante. El resto de la boca se cepilla con normalidad y la aspirina sobre la encía quema la mucosa.
+q: Which of these post-extraction instructions should the hygienist reinforce to reduce the risk of dry socket?
+= Do not smoke, and do not rinse vigorously or spit on the first day
+- Rinse vigorously every hour on the first day
+- Place an aspirin on the gum if it hurts
+- Do not brush any teeth for a week
+x: Usual instructions include not rinsing vigorously or spitting on the first day and not smoking, which is the most important modifiable measure. The rest of the mouth is brushed normally, and aspirin on the gum burns the mucosa.
+
+@ortodoncia-infantil|est|enfermedades/dientes-supernumerarios/|mesiodens
+Q: Entre los dientes supernumerarios, ¿cuál es el más frecuente?
+= El mesiodens, entre los incisivos centrales superiores
+- El distomolar, por detrás del tercer molar
+- El paramolar, junto a los molares superiores
+- El premolar supernumerario mandibular
+X: El mesiodens, situado en la línea media del maxilar entre o detrás de los incisivos centrales, es el supernumerario más frecuente; alrededor del 90 % aparecen en el maxilar superior. Los premolares supernumerarios son sobre todo mandibulares y de formación tardía.
+q: Which supernumerary tooth is the most common?
+= The mesiodens, between the maxillary central incisors
+- The distomolar, behind the third molar
+- The paramolar, next to the maxillary molars
+- The mandibular supernumerary premolar
+x: The mesiodens, located in the maxillary midline between or behind the central incisors, is the most common supernumerary; about 90% occur in the maxilla. Supernumerary premolars are mostly mandibular and form late.
+
+@ortodoncia-infantil|est|enfermedades/dientes-supernumerarios/|6 meses después
+Q: Niño de 8 años con el incisivo central superior derecho erupcionado hace 9 meses y el izquierdo sin erupcionar; el incisivo de leche de ese lado sigue en boca. ¿Qué es lo indicado?
+= Derivar al dentista de forma preferente para estudio radiográfico
+- Esperar hasta los 12 años a que salga solo
+- Extraer el incisivo de leche del lado contrario para igualar
+- Pautar un antibiótico y revisar en un año
+X: Un incisivo central superior que no sale a los 8 años o 6 meses después que el contralateral merece derivación preferente y radiografía: un mesiodens puede estar bloqueándolo. Esperar años o extraer dientes sin estudio son errores frecuentes.
+q: An 8-year-old boy's upper right central incisor erupted 9 months ago, but the left one has not erupted and the primary incisor on that side is still present. What is indicated?
+= Urgent referral to the dentist for radiographic assessment
+- Wait until age 12 for it to erupt spontaneously
+- Extract the contralateral primary incisor to even things up
+- Prescribe an antibiotic and review in a year
+x: An upper central incisor that has not erupted by age 8 or 6 months after the contralateral tooth warrants urgent referral and radiographs: a mesiodens may be blocking it. Waiting for years or extracting teeth without investigation are common errors.
+
+@cirugia-atm|est|enfermedades/luxacion-y-bloqueo-mandibular/|reducción manual
+Q: Mujer de 74 años con demencia que, tras un bostezo, mantiene la boca abierta sin poder cerrarla, babea y presenta un hueco palpable delante de ambos tragos; no ha habido golpe. ¿Cuál es el manejo inicial?
+= Reducción manual de la luxación el mismo día
+- Resonancia magnética programada de la ATM
+- Férula de descarga nocturna
+- Eminectomía urgente
+X: Es una luxación anterior bilateral de la ATM; el primer paso es la reducción manual cuanto antes, a veces con analgesia o sedación. La cirugía (como la eminectomía) se reserva para la luxación recidivante o crónica.
+q: A 74-year-old woman with dementia is unable to close her mouth after yawning, is drooling and has a palpable depression in front of both tragi; there has been no trauma. What is the initial management?
+= Manual reduction of the dislocation the same day
+- Scheduled MRI of the TMJ
+- Night-time occlusal splint
+- Urgent eminectomy
+x: This is a bilateral anterior TMJ dislocation; the first step is manual reduction as soon as possible, sometimes with analgesia or sedation. Surgery (such as eminectomy) is reserved for recurrent or chronic dislocation.
+
+@cirugia-atm|est|enfermedades/luxacion-y-bloqueo-mandibular/|mentón se desvía al lado sano
+Q: En una luxación anterior unilateral de la articulación temporomandibular, ¿hacia dónde se desvía el mentón?
+= Hacia el lado sano
+- Hacia el lado luxado
+- No se desvía en la luxación unilateral
+- Hacia arriba, con la boca cerrada
+X: En la luxación unilateral la boca queda abierta y el mentón se desvía al lado sano. En el bloqueo cerrado por disco, en cambio, la mandíbula se desvía hacia el lado afectado al abrir.
+q: In a unilateral anterior dislocation of the temporomandibular joint, to which side does the chin deviate?
+= Towards the unaffected side
+- Towards the dislocated side
+- It does not deviate in unilateral dislocation
+- Upwards, with the mouth closed
+x: In unilateral dislocation the mouth stays open and the chin deviates towards the unaffected side. In closed lock due to the disc, by contrast, the mandible deviates towards the affected side on opening.
+
+@salud-general-urgencias|est|boca-y-salud-general/enfermedad-renal-cronica-y-dialisis-salud-oral/|el día sin diálisis
+Q: Hombre de 63 años en hemodiálisis los lunes, miércoles y viernes necesita una extracción. ¿Cuándo conviene programarla?
+= El martes, el día siguiente a una sesión de diálisis
+- El lunes, justo antes de la sesión
+- El miércoles, inmediatamente después de la sesión
+- Cualquier día, si se usa anestesia sin vasoconstrictor
+X: La cita debe darse el día sin diálisis, a ser posible el día siguiente a la sesión: la heparina ya se ha eliminado y la persona está menos cansada y con menos líquido. Justo después de la sesión aumenta el riesgo de sangrado.
+q: A 63-year-old man on haemodialysis on Mondays, Wednesdays and Fridays needs an extraction. When should it be scheduled?
+= On Tuesday, the day after a dialysis session
+- On Monday, just before the session
+- On Wednesday, immediately after the session
+- Any day, if anaesthetic without vasoconstrictor is used
+x: The appointment should be on a non-dialysis day, ideally the day after the session: the heparin has been eliminated and the patient is less tired and less fluid-overloaded. Immediately after the session the risk of haemorrhage is higher.
+
+@salud-general-urgencias|est|boca-y-salud-general/enfermedad-renal-cronica-y-dialisis-salud-oral/|Analgésico de elección
+Q: ¿Qué analgésico se considera de elección para el dolor dental en una persona con enfermedad renal crónica?
+= Paracetamol
+- Ibuprofeno
+- Tramadol
+- Naproxeno
+X: El paracetamol es el analgésico de elección en la ERC. Los AINE se evitan porque empeoran la función renal, la tensión y el sangrado, y algunos opioides como el tramadol se acumulan.
+q: Which analgesic is considered first choice for dental pain in a person with chronic kidney disease?
+= Paracetamol
+- Ibuprofen
+- Tramadol
+- Naproxen
+x: Paracetamol is the analgesic of choice in CKD. NSAIDs are avoided because they worsen renal function, blood pressure and bleeding, and some opioids such as tramadol accumulate.
+
+@salud-general-urgencias|hig|boca-y-salud-general/enfermedad-renal-cronica-y-dialisis-salud-oral/|chicle sin azúcar
+Q: Una persona en diálisis con restricción de líquidos refiere sed y boca seca en la consulta de higiene. ¿Qué medida es adecuada?
+= Chicle sin azúcar y sustitutos de saliva, evitando los caramelos con azúcar
+- Caramelos de limón para estimular la saliva
+- Colutorios con alcohol varias veces al día
+- Beber agua sin límite para aliviar la sed
+X: Dentro de la restricción de líquidos se recomiendan chicle sin azúcar, sorbos pequeños, sustitutos de saliva y colutorios sin alcohol. Los caramelos con azúcar aumentan el riesgo de caries.
+q: A person on dialysis with fluid restriction reports thirst and a dry mouth at the hygiene appointment. Which measure is appropriate?
+= Sugar-free chewing gum and saliva substitutes, avoiding sugary sweets
+- Lemon sweets to stimulate saliva
+- Alcohol-containing mouthwashes several times a day
+- Drinking unlimited water to relieve thirst
+x: Within the fluid restriction, sugar-free gum, small sips, saliva substitutes and alcohol-free mouthwashes are recommended. Sugary sweets increase caries risk.
+
+@salud-general-urgencias|est|urgencias/diente-desplazado-o-hundido/|esperar la reerupción espontánea
+Q: Niño de 8 años con un incisivo central superior permanente hundido en el hueso tras una caída; la raíz es inmadura. Según la IADT 2020, ¿qué se recomienda?
+= Esperar la reerupción espontánea y, si no avanza en unas 4 semanas, reposición ortodóncica
+- Reposición quirúrgica inmediata y endodoncia en 24 horas
+- Extracción del diente para evitar la reabsorción
+- Tirar del diente para recolocarlo en el momento
+X: En la intrusión con raíz inmadura la IADT recomienda esperar la reerupción espontánea; si no se mueve en unas 4 semanas, se repone con ortodoncia. Nunca se tira de un diente hundido.
+q: An 8-year-old boy has an intruded permanent upper central incisor after a fall; the root is immature. According to IADT 2020, what is recommended?
+= Wait for spontaneous re-eruption and, if there is no movement in about 4 weeks, orthodontic repositioning
+- Immediate surgical repositioning and root canal treatment within 24 hours
+- Extraction of the tooth to prevent resorption
+- Pull the tooth into place immediately
+x: In intrusion with an immature root, IADT recommends waiting for spontaneous re-eruption; if there is no movement in about 4 weeks, the tooth is repositioned orthodontically. An intruded tooth should never be pulled out.
+
+@salud-general-urgencias|est|urgencias/diente-desplazado-o-hundido/|sonido metálico
+Q: ¿Qué hallazgo caracteriza la luxación lateral de un diente permanente?
+= Diente torcido, bloqueado e inmóvil, con sonido metálico a la percusión
+- Diente en su sitio, sin movilidad, solo doloroso al morder
+- Diente en su sitio pero flojo, con sangrado gingival
+- Diente más largo y muy móvil, con mordida alterada
+X: En la luxación lateral el diente se desplaza con fractura de la pared alveolar y queda bloqueado, con sonido metálico al percutir. Las otras opciones describen la concusión, la subluxación y la extrusión.
+q: Which finding characterises lateral luxation of a permanent tooth?
+= A displaced, locked and immobile tooth with a metallic sound on percussion
+- A tooth in place, not mobile, only painful on biting
+- A tooth in place but loose, with gingival bleeding
+- A longer, very mobile tooth with altered occlusion
+x: In lateral luxation the tooth is displaced with fracture of the alveolar wall and becomes locked, with a metallic sound on percussion. The other options describe concussion, subluxation and extrusion.
+
+@salud-general-urgencias|est|urgencias/diente-desplazado-o-hundido/|2-3 primeras semanas
+Q: En un incisivo permanente con raíz madura que ha sufrido una luxación intrusiva, ¿cuándo recomienda la IADT iniciar la endodoncia?
+= En las 2-3 primeras semanas
+- Solo si cambia de color tras 6 meses
+- Al cabo de un año, tras la reerupción
+- Nunca, porque la pulpa se revasculariza
+X: En los dientes maduros intruidos la pulpa muere casi siempre, por lo que se inicia la endodoncia en las 2-3 primeras semanas para evitar la reabsorción inflamatoria. La revascularización es posible en dientes inmaduros, no en maduros.
+q: In a permanent incisor with a mature root that has suffered intrusive luxation, when does IADT recommend starting root canal treatment?
+= Within the first 2 to 3 weeks
+- Only if it changes colour after 6 months
+- After a year, once it has re-erupted
+- Never, because the pulp revascularises
+x: In intruded mature teeth the pulp almost always dies, so root canal treatment is started within the first 2 to 3 weeks to prevent inflammatory resorption. Revascularisation is possible in immature teeth, not in mature ones.
+
+@pruebas-tratamientos-farmacos|est|pruebas/radiografia-periapical/|regla clásica de Clark
+Q: Para localizar si un conducto o un diente incluido está por vestibular o por palatino se hace una segunda periapical con otra angulación horizontal. ¿Qué indica que la estructura se desplace en el mismo sentido que el tubo?
+= Que está en el lado lingual o palatino
+- Que está en el lado vestibular
+- Que está en el mismo plano que el diente de referencia
+- Que está dentro del seno maxilar
+X: Según la regla clásica de Clark, lo que se desplaza en el mismo sentido que el tubo está en el lado lingual o palatino, y lo que se desplaza en sentido contrario, en el vestibular.
+q: To determine whether a canal or an impacted tooth lies buccally or palatally, a second periapical is taken with a different horizontal angle. What does it mean if the structure moves in the same direction as the tube?
+= It lies on the lingual or palatal side
+- It lies on the buccal side
+- It lies in the same plane as the reference tooth
+- It lies within the maxillary sinus
+x: According to Clark's classic rule, what moves in the same direction as the tube lies on the lingual or palatal side, and what moves in the opposite direction lies on the buccal side.
+
+@pruebas-tratamientos-farmacos|est|pruebas/radiografia-periapical/|hasta unos 4 años
+Q: Mujer de 40 años con una endodoncia realizada hace 6 meses, asintomática, cuya periapical de control muestra una radiotransparencia apical algo menor que la inicial. ¿Qué es lo más adecuado?
+= Seguir controlando, porque la curación puede tardar y se vigila hasta unos 4 años
+- Extraer el diente por fracaso del tratamiento
+- Pautar un antibiótico por la imagen radiográfica
+- Repetir la endodoncia de inmediato
+X: Una zona oscura apical tras una endodoncia no siempre es fracaso: las lesiones tardan meses o años en curar, y la Sociedad Europea de Endodoncia recomienda controles al año y seguimiento hasta unos 4 años. Los antibióticos «por la sombra» no están indicados.
+q: A 40-year-old woman had root canal treatment 6 months ago and is asymptomatic; her follow-up periapical shows an apical radiolucency slightly smaller than before. What is most appropriate?
+= Continue monitoring, because healing can take time and is followed for up to about 4 years
+- Extract the tooth as a treatment failure
+- Prescribe an antibiotic because of the radiographic image
+- Redo the root canal treatment immediately
+x: An apical radiolucency after root canal treatment is not always failure: lesions take months or years to heal, and the European Society of Endodontology recommends review at one year and follow-up for up to about 4 years. Antibiotics "for the shadow" are not indicated.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/infiltracion-de-resina/|ácido clorhídrico
+Q: ¿Qué ácido se usa para grabar la lesión en la infiltración de resina y con qué objetivo?
+= Ácido clorhídrico, para disolver la capa superficial hipermineralizada
+- Ácido fosfórico, igual que en los empastes de composite
+- Ácido fluorhídrico, para crear microrretenciones
+- Ácido cítrico, para eliminar el barrillo dentinario
+X: Se graba con un gel de ácido clorhídrico, más potente que el fosfórico de los empastes, porque hay que disolver la capa superficial hipermineralizada que cubre los poros. Así la resina puede penetrar en el cuerpo de la lesión.
+q: Which acid is used to etch the lesion in resin infiltration, and for what purpose?
+= Hydrochloric acid, to dissolve the hypermineralised surface layer
+- Phosphoric acid, as in composite fillings
+- Hydrofluoric acid, to create micro-retention
+- Citric acid, to remove the smear layer
+x: The lesion is etched with hydrochloric acid gel, which is stronger than the phosphoric acid used for fillings, because the hypermineralised surface layer covering the pores must be dissolved. This allows the resin to penetrate the body of the lesion.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/infiltracion-de-resina/|no se ve en las radiografías
+Q: Adolescente de 16 años con una lesión proximal infiltrada hace 2 años; un nuevo dentista ve en la aleta de mordida una radiotransparencia idéntica a la previa. ¿Cuál es la interpretación correcta?
+= La resina no es radiopaca, por lo que la lesión puede verse igual aunque esté detenida
+- La lesión ha progresado y hay que obturarla
+- La resina se ha perdido por completo
+- Se trata de una caries secundaria bajo la resina
+X: El infiltrante no se ve en las radiografías: la lesión sigue pareciendo una caries, por lo que hay que comparar con radiografías previas y registrar el tratamiento en la historia. Si la imagen no ha cambiado, no indica progresión.
+q: A 16-year-old had a proximal lesion infiltrated 2 years ago; a new dentist sees a radiolucency on the bitewing identical to the previous one. What is the correct interpretation?
+= The resin is not radiopaque, so the lesion may look the same even if arrested
+- The lesion has progressed and needs filling
+- The resin has been completely lost
+- It is secondary caries beneath the resin
+x: The infiltrant is not visible on radiographs: the lesion still looks like caries, so comparison with previous radiographs and recording the treatment in the notes are essential. An unchanged image does not indicate progression.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/infiltracion-de-resina/|lesiones cavitadas
+Q: Durante una revisión de higiene se detectan varias lesiones de caries. ¿En cuál de ellas no estaría indicada la infiltración de resina?
+= Una lesión proximal cavitada
+- Una mancha blanca visible tras retirar los brackets
+- Una lesión proximal no cavitada limitada al esmalte
+- Una lesión proximal activa en el tercio externo de la dentina sin cavidad
+X: La infiltración sirve para lesiones no cavitadas, en esmalte o en el tercio externo de la dentina, y para manchas blancas tras la ortodoncia. En las lesiones cavitadas la resina no se sostiene y se necesita otro tratamiento.
+q: During a hygiene check-up several caries lesions are detected. In which one would resin infiltration not be indicated?
+= A cavitated proximal lesion
+- A visible white spot lesion after bracket removal
+- A non-cavitated proximal lesion confined to enamel
+- An active non-cavitated proximal lesion in the outer third of dentine
+x: Infiltration is for non-cavitated lesions, in enamel or the outer third of dentine, and for white spot lesions after orthodontics. In cavitated lesions the resin is not retained and another treatment is needed.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/frenectomia/|suele cerrarse solo
+Q: Niño de 6 años con una separación entre los incisivos centrales superiores y un frenillo labial grueso; los padres piden que se lo corten. ¿Qué es lo más adecuado?
+= Vigilar, porque en la dentición temporal y mixta la separación es normal y a menudo se cierra sola
+- Frenectomía con láser cuanto antes
+- Frenotomía con tijera en la consulta
+- Ortodoncia fija inmediata para cerrar el diastema
+X: En la dentición temporal y mixta el diastema es normal y suele cerrarse solo, por lo que operar pronto es innecesario. La frenectomía se plantea si persiste tras la erupción de los caninos y se cierra con ortodoncia.
+q: A 6-year-old boy has a gap between his upper central incisors and a thick labial frenum; his parents ask for it to be cut. What is most appropriate?
+= Monitor, because in the primary and mixed dentition the gap is normal and often closes by itself
+- Laser frenectomy as soon as possible
+- Frenotomy with scissors in the surgery
+- Immediate fixed orthodontics to close the diastema
+x: In the primary and mixed dentition a diastema is normal and usually closes by itself, so early surgery is unnecessary. Frenectomy is considered if it persists after the permanent canines erupt and is closed orthodontically.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/frenectomia/|no es pus
+Q: Tras una frenectomía, la herida se cubre durante unos días de una capa blanquecina o amarillenta. ¿Qué significa?
+= Es fibrina propia de la cicatrización normal
+- Es una infección que requiere antibiótico
+- Es una candidiasis que requiere antifúngico
+- Es necrosis del tejido causada por el láser
+X: La capa blanquecina o amarillenta es fibrina, parte normal de la cicatrización, y no es pus. La infección es rara y no se pautan antibióticos de forma rutinaria.
+q: After a frenectomy, the wound is covered for a few days by a whitish or yellowish layer. What does it mean?
+= It is fibrin, part of normal healing
+- It is an infection requiring antibiotics
+- It is candidiasis requiring an antifungal
+- It is tissue necrosis caused by the laser
+x: The whitish or yellowish layer is fibrin, a normal part of healing, and it is not pus. Infection is rare and antibiotics are not routinely prescribed.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ferulas-de-descarga/|no elimina el bruxismo
+Q: Respecto a la férula de estabilización en el bruxismo del sueño, ¿qué afirmación es correcta?
+= Protege los dientes del desgaste, pero no elimina el bruxismo
+- Elimina el bruxismo de forma duradera
+- Corrige la mordida de forma definitiva
+- Resuelve también el bruxismo de vigilia
+X: La férula protege dientes y restauraciones, pero no elimina el bruxismo: la actividad muscular puede bajar unas semanas y luego vuelve a su nivel previo. El bruxismo diurno se trabaja con recordatorios y hábitos.
+q: Regarding the stabilisation splint in sleep bruxism, which statement is correct?
+= It protects the teeth from wear but does not eliminate bruxism
+- It eliminates bruxism permanently
+- It permanently corrects the bite
+- It also resolves awake bruxism
+x: The splint protects teeth and restorations but does not eliminate bruxism: muscle activity may fall for a few weeks and then returns to its previous level. Awake bruxism is addressed with reminders and habit change.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/ferulas-de-descarga/|dientes no cubiertos se muevan
+Q: Mujer de 35 años que lleva meses usando muchas horas al día una férula de cobertura parcial anterior sin control profesional nota que los dientes posteriores ya no contactan. ¿Qué complicación presenta?
+= Cambio de la mordida por movimiento de los dientes no cubiertos
+- Reabsorción radicular por bruxismo
+- Luxación anterior de la ATM
+- Alergia al monómero de metacrilato
+X: Las férulas de cobertura parcial conllevan riesgo de que los dientes no cubiertos se muevan o de que se abra la mordida, por lo que solo se usan bajo control estricto. La férula de referencia es la de estabilización con cobertura completa.
+q: A 35-year-old woman who has worn an anterior partial-coverage splint for many hours a day for months without professional supervision notices that her back teeth no longer meet. What complication does she have?
+= A change in the bite due to movement of the uncovered teeth
+- Root resorption due to bruxism
+- Anterior TMJ dislocation
+- Allergy to methacrylate monomer
+x: Partial-coverage splints carry a risk that the uncovered teeth move or the bite opens, so they are only used under strict supervision. The reference appliance is the full-coverage stabilisation splint.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antivirales-para-el-herpes-oral/|timidina cinasa
+Q: ¿Por qué el aciclovir apenas actúa sobre las células sanas y es tan bien tolerado?
+= Porque lo activa la timidina cinasa del propio virus en la célula infectada
+- Porque solo se absorbe a través de la mucosa ulcerada
+- Porque bloquea la entrada del virus en la célula
+- Porque actúa sobre el virus latente en el ganglio
+X: Estos análogos de nucleósidos se activan por la timidina cinasa viral dentro de la célula infectada y bloquean la ADN polimerasa del virus. No eliminan el virus latente del ganglio del trigémino; el docosanol es el que impide la entrada.
+q: Why does aciclovir barely act on healthy cells and is so well tolerated?
+= Because it is activated by the virus's own thymidine kinase in the infected cell
+- Because it is only absorbed through ulcerated mucosa
+- Because it blocks viral entry into the cell
+- Because it acts on the latent virus in the ganglion
+x: These nucleoside analogues are activated by viral thymidine kinase inside the infected cell and block viral DNA polymerase. They do not eliminate the latent virus in the trigeminal ganglion; docosanol is the one that blocks entry.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antivirales-para-el-herpes-oral/|toxicidad neurológica
+Q: Hombre de 82 años con enfermedad renal crónica que, tras empezar valaciclovir oral por un herpes, presenta confusión, temblor y alucinaciones. ¿Qué debe sospecharse?
+= Toxicidad neurológica por no ajustar la dosis a la función renal
+- Encefalitis herpética por resistencia al fármaco
+- Reacción alérgica cutánea al valaciclovir
+- Síndrome de boca ardiente secundario al herpes
+X: En la insuficiencia renal y en mayores hay que ajustar la dosis; si no, puede aparecer toxicidad neurológica (confusión, temblor, alucinaciones), a veces confundida con demencia o ictus. Las resistencias son muy raras en personas inmunocompetentes.
+q: An 82-year-old man with chronic kidney disease develops confusion, tremor and hallucinations after starting oral valaciclovir for herpes. What should be suspected?
+= Neurotoxicity due to failure to adjust the dose to renal function
+- Herpes encephalitis due to drug resistance
+- Allergic skin reaction to valaciclovir
+- Burning mouth syndrome secondary to herpes
+x: In renal impairment and in older people the dose must be adjusted; otherwise neurotoxicity (confusion, tremor, hallucinations) may occur, sometimes mistaken for dementia or stroke. Resistance is very rare in immunocompetent people.
+
+@guias-historia|est|guias/cartera-de-servicios-de-salud-bucodental-en-espana/|primer trimestre
+Q: Mujer de 29 años embarazada de 8 semanas pregunta qué atención dental le cubre el Sistema Nacional de Salud. Según la Orden SND/606/2024, ¿qué le corresponde?
+= Al menos una visita odontológica, preferentemente en el primer trimestre
+- Ortodoncia y blanqueamiento sin coste
+- Solo urgencias y extracciones, como al resto de adultos
+- Empastes y endodoncias de todos sus dientes
+X: Desde 2024 la cartera incluye para embarazadas al menos una visita odontológica, preferentemente en el primer trimestre, con valoración del riesgo de caries y periodontal y tartrectomía si está indicada. La ortodoncia y la estética están excluidas.
+q: A 29-year-old woman who is 8 weeks pregnant asks what dental care the Spanish National Health System covers. Under Order SND/606/2024, what is she entitled to?
+= At least one dental visit, preferably in the first trimester
+- Free orthodontics and whitening
+- Only emergencies and extractions, like other adults
+- Fillings and root canal treatment on all her teeth
+x: Since 2024 the benefits package includes at least one dental visit for pregnant women, preferably in the first trimester, with caries and periodontal risk assessment and scaling if indicated. Orthodontics and cosmetic treatment are excluded.
+
+@guias-historia|est|guias/cartera-de-servicios-de-salud-bucodental-en-espana/|empastes definitivos
+Q: ¿Cuál de estas prestaciones está excluida de la cartera común de servicios de salud bucodental?
+= Empastes definitivos en dientes temporales
+- Selladores de fosas y fisuras de 0 a 14 años
+- Extracciones quirúrgicas en adultos
+- Detección precoz de lesiones premalignas
+X: El apartado 9.7 excluye los empastes definitivos y los tratamientos pulpares en dientes temporales, la ortodoncia, la estética y los implantes. Los selladores infantiles, las extracciones y la detección de lesiones premalignas sí están incluidos.
+q: Which of these services is excluded from the common oral health benefits package in Spain?
+= Permanent fillings in primary teeth
+- Fissure sealants for children aged 0 to 14
+- Surgical extractions in adults
+- Early detection of potentially malignant lesions
+x: Section 9.7 excludes permanent fillings and pulp treatment in primary teeth, orthodontics, cosmetic treatment and implants. Children's sealants, extractions and detection of potentially malignant lesions are included.
+
+@guias-historia|est|historia/historia-de-las-dentaduras-postizas/|vulcanita
+Q: ¿Qué material, patentado por Nelson Goodyear en 1851, hizo que las dentaduras fueran baratas y bien ajustadas?
+= La vulcanita
+- El acrílico (PMMA)
+- El cobalto-cromo
+- El marfil de hipopótamo
+X: La vulcanita, un caucho endurecido que se moldeaba sobre un modelo de escayola, era barata y ajustaba bien, y se convirtió en la base estándar con dientes de porcelana. El acrílico la desplazó hacia 1936-1937.
+q: Which material, patented by Nelson Goodyear in 1851, made dentures cheap and well fitting?
+= Vulcanite
+- Acrylic (PMMA)
+- Cobalt-chromium
+- Hippopotamus ivory
+x: Vulcanite, a hardened rubber moulded on a plaster model, was cheap and fitted well, and became the standard denture base with porcelain teeth. Acrylic replaced it around 1936-1937.
+
+@guias-historia|est|historia/historia-de-las-dentaduras-postizas/|no eran de madera
+Q: ¿De qué estaban hechas las dentaduras de George Washington, varias de ellas obra de John Greenwood?
+= De marfil de hipopótamo, dientes humanos y de animales, plomo y muelles
+- De madera de boj tallada, retenida por succión
+- De porcelana con pernos de platino
+- De vulcanita con dientes de porcelana
+X: Según Mount Vernon, sus dentaduras no eran de madera, como dice la leyenda, sino de marfil de hipopótamo, dientes humanos y de animales, plomo y muelles metálicos. Las dentaduras de madera de boj son propias del Japón del siglo XVI.
+q: What were George Washington's dentures, several of them made by John Greenwood, made of?
+= Hippopotamus ivory, human and animal teeth, lead and springs
+- Carved boxwood held in place by suction
+- Porcelain with platinum pins
+- Vulcanite with porcelain teeth
+x: According to Mount Vernon, his dentures were not wooden, as legend has it, but made of hippopotamus ivory, human and animal teeth, lead and metal springs. Boxwood dentures are typical of 16th-century Japan.
+
+@guias-historia|est|personajes/chapin-harris-y-horace-hayden/|primera facultad de odontología
+Q: ¿Qué institución fundaron en 1840 Horace Hayden y Chapin Harris en Baltimore?
+= El Baltimore College of Dental Surgery, primera facultad de odontología del mundo
+- La American Dental Association
+- La facultad de odontología de la Universidad de Harvard
+- El National Museum of Dentistry
+X: En 1840 fundaron el Baltimore College of Dental Surgery, primera facultad de odontología del mundo, que otorgó los primeros títulos de DDS en 1841. La American Dental Association se fundó en 1859 y el museo lleva el nombre de Samuel D. Harris.
+q: Which institution did Horace Hayden and Chapin Harris found in Baltimore in 1840?
+= The Baltimore College of Dental Surgery, the world's first dental school
+- The American Dental Association
+- Harvard University's dental school
+- The National Museum of Dentistry
+x: In 1840 they founded the Baltimore College of Dental Surgery, the world's first dental school, which awarded the first DDS degrees in 1841. The American Dental Association was founded in 1859 and the museum is named after Samuel D. Harris.
+
+@guias-historia|est|personajes/chapin-harris-y-horace-hayden/|guerra de la amalgama
+Q: La American Society of Dental Surgeons, fundada por Hayden y Harris, se disolvió en 1856. ¿Qué conflicto lo provocó?
+= La guerra de la amalgama
+- La disputa por la patente de la vulcanita
+- El debate sobre la anestesia con éter
+- La teoría de la infección focal
+X: En 1845 la sociedad declaró mala praxis el uso de la amalgama y exigió a sus miembros un compromiso escrito; muchos dentistas lo rechazaron y la sociedad se disolvió en 1856. La disputa de la vulcanita fue posterior y ajena a ella.
+q: The American Society of Dental Surgeons, founded by Hayden and Harris, was dissolved in 1856. What conflict caused this?
+= The amalgam war
+- The dispute over the vulcanite patent
+- The debate over ether anaesthesia
+- The focal infection theory
+x: In 1845 the society declared the use of amalgam malpractice and required members to sign a pledge; many dentists refused and the society was dissolved in 1856. The vulcanite dispute came later and was unrelated.

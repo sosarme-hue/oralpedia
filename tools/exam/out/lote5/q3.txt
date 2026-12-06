@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/fluoracion-del-agua-y-sal-fluorada/|respetando el máximo de
+Q: ¿Cuál es el valor máximo de fluoruro en el agua de consumo que fijan la OMS, la Directiva europea y la normativa española?
+= 1,5 mg/l
+- 0,7 mg/l
+- 1 mg/l
+- 2,5 mg/l
+X: La OMS, la Directiva (UE) 2020/2184 y el Real Decreto 3/2023 fijan un máximo de 1,5 mg/l. La cifra de 0,7 mg/l es la concentración óptima recomendada en EE. UU. desde 2015, no el límite legal.
+q: What is the maximum fluoride level in drinking water set by the WHO, the EU Directive and Spanish regulations?
+= 1.5 mg/l
+- 0.7 mg/l
+- 1 mg/l
+- 2.5 mg/l
+x: The WHO, Directive (EU) 2020/2184 and Royal Decree 3/2023 set a maximum of 1.5 mg/l. The 0.7 mg/l figure is the optimal concentration recommended in the USA since 2015, not the legal limit.
+
+@boca-higiene|est|boca-y-salud/fluoracion-del-agua-y-sal-fluorada/|estudios contemporáneos
+Q: ¿Qué concluyó la revisión Cochrane de 2024 sobre la fluoración del agua en la era del dentífrico fluorado?
+= Que el beneficio adicional parece mucho menor que en los estudios antiguos, con evidencia de certeza baja
+- Que la fluoración del agua reduce la caries en un 35 % en dientes temporales con certeza alta
+- Que la fluoración del agua resulta perjudicial para el neurodesarrollo a 0,7 mg/l
+- Que la fluoración del agua ya no aporta ningún beneficio y debe abandonarse en todos los países
+X: La actualización de 2024 se centró en estudios posteriores a 1975 y halló un beneficio adicional mucho menor, con certeza baja o muy baja; los autores reconocen que puede ser útil donde la caries es alta. La reducción del 35 % procede de la revisión de 2015, basada en estudios antiguos.
+q: What did the 2024 Cochrane review conclude about water fluoridation in the fluoride toothpaste era?
+= That the additional benefit appears much smaller than in older studies, with low-certainty evidence
+- That water fluoridation reduces caries by 35% in primary teeth with high certainty
+- That water fluoridation is harmful to neurodevelopment at 0.7 mg/l
+- That water fluoridation no longer provides any benefit and should be abandoned in every country
+x: The 2024 update focused on post-1975 studies and found a much smaller additional benefit, with low or very low certainty; the authors acknowledge it may still help where caries is high. The 35% reduction comes from the 2015 review, based on old studies.
+
+@boca-higiene|hig|boca-y-salud/fluoracion-del-agua-y-sal-fluorada/|sigue siendo la medida principal
+Q: Una madre que vive en una ciudad con agua fluorada pregunta a la higienista si puede dejar de usar pasta con flúor con su hijo de 7 años. ¿Qué debe responderle?
+= Que la fluoración del agua no sustituye el cepillado con pasta fluorada, que sigue siendo la medida principal
+- Que con agua fluorada basta una pasta sin flúor para evitar la fluorosis
+- Que puede sustituir la pasta fluorada por sal fluorada en las comidas
+- Que solo necesita pasta fluorada si el agua tiene menos de 0,7 mg/l
+X: La ficha insiste en que la fluoración del agua no sustituye el cepillado con pasta fluorada; es un mito pensar que el agua fluorada lo hace innecesario. La sal fluorada es una alternativa comunitaria al agua, no al dentífrico.
+q: A mother living in a city with fluoridated water asks the dental hygienist whether her 7-year-old can stop using fluoride toothpaste. What should she be told?
+= That water fluoridation does not replace brushing with fluoride toothpaste, which remains the main measure
+- That with fluoridated water a fluoride-free toothpaste is enough to avoid fluorosis
+- That she can replace fluoride toothpaste with fluoridated salt at meals
+- That fluoride toothpaste is only needed if the water has less than 0.7 mg/l
+x: The article stresses that water fluoridation does not replace brushing with fluoride toothpaste; believing fluoridated water makes it unnecessary is a myth. Fluoridated salt is a community alternative to water, not to toothpaste.
+
+@boca-higiene|hig|higiene-bucodental/higiene-oral-en-personas-dependientes/|al menos 30-45 grados
+Q: Auxiliar de una residencia va a cepillar los dientes a un hombre de 84 años con disfagia tras un ictus. ¿Qué postura es la adecuada?
+= Sentado o incorporado al menos 30-45 grados, con la cabeza ligeramente inclinada hacia delante
+- Tumbado boca arriba del todo, para que la boca quede bien a la vista
+- Tumbado de lado con la cabeza inclinada hacia atrás para abrir la vía aérea
+- Sentado con la cabeza en extensión hacia atrás para facilitar el acceso a los molares
+X: Incorporar a la persona al menos 30-45 grados con la cabeza algo hacia delante evita que la saliva vaya hacia la garganta y reduce el riesgo de aspiración. Nunca debe limpiarse la boca con la persona tumbada del todo.
+q: A care home assistant is about to brush the teeth of an 84-year-old man with dysphagia after a stroke. Which position is appropriate?
+= Sitting or raised to at least 30-45 degrees, with the head tilted slightly forward
+- Lying completely flat on his back, so the mouth is easy to see
+- Lying on his side with the head tilted back to open the airway
+- Sitting with the head extended backwards to ease access to the molars
+x: Raising the person to at least 30-45 degrees with the head slightly forward stops saliva from running towards the throat and reduces the risk of aspiration. The mouth should never be cleaned with the person lying completely flat.
+
+@boca-higiene|hig|higiene-bucodental/higiene-oral-en-personas-dependientes/|piensa en dolor dental
+Q: Mujer de 79 años con demencia que hasta ahora se dejaba cepillar sin problemas empieza a rechazar la limpieza de la boca y la comida. ¿Qué debe sospechar el cuidador en primer lugar?
+= Dolor dental, por lo que conviene consultar al dentista de forma preferente
+- Progresión normal de la demencia, que no requiere ninguna valoración
+- Rechazo al sabor de la pasta, que se resuelve cambiando a clorhexidina
+- Falta de firmeza del cuidador, que debe sujetarla y forzar el cepillado
+X: En personas con demencia el dolor suele expresarse como rechazo o agitación; si el rechazo es nuevo hay que pensar en dolor dental y derivar al dentista de forma preferente. Forzar el cepillado nunca está indicado.
+q: A 79-year-old woman with dementia who used to accept toothbrushing starts refusing mouth care and food. What should the carer suspect first?
+= Dental pain, so a priority (urgent) dental appointment is advisable
+- Normal progression of dementia, which needs no assessment
+- Dislike of the toothpaste taste, solved by switching to chlorhexidine
+- Lack of firmness by the carer, who should restrain her and force brushing
+x: In people with dementia, pain often shows as refusal or agitation; if refusal is new, think of dental pain and refer to the dentist as a priority. Forcing brushing is never appropriate.
+
+@boca-higiene|hig|higiene-bucodental/higiene-oral-en-personas-dependientes/|torundas de limón y glicerina
+Q: En el cuidado oral de personas dependientes, ¿qué práctica desaconseja la ficha?
+= Usar torundas de limón y glicerina para limpiar la boca
+- Usar pasta poco espumosa en personas con disfagia
+- Retirar y limpiar las prótesis por la noche
+- Hidratar los labios con bálsamo al terminar
+X: Las torundas de limón y glicerina resecan la mucosa y el ácido daña el esmalte. Las demás opciones forman parte de las recomendaciones: pasta poco espumosa en la disfagia, prótesis fuera por la noche y bálsamo labial.
+q: In oral care for dependent people, which practice does the article advise against?
+= Using lemon and glycerine swabs to clean the mouth
+- Using a low-foaming toothpaste in people with dysphagia
+- Removing and cleaning dentures at night
+- Moisturising the lips with balm at the end
+x: Lemon and glycerine swabs dry the mucosa and the acid damages enamel. The other options are recommended: low-foaming toothpaste in dysphagia, dentures out at night and lip balm.
+
+@salud-general-urgencias|est|sintomas/dificultad-para-abrir-la-boca/|patata caliente
+Q: Varón de 24 años con dolor en una muela del juicio inferior, apertura muy limitada, fiebre, babeo y voz «de patata caliente». ¿Cuál es la actitud correcta?
+= Urgencias hospitalarias el mismo día, o 112 si tiene dificultad para respirar
+- Cita preferente con el dentista en los próximos días
+- Antibiótico oral y calor local en la mejilla, con revisión en una semana
+- Ejercicios de apertura y dieta blanda, con control en un mes
+X: Babeo, dificultad para tragar y voz «de patata caliente» con trismo y fiebre sugieren una infección que puede comprometer la vía aérea: urgencias el mismo día o 112. El calor local está contraindicado si hay hinchazón o infección.
+q: A 24-year-old man has pain in a lower wisdom tooth, very limited mouth opening, fever, drooling and a "hot potato" voice. What is the correct course of action?
+= Hospital A&E the same day, or 112 if he has difficulty breathing
+- A priority dental appointment within the next few days
+- Oral antibiotics and local heat on the cheek, with review in a week
+- Opening exercises and a soft diet, with review in a month
+x: Drooling, difficulty swallowing and a "hot potato" voice with trismus and fever suggest an infection that may threaten the airway: A&E the same day or 112. Local heat is contraindicated if there is swelling or infection.
+
+@salud-general-urgencias|est|sintomas/dificultad-para-abrir-la-boca/|con ayuda se abre bastante más
+Q: Al medir la apertura bucal, el profesional observa que con su ayuda la persona abre bastante más que sola. ¿Qué origen sugiere este hallazgo?
+= Muscular
+- Articular por bloqueo del disco
+- Fibrosis tras radioterapia
+- Fractura del cóndilo
+X: Si con la apertura asistida se abre bastante más, el problema suele ser muscular; un tope rígido orienta a un origen articular o mecánico, como el bloqueo del disco.
+q: When measuring mouth opening, the clinician notes that with assistance the person opens considerably more than unaided. What origin does this suggest?
+= Muscular
+- Articular, due to a locked disc
+- Fibrosis after radiotherapy
+- Condylar fracture
+x: If assisted opening is considerably greater, the problem is usually muscular; a rigid end-point points to an articular or mechanical cause, such as a locked disc.
+
+@salud-general-urgencias|est|sintomas/dificultad-para-abrir-la-boca/|igual o menor de 35 mm
+Q: En oncología de cabeza y cuello, ¿qué apertura bucal se usa como referencia para hablar de trismo?
+= Igual o menor de 35 mm
+- Igual o menor de 50 mm
+- Igual o menor de 20 mm
+- Igual o menor de 45 mm
+X: En oncología de cabeza y cuello se toma como referencia una apertura igual o menor de 35 mm (Dijkstra, 2006). La apertura normal del adulto está entre 40 y 55 mm, por lo que 45 o 50 mm no indican trismo.
+q: In head and neck oncology, which mouth opening is used as the reference to define trismus?
+= 35 mm or less
+- 50 mm or less
+- 20 mm or less
+- 45 mm or less
+x: In head and neck oncology the reference is an opening of 35 mm or less (Dijkstra, 2006). Normal adult opening is between 40 and 55 mm, so 45 or 50 mm does not indicate trismus.
+
+@caries-pulpa|est|enfermedades/fluorosis-dental/|todos los dientes formados en la misma época
+Q: Niño de 9 años con opacidades blancas difusas, simétricas, en todos los dientes que se formaron a la vez, presentes desde la erupción. Bebe agua de un pozo. ¿Cuál es el diagnóstico más probable?
+= Fluorosis dental
+- Hipomineralización incisivo-molar
+- Manchas blancas de caries
+- Tinción por tetraciclinas
+X: Las opacidades difusas y simétricas en todos los dientes formados en la misma época, desde la erupción, son típicas de la fluorosis. La hipomineralización incisivo-molar da opacidades bien delimitadas y asimétricas en primeros molares e incisivos.
+q: A 9-year-old boy has diffuse, symmetrical white opacities on all the teeth that formed at the same time, present since eruption. He drinks well water. What is the most likely diagnosis?
+= Dental fluorosis
+- Molar-incisor hypomineralisation
+- Carious white spot lesions
+- Tetracycline staining
+x: Diffuse, symmetrical opacities on all teeth formed at the same time, present since eruption, are typical of fluorosis. Molar-incisor hypomineralisation causes well-demarcated, asymmetrical opacities on first molars and incisors.
+
+@caries-pulpa|est|enfermedades/fluorosis-dental/|el periodo más sensible está
+Q: ¿Cuál es el periodo de mayor sensibilidad a la fluorosis para los incisivos centrales superiores?
+= Entre los 15 y los 30 meses de vida
+- Durante el segundo trimestre del embarazo
+- Entre los 8 y los 12 años
+- En la adolescencia, tras la erupción
+X: Para los incisivos centrales superiores, el periodo más sensible está entre los 15 y los 30 meses (Evans y Stamm, 1991). Una vez erupcionado el diente, el flúor ya no puede causar fluorosis.
+q: What is the period of greatest susceptibility to fluorosis for the upper central incisors?
+= Between 15 and 30 months of age
+- During the second trimester of pregnancy
+- Between 8 and 12 years of age
+- In adolescence, after eruption
+x: For the upper central incisors, the most sensitive period is between 15 and 30 months (Evans and Stamm, 1991). Once the tooth has erupted, fluoride can no longer cause fluorosis.
+
+@caries-pulpa|hig|enfermedades/fluorosis-dental/|hasta los 3 años
+Q: Para prevenir la fluorosis sin perder la protección frente a la caries, ¿qué cantidad de pasta de 1.000 ppm aconseja la higienista para un niño de 2 años?
+= Una mancha o un grano de arroz, puesta por un adulto
+- Un guisante, que el niño pone solo
+- Pasta sin flúor hasta los 6 años
+- Toda la longitud del cepillo, pero solo una vez al día
+X: Hasta los 3 años se recomienda una mancha o un grano de arroz de pasta de 1.000 ppm, puesta y supervisada por un adulto; el guisante es a partir de los 3 años. Usar pasta sin flúor es un mito: se pierde la protección.
+q: To prevent fluorosis without losing protection against caries, what amount of 1,000 ppm toothpaste does the hygienist advise for a 2-year-old?
+= A smear or a grain of rice, applied by an adult
+- A pea-sized amount, applied by the child alone
+- Fluoride-free toothpaste until age 6
+- The full length of the brush, but only once a day
+x: Up to age 3, a smear or grain of rice of 1,000 ppm toothpaste is recommended, applied and supervised by an adult; the pea size is from age 3. Using fluoride-free toothpaste is a myth: protection is lost.
+
+@periodoncia-implantes|est|enfermedades/agrandamiento-gingival-y-farmacos/|médico que lo prescribió
+Q: Mujer hipertensa de 62 años en tratamiento con amlodipino desde hace 3 meses presenta engrosamiento de las papilas anteriores. ¿Qué es lo correcto respecto al fármaco?
+= Valorar con el médico prescriptor un cambio a otro antihipertensivo, sin suspenderlo por su cuenta
+- Indicarle que suspenda el amlodipino de inmediato hasta que se reduzca la encía
+- Mantener el fármaco y programar una gingivectomía sin más medidas
+- Añadir azitromicina de rutina para frenar el crecimiento
+X: La retirada o el cambio del fármaco es lo que más reduce el agrandamiento, pero solo puede decidirlo el médico que lo prescribió; nunca debe suspenderse por cuenta propia. La azitromicina no tiene pruebas suficientes para usarse de rutina.
+q: A 62-year-old hypertensive woman taking amlodipine for 3 months has thickened anterior papillae. What is correct regarding the medication?
+= Discuss with the prescribing doctor a switch to another antihypertensive, without stopping it herself
+- Tell her to stop amlodipine immediately until the gum shrinks
+- Keep the drug and schedule a gingivectomy with no other measures
+- Add routine azithromycin to halt the overgrowth
+x: Withdrawing or switching the drug is what reduces the enlargement most, but only the prescribing doctor can decide; it should never be stopped by the patient. There is insufficient evidence for routine azithromycin.
+
+@periodoncia-implantes|est|enfermedades/agrandamiento-gingival-y-farmacos/|Requiere hemograma urgente
+Q: Varón de 35 años sin fármacos habituales con encía esponjosa y violácea que ha crecido en pocas semanas, cansancio, fiebre y moratones. ¿Qué es prioritario?
+= Hemograma urgente para descartar una leucemia
+- Gingivectomía programada con láser
+- Instrucción de higiene y revisión en 3 meses
+- Biopsia diferida tras un ciclo de clorhexidina
+X: El crecimiento rápido de una encía esponjosa y violácea con síntomas generales sugiere leucemia y requiere hemograma urgente. Tratarlo como un agrandamiento por placa retrasaría un diagnóstico grave.
+q: A 35-year-old man on no regular medication has spongy, purplish gums that have grown over a few weeks, with tiredness, fever and bruising. What is the priority?
+= An urgent full blood count to rule out leukaemia
+- A planned laser gingivectomy
+- Oral hygiene instruction and review in 3 months
+- A delayed biopsy after a course of chlorhexidine
+x: Rapid growth of spongy, purplish gums with systemic symptoms suggests leukaemia and requires an urgent full blood count. Treating it as plaque-related enlargement would delay a serious diagnosis.
+
+@periodoncia-implantes|hig|enfermedades/agrandamiento-gingival-y-farmacos/|el factor modificable más importante
+Q: En el agrandamiento gingival influido por fármacos, ¿cuál es el factor modificable más importante sobre el que actúa la higienista?
+= La placa bacteriana y la inflamación gingival
+- La dosis del fármaco
+- La predisposición genética de los fibroblastos
+- La edad del paciente
+X: La placa e inflamación gingival son el factor modificable más importante: sin placa el agrandamiento es mínimo. La dosis la decide el médico, y la genética y la edad no se pueden modificar.
+q: In drug-influenced gingival enlargement, what is the most important modifiable factor that the dental hygienist can act on?
+= Bacterial plaque and gingival inflammation
+- The dose of the drug
+- The genetic predisposition of the fibroblasts
+- The patient's age
+x: Plaque and gingival inflammation are the most important modifiable factor: without plaque, enlargement is minimal. The dose is decided by the doctor, and genetics and age cannot be changed.
+
+@mucosa-cancer|est|enfermedades/manifestaciones-orales-de-enfermedades-digestivas/|sin haber retirado antes el gluten
+Q: Niña de 8 años con defectos simétricos del esmalte en incisivos y primeros molares permanentes, aftas de repetición y poco crecimiento. ¿Qué es lo adecuado?
+= Pedir serología de celiaquía sin haber retirado antes el gluten
+- Retirar el gluten durante un mes y valorar si mejoran las aftas antes de pedir análisis
+- Diagnosticar hipomineralización incisivo-molar y no hacer más estudios
+- Atribuir las aftas al estrés escolar y revisar en un año
+X: Defectos simétricos del esmalte con aftas y poco crecimiento sugieren celiaquía; los anticuerpos antitransglutaminasa se piden sin haber retirado antes el gluten, para no falsear el resultado. Retirar el gluten «por probar» está desaconsejado.
+q: An 8-year-old girl has symmetrical enamel defects on permanent incisors and first molars, recurrent aphthous ulcers and poor growth. What is appropriate?
+= Request coeliac serology without having first withdrawn gluten
+- Remove gluten for a month and see if the ulcers improve before testing
+- Diagnose molar-incisor hypomineralisation and do no further tests
+- Attribute the ulcers to school stress and review in a year
+x: Symmetrical enamel defects with ulcers and poor growth suggest coeliac disease; anti-tissue transglutaminase antibodies are requested without first withdrawing gluten, so as not to distort the result. Removing gluten "to see" is discouraged.
+
+@mucosa-cancer|est|enfermedades/manifestaciones-orales-de-enfermedades-digestivas/|pioestomatitis vegetante
+Q: Múltiples pústulas amarillentas sobre mucosa roja, «en rastro de caracol», en un paciente con colitis activa. ¿De qué lesión se trata?
+= Pioestomatitis vegetante
+- Granulomatosis orofacial
+- Liquen plano oral
+- Candidiasis pseudomembranosa
+X: La pioestomatitis vegetante, rara pero característica, acompaña a la colitis ulcerosa activa y mejora al controlarla. La granulomatosis orofacial se asocia a la enfermedad de Crohn y produce labios hinchados y úlceras lineales.
+q: Multiple yellowish pustules on red mucosa, in a "snail-track" pattern, in a patient with active colitis. What is this lesion?
+= Pyostomatitis vegetans
+- Orofacial granulomatosis
+- Oral lichen planus
+- Pseudomembranous candidiasis
+x: Pyostomatitis vegetans, rare but characteristic, accompanies active ulcerative colitis and improves when it is controlled. Orofacial granulomatosis is linked to Crohn's disease and causes swollen lips and linear ulcers.
+
+@cirugia-atm|est|enfermedades/muelas-del-juicio-incluidas/|la más frecuente
+Q: Según la clasificación de Winter, ¿cuál es la inclinación más frecuente de las muelas del juicio incluidas?
+= Mesioangular
+- Distoangular
+- Horizontal
+- Invertida
+X: La inclinación mesioangular (hacia delante) es la más frecuente, alrededor de cuatro de cada diez muelas incluidas según Carter y Worthington. La distoangular y la invertida son menos habituales.
+q: According to Winter's classification, what is the most common angulation of impacted wisdom teeth?
+= Mesioangular
+- Distoangular
+- Horizontal
+- Inverted
+x: Mesioangular (forward) angulation is the most common, around four in ten impacted wisdom teeth according to Carter and Worthington. Distoangular and inverted are less common.
+
+@cirugia-atm|est|enfermedades/muelas-del-juicio-incluidas/|dejar las raíces sanas dentro del hueso
+Q: Varón de 30 años con pericoronaritis repetidas en un tercer molar inferior cuyas raíces están en íntimo contacto con el nervio dentario inferior, sin caries ni infección radicular. ¿Qué alternativa a la extracción completa reduce el riesgo de lesión nerviosa?
+= Coronectomía
+- Exposición quirúrgica y tracción ortodóncica
+- Antibiótico cada vez que se inflame, sin cirugía
+- Ferulización del tercer molar al segundo molar
+X: La coronectomía consiste en quitar solo la corona y dejar las raíces sanas en el hueso; los estudios muestran menos lesiones del nervio que la extracción completa. No es adecuada si hay caries, infección radicular o quiste.
+q: A 30-year-old man has recurrent pericoronitis around a lower third molar whose roots are in close contact with the inferior alveolar nerve, with no caries or root infection. Which alternative to full extraction reduces the risk of nerve injury?
+= Coronectomy
+- Surgical exposure and orthodontic traction
+- Antibiotics each time it flares, without surgery
+- Splinting the third molar to the second molar
+x: Coronectomy removes only the crown and leaves the healthy roots in the bone; studies show fewer nerve injuries than full extraction. It is not suitable if there is caries, root infection or a cyst.
+
+@cirugia-atm|hig|enfermedades/muelas-del-juicio-incluidas/|cepillo pequeño o de penacho
+Q: Paciente de 22 años con una muela del juicio inferior semiincluida asintomática que se ha decidido vigilar. ¿Qué consejo de higiene es más adecuado?
+= Limpiar minuciosamente el fondo de la boca con un cepillo pequeño o de penacho
+- Hacer enjuagues diarios con clorhexidina en lugar de cepillar esa zona
+- Evitar cepillar la zona para no irritar la encía que la cubre
+- Pedir una radiografía cada tres meses aunque no haya síntomas
+X: En la vigilancia activa se recomienda higiene cuidadosa del fondo de la boca con cepillo pequeño o de penacho, y radiografías solo cuando estén indicadas. La clorhexidina no sustituye al cepillado.
+q: A 22-year-old patient has an asymptomatic partially erupted lower wisdom tooth that is being monitored. What hygiene advice is most appropriate?
+= Clean the back of the mouth thoroughly with a small or single-tufted brush
+- Use daily chlorhexidine rinses instead of brushing that area
+- Avoid brushing the area so as not to irritate the overlying gum
+- Request a radiograph every three months even without symptoms
+x: Active monitoring involves careful cleaning of the back of the mouth with a small or single-tufted brush, and radiographs only when indicated. Chlorhexidine does not replace brushing.
+
+@ortodoncia-infantil|est|enfermedades/caninos-incluidos-y-dientes-retenidos/|firme a los 12-13 años
+Q: Niño de 12 años y medio con el canino de leche superior firme en boca y sin abultamiento palpable del canino permanente. ¿Cuál es la actitud correcta?
+= Derivar de forma preferente al dentista u ortodoncista para estudio radiográfico
+- Esperar hasta los 15 años a ver si sale solo
+- Extraer el canino de leche en casa cuando se mueva
+- Pedir una tomografía de haz cónico de rutina sin exploración previa
+X: Un canino de leche firme a los 12-13 años o un canino no palpable indican derivación preferente para radiografía. Esperar a los 14-15 años es un error; la tomografía solo se pide si va a cambiar la decisión.
+q: A 12-and-a-half-year-old boy still has a firm upper primary canine and no palpable bulge of the permanent canine. What is the correct approach?
+= Refer as a priority to the dentist or orthodontist for radiographic assessment
+- Wait until age 15 to see if it erupts on its own
+- Pull out the primary canine at home once it is loose
+- Request a routine cone beam CT without prior examination
+x: A firm primary canine at 12-13 years or a non-palpable canine calls for priority referral for a radiograph. Waiting until 14-15 is a mistake; cone beam CT is only requested if it will change the decision.
+
+@ortodoncia-infantil|est|enfermedades/caninos-incluidos-y-dientes-retenidos/|Teoría de la guía
+Q: Según la teoría de la guía, ¿qué hallazgo favorece que el canino superior se desvíe hacia el paladar?
+= Un incisivo lateral ausente o pequeño, con forma de clavija
+- Un apiñamiento intenso en la arcada superior
+- Un resalte aumentado de los incisivos
+- Una mordida cruzada posterior
+X: El canino baja guiado por la raíz del incisivo lateral; si falta o es pequeño, pierde la guía y se desvía al paladar. La falta de espacio se asocia más al canino desviado hacia vestibular.
+q: According to the guidance theory, which finding favours palatal displacement of the upper canine?
+= An absent or small, peg-shaped lateral incisor
+- Severe crowding of the upper arch
+- An increased incisor overjet
+- A posterior crossbite
+x: The canine descends guided by the root of the lateral incisor; if it is missing or small, the canine loses its guide and deviates palatally. Lack of space is more often linked to buccally displaced canines.
+
+@ortodoncia-infantil|est|enfermedades/caninos-incluidos-y-dientes-retenidos/|extraer el canino de leche
+Q: ¿Qué medida interceptiva puede plantearse entre los 10 y los 13 años ante un canino permanente desviado al paladar pero no demasiado?
+= Extraer el canino de leche
+- Extraer el incisivo lateral permanente
+- Colocar una férula de descarga nocturna
+- Exponer quirúrgicamente el canino de forma inmediata
+X: Extraer el canino de leche puede hacer que el permanente cambie de dirección, aunque la revisión Cochrane de 2021 califica la evidencia de certeza baja; si en unos 12 meses no mejora, se replantea el tratamiento. La exposición quirúrgica se reserva para cuando no sale solo.
+q: Which interceptive measure may be considered between ages 10 and 13 for a permanent canine displaced palatally but not too severely?
+= Extracting the primary canine
+- Extracting the permanent lateral incisor
+- Fitting a night-time occlusal splint
+- Immediate surgical exposure of the canine
+x: Extracting the primary canine may redirect the permanent one, although the 2021 Cochrane review rates the evidence as low certainty; if there is no improvement in about 12 months, treatment is reconsidered. Surgical exposure is reserved for when it does not erupt on its own.
+
+@cirugia-atm|est|enfermedades/desplazamiento-del-disco-de-la-atm/|el clic desaparece
+Q: Mujer de 26 años con un clic antiguo en la ATM derecha que una mañana desaparece; desde entonces no abre más de dos dedos y la mandíbula se desvía a la derecha. ¿Cuál es el diagnóstico más probable?
+= Desplazamiento del disco sin reducción con limitación de apertura
+- Desplazamiento del disco con reducción
+- Luxación mandibular
+- Subluxación de la ATM
+X: La desaparición brusca del clic con apertura limitada y desviación hacia el lado afectado es el «bloqueo cerrado». En la luxación, en cambio, la boca queda abierta y no puede cerrarse.
+q: A 26-year-old woman with a long-standing click in her right TMJ finds one morning that it has disappeared; since then she cannot open more than two fingers and her jaw deviates to the right. What is the most likely diagnosis?
+= Disc displacement without reduction with limited opening
+- Disc displacement with reduction
+- Mandibular dislocation
+- TMJ subluxation
+x: Sudden loss of the click with limited opening and deviation towards the affected side is "closed lock". In dislocation, by contrast, the mouth stays open and cannot close.
+
+@cirugia-atm|est|enfermedades/desplazamiento-del-disco-de-la-atm/|No requiere tratamiento
+Q: ¿Qué manejo corresponde a un desplazamiento del disco con reducción que produce un clic sin dolor ni bloqueo?
+= Ninguno salvo información: no requiere tratamiento
+- Férula de reposicionamiento anterior para recolocar el disco
+- Ortodoncia para corregir la mordida y eliminar el clic
+- Artrocentesis precoz para evitar la artrosis
+X: Un clic indoloro no requiere tratamiento; basta explicar que es frecuente y benigno. Las férulas de reposicionamiento y la ortodoncia «para recolocar el disco» ya no se recomiendan por sus riesgos y falta de beneficio.
+q: What management is appropriate for a disc displacement with reduction causing a painless click without locking?
+= None beyond information: it needs no treatment
+- An anterior repositioning splint to recapture the disc
+- Orthodontics to correct the bite and eliminate the click
+- Early arthrocentesis to prevent osteoarthritis
+x: A painless click needs no treatment; it is enough to explain that it is common and benign. Repositioning splints and orthodontics "to recapture the disc" are no longer recommended because of their risks and lack of benefit.
+
+@cirugia-atm|est|enfermedades/desplazamiento-del-disco-de-la-atm/|posición y forma del disco
+Q: ¿Qué prueba de imagen es la referencia para ver la posición y forma del disco de la ATM?
+= Resonancia magnética de la ATM
+- Tomografía de haz cónico
+- Ortopantomografía
+- Radiografía periapical
+X: La resonancia magnética es la referencia para el disco y el derrame articular; se pide si el bloqueo no mejora o antes de una artrocentesis. La tomografía de haz cónico muestra el hueso pero no ve el disco.
+q: Which imaging test is the reference standard for viewing the position and shape of the TMJ disc?
+= Magnetic resonance imaging of the TMJ
+- Cone beam computed tomography
+- Panoramic radiograph
+- Periapical radiograph
+x: MRI is the reference standard for the disc and joint effusion; it is requested if locking does not improve or before arthrocentesis. Cone beam CT shows bone but cannot see the disc.
+
+@salud-general-urgencias|est|boca-y-salud-general/reflujo-gastroesofagico-y-dientes/|Caras palatinas
+Q: ¿Qué patrón de desgaste orienta hacia una erosión por reflujo gastroesofágico?
+= Caras palatinas de incisivos y caninos superiores y caras oclusales de molares
+- Caras vestibulares de los dientes anteriores
+- Cuellos vestibulares de los dientes en forma de cuña
+- Facetas planas y brillantes que encajan al morder
+X: El ácido que sube baña primero las caras palatinas de los dientes superiores y afecta a las oclusales de molares. La afectación vestibular anterior orienta a erosión dietética y las cuñas cervicales a abrasión por cepillado.
+q: Which wear pattern points to erosion caused by gastro-oesophageal reflux?
+= Palatal surfaces of upper incisors and canines and occlusal surfaces of molars
+- Labial surfaces of the anterior teeth
+- Wedge-shaped labial lesions at the necks of the teeth
+- Flat, shiny facets that match when biting
+x: Rising acid first bathes the palatal surfaces of the upper teeth and affects molar occlusal surfaces. Labial anterior involvement suggests dietary erosion, and cervical wedges suggest toothbrush abrasion.
+
+@salud-general-urgencias|est|boca-y-salud-general/reflujo-gastroesofagico-y-dientes/|reflujo silente
+Q: Varón de 45 años sin ardor ni regurgitación, con erosión progresiva en caras palatinas superiores y sin consumo de bebidas ácidas. ¿Qué debe hacer el dentista?
+= Sospechar reflujo silente y enviar un informe al médico de familia
+- Descartar el reflujo porque no tiene ardor
+- Colocar coronas en todos los dientes afectados de inmediato
+- Recomendar cepillado más enérgico tras cada comida
+X: El reflujo silente existe y puede dañar los dientes; ante erosión sin explicación dietética conviene un informe al médico de familia, que valora derivar a digestivo. Restaurar sin controlar la causa lleva al fracaso de las restauraciones.
+q: A 45-year-old man with no heartburn or regurgitation has progressive erosion on the upper palatal surfaces and does not drink acidic beverages. What should the dentist do?
+= Suspect silent reflux and send a report to the GP
+- Rule out reflux because he has no heartburn
+- Crown all affected teeth immediately
+- Recommend more vigorous brushing after every meal
+x: Silent reflux exists and can damage teeth; when erosion has no dietary explanation, a report to the GP is advisable, who may refer to gastroenterology. Restoring without controlling the cause leads to restoration failure.
+
+@salud-general-urgencias|hig|boca-y-salud-general/reflujo-gastroesofagico-y-dientes/|enjuagarse con agua
+Q: ¿Qué consejo da la higienista a una persona con reflujo para después de un episodio de regurgitación?
+= Enjuagarse con agua o con un colutorio fluorado no ácido, sin cepillarse con fuerza en ese momento
+- Cepillarse enseguida con fuerza para eliminar el ácido
+- Enjuagarse con zumo de limón para neutralizar el ácido
+- Usar carbón activado para proteger el esmalte
+X: Tras un reflujo el esmalte está reblandecido: conviene enjuagarse con agua o un colutorio fluorado no ácido y no cepillarse con fuerza. El limón y el carbón activado aumentan el desgaste.
+q: What advice does the dental hygienist give a person with reflux for after an episode of regurgitation?
+= Rinse with water or a non-acidic fluoride mouthwash, without brushing hard at that moment
+- Brush vigorously straight away to remove the acid
+- Rinse with lemon juice to neutralise the acid
+- Use activated charcoal to protect the enamel
+x: After reflux the enamel is softened: rinse with water or a non-acidic fluoride mouthwash and avoid brushing hard. Lemon and activated charcoal increase wear.
+
+@salud-general-urgencias|est|urgencias/diente-arrancado-de-un-golpe/|Recolócalo en su sitio
+Q: Chico de 14 años pierde un incisivo central superior permanente al caer de la bicicleta; está consciente y estable. ¿Qué es lo primero que debe hacerse con el diente?
+= Cogerlo por la corona, enjuagarlo unos segundos si está sucio y recolocarlo en su sitio
+- Frotar la raíz con jabón para desinfectarla antes de llevarlo al dentista
+- Envolverlo en un pañuelo seco y acudir al dentista al día siguiente
+- Guardarlo en agua del grifo hasta la cita con el dentista
+X: Lo ideal es cogerlo por la corona, enjuagar sin frotar si está sucio y reimplantarlo; si no se puede, guardarlo en leche, suero o saliva. Secarlo o frotar la raíz mata las células del ligamento, y el agua no es un buen medio.
+q: A 14-year-old boy loses a permanent upper central incisor falling off his bike; he is conscious and stable. What should be done first with the tooth?
+= Hold it by the crown, rinse it for a few seconds if dirty and put it back in its socket
+- Scrub the root with soap to disinfect it before taking it to the dentist
+- Wrap it in a dry tissue and see the dentist the next day
+- Keep it in tap water until the dental appointment
+x: Ideally hold it by the crown, rinse without scrubbing if dirty and replant it; if not possible, store it in milk, saline or saliva. Drying it or scrubbing the root kills the ligament cells, and water is not a good medium.
+
+@salud-general-urgencias|est|urgencias/diente-arrancado-de-un-golpe/|No reimplantes un diente de leche
+Q: Niña de 3 años sufre la avulsión de un incisivo central superior temporal al caerse en el parque. ¿Qué es lo correcto?
+= No reimplantarlo, porque podría dañar el diente permanente que se forma debajo
+- Reimplantarlo de inmediato y morder una gasa
+- Conservarlo en la boca de la niña, entre mejilla y encía, hasta llegar al dentista
+- Reimplantarlo solo si ha estado menos de 60 minutos en seco
+X: Los dientes de leche no se reimplantan, porque se podría dañar el germen del permanente. Además, no se debe guardar el diente en la boca de un niño pequeño por riesgo de tragarlo o aspirarlo.
+q: A 3-year-old girl suffers avulsion of a primary upper central incisor after falling in the park. What is correct?
+= Do not replant it, because it could damage the permanent tooth forming underneath
+- Replant it immediately and have her bite on gauze
+- Keep it in the child's mouth, between cheek and gum, until reaching the dentist
+- Replant it only if it has been dry for less than 60 minutes
+x: Primary teeth are not replanted, because the developing permanent tooth could be damaged. Also, the tooth should not be kept in a young child's mouth because of the risk of swallowing or inhaling it.
+
+@salud-general-urgencias|est|urgencias/diente-arrancado-de-un-golpe/|más de 60 minutos en seco
+Q: Según la guía de la IADT de 2020, ¿a partir de qué tiempo fuera de la boca en seco dejan de ser viables las células del ligamento periodontal?
+= Más de 60 minutos
+- Más de 5 minutos
+- Más de 6 horas
+- Más de 24 horas
+X: Con más de 60 minutos en seco las células del ligamento ya no son viables y se espera anquilosis; aun así se reimplanta en la mayoría de los casos para conservar hueso. Los primeros 15 minutos son los que más cuentan.
+q: According to the 2020 IADT guideline, after how long dry outside the mouth are periodontal ligament cells no longer viable?
+= More than 60 minutes
+- More than 5 minutes
+- More than 6 hours
+- More than 24 hours
+x: After more than 60 minutes dry, ligament cells are no longer viable and ankylosis is expected; even so, the tooth is replanted in most cases to preserve bone. The first 15 minutes matter most.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-la-oclusion/|ajuste oclusal
+Q: Paciente con dolor de ATM a quien le proponen tallar varios dientes sanos «para equilibrar la mordida». ¿Qué indica la evidencia?
+= La revisión Cochrane no halló pruebas de que el ajuste oclusal trate o prevenga los trastornos de la ATM
+- Es el tratamiento de primera elección en todo dolor de ATM
+- Está indicado siempre que exista un deslizamiento entre relación céntrica y máxima intercuspidación
+- Es reversible, por lo que puede probarse sin riesgo
+X: La revisión Cochrane sobre ajuste oclusal (2003) no encontró pruebas de que tallar los dientes trate o prevenga los trastornos de la ATM, y el tallado es irreversible. El deslizamiento RC-MIC es muy frecuente en personas sin síntomas.
+q: A patient with TMJ pain is offered grinding of several healthy teeth "to balance the bite". What does the evidence show?
+= The Cochrane review found no evidence that occlusal adjustment treats or prevents TMJ disorders
+- It is the first-line treatment for all TMJ pain
+- It is always indicated when there is a slide between centric relation and maximum intercuspation
+- It is reversible, so it can be tried without risk
+x: The Cochrane review on occlusal adjustment (2003) found no evidence that grinding teeth treats or prevents TMJ disorders, and grinding is irreversible. The CR-MI slide is very common in people without symptoms.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-la-oclusion/|Mordida abierta anterior de aparición reciente
+Q: Mujer de 55 años refiere que en las últimas semanas sus incisivos ya no contactan al cerrar. ¿Cómo debe interpretarse este hallazgo?
+= Como un cambio de la relación mandibular que requiere estudio de la ATM e imagen
+- Como una variante normal de la oclusión que no requiere seguimiento
+- Como un empaste alto que se resuelve con un ajuste sencillo
+- Como un signo de bruxismo activo que se trata con férula sin más estudio
+X: Una mordida abierta anterior de aparición reciente indica un cambio de la relación mandibular y puede deberse a artritis o patología de la ATM; requiere estudio e imagen. No es un hallazgo banal.
+q: A 55-year-old woman reports that over the last few weeks her incisors no longer meet when she closes. How should this finding be interpreted?
+= As a change in the jaw relationship that requires TMJ assessment and imaging
+- As a normal occlusal variant needing no follow-up
+- As a high filling that is solved with a simple adjustment
+- As a sign of active bruxism treated with a splint without further assessment
+x: A recently developed anterior open bite indicates a change in the jaw relationship and may be due to arthritis or TMJ disease; it requires assessment and imaging. It is not a trivial finding.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/odontologia-minimamente-invasiva/|exposición pulpar
+Q: En una caries profunda de un diente con pulpa vital y sin síntomas de pulpitis irreversible, ¿qué ventaja tiene la eliminación selectiva frente a la completa?
+= Reduce el riesgo de exposición pulpar
+- Elimina todas las bacterias de la dentina
+- Evita tener que sellar la cavidad
+- Permite prescindir de las revisiones
+X: Las revisiones Cochrane muestran que la eliminación selectiva o por etapas reduce la exposición pulpar sin aumentar claramente los fracasos. Exige sellar bien la cavidad: privadas de azúcares, las bacterias que quedan se inactivan.
+q: In a deep carious lesion in a tooth with a vital pulp and no symptoms of irreversible pulpitis, what is the advantage of selective removal over complete removal?
+= It reduces the risk of pulp exposure
+- It removes all bacteria from the dentine
+- It avoids the need to seal the cavity
+- It means check-ups are no longer needed
+x: Cochrane reviews show that selective or stepwise removal reduces pulp exposure without clearly increasing failures. It requires a good seal: deprived of sugars, the remaining bacteria become inactive.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/odontologia-minimamente-invasiva/|corona preformada metálica
+Q: Niño de 5 años con caries en un molar temporal sin signos de afectación pulpar. ¿En qué consiste la técnica de Hall?
+= Cementar una corona preformada metálica sin anestesia, sin quitar la caries y sin tallar
+- Eliminar toda la caries con anestesia y obturar con amalgama
+- Aplicar fluoruro diamino de plata y extraer el diente si se tiñe
+- Realizar una pulpotomía y colocar un composite
+X: La técnica de Hall sella la caries bajo una corona preformada metálica cementada sin anestesia ni tallado; la caries se detiene. Los estudios muestran menos fracasos graves y menos dolor que los empastes convencionales.
+q: A 5-year-old boy has caries in a primary molar with no signs of pulp involvement. What does the Hall technique consist of?
+= Cementing a preformed metal crown without anaesthesia, caries removal or tooth preparation
+- Removing all caries under anaesthesia and filling with amalgam
+- Applying silver diamine fluoride and extracting the tooth if it stains
+- Performing a pulpotomy and placing a composite
+x: The Hall technique seals caries under a preformed metal crown cemented without anaesthesia or preparation; the caries arrests. Studies show fewer major failures and less pain than conventional fillings.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/odontologia-minimamente-invasiva/|Reparar antes que sustituir
+Q: Un empaste de composite presenta un margen teñido localizado sin caries extensa. Según la odontología mínimamente invasiva, ¿qué es preferible?
+= Repararlo en lugar de sustituirlo entero
+- Sustituirlo entero por uno más grande
+- Hacer una corona para proteger el diente
+- Extender la cavidad hasta zonas autolimpiables
+X: Reparar la parte defectuosa conserva más diente y, según estudios observacionales, da una supervivencia comparable. Extender la cavidad es el antiguo principio de «extensión por prevención», que alimenta el ciclo de la restauración.
+q: A composite filling has a localised stained margin without extensive caries. According to minimally invasive dentistry, what is preferable?
+= Repair it rather than replace it entirely
+- Replace it entirely with a larger one
+- Place a crown to protect the tooth
+- Extend the cavity to self-cleansing areas
+x: Repairing the defective part preserves more tooth and, according to observational studies, gives comparable survival. Extending the cavity is the old "extension for prevention" principle, which feeds the restorative cycle.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-guiada-por-ordenador/|más precisa que la cirugía a mano alzada
+Q: ¿Qué afirmación sobre la precisión de la cirugía de implantes guiada por ordenador es correcta?
+= Es más precisa que la mano alzada, pero no exacta: la desviación media ronda algo más de 1 mm
+- Es exacta y permite planificar el implante pegado al nervio sin margen
+- Su precisión es inferior a la de la cirugía a mano alzada
+- Mejora claramente la supervivencia de los implantes a largo plazo
+X: El metaanálisis de Tahmaseb (2018) halló desviaciones medias de 1,2 mm en la entrada y 1,4 mm en la punta; por eso se deja un margen de seguridad respecto al nervio. La supervivencia es similar a la de la cirugía convencional.
+q: Which statement about the accuracy of computer-guided implant surgery is correct?
+= It is more accurate than freehand surgery but not exact: mean deviation is just over 1 mm
+- It is exact and allows the implant to be planned right against the nerve with no margin
+- Its accuracy is lower than that of freehand surgery
+- It clearly improves long-term implant survival
+x: The Tahmaseb meta-analysis (2018) found mean deviations of 1.2 mm at entry and 1.4 mm at the apex; hence a safety margin from the nerve is kept. Survival is similar to conventional surgery.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-guiada-por-ordenador/|Cirujano el mismo día
+Q: Varón de 58 años operado de un implante inferior con cirugía guiada; pasada la anestesia, sigue con el labio y la barbilla adormecidos. ¿Qué debe hacer?
+= Contactar con el cirujano el mismo día, porque retirar o recolocar pronto el implante mejora el pronóstico
+- Esperar tres meses, ya que es un efecto normal de la cirugía guiada
+- Aplicar calor local y tomar antibióticos por su cuenta
+- Acudir al dentista en unas semanas para revisar el provisional
+X: Un adormecimiento persistente del labio o la barbilla puede indicar compresión del nervio dentario inferior; hay que avisar al cirujano el mismo día, porque actuar pronto mejora el pronóstico. La cirugía guiada no elimina el riesgo de lesión nerviosa.
+q: A 58-year-old man had a lower implant placed with guided surgery; once the anaesthetic has worn off, his lip and chin remain numb. What should he do?
+= Contact the surgeon the same day, as early removal or repositioning of the implant improves the prognosis
+- Wait three months, as it is a normal effect of guided surgery
+- Apply local heat and take antibiotics on his own
+- See the dentist in a few weeks to check the temporary crown
+x: Persistent numbness of the lip or chin may mean the inferior alveolar nerve is compressed; the surgeon must be contacted the same day, as acting early improves the prognosis. Guided surgery does not remove the risk of nerve injury.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anestesia-local-dental/|síncope vasovagal
+Q: Mujer de 30 años, en ayunas y muy nerviosa, sufre mareo, palidez, sudor y una pérdida breve de consciencia al recibir la anestesia dental. ¿Cuál es la causa más probable?
+= Síncope vasovagal
+- Alergia verdadera al anestésico de tipo amida
+- Toxicidad sistémica por sobredosis
+- Metahemoglobinemia
+X: La reacción más frecuente en la consulta es el síncope vasovagal por miedo o dolor; se previene comiendo algo antes y tumbándose. La alergia verdadera a las amidas es muy rara y muchas «alergias» son en realidad desmayos.
+q: A 30-year-old woman, fasting and very anxious, has dizziness, pallor, sweating and a brief loss of consciousness while receiving dental local anaesthesia. What is the most likely cause?
+= Vasovagal syncope
+- True allergy to an amide anaesthetic
+- Systemic toxicity from overdose
+- Methaemoglobinaemia
+x: The most common reaction in the surgery is vasovagal syncope due to fear or pain; it is prevented by eating beforehand and lying down. True allergy to amides is very rare and many "allergies" are actually faints.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anestesia-local-dental/|más excitables
+Q: ¿Por qué el bloqueo del nervio dentario inferior falla con más frecuencia en dientes con pulpitis irreversible?
+= Porque la inflamación hace los nervios más excitables y el tejido más ácido
+- Porque la articaína no se puede usar en dientes inflamados
+- Porque la pulpitis bloquea los canales de sodio antes que el anestésico
+- Porque el vasoconstrictor se inactiva en el hueso mandibular
+X: En la pulpitis irreversible la inflamación hace los nervios más excitables y el tejido más ácido, lo que reduce la eficacia del anestésico. Los anestésicos locales actúan bloqueando los canales de sodio; la pulpitis no lo hace.
+q: Why does inferior alveolar nerve block fail more often in teeth with irreversible pulpitis?
+= Because inflammation makes the nerves more excitable and the tissue more acidic
+- Because articaine cannot be used in inflamed teeth
+- Because pulpitis blocks sodium channels before the anaesthetic does
+- Because the vasoconstrictor is inactivated in mandibular bone
+x: In irreversible pulpitis, inflammation makes nerves more excitable and tissue more acidic, reducing anaesthetic efficacy. Local anaesthetics work by blocking sodium channels; pulpitis does not.
+
+@pruebas-tratamientos-farmacos|hig|farmacos/fluoruros-de-uso-profesional-y-domestico/|22.600 ppm
+Q: ¿Qué concentración de flúor tiene el barniz de fluoruro sódico al 5 % que aplica la higienista en consulta?
+= 22.600 ppm
+- 1.450 ppm
+- 5.000 ppm
+- 12.300 ppm
+X: El barniz de fluoruro sódico al 5 % contiene 22.600 ppm y se aplica con pincel 2-4 veces al año. La cifra de 12.300 ppm corresponde al gel de fluorfosfato acidulado al 1,23 %.
+q: What fluoride concentration does the 5% sodium fluoride varnish applied by the dental hygienist contain?
+= 22,600 ppm
+- 1,450 ppm
+- 5,000 ppm
+- 12,300 ppm
+x: 5% sodium fluoride varnish contains 22,600 ppm and is applied with a brush 2-4 times a year. The 12,300 ppm figure corresponds to 1.23% acidulated phosphate fluoride gel.
+
+@pruebas-tratamientos-farmacos|hig|farmacos/fluoruros-de-uso-profesional-y-domestico/|escupir, no enjuagar
+Q: Adolescente de 15 años que se enjuaga con abundante agua después de cepillarse. ¿Qué le recomienda la higienista?
+= Escupir, no enjuagar, para no diluir el flúor de la pasta
+- Enjuagarse con más agua para eliminar los restos de pasta
+- Cepillarse sin pasta y usar después un colutorio fluorado
+- Usar una pasta sin flúor para poder enjuagarse
+X: La idea británica de «escupir, no enjuagar» evita diluir el flúor; enjuagarse con mucha agua tras el cepillado es un error frecuente. El colutorio, si se usa, va en un momento distinto al cepillado.
+q: A 15-year-old rinses with plenty of water after brushing. What does the dental hygienist recommend?
+= Spit, don't rinse, so as not to dilute the fluoride from the toothpaste
+- Rinse with more water to remove toothpaste residue
+- Brush without toothpaste and then use a fluoride mouthwash
+- Use a fluoride-free toothpaste so that rinsing is acceptable
+x: The British "spit, don't rinse" message avoids diluting fluoride; rinsing with lots of water after brushing is a common mistake. A mouthwash, if used, goes at a different time from brushing.
+
+@pruebas-tratamientos-farmacos|est|farmacos/fluoruros-de-uso-profesional-y-domestico/|Pasta de 5.000 ppm
+Q: Varón de 76 años con boca seca por fármacos y varias caries radiculares activas. ¿Qué producto fluorado de uso domiciliario está indicado?
+= Pasta de 5.000 ppm con receta, que sustituye a la habitual
+- Suplementos de flúor en comprimidos
+- Pasta infantil de 500 ppm por ser menos abrasiva
+- Gel de fluorfosfato acidulado en cubeta cada noche sin receta
+X: La pasta de 5.000 ppm está indicada desde los 16 años en riesgo alto, como la caries radicular o la boca seca; un ensayo en residencias suecas mostró más lesiones radiculares detenidas que con 1.450 ppm. Los suplementos casi no se recomiendan hoy.
+q: A 76-year-old man has drug-induced dry mouth and several active root caries lesions. Which home-use fluoride product is indicated?
+= Prescription 5,000 ppm toothpaste, replacing his usual one
+- Fluoride supplement tablets
+- 500 ppm children's toothpaste because it is less abrasive
+- Acidulated phosphate fluoride gel in a tray every night without prescription
+x: 5,000 ppm toothpaste is indicated from age 16 in high-risk cases such as root caries or dry mouth; a trial in Swedish care homes showed more arrested root lesions than with 1,450 ppm. Supplements are rarely recommended today.
+
+@guias-historia|est|guias/criterios-dc-tmd-de-los-trastornos-temporomandibulares/|dolor familiar
+Q: En la exploración según los criterios DC/TMD, ¿qué se entiende por «dolor familiar»?
+= Que el dolor provocado al explorar es el mismo que la persona sufre habitualmente
+- Que hay antecedentes de trastornos temporomandibulares en la familia
+- Que el dolor aparece por primera vez durante la palpación
+- Que el dolor se irradia a la cabeza y al cuello
+X: El dolor familiar es el concepto clave: el examinador pregunta si el dolor provocado es «el mismo» que sufre habitualmente. Un dolor nuevo durante la exploración no cuenta para el diagnóstico.
+q: In an examination following the DC/TMD criteria, what is meant by "familiar pain"?
+= That the pain provoked on examination is the same pain the person usually experiences
+- That there is a family history of temporomandibular disorders
+- That the pain appears for the first time during palpation
+- That the pain radiates to the head and neck
+x: Familiar pain is the key concept: the examiner asks whether the provoked pain is "the same" as the usual one. New pain during the examination does not count towards the diagnosis.
+
+@guias-historia|est|guias/criterios-dc-tmd-de-los-trastornos-temporomandibulares/|eje II
+Q: ¿Qué valora el eje II de los criterios DC/TMD?
+= El impacto del dolor, el estado de ánimo, la ansiedad y los hábitos orales
+- La posición del disco en la resonancia magnética
+- Los cambios óseos de la articulación en la tomografía
+- La clase de Angle y los contactos oclusales
+X: El eje II usa cuestionarios breves (escala graduada de dolor crónico, PHQ, lista de conductas orales) para detectar riesgo de cronificación. El eje I es el que clasifica el problema físico; la oclusión no forma parte de los criterios.
+q: What does Axis II of the DC/TMD criteria assess?
+= Pain impact, mood, anxiety and oral behaviours
+- Disc position on magnetic resonance imaging
+- Bony joint changes on tomography
+- Angle class and occlusal contacts
+x: Axis II uses brief questionnaires (graded chronic pain scale, PHQ, oral behaviours checklist) to detect the risk of chronicity. Axis I classifies the physical problem; occlusion is not part of the criteria.
+
+@guias-historia|est|historia/barberos-y-sacamuelas/|primer libro de odontología en castellano
+Q: ¿Quién publicó en Valladolid en 1557 el primer libro de odontología en castellano?
+= Francisco Martínez de Castrillo
+- Pierre Fauchard
+- Ambroise Paré
+- Guy de Chauliac
+X: Francisco Martínez de Castrillo publicó el «Coloquio breve y compendioso sobre la materia de la dentadura», en el que defendía conservar los dientes. Fauchard publicó «Le Chirurgien Dentiste» en París en 1728.
+q: Who published the first dentistry book in Castilian Spanish in Valladolid in 1557?
+= Francisco Martínez de Castrillo
+- Pierre Fauchard
+- Ambroise Paré
+- Guy de Chauliac
+x: Francisco Martínez de Castrillo published the "Coloquio breve y compendioso sobre la materia de la dentadura", in which he advocated keeping teeth. Fauchard published "Le Chirurgien Dentiste" in Paris in 1728.
+
+@guias-historia|est|historia/barberos-y-sacamuelas/|pelícano
+Q: ¿Qué instrumento de extracción, descrito por Guy de Chauliac, hacía palanca sobre los dientes vecinos y debía su nombre al pico de un ave?
+= El pelícano
+- La llave de Garengeot
+- El fórceps anatómico
+- El elevador recto
+X: El pelícano era un gancho con apoyo que hacía palanca sobre los dientes vecinos; mal usado rompía dientes y hueso. La llave de Garengeot lo sustituyó en el siglo XVIII, y los fórceps anatómicos se difundieron en el XIX.
+q: Which extraction instrument, described by Guy de Chauliac, levered against neighbouring teeth and was named after a bird's beak?
+= The pelican
+- Garengeot's key
+- Anatomical forceps
+- The straight elevator
+x: The pelican was a hook with a fulcrum that levered against neighbouring teeth; misused, it broke teeth and bone. Garengeot's key replaced it in the 18th century, and anatomical forceps spread in the 19th.
+
+@guias-historia|est|personajes/horace-wells/|óxido nitroso
+Q: ¿Qué hizo Horace Wells el 11 de diciembre de 1844 en Hartford?
+= Se hizo extraer una muela mientras inhalaba óxido nitroso, sin sentir dolor
+- Demostró con éxito la anestesia con éter en el Massachusetts General Hospital
+- Introdujo la cocaína como primer anestésico local dental
+- Describió el bloqueo del nervio dentario inferior
+X: Wells inhaló óxido nitroso y John M. Riggs le extrajo una muela sin dolor. La demostración del éter en el Massachusetts General Hospital (1846) fue de William Morton, y el bloqueo dentario inferior lo describió Halsted en 1884.
+q: What did Horace Wells do on 11 December 1844 in Hartford?
+= He had a tooth extracted while inhaling nitrous oxide, feeling no pain
+- He successfully demonstrated ether anaesthesia at Massachusetts General Hospital
+- He introduced cocaine as the first dental local anaesthetic
+- He described the inferior alveolar nerve block
+x: Wells inhaled nitrous oxide and John M. Riggs extracted a tooth without pain. The ether demonstration at Massachusetts General Hospital (1846) was William Morton's, and the inferior alveolar block was described by Halsted in 1884.
+
+@guias-historia|est|personajes/horace-wells/|dosis insuficiente
+Q: ¿Por qué la demostración de Horace Wells en Boston en enero de 1845 fue calificada de «engaño»?
+= Porque el paciente se quejó durante la extracción, probablemente por una dosis insuficiente de gas
+- Porque usó éter en lugar del óxido nitroso anunciado
+- Porque el paciente murió durante la intervención
+- Porque se descubrió que el paciente había tomado opio antes
+X: En la demostración ante estudiantes de medicina el paciente se quejó, probablemente por dosis insuficiente, y el público la calificó de «humbug». Ese fracaso lo hundió y precedió al éxito de Morton con el éter en 1846.
+q: Why was Horace Wells's demonstration in Boston in January 1845 called a "humbug"?
+= Because the patient complained during the extraction, probably due to an insufficient dose of gas
+- Because he used ether instead of the announced nitrous oxide
+- Because the patient died during the procedure
+- Because it emerged that the patient had taken opium beforehand
+x: At the demonstration before medical students the patient complained, probably owing to an insufficient dose, and the audience called it a "humbug". This failure crushed him and preceded Morton's success with ether in 1846.

@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/la-pulpa-dental/|amielínicas, lentas
+Q: ¿Qué fibras nerviosas pulpares se asocian al dolor sordo, pulsátil, difuso y persistente propio de la pulpitis irreversible?
+= Fibras C, amielínicas y lentas, del centro de la pulpa
+- Fibras A-delta, mielínicas y rápidas, de la periferia pulpar
+- Fibras propioceptivas del ligamento periodontal apical
+- Fibras simpáticas del plexo de la arteria facial
+X: Las fibras C, amielínicas y situadas en el centro de la pulpa, producen el dolor sordo y persistente de la inflamación avanzada. Las A-delta dan el dolor agudo, breve y bien relacionado con el estímulo típico de la dentina expuesta y la pulpitis reversible.
+q: Which pulpal nerve fibres are associated with the dull, throbbing, diffuse and persistent pain typical of irreversible pulpitis?
+= C fibres, unmyelinated and slow, in the centre of the pulp
+- A-delta fibres, myelinated and fast, at the pulp periphery
+- Proprioceptive fibres of the apical periodontal ligament
+- Sympathetic fibres of the facial artery plexus
+x: Unmyelinated C fibres in the centre of the pulp produce the dull, persistent pain of advanced inflammation. A-delta fibres give the sharp, brief pain closely linked to the stimulus that is typical of exposed dentine and reversible pulpitis.
+
+@boca-higiene|est|boca-y-salud/la-pulpa-dental/|no basta para indicar una endodoncia
+Q: Chico de 14 años que hace dos semanas sufrió un golpe en un incisivo central superior, sin fractura ni dolor; el diente no responde a la prueba de frío. ¿Cuál es la interpretación más adecuada?
+= La falta de respuesta aislada tras un traumatismo no basta para indicar endodoncia
+- La ausencia de respuesta al frío confirma una necrosis pulpar que requiere endodoncia
+- Debe extraerse el diente porque la pulpa traumatizada no se recupera
+- Hay que pautar antibióticos hasta que el diente vuelva a responder
+X: Tras un traumatismo un diente puede no responder durante semanas y recuperarse después, por lo que se vigila. La prueba de frío valora la respuesta nerviosa, no el riego, así que no confirma por sí sola la necrosis.
+q: A 14-year-old boy knocked an upper central incisor two weeks ago, with no fracture or pain; the tooth does not respond to cold testing. What is the most appropriate interpretation?
+= An isolated lack of response after trauma is not enough to indicate root canal treatment
+- The lack of response to cold confirms pulp necrosis requiring root canal treatment
+- The tooth should be extracted because a traumatised pulp does not recover
+- Antibiotics should be prescribed until the tooth responds again
+x: After trauma a tooth may not respond for weeks and then recover, so it is monitored. Cold testing assesses the nerve response, not the blood supply, so on its own it does not confirm necrosis.
+
+@boca-higiene|est|boca-y-salud/la-pulpa-dental/|no justifica antibióticos
+Q: Mujer de 35 años acude a su centro de salud por dolor de muelas espontáneo e intenso que la despierta por la noche, sin hinchazón ni fiebre, y pide un antibiótico. ¿Cuál es la actitud adecuada?
+= Derivar al dentista de forma preferente y no pautar antibiótico
+- Pautar un antibiótico y derivar al dentista si no mejora
+- Enviarla a urgencias hospitalarias para drenaje inmediato
+- Recomendar aplicar aspirina sobre la encía y revisión anual
+X: El dolor espontáneo, intenso o nocturno se deriva al dentista de forma preferente; el dolor dental por sí solo no justifica antibióticos porque la pulpitis no mejora con ellos. Las urgencias hospitalarias se reservan para la hinchazón que avanza, la fiebre alta o la dificultad para tragar o respirar.
+q: A 35-year-old woman attends her health centre with severe spontaneous toothache that wakes her at night, without swelling or fever, and asks for an antibiotic. What is the appropriate approach?
+= Refer to the dentist as a priority and do not prescribe an antibiotic
+- Prescribe an antibiotic and refer to the dentist if there is no improvement
+- Send her to hospital emergency services for immediate drainage
+- Advise placing aspirin on the gum and an annual check-up
+x: Spontaneous, severe or nocturnal pain is referred to the dentist as a priority; dental pain alone does not justify antibiotics because pulpitis does not improve with them. Hospital emergency care is reserved for spreading swelling, high fever or difficulty swallowing or breathing.
+
+@boca-higiene|est|boca-y-salud/la-salud-oral-en-el-mundo/|problema de salud más frecuente
+Q: Según el Global Oral Health Status Report de la OMS (2022), ¿cuál es el problema de salud más frecuente del mundo?
+= La caries no tratada de los dientes permanentes
+- La enfermedad periodontal grave en adultos
+- La pérdida total de dientes en mayores de 60 años
+- La caries no tratada de los dientes temporales
+X: La caries no tratada en dientes permanentes afecta a unos 2.000 millones de personas y es el problema de salud más frecuente del mundo. La periodontitis grave afecta a unos 1.000 millones, la mitad.
+q: According to the WHO Global Oral Health Status Report (2022), what is the most common health condition in the world?
+= Untreated caries of the permanent teeth
+- Severe periodontal disease in adults
+- Total tooth loss in people over 60
+- Untreated caries of the primary teeth
+x: Untreated caries in permanent teeth affects about 2,000 million people and is the most common health condition worldwide. Severe periodontitis affects about 1,000 million, half as many.
+
+@boca-higiene|hig|boca-y-salud/la-salud-oral-en-el-mundo/|buena relación coste-efectividad
+Q: ¿Cuál de estas medidas figura entre las intervenciones que la OMS considera esenciales y de buena relación coste-efectividad en salud oral?
+= El fluoruro diamino de plata para detener la caries
+- El blanqueamiento dental en consulta
+- Los implantes dentales unitarios
+- El análisis salival rutinario de bacterias
+X: La OMS incluye el dentífrico fluorado, el barniz de flúor, los selladores, el fluoruro diamino de plata y la restauración atraumática con ionómero de vidrio, entre otras. Los implantes son un tratamiento caro y tardío, lo contrario del enfoque preventivo que propone.
+q: Which of these measures is among the interventions the WHO considers essential and cost-effective in oral health?
+= Silver diamine fluoride to arrest caries
+- In-surgery tooth whitening
+- Single-tooth dental implants
+- Routine salivary bacterial testing
+x: The WHO includes fluoride toothpaste, fluoride varnish, sealants, silver diamine fluoride and atraumatic restorative treatment with glass ionomer, among others. Implants are an expensive, late treatment, the opposite of the preventive approach it proposes.
+
+@boca-higiene|est|boca-y-salud/la-salud-oral-en-el-mundo/|gangrena de la boca y la cara
+Q: ¿Qué es el noma, incluido por la OMS en 2023 entre las enfermedades tropicales desatendidas?
+= Una gangrena de la boca y la cara que afecta sobre todo a niños malnutridos
+- Una malformación congénita del labio y del paladar
+- Un cáncer de cavidad oral ligado a la nuez de betel
+- Una caries rampante de la primera infancia por biberón
+X: El noma es una gangrena orofacial de niños malnutridos de países pobres, con mortalidad muy alta sin tratamiento; empieza como una enfermedad periodontal necrosante y es prevenible. La fisura labiopalatina es una malformación, no una infección.
+q: What is noma, added by the WHO in 2023 to its list of neglected tropical diseases?
+= A gangrene of the mouth and face mainly affecting malnourished children
+- A congenital malformation of the lip and palate
+- An oral cavity cancer linked to betel nut
+- Rampant early childhood caries caused by bottle feeding
+x: Noma is an orofacial gangrene of malnourished children in poor countries, with very high mortality if untreated; it begins as necrotising periodontal disease and is preventable. Cleft lip and palate is a malformation, not an infection.
+
+@boca-higiene|hig|higiene-bucodental/valoracion-del-riesgo-de-caries/|mejor predictor aislado
+Q: Al valorar el riesgo de caries, ¿cuál es el mejor predictor aislado de que aparezcan lesiones nuevas?
+= La experiencia reciente de caries
+- El recuento salival de Streptococcus mutans
+- La capacidad tampón de la saliva
+- Los antecedentes genéticos de dientes blandos
+X: Los indicadores de enfermedad, como las caries o restauraciones de los últimos 2-3 años, son el mejor predictor aislado. Las pruebas salivales no mejoran mucho la predicción frente a la historia y la exploración, y no se usan de rutina.
+q: When assessing caries risk, what is the best single predictor of new lesions?
+= Recent caries experience
+- Salivary Streptococcus mutans count
+- Salivary buffering capacity
+- A family history of soft teeth
+x: Disease indicators, such as caries or restorations in the last 2-3 years, are the best single predictor. Saliva tests add little to prediction compared with history and examination, and are not used routinely.
+
+@boca-higiene|hig|higiene-bucodental/valoracion-del-riesgo-de-caries/|2-4 veces al año
+Q: Chica de 14 años con ortodoncia fija, bebidas energéticas a diario y varias manchas blancas activas, clasificada como riesgo alto de caries. ¿Con qué frecuencia se recomienda aplicar barniz de flúor?
+= 2-4 veces al año
+- Una vez al año
+- Solo si aparece una cavidad
+- Una vez cada dos años
+X: En riesgo alto se recomienda barniz de flúor 2-4 veces al año, junto con consejo dietético estructurado y revisiones cada 3-6 meses. Dos veces al año corresponde al riesgo moderado.
+q: A 14-year-old girl with fixed orthodontic appliances, daily energy drinks and several active white spot lesions is classified as high caries risk. How often is fluoride varnish recommended?
+= 2-4 times a year
+- Once a year
+- Only if a cavity develops
+- Once every two years
+x: At high risk, fluoride varnish is recommended 2-4 times a year, alongside structured dietary advice and recalls every 3-6 months. Twice a year corresponds to moderate risk.
+
+@boca-higiene|hig|higiene-bucodental/valoracion-del-riesgo-de-caries/|Dentista u odontopediatra (programa infantil)
+Q: En la revisión del niño sano, la enfermera levanta el labio de una niña de 3 años y ve manchas blancas en los incisivos superiores; toma biberón nocturno con zumo. ¿Qué debe hacer?
+= Derivar de forma preferente al dentista u odontopediatra y aconsejar sobre dieta y pasta fluorada
+- Esperar a que erupcionen todos los dientes temporales para valorarla
+- Derivar al dentista solo si la niña presenta dolor o flemón
+- Recomendar una pasta sin flúor para no causar fluorosis
+X: Un menor de 6 años con manchas blancas o caries visibles se deriva de forma preferente al dentista u odontopediatra, y se refuerza el consejo sobre biberón nocturno, zumos y pasta fluorada. Las lesiones iniciales no duelen, así que esperar al dolor llega tarde.
+q: At a well-child check, the nurse lifts the lip of a 3-year-old girl and sees white spots on the upper incisors; she has a night-time bottle of juice. What should be done?
+= Refer as a priority to the dentist or paediatric dentist and advise on diet and fluoride toothpaste
+- Wait until all the primary teeth have erupted before assessing her
+- Refer to the dentist only if the child has pain or an abscess
+- Recommend a fluoride-free toothpaste to avoid fluorosis
+x: A child under 6 with white spots or visible caries is referred as a priority to the dentist or paediatric dentist, with advice on night-time bottles, juice and fluoride toothpaste. Early lesions are painless, so waiting for pain is too late.
+
+@boca-higiene|hig|higiene-bucodental/valoracion-del-riesgo-de-caries/|no es una etiqueta fija
+Q: Un adulto clasificado hace dos años en riesgo alto de caries ha reducido mucho el azúcar y usa bien la pasta fluorada. ¿Qué es correcto sobre su riesgo?
+= Puede haber pasado a riesgo bajo, porque el riesgo cambia y debe revaluarse
+- Se mantiene alto de por vida porque la experiencia de caries no se borra
+- Solo puede saberse con un cultivo salival de lactobacilos
+- Ya no necesita revisiones porque ha corregido la dieta
+X: El riesgo no es una etiqueta fija: cambia con la dieta, los fármacos, la saliva o la ortodoncia, y por eso se revalúa periódicamente. Las pruebas salivales rara vez cambian la decisión.
+q: An adult classified as high caries risk two years ago has greatly reduced sugar and uses fluoride toothpaste well. What is correct about his risk?
+= It may now be low, because risk changes and must be reassessed
+- It remains high for life because caries experience cannot be erased
+- It can only be determined by a salivary lactobacillus culture
+- He no longer needs check-ups because he has corrected his diet
+x: Risk is not a fixed label: it changes with diet, medicines, saliva or orthodontics, so it is reassessed periodically. Saliva tests rarely change the decision.
+
+@salud-general-urgencias|est|sintomas/mal-sabor-de-boca-y-alteraciones-del-gusto/|dificultad para hablar
+Q: Hombre de 66 años que, de forma brusca, nota alteración del gusto junto con asimetría de la cara y dificultad para hablar. ¿Cuál es la actitud correcta?
+= Llamar al 112 por posible ictus o lesión nerviosa
+- Pedir cita con el dentista en los próximos días
+- Revisar fármacos con el médico de familia de forma programada
+- Iniciar suplementos de zinc y revaluar en un mes
+X: La alteración del gusto con debilidad o asimetría facial, dificultad para hablar o visión doble es un signo de alarma de ictus o lesión nerviosa y obliga a llamar al 112. La revisión de fármacos es adecuada solo sin datos neurológicos.
+q: A 66-year-old man suddenly notices altered taste together with facial asymmetry and difficulty speaking. What is the correct approach?
+= Call 112 for a possible stroke or nerve lesion
+- Book a dental appointment within the next few days
+- Arrange a routine medication review with the GP
+- Start zinc supplements and reassess in a month
+x: Altered taste with facial weakness or asymmetry, difficulty speaking or double vision is a red flag for stroke or nerve injury and requires calling 112 (the emergency number in Spain). A medication review is appropriate only without neurological signs.
+
+@salud-general-urgencias|est|sintomas/mal-sabor-de-boca-y-alteraciones-del-gusto/|cuerda del tímpano
+Q: ¿Qué nervio transmite la sensibilidad gustativa de los dos tercios anteriores de la lengua?
+= La cuerda del tímpano, rama del nervio facial
+- El nervio glosofaríngeo
+- El nervio vago
+- El nervio hipogloso
+X: La cuerda del tímpano (rama del facial) recoge el gusto de los dos tercios anteriores; el glosofaríngeo, del tercio posterior, y el vago, de la faringe y la laringe. El hipogloso es motor de la lengua.
+q: Which nerve carries taste from the anterior two thirds of the tongue?
+= The chorda tympani, a branch of the facial nerve
+- The glossopharyngeal nerve
+- The vagus nerve
+- The hypoglossal nerve
+x: The chorda tympani (a branch of the facial nerve) carries taste from the anterior two thirds; the glossopharyngeal from the posterior third and the vagus from the pharynx and larynx. The hypoglossal nerve is motor to the tongue.
+
+@salud-general-urgencias|est|sintomas/mal-sabor-de-boca-y-alteraciones-del-gusto/|no lo suspendas por tu cuenta
+Q: Mujer de 58 años con diabetes que tras empezar metformina nota sabor metálico constante, sin otros síntomas. ¿Qué consejo es correcto?
+= Comentarlo con quien lo recetó y no suspender el fármaco por su cuenta
+- Suspender la metformina de inmediato hasta que desaparezca el sabor
+- Retirar sus empastes metálicos por posible intoxicación
+- Tomar caramelos con azúcar para enmascarar el sabor
+X: El sabor metálico es típico de fármacos como la metformina; hay que comentarlo con el médico, que puede buscar alternativas, sin suspenderlo por cuenta propia. Las restauraciones metálicas no causan intoxicación.
+q: A 58-year-old woman with diabetes notices a constant metallic taste after starting metformin, with no other symptoms. Which advice is correct?
+= Discuss it with the prescriber and do not stop the drug on her own
+- Stop metformin immediately until the taste disappears
+- Have her metal fillings removed for possible poisoning
+- Suck sugary sweets to mask the taste
+x: A metallic taste is typical of drugs such as metformin; it should be discussed with the doctor, who may find alternatives, without stopping it unilaterally. Metal restorations do not cause poisoning.
+
+@caries-pulpa|hig|enfermedades/tinciones-dentales-intrinsecas-y-extrinsecas/|tinción negra bacteriana
+Q: Niño de 7 años con buena higiene en el que la higienista observa una línea de puntos negros paralela a la encía en varios dientes, que no se acompaña de cavidades. ¿Qué es lo más probable y cómo se maneja?
+= Tinción negra bacteriana, superficial; se trata con limpieza profesional periódica e higiene
+- Caries rampante incipiente que requiere obturar las superficies afectadas
+- Fluorosis dental por exceso de flúor que obliga a retirar la pasta fluorada
+- Tinción por tetraciclinas que precisa blanqueamiento externo
+X: La línea de puntos negros junto a la encía en un niño es la tinción negra de origen bacteriano: superficial, no daña el diente y se asocia incluso a menos caries. Se elimina con limpieza profesional periódica, aunque recidiva con frecuencia.
+q: A 7-year-old boy with good oral hygiene has a line of black dots parallel to the gum on several teeth, noted by the hygienist, with no cavities. What is the most likely cause and how is it managed?
+= Bacterial black stain, which is superficial; managed with periodic professional cleaning and hygiene
+- Early rampant caries requiring restoration of the affected surfaces
+- Dental fluorosis from excess fluoride requiring withdrawal of fluoride toothpaste
+- Tetracycline staining requiring external bleaching
+x: A line of black dots near the gum in a child is bacterial black stain: it is superficial, does not harm the tooth and is even associated with less caries. It is removed with periodic professional cleaning, although it often recurs.
+
+@caries-pulpa|est|enfermedades/tinciones-dentales-intrinsecas-y-extrinsecas/|Un solo diente gris
+Q: Mujer de 32 años que consulta porque un incisivo central superior se ha vuelto gris; recuerda un golpe en ese diente hace años y no tiene dolor. ¿Qué sospecha y qué conducta son las adecuadas?
+= Necrosis pulpar postraumática; pruebas de vitalidad y radiografía periapical
+- Tinción extrínseca por café; limpieza profesional y revisión anual
+- Fluorosis dental; microabrasión del esmalte sin más estudio
+- Envejecimiento dental fisiológico; dentífrico blanqueador
+X: Un solo diente gris tras un golpe orienta a necrosis pulpar o reabsorción y necesita pruebas de vitalidad y radiografía, con derivación preferente. Las tinciones extrínsecas y la fluorosis suelen afectar a varios dientes.
+q: A 32-year-old woman reports that an upper central incisor has turned grey; she recalls knocking that tooth years ago and has no pain. What is the suspected diagnosis and appropriate approach?
+= Post-traumatic pulp necrosis; pulp vitality tests and a periapical radiograph
+- Extrinsic coffee staining; professional cleaning and an annual check-up
+- Dental fluorosis; enamel microabrasion without further investigation
+- Physiological ageing of the teeth; a whitening toothpaste
+x: A single grey tooth after trauma suggests pulp necrosis or resorption and requires vitality testing and a radiograph, with priority referral. Extrinsic stains and fluorosis usually affect several teeth.
+
+@caries-pulpa|est|enfermedades/tinciones-dentales-intrinsecas-y-extrinsecas/|Bandas horizontales en muchos dientes
+Q: ¿Qué patrón de tinción intrínseca es característico de la exposición a tetraciclinas durante la formación de los dientes?
+= Bandas horizontales amarillas, grises o marrones en muchos dientes
+- Opacidades bien delimitadas y asimétricas en primeros molares e incisivos
+- Estrías blancas difusas y simétricas en dientes homólogos
+- Línea marrón en el margen de una restauración
+X: Las tetraciclinas tomadas desde la segunda mitad del embarazo hasta los 8 años se incorporan a la dentina y dan bandas horizontales en muchos dientes, que se oscurecen con la luz. Las opacidades bien delimitadas y asimétricas son típicas de la hipomineralización incisivo-molar.
+q: Which intrinsic staining pattern is characteristic of tetracycline exposure during tooth development?
+= Yellow, grey or brown horizontal bands on many teeth
+- Well-demarcated, asymmetrical opacities on first molars and incisors
+- Diffuse, symmetrical white striations on homologous teeth
+- A brown line at the margin of a restoration
+x: Tetracyclines taken from the second half of pregnancy until about 8 years of age are incorporated into dentine and produce horizontal bands on many teeth, which darken with light. Well-demarcated, asymmetrical opacities are typical of molar-incisor hypomineralisation.
+
+@periodoncia-implantes|est|enfermedades/tabaco-y-periodontitis/|grado C
+Q: Según la clasificación periodontal AAP/EFP de 2017, ¿qué grado de progresión corresponde a un paciente con periodontitis que fuma 20 cigarrillos al día?
+= Grado C, progresión rápida
+- Grado A, progresión lenta
+- Grado B, progresión moderada
+- No modifica el grado, solo el estadio
+X: El tabaco modifica el grado: fumar menos de 10 cigarrillos al día corresponde al menos a un grado B y fumar 10 o más, a un grado C. El estadio refleja la gravedad y complejidad, no el factor de riesgo.
+q: According to the 2017 AAP/EFP periodontal classification, which grade of progression applies to a patient with periodontitis who smokes 20 cigarettes a day?
+= Grade C, rapid progression
+- Grade A, slow progression
+- Grade B, moderate progression
+- It does not change the grade, only the stage
+x: Smoking modifies the grade: fewer than 10 cigarettes a day corresponds to at least grade B, and 10 or more to grade C. The stage reflects severity and complexity, not the risk factor.
+
+@periodoncia-implantes|hig|enfermedades/tabaco-y-periodontitis/|inflamación que estaba enmascarada
+Q: Hombre de 48 años con periodontitis que dejó de fumar hace tres semanas y comenta a la higienista que ahora le sangran más las encías al cepillarse. ¿Qué debe explicarle?
+= Es la inflamación que el tabaco enmascaraba; mejora con higiene y tratamiento
+- Indica que la periodontitis ha empeorado por dejar de fumar
+- Debe dejar de cepillarse las zonas que sangran hasta que cicatricen
+- Conviene volver a fumar unos pocos cigarrillos al día
+X: La nicotina produce vasoconstricción y oculta el sangrado; al dejar de fumar vuelve la circulación y aflora la inflamación enmascarada. No es un empeoramiento y mejora con higiene y tratamiento periodontal.
+q: A 48-year-old man with periodontitis who stopped smoking three weeks ago tells the hygienist that his gums now bleed more when brushing. What should she explain?
+= It is inflammation that smoking was masking; it improves with hygiene and treatment
+- It shows that his periodontitis has worsened because he stopped smoking
+- He should stop brushing the bleeding areas until they heal
+- He should go back to smoking a few cigarettes a day
+x: Nicotine causes vasoconstriction and hides bleeding; after stopping, circulation returns and the masked inflammation becomes visible. It is not a deterioration and improves with hygiene and periodontal treatment.
+
+@periodoncia-implantes|hig|enfermedades/tabaco-y-periodontitis/|ayudar o derivar
+Q: En el consejo breve antitabaco que se da en la consulta dental, ¿cuál es la secuencia recomendada?
+= Preguntar por el consumo, aconsejar dejarlo y ayudar o derivar a un recurso
+- Prescribir vareniclina, explorar la mucosa y citar en un año
+- Pedir una analítica, sondar las bolsas y derivar al neumólogo
+- Explicar los riesgos generales y esperar a que el paciente lo pida
+X: El consejo breve consiste en preguntar, aconsejar de forma clara y personal (encías, aliento, manchas, implantes) y ayudar o derivar a unidades de tabaquismo, médico, enfermería o farmacia. Los fármacos los prescribe el médico.
+q: In brief smoking cessation advice given in the dental surgery, what is the recommended sequence?
+= Ask about tobacco use, advise quitting and help or refer to a service
+- Prescribe varenicline, examine the mucosa and recall in a year
+- Order blood tests, probe the pockets and refer to a chest physician
+- Explain general risks and wait until the patient asks for help
+x: Brief advice consists of asking, advising clearly and personally (gums, breath, stains, implants) and helping or referring to smoking cessation units, the GP, nurse or pharmacy. Medicines are prescribed by the doctor.
+
+@mucosa-cancer|est|enfermedades/enfermedad-de-sjogren/|Biopsia de glándula salival menor
+Q: En los criterios de clasificación ACR/EULAR 2016 de la enfermedad de Sjögren, ¿qué dos elementos aportan 3 puntos cada uno?
+= La biopsia de glándula salival menor con focus score ≥ 1 y los anticuerpos anti-Ro/SSA
+- El test de Schirmer alterado y el flujo de saliva no estimulada bajo
+- El factor reumatoide positivo y la hinchazón de las parótidas
+- La tinción de la superficie ocular alterada y los anticuerpos anti-La/SSB
+X: La biopsia con sialoadenitis linfocítica focal (focus score ≥ 1) y el anti-Ro/SSA suman 3 puntos cada uno; Schirmer, tinción ocular y sialometría suman 1. Con 4 o más puntos se clasifica como enfermedad de Sjögren.
+q: In the 2016 ACR/EULAR classification criteria for Sjögren's disease, which two items score 3 points each?
+= Minor salivary gland biopsy with a focus score ≥ 1 and anti-Ro/SSA antibodies
+- An abnormal Schirmer test and low unstimulated salivary flow
+- Positive rheumatoid factor and parotid swelling
+- Abnormal ocular surface staining and anti-La/SSB antibodies
+x: A biopsy showing focal lymphocytic sialadenitis (focus score ≥ 1) and anti-Ro/SSA score 3 points each; Schirmer, ocular staining and sialometry score 1. A total of 4 or more classifies the patient as having Sjögren's disease.
+
+@mucosa-cancer|hig|enfermedades/enfermedad-de-sjogren/|dentífrico de 5.000 ppm
+Q: Mujer de 52 años con enfermedad de Sjögren, buena higiene y caries nuevas en los cuellos de los dientes en el último año. ¿Qué medida preventiva es la que más protege sus dientes?
+= Dentífrico de 5.000 ppm con receta, barniz de flúor y control de azúcares
+- Sustituir la pasta fluorada por una pasta natural sin flúor
+- Colutorio de clorhexidina diario como única medida
+- Chicles con azúcar para estimular la saliva
+X: En el Sjögren la falta de saliva favorece la caries aunque la higiene sea buena; el flúor de alta concentración, el barniz 2-4 veces al año y el control de azúcares son lo que más protege. La clorhexidina y el xilitol son complementos con evidencia más débil.
+q: A 52-year-old woman with Sjögren's disease, good oral hygiene and new cervical caries in the last year. Which preventive measure protects her teeth most?
+= Prescription 5,000 ppm toothpaste, fluoride varnish and sugar control
+- Replacing fluoride toothpaste with a natural fluoride-free one
+- Daily chlorhexidine mouthwash as the only measure
+- Sugar-containing chewing gum to stimulate saliva
+x: In Sjögren's disease lack of saliva promotes caries even with good hygiene; high-concentration fluoride, varnish 2-4 times a year and sugar control give the greatest protection. Chlorhexidine and xylitol are adjuncts with weaker evidence.
+
+@mucosa-cancer|est|enfermedades/enfermedad-de-sjogren/|descartar linfoma
+Q: Desde hace seis semanas, una mujer de 60 años con enfermedad de Sjögren presenta una parótida aumentada, dura y persistente, sin fiebre. ¿Qué actitud es la adecuada?
+= Derivar con rapidez a reumatología, cirugía maxilofacial u ORL para descartar linfoma
+- Tranquilizar y revisar en la próxima consulta anual
+- Pautar sialogogos y masaje glandular durante tres meses
+- Tratar con antibiótico como una parotiditis bacteriana
+X: La hinchazón persistente y dura de una parótida es un factor de riesgo de linfoma MALT, la complicación más temida del Sjögren, y obliga a derivar con rapidez. La parotiditis bacteriana cursa con fiebre, dolor y pus y se valora en urgencias.
+q: For six weeks, a 60-year-old woman with Sjögren's disease has had an enlarged, firm, persistent parotid gland, without fever. What is the appropriate approach?
+= Refer promptly to rheumatology, maxillofacial surgery or ENT to rule out lymphoma
+- Reassure and review at the next annual appointment
+- Prescribe sialogogues and gland massage for three months
+- Treat with antibiotics as bacterial parotitis
+x: Persistent, firm parotid swelling is a risk factor for MALT lymphoma, the most feared complication of Sjögren's disease, and requires prompt referral. Bacterial parotitis presents with fever, pain and pus and is assessed in the emergency department.
+
+@cirugia-atm|est|enfermedades/comunicacion-oroantral-y-sinusitis-odontogena/|cerrarla en las primeras 24-72 horas
+Q: Hombre de 45 años al que se acaba de extraer el primer molar superior; al beber, el agua le sale por la nariz y se aprecia una comunicación de unos 5 mm. ¿Cuál es la conducta recomendada?
+= Cerrarla en las primeras 24-72 horas, por ejemplo con un colgajo, antes de que se forme una fístula
+- Esperar tres meses a que se epitelice y cierre sola
+- Sondar el trayecto para medir su profundidad y dejarla abierta
+- Indicar enjuagues vigorosos y sonarse con frecuencia para limpiar el seno
+X: Las comunicaciones mayores de unos 3-5 mm se cierran pronto (colgajo de avance vestibular, de bola de Bichat o palatino) para evitar la fístula crónica. Solo las pequeñas, de unos 2 mm o menos, suelen cerrar solas con un buen coágulo.
+q: A 45-year-old man has just had his upper first molar extracted; when he drinks, water comes out of his nose and a communication of about 5 mm is seen. What is the recommended management?
+= Close it within the first 24-72 hours, for example with a flap, before a fistula forms
+- Wait three months for it to epithelialise and close on its own
+- Probe the tract to measure its depth and leave it open
+- Advise vigorous rinsing and frequent nose-blowing to clean the sinus
+x: Communications larger than about 3-5 mm are closed early (buccal advancement, buccal fat pad or palatal flap) to prevent a chronic fistula. Only small ones, about 2 mm or less, usually close on their own with a good clot.
+
+@cirugia-atm|est|enfermedades/comunicacion-oroantral-y-sinusitis-odontogena/|puede agrandarla e introducir bacterias
+Q: Tras extraer un molar superior se sospecha una comunicación oroantral. ¿Qué maniobra es adecuada para comprobarla y cuál debe evitarse?
+= Valsalva suave con la nariz tapada; evitar sondar la comunicación
+- Sondar el alveolo con una sonda periodontal; evitar la maniobra de Valsalva
+- Irrigar el alveolo a presión; evitar la radiografía
+- Pedir que sorba con pajita; evitar inspeccionar las raíces extraídas
+X: La maniobra de Valsalva con la nariz tapada muestra burbujas en el alveolo. No se recomienda sondar, porque puede agrandar la comunicación e introducir bacterias.
+q: After extracting an upper molar, an oroantral communication is suspected. Which manoeuvre is appropriate to check for it and which should be avoided?
+= A gentle Valsalva manoeuvre with the nose pinched; avoid probing the communication
+- Probing the socket with a periodontal probe; avoid the Valsalva manoeuvre
+- Pressure irrigation of the socket; avoid radiographs
+- Asking the patient to suck through a straw; avoid inspecting the extracted roots
+x: A Valsalva manoeuvre with the nose pinched shows bubbles in the socket. Probing is not recommended because it may enlarge the communication and introduce bacteria.
+
+@cirugia-atm|est|enfermedades/comunicacion-oroantral-y-sinusitis-odontogena/|sospechar un origen dental
+Q: Hombre de 52 años con tercera sinusitis maxilar derecha en un año, con moco purulento maloliente de un solo lado y sin dolor dental; le hicieron una endodoncia en un molar superior derecho. ¿Qué es lo más adecuado?
+= Sospechar una sinusitis odontógena y derivar al dentista y a otorrinolaringología
+- Pautar otro ciclo de antibiótico y descongestionante nasal
+- Descartar el origen dental porque el diente no duele
+- Pedir pruebas de alergia y tratar como rinosinusitis crónica bilateral
+X: Una sinusitis de un solo lado, maloliente, recidivante o tras un tratamiento dental obliga a sospechar un origen dental; muchas lesiones periapicales son indoloras. Encadenar antibióticos sin tratar el foco lleva a la recidiva.
+q: A 52-year-old man has his third right maxillary sinusitis in a year, with foul-smelling unilateral purulent discharge and no toothache; he had root canal treatment on an upper right molar. What is most appropriate?
+= Suspect odontogenic sinusitis and refer to the dentist and to ENT
+- Prescribe another course of antibiotics and a nasal decongestant
+- Rule out a dental origin because the tooth is not painful
+- Order allergy tests and treat as bilateral chronic rhinosinusitis
+x: Unilateral, foul-smelling, recurrent sinusitis or sinusitis after dental treatment should raise suspicion of a dental origin; many periapical lesions are painless. Repeated antibiotics without treating the source lead to recurrence.
+
+@ortodoncia-infantil|est|enfermedades/habitos-orales-chupete-succion-del-dedo-y-respiracion-oral/|refuerzo positivo
+Q: Niño de 5 años que se chupa el pulgar todas las noches; tiene los incisivos superiores adelantados y los de delante no contactan al cerrar. ¿Cuál es el primer paso más adecuado?
+= Explicar al niño, usar refuerzo positivo y derivar al dentista u ortodoncista
+- Reñirle y aplicar un esmalte amargo como castigo
+- Esperar sin intervenir hasta la dentición permanente completa
+- Colocar cinta en la boca por la noche para cambiar el hábito
+X: El hábito que persiste más allá de los 3-4 años con cambios en la mordida se aborda explicando y con refuerzo positivo, y se deriva al dentista u ortodoncista. Castigar o avergonzar suele empeorarlo, y cuanto antes se deja más se corrige solo.
+q: A 5-year-old boy sucks his thumb every night; his upper incisors are proclined and his front teeth do not meet on closing. What is the most appropriate first step?
+= Explain to the child, use positive reinforcement and refer to the dentist or orthodontist
+- Scold him and apply bitter nail varnish as a punishment
+- Wait without intervening until the permanent dentition is complete
+- Tape his mouth at night to change the habit
+x: A habit persisting beyond 3-4 years with changes in the bite is managed by explanation and positive reinforcement, with referral to the dentist or orthodontist. Punishment or shaming tends to worsen it, and the earlier it stops the more it self-corrects.
+
+@ortodoncia-infantil|est|enfermedades/habitos-orales-chupete-succion-del-dedo-y-respiracion-oral/|tratamiento de primera línea
+Q: Niña de 6 años que respira por la boca, ronca casi todas las noches con pausas y está irritable de día; tiene amígdalas grandes. Si se confirma una apnea obstructiva del sueño, ¿cuál es el tratamiento de primera línea?
+= Adenoamigdalectomía
+- Expansión rápida del maxilar como única medida
+- Terapia miofuncional con ejercicios de lengua y labios
+- Cinta adhesiva en los labios para dormir
+X: Según la Academia Americana de Pediatría (2012), la adenoamigdalectomía es el tratamiento de primera línea de la apnea infantil con amígdalas y adenoides grandes. La expansión maxilar puede ayudar, pero no sustituye la valoración médica, y la terapia miofuncional tiene evidencia limitada.
+q: A 6-year-old girl breathes through her mouth, snores almost every night with pauses and is irritable during the day; she has large tonsils. If obstructive sleep apnoea is confirmed, what is the first-line treatment?
+= Adenotonsillectomy
+- Rapid maxillary expansion as the only measure
+- Myofunctional therapy with tongue and lip exercises
+- Taping the lips at night
+x: According to the American Academy of Pediatrics (2012), adenotonsillectomy is the first-line treatment for childhood apnoea with large tonsils and adenoids. Maxillary expansion may help but does not replace medical assessment, and myofunctional therapy has limited evidence.
+
+@cirugia-atm|est|enfermedades/neuralgia-del-trigemino/|Eficaces en la mayoría de las personas al inicio
+Q: Mujer de 64 años con descargas eléctricas de segundos en la mejilla derecha al cepillarse o al hablar; el dentista no encuentra caries, fisuras ni infección. ¿Qué fármacos son de primera línea?
+= Carbamazepina u oxcarbazepina
+- Ibuprofeno y paracetamol combinados
+- Opioides de liberación prolongada
+- Amoxicilina por posible foco dental
+X: En la neuralgia del trigémino la primera línea es la carbamazepina o la oxcarbazepina, eficaces en la mayoría de las personas al inicio. Los analgésicos habituales y los opioides apenas alivian este dolor, y no deben darse antibióticos sin foco demostrado.
+q: A 64-year-old woman has electric shock-like pains lasting seconds in her right cheek when brushing or talking; the dentist finds no caries, cracks or infection. Which drugs are first line?
+= Carbamazepine or oxcarbazepine
+- Ibuprofen and paracetamol combined
+- Modified-release opioids
+- Amoxicillin for a possible dental source
+x: In trigeminal neuralgia, carbamazepine or oxcarbazepine are first line and effective in most people initially. Common analgesics and opioids barely relieve this pain, and antibiotics should not be given without a proven source.
+
+@cirugia-atm|est|enfermedades/neuralgia-del-trigemino/|sospecha de forma secundaria
+Q: Hombre de 34 años con crisis de dolor en descargas en ambos lados de la cara y pérdida de sensibilidad en la mejilla izquierda. ¿Qué actitud es la adecuada?
+= Derivar a neurología de forma preferente por sospecha de neuralgia secundaria
+- Iniciar carbamazepina y revisar en seis meses sin más estudio
+- Derivar al dentista para endodoncia del molar más sospechoso
+- Tranquilizar porque la forma clásica es la más frecuente
+X: La edad menor de 40 años, el dolor bilateral y la pérdida de sensibilidad sugieren una forma secundaria (esclerosis múltiple, tumor) y obligan a neurología preferente con resonancia. No deben desvitalizarse ni extraerse dientes sanos.
+q: A 34-year-old man has shock-like attacks of pain on both sides of his face and loss of sensation in his left cheek. What is the appropriate approach?
+= Priority referral to neurology for suspected secondary neuralgia
+- Start carbamazepine and review in six months without further investigation
+- Refer to the dentist for root canal treatment of the most suspicious molar
+- Reassure him because the classical form is the most common
+x: Age under 40, bilateral pain and sensory loss suggest a secondary form (multiple sclerosis, tumour) and require priority neurology referral with MRI. Healthy teeth should not be devitalised or extracted.
+
+@salud-general-urgencias|hig|boca-y-salud-general/salud-oral-y-neumonia-en-personas-mayores/|Quitar la dentadura por la noche
+Q: En una residencia vive un hombre de 84 años con prótesis completa superior e inferior y tos frecuente al beber. ¿Qué pauta de cuidado de la prótesis ayuda a reducir su riesgo de neumonía?
+= Quitarla por la noche y cepillarla fuera de la boca con jabón neutro o un producto específico
+- Mantenerla puesta día y noche para proteger las encías
+- Limpiarla con torundas de limón y glicerina sin retirarla
+- Enjuagarla en la boca llenándola de agua tras cada comida
+X: Dormir con la dentadura puesta se asoció a aproximadamente el doble de riesgo de neumonía; debe retirarse por la noche y limpiarse fuera de la boca. Las torundas de limón y glicerina secan y erosionan, y llenar de agua la boca de una persona con disfagia favorece la aspiración.
+q: In a care home lives an 84-year-old man who wears complete upper and lower dentures and often coughs when drinking. Which denture care routine helps reduce his risk of pneumonia?
+= Remove them at night and brush them outside the mouth with mild soap or a specific product
+- Keep them in day and night to protect the gums
+- Clean them with lemon and glycerine swabs without removing them
+- Rinse them in the mouth by filling it with water after each meal
+x: Sleeping with dentures in was associated with roughly double the risk of pneumonia; they should be removed at night and cleaned outside the mouth. Lemon and glycerine swabs dry and erode the mucosa, and filling the mouth of a person with dysphagia with water promotes aspiration.
+
+@salud-general-urgencias|est|boca-y-salud-general/salud-oral-y-neumonia-en-personas-mayores/|puede no dar fiebre ni tos
+Q: Mujer de 88 años con demencia, residente en un centro sociosanitario, que en las últimas horas presenta confusión nueva, respiración rápida y rechazo de la comida, sin fiebre ni tos. ¿Qué actitud es la correcta?
+= Valorarla el mismo día, porque la neumonía en mayores puede empezar sin fiebre ni tos
+- Esperar a que aparezca fiebre para descartar una neumonía
+- Atribuirlo a la evolución de la demencia y revisar en una semana
+- Iniciar un colutorio de clorhexidina y observar la evolución
+X: En la persona mayor la neumonía puede no dar fiebre ni tos al principio; la confusión nueva, la respiración rápida o el rechazo de la comida obligan a valoración el mismo día (112 si hay dificultad respiratoria). La clorhexidina no sustituye al cepillado ni trata la neumonía.
+q: An 88-year-old woman with dementia living in a care home has developed new confusion, rapid breathing and refusal of food over the last few hours, without fever or cough. What is the correct approach?
+= Assess her the same day, because pneumonia in older people may begin without fever or cough
+- Wait for a fever to appear before ruling out pneumonia
+- Attribute it to progression of dementia and review in a week
+- Start a chlorhexidine mouthwash and observe
+x: In older people pneumonia may initially cause neither fever nor cough; new confusion, rapid breathing or refusal of food require same-day assessment (112 if there is breathing difficulty). Chlorhexidine does not replace brushing or treat pneumonia.
+
+@salud-general-urgencias|est|urgencias/hemorragia-tras-una-extraccion/|sin interrupción durante 20-30 minutos
+Q: Hombre de 40 años que llama tres horas después de que le extrajeran una muela porque la herida sigue sangrando y tiene coágulos blandos sueltos en la boca. ¿Qué medida inicial debe indicarse?
+= Retirar los coágulos sueltos, colocar una gasa doblada sobre el alveolo y morder firme 20-30 minutos sin mirar
+- Enjuagarse con fuerza con agua fría hasta que deje de sangrar
+- Tumbarse del todo y cambiar la gasa cada cinco minutos para comprobarlo
+- Tomar una aspirina para el dolor y escupir la sangre a menudo
+X: La presión firme y continua de 20-30 minutos sobre el alveolo, sentado y con la cabeza alta, controla la mayoría de las hemorragias; retirar la gasa a menudo despega el coágulo. Los enjuagues enérgicos y la aspirina aumentan el sangrado.
+q: A 40-year-old man phones three hours after a molar extraction because the wound is still bleeding and he has loose soft clots in his mouth. What initial measure should be advised?
+= Remove the loose clots, place a folded gauze over the socket and bite firmly for 20-30 minutes without checking
+- Rinse vigorously with cold water until the bleeding stops
+- Lie flat and change the gauze every five minutes to check it
+- Take an aspirin for the pain and spit out the blood frequently
+x: Firm, continuous pressure for 20-30 minutes over the socket, sitting up with the head raised, controls most haemorrhages; removing the gauze frequently dislodges the clot. Vigorous rinsing and aspirin increase bleeding.
+
+@salud-general-urgencias|est|urgencias/hemorragia-tras-una-extraccion/|idealmente en las 24 horas previas
+Q: Se va a realizar una extracción sencilla a un hombre de 72 años que toma acenocumarol por fibrilación auricular. Según las guías del SDCEP, ¿qué es lo correcto?
+= No suspender el anticoagulante y comprobar el INR poco antes, idealmente en las 24 horas previas
+- Suspender el acenocumarol cinco días antes sin consultar al médico
+- Sustituirlo por aspirina la semana de la extracción
+- Contraindicar la extracción mientras tome anticoagulantes
+X: Para extracciones sencillas no se suspenden los antivitamina K: se comprueba el INR poco antes y, si está en rango, se extrae con medidas locales. Suspenderlo sin indicación expone a trombosis e ictus, un riesgo mayor que el de sangrado.
+q: A simple extraction is planned for a 72-year-old man taking acenocoumarol for atrial fibrillation. According to SDCEP guidance, what is correct?
+= Do not stop the anticoagulant and check the INR shortly before, ideally within the previous 24 hours
+- Stop acenocoumarol five days before without consulting the doctor
+- Replace it with aspirin during the week of the extraction
+- Contraindicate the extraction while he is anticoagulated
+x: For simple extractions vitamin K antagonists are not stopped: the INR is checked shortly before and, if in range, the tooth is extracted with local measures. Stopping it without indication exposes the patient to thrombosis and stroke, a greater risk than bleeding.
+
+@salud-general-urgencias|est|urgencias/hemorragia-tras-una-extraccion/|riesgo para la vía aérea
+Q: Mujer de 76 años anticoagulada que, un día después de una extracción inferior, presenta un hematoma que eleva la lengua y el suelo de la boca y le cuesta tragar. ¿Qué hay que hacer?
+= Llamar al 112 por riesgo para la vía aérea
+- Aplicar frío en la mejilla y revisar en la consulta en 48 horas
+- Morder una gasa 30 minutos más y volver a valorar
+- Pedir cita preferente con el dentista para la semana siguiente
+X: Un hematoma del suelo de la boca que eleva la lengua o dificulta tragar o respirar es una urgencia por riesgo para la vía aérea y requiere llamar al 112. Los moratones en mejilla o cuello sin compromiso de la vía aérea suelen ser benignos.
+q: A 76-year-old anticoagulated woman develops, one day after a lower extraction, a haematoma that raises her tongue and the floor of her mouth and makes swallowing difficult. What should be done?
+= Call 112 because of the risk to the airway
+- Apply cold to the cheek and review at the surgery in 48 hours
+- Bite on gauze for another 30 minutes and reassess
+- Book a priority dental appointment for the following week
+x: A floor-of-mouth haematoma that raises the tongue or makes swallowing or breathing difficult is an emergency because of the airway risk and requires calling 112 (the emergency number in Spain). Bruising of the cheek or neck without airway compromise is usually benign.
+
+@pruebas-tratamientos-farmacos|est|pruebas/telerradiografia-lateral-y-cefalometria/|Relación sagital entre maxilar y mandíbula
+Q: En una cefalometría, ¿qué describe el ángulo ANB (SNA − SNB) y qué sugiere un valor mayor de 4°?
+= La relación sagital entre maxilar y mandíbula; tendencia a clase II esquelética
+- El patrón vertical de la cara; tendencia a mordida abierta
+- La inclinación del incisivo inferior; incisivos proinclinados
+- La posición de los labios respecto a nariz y mentón; perfil retrusivo
+X: El ANB resume la relación sagital entre maxilar y mandíbula (referencia ≈ 2° ± 2°): por encima de 4° orienta a clase II y por debajo de 0°, a clase III. El patrón vertical se valora con el ángulo del plano mandibular, y ninguna cifra decide sola el tratamiento.
+q: In cephalometric analysis, what does the ANB angle (SNA − SNB) describe, and what does a value above 4° suggest?
+= The sagittal relationship between maxilla and mandible; a tendency to skeletal Class II
+- The vertical facial pattern; a tendency to open bite
+- Lower incisor inclination; proclined incisors
+- Lip position relative to nose and chin; a retrusive profile
+x: ANB summarises the sagittal relationship between maxilla and mandible (reference ≈ 2° ± 2°): above 4° suggests Class II and below 0° Class III. The vertical pattern is assessed with the mandibular plane angle, and no single figure decides treatment.
+
+@pruebas-tratamientos-farmacos|est|pruebas/telerradiografia-lateral-y-cefalometria/|no aporta información que cambie el tratamiento
+Q: Niño de 12 años con apiñamiento moderado de origen dentario y buena relación entre los maxilares; la familia pide una telerradiografía lateral antes de la ortodoncia. ¿Qué es lo más adecuado?
+= No hacerla de rutina, porque en este caso no suele aportar información que cambie el tratamiento
+- Hacerla siempre, porque es obligatoria en todo tratamiento de ortodoncia
+- Sustituirla por una tomografía de haz cónico para obtener más información
+- Hacerla para descartar una apnea del sueño antes de empezar
+X: Las guías piden telerradiografía solo si va a influir en el diagnóstico o el plan, por ejemplo ante discrepancias esqueléticas o cirugía ortognática; en maloclusiones leves dentarias no suele cambiar el tratamiento. La CBCT tiene una dosis claramente mayor y la tele no sirve para diagnosticar apnea.
+q: A 12-year-old boy has moderate crowding of dental origin with a good jaw relationship; the family requests a lateral cephalogram before orthodontics. What is most appropriate?
+= Not to take it routinely, because in this case it does not usually provide information that changes treatment
+- Always take it, because it is mandatory for every orthodontic treatment
+- Replace it with cone beam CT to obtain more information
+- Take it to rule out sleep apnoea before starting
+x: Guidelines call for a lateral cephalogram only if it will influence diagnosis or planning, for example in skeletal discrepancies or orthognathic surgery; in mild dental malocclusions it rarely changes treatment. CBCT carries a clearly higher dose and the cephalogram cannot diagnose apnoea.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/endodoncia-o-tratamiento-de-conductos/|hipoclorito de sodio
+Q: Durante una endodoncia, ¿qué paso se considera clave para desinfectar los conductos, dado que las limas no llegan a todas las paredes ni ramificaciones?
+= La irrigación abundante con hipoclorito de sodio, a menudo con EDTA y activación
+- El ensanchamiento máximo de los conductos con limas manuales de acero
+- La prescripción sistemática de antibióticos tras cada sesión
+- La obturación con gutapercha sin cemento sellador
+X: La irrigación y desinfección con hipoclorito de sodio, complementada con quelantes y activación, es la parte clave porque la instrumentación no alcanza todas las superficies. Los antibióticos no están indicados en la pulpitis ni en la periodontitis apical localizada sin afectación general.
+q: During root canal treatment, which step is considered key to disinfecting the canals, given that files do not reach every wall or ramification?
+= Copious irrigation with sodium hypochlorite, often with EDTA and activation
+- Maximum enlargement of the canals with stainless steel hand files
+- Routine antibiotic prescription after each visit
+- Obturation with gutta-percha without a sealer
+x: Irrigation and disinfection with sodium hypochlorite, supplemented by chelating agents and activation, is the key step because instrumentation does not reach all surfaces. Antibiotics are not indicated for pulpitis or localised apical periodontitis without systemic involvement.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/endodoncia-o-tratamiento-de-conductos/|proteger las cúspides
+Q: Hombre de 45 años al que se acaba de terminar la endodoncia de un primer molar inferior muy destruido; lleva una obturación provisional y quiere esperar varios meses para restaurarlo. ¿Qué se le debe aconsejar?
+= Restaurarlo cuanto antes protegiendo las cúspides con onlay, endocorona o corona
+- Esperar sin problema, porque el diente endodonciado ya no puede infectarse
+- Mantener el provisional de forma indefinida si no duele
+- Extraer el molar y colocar un implante para evitar fracturas
+X: Retrasar la restauración definitiva favorece la fractura del molar y la reinfección por filtración; la mayoría de las extracciones de dientes endodonciados se dan en dientes sin restauración definitiva. Si el diente es restaurable, conservarlo es preferible a sustituirlo.
+q: A 45-year-old man has just completed root canal treatment on a heavily broken-down lower first molar; it has a temporary filling and he wants to wait several months before restoring it. What should he be advised?
+= Restore it as soon as possible, protecting the cusps with an onlay, endocrown or crown
+- Waiting is fine, because a root-filled tooth can no longer become infected
+- Keep the temporary filling indefinitely if it does not hurt
+- Extract the molar and place an implant to prevent fractures
+x: Delaying the definitive restoration encourages molar fracture and reinfection through leakage; most extractions of root-filled teeth occur in teeth without a definitive restoration. If the tooth is restorable, keeping it is preferable to replacing it.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/puentes-fijos/|caries de los pilares
+Q: Según las revisiones sistemáticas sobre puentes fijos convencionales, ¿cuál es una de las complicaciones biológicas más frecuentes a largo plazo?
+= La caries de los pilares bajo el margen
+- La alergia al circonio del póntico
+- La osteonecrosis del hueso bajo el póntico
+- La reabsorción radicular externa de los pilares
+X: Las complicaciones biológicas más frecuentes son la caries de los pilares y la pérdida de vitalidad pulpar; la limpieza bajo el póntico y el flúor ayudan a prevenirlas. Las técnicas más frecuentes son la pérdida de retención y las fracturas.
+q: According to systematic reviews of conventional fixed bridges, which is one of the most common long-term biological complications?
+= Caries of the abutment teeth under the margin
+- Allergy to the zirconia pontic
+- Osteonecrosis of the bone under the pontic
+- External root resorption of the abutments
+x: The most frequent biological complications are abutment caries and loss of pulp vitality; cleaning under the pontic and fluoride help prevent them. The most frequent technical complications are loss of retention and fractures.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/puentes-fijos/|Un incisivo ausente con vecinos sanos
+Q: Chica de 17 años con agenesia de un incisivo lateral superior; los dientes vecinos están sanos y sin empastes, y todavía no ha terminado de crecer. ¿Qué opción fija es la más conservadora?
+= Un puente adhesivo, con tallado mínimo o nulo
+- Un puente convencional tallando canino e incisivo central
+- Un implante unitario inmediato
+- Un puente mixto diente-implante
+X: El puente adhesivo (por ejemplo, en extensión con una sola ala) repone un incisivo ausente con vecinos sanos casi sin tallar, y es útil en jóvenes que aún no pueden llevar implante. Tallar dos dientes sanos para reponer uno es un error frecuente.
+q: A 17-year-old girl has a congenitally missing upper lateral incisor; the adjacent teeth are healthy and unrestored, and she has not finished growing. Which fixed option is the most conservative?
+= A resin-bonded bridge, with minimal or no preparation
+- A conventional bridge preparing the canine and central incisor
+- An immediate single implant
+- A mixed tooth-implant bridge
+x: A resin-bonded bridge (for example, a single-wing cantilever) replaces a missing incisor with healthy neighbours with almost no preparation, and is useful in young people who cannot yet have an implant. Preparing two healthy teeth to replace one is a common error.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protectores-bucales-deportivos/|Mejor ajuste, grosor controlado
+Q: ¿Qué tipo de protector bucal deportivo ofrece mejor ajuste, grosor controlado y más comodidad para hablar y respirar?
+= El protector a medida (tipo III), fabricado a partir de una impresión o un escáner
+- El protector estándar o prefabricado (tipo I)
+- El protector termoformable «hervir y morder» (tipo II)
+- Una férula de descarga nocturna adaptada al deporte
+X: El protector a medida, al vacío o por presión en varias capas, tiene mejor ajuste y grosor controlado y por eso se usa más. El estándar da la menor protección y el termoformable se adelgaza al morder; la férula de descarga no está diseñada para absorber golpes.
+q: Which type of sports mouthguard offers the best fit, controlled thickness and greatest comfort for speaking and breathing?
+= The custom-made mouthguard (type III), made from an impression or scan
+- The stock or prefabricated mouthguard (type I)
+- The boil-and-bite thermoformed mouthguard (type II)
+- A night-time occlusal splint adapted for sport
+x: A custom-made mouthguard, vacuum- or pressure-formed in several layers, has the best fit and controlled thickness and is therefore worn more. Stock guards give the least protection and boil-and-bite guards thin when bitten; an occlusal splint is not designed to absorb impacts.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/protectores-bucales-deportivos/|no hay pruebas suficientes
+Q: El padre de un jugador de rugby de 13 años pregunta si el protector bucal a medida evitará que su hijo sufra conmociones cerebrales. ¿Qué respuesta es correcta?
+= No hay pruebas suficientes de que prevenga la conmoción; se lleva para proteger la boca
+- Sí, reduce a la mitad las conmociones y permite prescindir del casco
+- Solo previene la conmoción si se usa en los partidos y no en los entrenamientos
+- Sí, siempre que sea del tipo «hervir y morder»
+X: El consenso internacional sobre conmoción en el deporte (2022-2023) concluyó que no hay pruebas suficientes para afirmar que los protectores la prevengan; su motivo es proteger dientes y tejidos. Además debe usarse también en los entrenamientos, donde ocurren muchas lesiones.
+q: The father of a 13-year-old rugby player asks whether a custom-made mouthguard will stop his son from having concussions. Which answer is correct?
+= There is insufficient evidence that it prevents concussion; it is worn to protect the mouth
+- Yes, it halves concussions and makes a helmet unnecessary
+- It only prevents concussion if worn in matches and not in training
+- Yes, provided it is a boil-and-bite type
+x: The international consensus on concussion in sport (2022-2023) concluded that there is insufficient evidence that mouthguards prevent it; the reason to wear one is to protect the teeth and soft tissues. It should also be worn in training, where many injuries occur.
+
+@pruebas-tratamientos-farmacos|est|farmacos/sustitutos-de-saliva-y-sialogogos/|Que quede tejido glandular funcionante
+Q: Mujer de 66 años con boca seca intensa tras radioterapia de cabeza y cuello; la sialometría muestra que no queda función glandular. ¿Qué es lo más adecuado para aliviar la sequedad?
+= Sustitutos de saliva, porque la pilocarpina necesita tejido glandular funcionante
+- Pilocarpina oral, que es eficaz aunque las glándulas estén destruidas
+- Caramelos con azúcar para estimular la saliva
+- Enjuagues con alcohol varias veces al día
+X: Los sialogogos (pilocarpina, estímulos locales) solo funcionan si queda tejido glandular capaz de responder; sin función, se usan sustitutos de saliva, que alivian aunque las glándulas no funcionen. Los caramelos con azúcar favorecen la caries radicular.
+q: A 66-year-old woman has severe dry mouth after head and neck radiotherapy; sialometry shows no remaining gland function. What is most appropriate to relieve the dryness?
+= Saliva substitutes, because pilocarpine requires functioning glandular tissue
+- Oral pilocarpine, which is effective even when the glands are destroyed
+- Sugary sweets to stimulate saliva
+- Alcohol-containing mouthwashes several times a day
+x: Sialogogues (pilocarpine, local stimuli) only work if glandular tissue capable of responding remains; without function, saliva substitutes are used, which relieve symptoms even when the glands do not work. Sugary sweets promote root caries.
+
+@pruebas-tratamientos-farmacos|est|farmacos/sustitutos-de-saliva-y-sialogogos/|glaucoma de ángulo cerrado
+Q: Hombre de 63 años con enfermedad de Sjögren y glaucoma de ángulo cerrado al que se plantea tratar la boca seca. ¿Qué es correcto sobre la pilocarpina oral?
+= Está contraindicada por su glaucoma de ángulo cerrado
+- Es de elección porque no tiene efectos oculares
+- Solo produce como efecto adverso sequedad de piel
+- Puede asociarse a anticolinérgicos para potenciar su efecto
+X: La pilocarpina es un agonista muscarínico contraindicado en la asma no controlada, el glaucoma de ángulo cerrado y la iritis aguda; su efecto adverso más típico es la sudoración. Los anticolinérgicos contrarrestan su efecto.
+q: A 63-year-old man with Sjögren's disease and angle-closure glaucoma is being considered for treatment of his dry mouth. What is correct about oral pilocarpine?
+= It is contraindicated because of his angle-closure glaucoma
+- It is the drug of choice because it has no ocular effects
+- Its only adverse effect is dry skin
+- It can be combined with anticholinergics to enhance its effect
+x: Pilocarpine is a muscarinic agonist contraindicated in uncontrolled asthma, angle-closure glaucoma and acute iritis; its most typical adverse effect is sweating. Anticholinergics counteract its effect.
+
+@guias-historia|est|novedades/inteligencia-artificial-en-el-diagnostico-dental/|primer ensayo aleatorizado
+Q: En el primer ensayo aleatorizado sobre IA para detectar caries en radiografías (Mertens y colaboradores, 2021), ¿qué ocurrió cuando los dentistas usaron la ayuda del programa?
+= Detectaron más caries incipientes, pero también propusieron más tratamientos
+- Detectaron menos caries pero con una especificidad perfecta
+- Dejaron de necesitar la exploración clínica para decidir
+- Redujeron de forma demostrada la pérdida de dientes a largo plazo
+X: Con la IA mejoró la sensibilidad, sobre todo en lesiones de esmalte, pero los dentistas indicaron más tratamientos, incluidos algunos invasivos en lesiones que podían vigilarse. Casi ningún estudio ha demostrado todavía beneficios en resultados como la pérdida de dientes.
+q: In the first randomised trial of AI for detecting caries on radiographs (Mertens and colleagues, 2021), what happened when dentists used the software?
+= They detected more early caries but also proposed more treatments
+- They detected fewer caries but with perfect specificity
+- They no longer needed clinical examination to decide
+- They demonstrably reduced long-term tooth loss
+x: With AI, sensitivity improved, especially for enamel lesions, but dentists recommended more treatments, including some invasive ones for lesions that could have been monitored. Almost no study has yet shown benefits in outcomes such as tooth loss.
+
+@guias-historia|est|novedades/inteligencia-artificial-en-el-diagnostico-dental/|no significa que haya que empastar
+Q: Mujer de 30 años a la que un programa de IA marca una «caries» interproximal limitada al esmalte en una radiografía de aleta de mordida. ¿Cuál es la interpretación correcta?
+= El hallazgo no significa que haya que empastar; se valora si es activa, si llega a dentina y su riesgo
+- Debe obturarse de inmediato porque la IA es más sensible que el dentista
+- Hay que repetir la radiografía cada mes para confirmar el hallazgo
+- El programa ha emitido el diagnóstico y la responsabilidad recae en el fabricante
+X: La IA actúa como segundo lector: la decisión y la responsabilidad son del dentista, y muchas lesiones iniciales se detienen con flúor, higiene y dieta. Más sensibilidad implica también más falsos positivos y riesgo de sobretratamiento.
+q: A 30-year-old woman has an interproximal "caries" confined to enamel flagged by AI software on a bitewing radiograph. What is the correct interpretation?
+= The finding does not mean a filling is needed; assess whether it is active, reaches dentine and her risk
+- It should be restored immediately because AI is more sensitive than the dentist
+- The radiograph should be repeated monthly to confirm the finding
+- The software has made the diagnosis and responsibility lies with the manufacturer
+x: AI acts as a second reader: the decision and responsibility remain with the dentist, and many early lesions arrest with fluoride, hygiene and diet. Greater sensitivity also means more false positives and a risk of overtreatment.
+
+@guias-historia|est|historia/los-rayos-x-llegan-a-la-consulta-dental/|primera radiografía dental
+Q: ¿A quién se atribuye la primera radiografía dental conocida, obtenida en enero de 1896 con unos 25 minutos de exposición?
+= Otto Walkhoff, dentista de Braunschweig, con la ayuda de Friedrich Giesel
+- Wilhelm Conrad Röntgen, en su laboratorio de Würzburg
+- C. Edmund Kells, dentista de Nueva Orleans
+- Howard Riley Raper, de Indiana
+X: Walkhoff se colocó en la boca una placa de vidrio y se expuso unos 25 minutos; fue, que se sepa, la primera radiografía dental. Röntgen descubrió los rayos X en 1895, y Kells los introdujo en la práctica en Estados Unidos.
+q: Who is credited with the first known dental radiograph, taken in January 1896 with an exposure of about 25 minutes?
+= Otto Walkhoff, a dentist from Braunschweig, helped by Friedrich Giesel
+- Wilhelm Conrad Röntgen, in his Würzburg laboratory
+- C. Edmund Kells, a dentist from New Orleans
+- Howard Riley Raper, from Indiana
+x: Walkhoff placed a glass plate in his mouth and was exposed for about 25 minutes; as far as is known, it was the first dental radiograph. Röntgen discovered X-rays in 1895, and Kells introduced them into practice in the United States.
+
+@guias-historia|est|historia/los-rayos-x-llegan-a-la-consulta-dental/|Radiografía de aleta de mordida (1925)
+Q: ¿Qué técnica introdujo Howard Riley Raper en 1925, que sigue siendo hoy la mejor herramienta para detectar la caries entre dientes?
+= La radiografía de aleta de mordida
+- La ortopantomografía
+- La técnica de la bisectriz
+- La radiografía intraoral digital
+X: Raper ideó una película con una pestaña que el paciente muerde y que muestra a la vez las coronas superiores e inferiores. La ortopantomografía la desarrolló Paatero, la bisectriz Cieszyński (1907) y la digital Mouyen (1987).
+q: Which technique did Howard Riley Raper introduce in 1925 that remains the best tool for detecting caries between teeth?
+= The bitewing radiograph
+- Orthopantomography
+- The bisecting angle technique
+- Digital intraoral radiography
+x: Raper devised a film with a tab that the patient bites on, showing upper and lower crowns together. Orthopantomography was developed by Paatero, the bisecting angle technique by Cieszyński (1907) and digital radiography by Mouyen (1987).
+
+@guias-historia|est|personajes/g-v-black/|Caras proximales (entre dientes) de premolares y molares
+Q: Hombre de 28 años con una caries en la cara distal del primer molar inferior, entre dos muelas. Según la clasificación de G. V. Black, ¿qué clase de cavidad es?
+= Clase II
+- Clase I
+- Clase III
+- Clase V
+X: La clase II corresponde a las caras proximales de premolares y molares. La clase I son fosas y fisuras, la III las caras proximales de incisivos y caninos sin afectar al borde incisal, y la V el tercio gingival de las caras vestibular o lingual.
+q: A 28-year-old man has caries on the distal surface of the lower first molar, between two molars. According to G. V. Black's classification, what class of cavity is it?
+= Class II
+- Class I
+- Class III
+- Class V
+x: Class II covers the proximal surfaces of premolars and molars. Class I is pits and fissures, Class III the proximal surfaces of incisors and canines without involving the incisal edge, and Class V the gingival third of the buccal or lingual surfaces.
+
+@guias-historia|est|personajes/g-v-black/|extensión por prevención
+Q: ¿Qué principio de preparación de cavidades de G. V. Black ha sido sustituido por la odontología mínimamente invasiva?
+= La extensión por prevención, que ampliaba la cavidad hasta zonas fáciles de limpiar
+- La eliminación de la dentina cariada antes de restaurar
+- El uso de una nomenclatura uniforme para el instrumental
+- La clasificación de las cavidades según la superficie afectada
+X: La extensión por prevención era lógica con materiales que no se adherían al diente, pero eliminaba mucho tejido sano; hoy se busca conservar antes que sustituir. La clasificación de Black se sigue usando en la docencia.
+q: Which of G. V. Black's cavity preparation principles has been replaced by minimally invasive dentistry?
+= Extension for prevention, which enlarged the cavity to easily cleaned areas
+- Removal of carious dentine before restoration
+- The use of standard nomenclature for instruments
+- Classification of cavities by the surface affected
+x: Extension for prevention made sense with materials that did not bond to the tooth, but removed much sound tissue; today the aim is to preserve rather than replace. Black's classification is still used in teaching.

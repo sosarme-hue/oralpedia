@@ -1,0 +1,30 @@
+Lote 108 – Datos que no pude verificar (preguntas frecuentes 13-15)
+Búsquedas web: 0 efectivas (el cupo compartido de búsquedas estaba agotado en el primer intento). Todo procede de memoria; no se cita ningún DOI. Recuento de check.py incluye tablas y fuentes (texto corrido aprox. 900-1.150 palabras por ficha).
+
+13 ¿Los empastes de amalgama son tóxicos? (ES y EN)
+- Contenido de mercurio «alrededor del 50 %» en peso: de memoria.
+- Dictamen SCENIHR de 2015 (título exacto) y documento OMS «Future use of materials for dental restoration» (2011): no comprobados.
+- Bellinger DC et al. JAMA 2006;295(15):1775-83 y DeRouen TA et al. JAMA 2006;295(15):1784-92: volumen/páginas de memoria; seguimiento «5 a 7 años».
+- Reglamento (UE) 2017/852 (restricciones desde 1-7-2018) y Reglamento (UE) 2024/1849 (prohibición desde 1-1-2025 con excepción por necesidad médica específica): fechas y redacción de la excepción de memoria; URL ELI de EUR-Lex construidas por patrón, no abiertas.
+- Recomendación FDA de septiembre de 2020 sobre grupos de alto riesgo: lista de grupos y URL no comprobadas.
+- Rasines Alcaraz MG et al. Cochrane 2014;(3):CD005620 y su resultado (más fracasos y caries secundaria con composite): de memoria; no cito cifras.
+- Frase EN sobre el Reino Unido (no cubierto por el Reglamento 2024/1849; sigue Minamata y las restricciones de 2018): no comprobado el detalle de la normativa británica vigente (posible aplicación en Irlanda del Norte).
+- Declaración de política de la FDI sobre «phase down»: título exacto no comprobado.
+- Convenio de Minamata: 2013, en vigor 2017. No menciono la posible decisión de la COP-6 (2025) de eliminar la amalgama hacia 2034 por no poder verificarla.
+
+14 ¿Sirve el oil pulling o el carbón activado? (ES y EN)
+- Brooks JK, Bashirelahi N, Reynolds MA. JADA 2017;148(9):661-70: páginas y la cifra de «50 productos» analizados, de memoria.
+- Greenwall LH, Greenwall-Cohen J, Wilson NHF. Br Dent J 2019;226(9):697-700: páginas de memoria.
+- Postura de la ADA sobre el oil pulling: de memoria; cito la página sin URL porque no pude comprobarla.
+- Duración habitual del oil pulling (10-20 min) y casos de neumonía lipoidea por aspiración: de memoria (casos clínicos publicados, sin cita concreta).
+- Afirmación de que el carbón puede inactivar el flúor de la pasta: de memoria (formulada con prudencia).
+- Marinho 2003 CD002278 y Walsh 2019 CD007868: referencias de memoria.
+- URL de la página del NHS «How to keep your teeth clean» y del Consejo General de Dentistas: no abiertas.
+
+15 ¿Qué hago si se me cae un diente de un golpe? (ES y EN)
+- Guías IADT 2020: Fouad AF et al. Dent Traumatol 2020;36(4):331-42; Levin L et al. 309-13; Day PF et al. 343-59: páginas de memoria.
+- Proporción de avulsiones (0,5-3 % de los traumatismos de dientes permanentes), umbral de 60 minutos en seco, férula flexible ~2 semanas, endodoncia en 1-2 semanas en ápice cerrado, seguimiento ≥5 años, antibiótico no imprescindible: de memoria de las guías IADT.
+- Lavado de unos 10 segundos con agua fría o leche: de memoria (IADT menciona agua fría corriente brevemente).
+- Petti S, Glendor U, Andersson L. Dent Traumatol 2018;34(2):71-86 («mil millones de personas»): páginas de memoria.
+- Andreasen, Textbook and Color Atlas of Traumatic Injuries to the Teeth, 5.ª ed., Wiley-Blackwell 2018: año y editorial no comprobados.
+- URL de la IADT (iadt-dentaltrauma.org) y del NHS «Knocked-out tooth»: no abiertas.

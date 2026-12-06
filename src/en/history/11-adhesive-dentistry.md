@@ -5,7 +5,7 @@ img: histor-la-odontologia-adhesiva
 img_alt: Illustration of a tooth with a tooth-coloured filling
 img_pie: Adhesion allows resins and ceramics to be bonded to enamel and dentine without cutting away so much healthy tooth.
 grupo: History of dentistry
-rel: personajes/michael-buonocore, personajes/robert-bowen-y-el-composite, tratamientos/empastes-de-composite, higiene-bucodental/selladores-de-fosas-y-fisuras, tratamientos/carillas-de-composite-y-de-ceramica, historia/la-amalgama-dos-siglos-de-controversia
+rel: personajes/michael-buonocore, personajes/rafael-l-bowen-y-el-composite, tratamientos/empastes-de-composite, higiene-bucodental/selladores-de-fosas-y-fisuras, tratamientos/carillas-de-composite-y-de-ceramica, historia/la-amalgama-dos-siglos-de-controversia
 ---
 **In brief**
 
@@ -53,7 +53,7 @@ The technique took more than a decade to catch on. Its first applications were *
 
 ### Bowen and composite
 
-The dentist and researcher [Rafael Bowen](../../personajes/robert-bowen-y-el-composite/), of the US National Bureau of Standards, synthesised a larger monomer, **Bis-GMA**, in the late 1950s and patented it in **1962**. Mixed with **inorganic filler** particles (glass or quartz) treated with **silane** so that they bonded to the resin, it gave rise to **composite resin**: stronger, with less shrinkage and better aesthetics than acrylic. The first composites were mixed by hand (two pastes); in the 1970s came ultraviolet-cured versions and, shortly afterwards, **visible blue-light** curing, which was safer and more effective. LED lamps became widespread around 2000.
+The dentist and researcher [Rafael Bowen](../../personajes/rafael-l-bowen-y-el-composite/), of the US National Bureau of Standards, synthesised a larger monomer, **Bis-GMA**, in the late 1950s and patented it in **1962**. Mixed with **inorganic filler** particles (glass or quartz) treated with **silane** so that they bonded to the resin, it gave rise to **composite resin**: stronger, with less shrinkage and better aesthetics than acrylic. The first composites were mixed by hand (two pastes); in the 1970s came ultraviolet-cured versions and, shortly afterwards, **visible blue-light** curing, which was safer and more effective. LED lamps became widespread around 2000.
 
 ### Dentine, the great challenge
 

@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/calendario-de-erupcion-dental/|Ningún diente a los 15 meses
+Q: Niña de 15 meses, sana y con buen desarrollo, que todavía no tiene ningún diente en boca. ¿Cuál es la actitud más adecuada?
+= Derivar al dentista u odontopediatra para valorar radiografía y estudio
+- Tranquilizar y esperar hasta los 3 años antes de consultar
+- Pautar suplementos de calcio para acelerar la erupción
+- Repetir la exploración en el programa de los 24 meses
+X: Ningún diente a los 15 meses no se considera una variación normal y debe valorarlo el dentista u odontopediatra, que puede pedir radiografía y estudio general. Los suplementos de calcio no aceleran la erupción, que depende sobre todo de la herencia.
+q: A 15-month-old girl, healthy and developing well, still has no teeth in her mouth. What is the most appropriate course of action?
+= Refer to a dentist or paediatric dentist to consider a radiograph and investigation
+- Reassure and wait until the age of 3 before seeking advice
+- Prescribe calcium supplements to speed up eruption
+- Repeat the examination at the 24-month check
+x: No teeth at 15 months is not considered a normal variation and should be assessed by a dentist or paediatric dentist, who may request a radiograph and general investigation. Calcium supplements do not speed up eruption, which depends mainly on heredity.
+
+@boca-higiene|est|boca-y-salud/calendario-de-erupcion-dental/|primeros molares suelen salir antes que los caninos
+Q: En la dentición temporal, ¿qué secuencia de erupción se considera habitual?
+= Los primeros molares temporales suelen salir antes que los caninos
+- Los caninos temporales suelen salir antes que los primeros molares
+- Los segundos molares temporales salen antes que los incisivos laterales
+- Los incisivos superiores siempre preceden a los inferiores
+X: El orden habitual es incisivos, primeros molares, caninos y segundos molares, por lo que durante unos meses queda un hueco que no debe preocupar. Los dientes inferiores suelen adelantarse a los superiores, no al revés.
+q: In the primary dentition, which eruption sequence is considered usual?
+= The primary first molars usually erupt before the canines
+- The primary canines usually erupt before the first molars
+- The primary second molars erupt before the lateral incisors
+- The upper incisors always precede the lower ones
+x: The usual order is incisors, first molars, canines and second molars, so for a few months there is a gap that should not cause concern. Lower teeth usually erupt before upper ones, not the other way round.
+
+@boca-higiene|hig|boca-y-salud/calendario-de-erupcion-dental/|esmalte menos maduro
+Q: Un niño de 6 años acude a revisión con los primeros molares permanentes recién erupcionados. Desde el punto de vista preventivo, ¿qué conviene especialmente en esta fase?
+= Aplicar selladores y reforzar el cepillado con pasta fluorada de esos molares
+- Retrasar el cepillado de los molares hasta que terminen de salir
+- Evitar la pasta fluorada hasta que el esmalte madure del todo
+- Esperar a los 12 años para valorar selladores en todos los molares
+X: Los dientes recién salidos tienen un esmalte menos maduro y quedan más bajos, por lo que se cepillan peor y son más vulnerables a la caries; el higienista enseña a limpiarlos y aplica selladores. Retrasar el flúor o el cepillado aumenta el riesgo.
+q: A 6-year-old boy attends a check-up with newly erupted permanent first molars. From a preventive point of view, what is particularly advisable at this stage?
+= Apply sealants and reinforce brushing of those molars with fluoride toothpaste
+- Delay brushing the molars until they have fully erupted
+- Avoid fluoride toothpaste until the enamel has fully matured
+- Wait until the age of 12 to consider sealants on all molars
+x: Newly erupted teeth have less mature enamel and sit lower, so they are harder to brush and more vulnerable to caries; the dental hygienist teaches how to clean them and applies sealants. Delaying fluoride or brushing increases the risk.
+
+@boca-higiene|hig|higiene-bucodental/cepillado-dental-tecnica-y-frecuencia/|escupir sin enjuagar
+Q: ¿Qué se recomienda hacer al terminar el cepillado con pasta fluorada?
+= Escupir el exceso de pasta sin enjuagarse con agua
+- Enjuagarse bien con agua para eliminar la pasta
+- Hacer siempre un enjuague con colutorio en lugar de escupir
+- Beber un vaso de agua para arrastrar los restos
+X: Escupir sin enjuagar mantiene el flúor en la boca para que siga actuando. Enjuagarse con agua, aunque es un hábito muy extendido, diluye y elimina el flúor.
+q: What is recommended at the end of brushing with fluoride toothpaste?
+= Spit out the excess toothpaste without rinsing with water
+- Rinse thoroughly with water to remove the toothpaste
+- Always use a mouthwash rinse instead of spitting
+- Drink a glass of water to wash away the residue
+x: Spitting without rinsing keeps fluoride in the mouth so that it continues to act. Rinsing with water, although a very common habit, dilutes and removes the fluoride.
+
+@boca-higiene|hig|higiene-bucodental/cepillado-dental-tecnica-y-frecuencia/|Bass modificada
+Q: En la técnica de cepillado más recomendada en adultos, ¿cómo se colocan las cerdas?
+= A unos 45 grados hacia la encía, entrando ligeramente en el surco
+- Perpendiculares al diente, con barridos horizontales amplios
+- Paralelas a la superficie de masticación, con movimientos circulares amplios
+- Apoyadas sobre la encía con presión fuerte hacia la raíz
+X: En la técnica de Bass modificada las cerdas se apoyan a unos 45 grados hacia la encía, con pequeñas vibraciones y un barrido hacia el borde del diente. El cepillado horizontal enérgico no se recomienda porque limpia mal el margen y desgasta.
+q: In the brushing technique most recommended for adults, how are the bristles positioned?
+= At about 45 degrees towards the gum, slightly entering the sulcus
+- Perpendicular to the tooth, with wide horizontal strokes
+- Parallel to the biting surface, with wide circular movements
+- Resting on the gum with firm pressure towards the root
+x: In the modified Bass technique the bristles rest at about 45 degrees towards the gum, with small vibrations and a sweep towards the edge of the tooth. Vigorous horizontal brushing is not recommended because it cleans the margin poorly and causes wear.
+
+@boca-higiene|hig|higiene-bucodental/cepillado-dental-tecnica-y-frecuencia/|antes de dormir
+Q: De los cepillados diarios, ¿cuál consideran las guías el más importante?
+= El cepillado antes de dormir, porque durante el sueño baja la saliva
+- El cepillado al levantarse, antes del desayuno
+- El cepillado inmediatamente después de la comida principal
+- El cepillado inmediatamente después de tomar bebidas ácidas
+X: El cepillado antes de dormir es el más importante porque durante el sueño baja mucho la saliva, la defensa natural frente a los ácidos. Tras bebidas ácidas se aconseja tradicionalmente esperar un rato, no cepillar enseguida.
+q: Of the daily brushing sessions, which one do guidelines consider the most important?
+= Brushing before bed, because saliva falls during sleep
+- Brushing on getting up, before breakfast
+- Brushing immediately after the main meal
+- Brushing immediately after acidic drinks
+x: Brushing before bed is the most important because saliva falls sharply during sleep, and saliva is the natural defence against acids. After acidic drinks it is traditionally advised to wait a while rather than brush straight away.
+
+@boca-higiene|hig|higiene-bucodental/cepillado-dental-tecnica-y-frecuencia/|si se limpia con suavidad
+Q: Hombre de 35 años al que le sangran las encías al cepillarse y que, por eso, ha dejado de cepillar esa zona. ¿Qué le aconseja el higienista dental?
+= Seguir cepillando esa zona con suavidad, porque el sangrado suele disminuir
+- Dejar de cepillar la zona hasta que deje de sangrar
+- Sustituir el cepillado de esa zona por un colutorio diario
+- Cepillar esa zona con más fuerza para eliminar la inflamación
+X: La encía sangra porque está inflamada por la placa; si se limpia con suavidad, el sangrado suele disminuir en una o dos semanas. Apretar más no limpia mejor y el colutorio solo complementa; si sangra más de dos semanas pese a una buena higiene, debe consultar al dentista.
+q: A 35-year-old man's gums bleed when he brushes, so he has stopped brushing that area. What does the dental hygienist advise?
+= Keep brushing that area gently, because the bleeding usually decreases
+- Stop brushing the area until it stops bleeding
+- Replace brushing of that area with a daily mouthwash
+- Brush that area harder to get rid of the inflammation
+x: The gum bleeds because it is inflamed by plaque; if it is cleaned gently, the bleeding usually decreases within one or two weeks. Pressing harder does not clean better and mouthwash is only an adjunct; if it bleeds for more than two weeks despite good hygiene, he should see the dentist.
+
+@salud-general-urgencias|est|sintomas/dolor-de-muelas/|Dolor espontáneo y nocturno
+Q: ¿Qué característica del dolor dental orienta más a una pulpitis irreversible?
+= Dolor espontáneo y nocturno que dura minutos u horas
+- Pinchazo breve con el frío que cede al retirar el estímulo
+- Dolor sordo y difuso en la mandíbula al despertar
+- Descargas eléctricas de segundos al tocar la cara
+X: El dolor espontáneo, nocturno, que dura minutos u horas y empeora con el calor orienta a pulpitis irreversible. El pinchazo breve con frío que cede sugiere dentina expuesta o pulpitis reversible, y las descargas eléctricas, neuralgia del trigémino.
+q: Which feature of tooth pain most suggests irreversible pulpitis?
+= Spontaneous night-time pain lasting minutes or hours
+- A brief twinge with cold that settles when the stimulus is removed
+- A dull, diffuse ache in the jaw on waking
+- Electric-shock pains lasting seconds when touching the face
+x: Spontaneous night-time pain lasting minutes or hours and worsened by heat suggests irreversible pulpitis. A brief twinge with cold that settles suggests exposed dentine or reversible pulpitis, and electric-shock pains suggest trigeminal neuralgia.
+
+@salud-general-urgencias|est|sintomas/dolor-de-muelas/|al subir escaleras
+Q: Hombre de 62 años, fumador e hipertenso, con dolor en las muelas inferiores que aparece al subir escaleras y cede al parar. ¿Qué conducta es la adecuada?
+= Considerarlo posible dolor cardiaco y activar el 112 si hay síntomas
+- Derivarlo al dentista ordinario en unos días
+- Pautar ibuprofeno y paracetamol y revisar en una semana
+- Pedir una ortopantomografía antes de cualquier otra medida
+X: En una persona con factores de riesgo cardiovascular, un dolor de muelas que aparece con el esfuerzo y cede al parar no es un problema dental: puede ser angina o infarto y, con síntomas cardiacos, se llama al 112. Tratarlo como dolor dental retrasa un diagnóstico grave.
+q: A 62-year-old man, a smoker with hypertension, has pain in his lower molars that comes on when climbing stairs and eases when he stops. What is the appropriate course of action?
+= Consider possible cardiac pain and call 112 if symptoms are present
+- Refer him to a routine dentist within a few days
+- Prescribe ibuprofen and paracetamol and review in a week
+- Request a panoramic radiograph before any other measure
+x: In a person with cardiovascular risk factors, toothache that appears on exertion and eases on rest is not a dental problem: it may be angina or a heart attack and, with cardiac symptoms, 112 should be called. Treating it as dental pain delays a serious diagnosis.
+
+@salud-general-urgencias|est|sintomas/dolor-de-muelas/|quemadura química de la mucosa
+Q: Una paciente con dolor de muelas pregunta si puede ponerse una aspirina sobre la encía mientras consigue cita. ¿Qué se le responde?
+= No, porque no calma y produce una quemadura química de la mucosa
+- Sí, porque actúa localmente y evita tomar analgésicos orales
+- Sí, pero solo durante las primeras 24 horas de dolor
+- No, porque aumenta el riesgo de que el diente se fracture
+X: Poner una aspirina sobre la encía o el diente no calma el dolor y produce una quemadura química de la mucosa. Lo indicado son los analgésicos por vía oral si no hay contraindicación y acudir al dentista para tratar la causa.
+q: A patient with toothache asks whether she can place an aspirin on the gum while she waits for an appointment. What is the answer?
+= No, because it gives no relief and causes a chemical burn of the mucosa
+- Yes, because it acts locally and avoids oral painkillers
+- Yes, but only during the first 24 hours of pain
+- No, because it increases the risk of the tooth fracturing
+x: Placing an aspirin on the gum or tooth does not relieve pain and causes a chemical burn of the mucosa. Oral analgesics, if not contraindicated, and a visit to the dentist to treat the cause are what is indicated.
+
+@salud-general-urgencias|est|sintomas/labios-agrietados-y-boqueras/|enfermedad de Kawasaki
+Q: Niño de 3 años con fiebre desde hace seis días, labios muy rojos, secos y agrietados, ojos rojos sin legañas y lengua aframbuesada. ¿Qué se debe sospechar y hacer?
+= Enfermedad de Kawasaki; valoración por pediatría ese mismo día
+- Queilitis por lamido; bálsamo labial y revisión en dos semanas
+- Queilitis angular por Candida; crema antifúngica y control
+- Herpes labial; tratamiento tópico y evitar el contagio
+X: Fiebre de cinco días o más con labios rojos y agrietados, ojos rojos sin legañas y lengua aframbuesada sugiere enfermedad de Kawasaki, que necesita tratamiento precoz para proteger el corazón. La queilitis por lamido no explica la fiebre ni los demás signos.
+q: A 3-year-old boy has had a fever for six days, very red, dry and cracked lips, red eyes without discharge and a strawberry tongue. What should be suspected and done?
+= Kawasaki disease; paediatric assessment the same day
+- Lip-licking cheilitis; lip balm and review in two weeks
+- Candida angular cheilitis; antifungal cream and follow-up
+- Cold sores; topical treatment and avoiding transmission
+x: Fever for five days or more with red cracked lips, red eyes without discharge and a strawberry tongue suggests Kawasaki disease, which needs early treatment to protect the heart. Lip-licking cheilitis does not explain the fever or the other signs.
+
+@salud-general-urgencias|est|sintomas/labios-agrietados-y-boqueras/|potenciar mucho el efecto de la warfarina
+Q: Mujer de 78 años anticoagulada con acenocumarol que consulta por boqueras. ¿Qué precaución es especialmente importante al elegir el tratamiento?
+= El miconazol puede potenciar mucho el anticoagulante y provocar hemorragias
+- Los antifúngicos tópicos están contraindicados en mayores de 75 años
+- Los bálsamos labiales sin perfume interfieren con el acenocumarol
+- La crema con corticoide suave reduce el efecto del anticoagulante
+X: El miconazol, en gel oral o en crema para las comisuras, puede potenciar mucho el efecto de la warfarina y del acenocumarol y provocar hemorragias, por lo que hay que consultarlo antes. Los bálsamos sencillos sin perfume suelen tolerarse bien.
+q: A 78-year-old woman taking acenocoumarol presents with angular cheilitis. Which precaution is particularly important when choosing treatment?
+= Miconazole can greatly enhance the anticoagulant and cause bleeding
+- Topical antifungals are contraindicated in people over 75
+- Unscented lip balms interfere with acenocoumarol
+- Mild corticosteroid cream reduces the effect of the anticoagulant
+x: Miconazole, as oral gel or as cream for the corners of the mouth, can greatly enhance the effect of warfarin and acenocoumarol and cause bleeding, so it must be checked beforehand. Simple unscented balms are usually well tolerated.
+
+@caries-pulpa|est|enfermedades/absceso-dental/|drenaje y tratamiento del diente
+Q: Mujer de 40 años, sana, con un absceso localizado en la encía junto a un molar con caries profunda, sin fiebre ni hinchazón facial. ¿Cuál es el tratamiento adecuado?
+= Drenaje y tratamiento del diente, sin antibiótico
+- Antibiótico durante una semana y después valorar el diente
+- Antibiótico y analgésico hasta que baje la hinchazón
+- Aplicar calor local y revisar en una semana
+X: En un absceso localizado, sin fiebre, en una persona sana que se puede drenar, lo que cura es drenar el pus y eliminar el foco; la guía de la ADA desaconseja el antibiótico en esta situación. El calor local está contraindicado porque favorece la extensión.
+q: A healthy 40-year-old woman has a localised gum abscess next to a molar with deep caries, without fever or facial swelling. What is the appropriate treatment?
+= Drainage and treatment of the tooth, without antibiotics
+- A week of antibiotics and then assess the tooth
+- Antibiotics and painkillers until the swelling goes down
+- Apply local heat and review in a week
+x: In a localised abscess, without fever, in a healthy person, which can be drained, what cures it is draining the pus and removing the source; ADA guidance advises against antibiotics in this situation. Local heat is contraindicated because it encourages spread.
+
+@caries-pulpa|est|enfermedades/absceso-dental/|patata caliente
+Q: Hombre de 55 años con un absceso de un molar inferior que presenta hinchazón del suelo de la boca, dificultad para tragar la saliva y voz «de patata caliente». ¿Dónde debe atenderse?
+= En urgencias hospitalarias de inmediato, con el 112 si le cuesta respirar
+- En el dentista de forma preferente en 24-48 horas
+- En el centro de salud con antibiótico oral y control al día siguiente
+- En el dentista de forma programada tras una semana de antibiótico
+X: La hinchazón del suelo de la boca con dificultad para tragar la saliva y voz de patata caliente indica una infección que amenaza la vía aérea (como la angina de Ludwig) y requiere urgencias hospitalarias. El antibiótico oral ambulatorio no es suficiente.
+q: A 55-year-old man with an abscess on a lower molar has swelling of the floor of the mouth, difficulty swallowing saliva and a "hot potato" voice. Where should he be treated?
+= In hospital emergency care immediately, calling 112 if breathing is difficult
+- At the dentist as a priority within 24-48 hours
+- At the health centre with oral antibiotics and review the next day
+- At the dentist as a routine appointment after a week of antibiotics
+x: Swelling of the floor of the mouth with difficulty swallowing saliva and a hot potato voice indicates an infection threatening the airway (such as Ludwig's angina) and requires hospital emergency care. Outpatient oral antibiotics are not enough.
+
+@caries-pulpa|est|enfermedades/absceso-dental/|no responde a las pruebas de vitalidad
+Q: ¿Qué hallazgo ayuda a distinguir un absceso periapical de un absceso periodontal?
+= En el periapical el diente causal no responde a las pruebas de vitalidad
+- En el periapical siempre hay una bolsa periodontal profunda
+- En el periodontal el diente casi nunca responde a las pruebas de vitalidad
+- En el periodontal la radiografía siempre muestra una lesión apical
+X: El absceso periapical nace de una pulpa necrótica, por lo que el diente no responde a las pruebas de vitalidad; en el absceso periodontal el diente suele ser vital y hay una bolsa profunda. La radiografía puede ser normal en un absceso que empieza.
+q: Which finding helps to distinguish a periapical abscess from a periodontal abscess?
+= In the periapical abscess the causative tooth does not respond to vitality tests
+- In the periapical abscess there is always a deep periodontal pocket
+- In the periodontal abscess the tooth almost never responds to vitality tests
+- In the periodontal abscess the radiograph always shows an apical lesion
+x: A periapical abscess arises from a necrotic pulp, so the tooth does not respond to vitality tests; in a periodontal abscess the tooth is usually vital and there is a deep pocket. The radiograph may be normal in an early abscess.
+
+@mucosa-cancer|est|enfermedades/liquen-plano-oral/|estrías de Wickham
+Q: Mujer de 52 años con finas líneas blancas en red en ambas mejillas, simétricas e indoloras, descubiertas en una revisión. ¿Qué diagnóstico es más probable?
+= Liquen plano oral reticular
+- Leucoplasia oral homogénea
+- Candidiasis pseudomembranosa
+- Leucoedema
+X: Las finas líneas blancas en red o encaje (estrías de Wickham), bilaterales y simétricas, son la forma reticular, la más frecuente y suele ser indolora. La leucoplasia carece de estrías y suele ser unilateral, y el leucoedema desaparece al estirar la mucosa.
+q: A 52-year-old woman has fine, lace-like white lines on both cheeks, symmetrical and painless, found at a check-up. What is the most likely diagnosis?
+= Reticular oral lichen planus
+- Homogeneous oral leukoplakia
+- Pseudomembranous candidiasis
+- Leukoedema
+x: Fine white lace-like lines (Wickham striae), bilateral and symmetrical, are the reticular form, the most common one, and it is usually painless. Leukoplakia lacks striae and is often unilateral, and leukoedema disappears when the mucosa is stretched.
+
+@mucosa-cancer|est|enfermedades/liquen-plano-oral/|revisiones de por vida
+Q: Un paciente con liquen plano oral confirmado por biopsia, ya sin molestias, pregunta si puede dejar las revisiones. ¿Qué se le explica?
+= Necesita revisiones de por vida porque el riesgo no depende de las molestias
+- Puede dejarlas porque la ausencia de dolor indica curación
+- Solo necesita revisión si vuelve a notar ardor al comer
+- Puede dejarlas si cambia todos sus empastes de amalgama
+X: El liquen plano oral tiene un riesgo bajo pero real de transformación maligna y se recomiendan revisiones de por vida, porque el riesgo no depende de las molestias. Cambiar todos los empastes de amalgama no está indicado de forma sistemática.
+q: A patient with biopsy-confirmed oral lichen planus, now symptom-free, asks whether he can stop his check-ups. What is he told?
+= He needs lifelong check-ups because the risk does not depend on symptoms
+- He can stop them because the absence of pain indicates cure
+- He only needs a check-up if he notices burning when eating again
+- He can stop them if he replaces all his amalgam fillings
+x: Oral lichen planus carries a low but real risk of malignant transformation and lifelong check-ups are recommended, because the risk does not depend on symptoms. Replacing all amalgam fillings is not routinely indicated.
+
+@mucosa-cancer|hig|enfermedades/liquen-plano-oral/|sin laurilsulfato
+Q: En una persona con liquen plano oral y gingivitis descamativa, ¿qué medida de higiene recomienda el higienista dental?
+= Cepillo suave y dentífrico suave sin laurilsulfato ni aromas fuertes
+- Cepillo duro para eliminar las zonas descamadas de la encía
+- Colutorio con alcohol diario para reducir la inflamación
+- Suspender el cepillado de la encía durante los brotes
+X: Una higiene muy cuidadosa con cepillo suave y control profesional de la placa reduce mucho los síntomas, y el dentífrico sin laurilsulfato ni aromas fuertes evita el escozor. Los colutorios con alcohol son irritantes y no deben usarse.
+q: In a person with oral lichen planus and desquamative gingivitis, which hygiene measure does the dental hygienist recommend?
+= A soft toothbrush and mild toothpaste without sodium lauryl sulphate or strong flavours
+- A hard toothbrush to remove the desquamated areas of gum
+- A daily alcohol-containing mouthwash to reduce inflammation
+- Stopping brushing the gums during flare-ups
+x: Very careful hygiene with a soft brush and professional plaque control greatly reduces symptoms, and toothpaste without sodium lauryl sulphate or strong flavours avoids stinging. Alcohol-containing mouthwashes are irritant and should not be used.
+
+@mucosa-cancer|est|enfermedades/sialorrea-y-babeo/|apenas pasa al cerebro
+Q: Hombre de 74 años con párkinson y babeo que afecta a su vida diaria, en el que se plantea un anticolinérgico. ¿Cuál prefieren las guías y por qué?
+= Glicopirronio, porque apenas pasa al cerebro
+- Escopolamina en parche, porque no produce confusión
+- Trihexifenidilo, porque mejora también la memoria
+- Atropina sublingual, porque no seca la boca
+X: En personas mayores y con párkinson o demencia, los anticolinérgicos con acción cerebral pueden empeorar la memoria y la confusión; por eso se prefiere el glicopirronio, que apenas pasa al cerebro. La escopolamina puede causar somnolencia y confusión.
+q: A 74-year-old man with Parkinson's disease has drooling that affects his daily life, and an anticholinergic is being considered. Which do guidelines prefer and why?
+= Glycopyrronium, because it barely crosses into the brain
+- Scopolamine patch, because it does not cause confusion
+- Trihexyphenidyl, because it also improves memory
+- Sublingual atropine, because it does not dry the mouth
+x: In older people and those with Parkinson's disease or dementia, anticholinergics acting on the brain can worsen memory and confusion; glycopyrronium is therefore preferred because it barely crosses into the brain. Scopolamine can cause drowsiness and confusion.
+
+@mucosa-cancer|est|enfermedades/sialorrea-y-babeo/|fallo de la eliminación
+Q: ¿Cuál es el mecanismo más frecuente de la sialorrea en personas con enfermedades neurológicas?
+= Fallo de la eliminación: la saliva es normal pero no se traga bien
+- Hipersalivación verdadera por aumento de la producción glandular
+- Obstrucción de los conductos salivales por cálculos
+- Hipertrofia de las glándulas parótidas
+X: En la mayoría de los casos la cantidad de saliva es normal y el problema es tragarla o retenerla por mal control de labios, lengua y deglución. La hipersalivación verdadera es poco frecuente y se debe a fármacos, embarazo o inflamaciones.
+q: What is the most common mechanism of sialorrhoea in people with neurological diseases?
+= Impaired clearance: saliva is normal but is not swallowed properly
+- True hypersalivation due to increased gland production
+- Obstruction of the salivary ducts by stones
+- Hypertrophy of the parotid glands
+x: In most cases the amount of saliva is normal and the problem is swallowing or retaining it because of poor control of the lips, tongue and swallowing. True hypersalivation is uncommon and is due to drugs, pregnancy or inflammation.
+
+@cirugia-atm|est|enfermedades/fisura-labiopalatina/|buena luz y un depresor
+Q: En la exploración del recién nacido, ¿cómo debe buscarse una fisura palatina?
+= Mirando el paladar con buena luz y un depresor, no solo palpándolo
+- Solo palpando el paladar con el dedo durante la succión
+- Mediante la ecografía morfológica de la semana 20
+- Esperando a que el niño hable para detectar voz nasal
+X: Las fisuras del paladar blando y submucosas se pasan por alto con facilidad si solo se palpa con el dedo, por eso hay que mirar con buena luz y depresor. La fisura palatina aislada rara vez se ve en la ecografía prenatal.
+q: During the newborn examination, how should a cleft palate be looked for?
+= By looking at the palate with good light and a tongue depressor, not just palpating it
+- Only by palpating the palate with a finger during sucking
+- With the routine 20-week anomaly scan
+- By waiting for the child to speak to detect a nasal voice
+x: Soft palate and submucous clefts are easily missed if the palate is only felt with a finger, so it must be inspected with good light and a tongue depressor. An isolated cleft palate is rarely seen on the antenatal scan.
+
+@cirugia-atm|est|enfermedades/fisura-labiopalatina/|antes de la erupción del canino
+Q: Niño de 9 años con fisura labiopalatina unilateral completa en seguimiento por la unidad de fisuras. ¿Cuándo se programa idealmente el injerto óseo alveolar?
+= Antes de la erupción del canino permanente
+- En el mismo acto que el cierre del labio
+- Al terminar el crecimiento, junto con la cirugía ortognática
+- Después de la erupción completa de los segundos molares
+X: El injerto óseo alveolar se hace entre los 8 y los 11 años, antes de la erupción del canino permanente, para que este erupcione a través del hueso nuevo, se estabilice el arco y se cierre la comunicación oronasal. La cirugía ortognática es una fase posterior.
+q: A 9-year-old boy with a complete unilateral cleft lip and palate is followed by the cleft unit. When is alveolar bone grafting ideally scheduled?
+= Before the eruption of the permanent canine
+- At the same operation as lip repair
+- At the end of growth, together with orthognathic surgery
+- After full eruption of the second molars
+x: Alveolar bone grafting is done between 8 and 11 years of age, before the permanent canine erupts, so that the canine erupts through the new bone, the arch is stabilised and the oronasal communication is closed. Orthognathic surgery is a later stage.
+
+@cirugia-atm|est|enfermedades/fisura-labiopalatina/|ensayo internacional
+Q: Según el ensayo internacional TOPS, ¿qué se observó al cerrar la fisura palatina aislada a los 6 meses frente a los 12 meses?
+= Menos insuficiencia velofaríngea a los 5 años, con complicaciones similares
+- Más fístulas del paladar sin diferencias en el habla
+- Mayor restricción del crecimiento del maxilar a los 5 años
+- Ninguna diferencia en la insuficiencia velofaríngea a los 5 años
+X: En el ensayo TOPS, la insuficiencia velofaríngea a los 5 años fue del 8,9 % con cirugía a los 6 meses frente al 15,0 % a los 12 meses, con complicaciones similares. Por eso el resumen de la ficha indica que el ensayo favorece los 6 meses.
+q: According to the international TOPS trial, what was observed when an isolated cleft palate was repaired at 6 months compared with 12 months?
+= Less velopharyngeal insufficiency at 5 years, with similar complications
+- More palatal fistulae with no difference in speech
+- Greater restriction of maxillary growth at 5 years
+- No difference in velopharyngeal insufficiency at 5 years
+x: In the TOPS trial, velopharyngeal insufficiency at 5 years was 8.9% with surgery at 6 months versus 15.0% at 12 months, with similar complications. This is why the article summary says the trial favours 6 months.
+
+@ortodoncia-infantil|est|enfermedades/caries-en-dientes-temporales-tratamiento/|sin anestesia ni retirar caries
+Q: Niño de 5 años, poco colaborador, con una caries en dentina en un primer molar temporal sin signos de afectación pulpar. ¿Qué técnica con evidencia de buenos resultados evita anestesia y torno?
+= Corona Hall cementada sobre el molar
+- Pulpectomía con relleno de pasta reabsorbible
+- Empaste de amalgama tras retirar toda la caries
+- Extracción y mantenedor de espacio
+X: La corona Hall es una corona metálica preformada que se cementa sobre el molar cariado sin anestesia ni retirar caries; sella la lesión y tiene menos fracasos graves que los empastes convencionales. La pulpectomía se reserva para pulpa radicular afectada y la amalgama no se usa en dientes de leche en la UE.
+q: A 5-year-old boy with limited cooperation has a carious lesion into dentine in a primary first molar with no signs of pulpal involvement. Which technique, with evidence of good results, avoids anaesthesia and drilling?
+= A Hall crown cemented over the molar
+- Pulpectomy with a resorbable paste filling
+- An amalgam filling after removing all caries
+- Extraction and a space maintainer
+x: The Hall crown is a preformed metal crown cemented over the carious molar without anaesthesia or caries removal; it seals the lesion and has fewer major failures than conventional fillings. Pulpectomy is reserved for affected radicular pulp, and amalgam is not used in primary teeth in the EU.
+
+@ortodoncia-infantil|est|enfermedades/caries-en-dientes-temporales-tratamiento/|caries detenida
+Q: Una madre está preocupada porque los molares de su hija se han vuelto negros tras aplicar fluoruro diamino de plata. ¿Qué se le explica?
+= La mancha negra indica caries detenida y es estética, no un fracaso
+- La mancha negra indica que la caries ha llegado a la pulpa
+- La mancha negra desaparecerá en unas semanas con el cepillado
+- La mancha negra obliga a retirar el producto con el torno
+X: El fluoruro diamino de plata detiene la caries y la tiñe de negro de forma permanente; la mancha indica caries detenida y es un problema estético, no un fracaso. No desaparece con el cepillado.
+q: A mother is worried because her daughter's molars have turned black after silver diamine fluoride was applied. What is she told?
+= The black staining indicates arrested caries and is cosmetic, not a failure
+- The black staining indicates that the caries has reached the pulp
+- The black staining will disappear within a few weeks with brushing
+- The black staining means the product must be removed with the drill
+x: Silver diamine fluoride arrests caries and stains it black permanently; the staining indicates arrested caries and is a cosmetic issue, not a failure. It does not disappear with brushing.
+
+@ortodoncia-infantil|hig|enfermedades/caries-en-dientes-temporales-tratamiento/|cantidad de un grano de arroz
+Q: En la prevención de la caries en dientes temporales, ¿qué cantidad de pasta de 1.000 ppm se recomienda en menores de 3 años?
+= La cantidad de un grano de arroz, dos veces al día
+- La cantidad de un guisante, una vez al día
+- Una tira que cubra todo el cabezal del cepillo
+- Ninguna pasta fluorada hasta los 3 años
+X: En menores de 3 años se usa pasta de 1.000 ppm en cantidad de un grano de arroz, dos veces al día y sin enjuagar; la cantidad de un guisante corresponde a los 3-6 años. Prescindir del flúor aumenta el riesgo de caries.
+q: In preventing caries in primary teeth, how much 1,000 ppm toothpaste is recommended for children under 3?
+= A rice-grain-sized amount, twice a day
+- A pea-sized amount, once a day
+- A strip covering the whole brush head
+- No fluoride toothpaste until the age of 3
+x: In children under 3, 1,000 ppm toothpaste is used in a rice-grain-sized amount, twice a day and without rinsing; the pea-sized amount corresponds to 3-6 years. Going without fluoride increases the risk of caries.
+
+@salud-general-urgencias|est|enfermedades/halitosis/|causa aislada más frecuente
+Q: Según la ficha, ¿cuál es la causa aislada más frecuente de halitosis?
+= La saburra lingual en la parte posterior de la lengua
+- El reflujo gastroesofágico
+- La infección por Helicobacter pylori
+- La amigdalitis crónica con amigdalolitos
+X: La saburra lingual es la causa aislada más frecuente y en alrededor de 8 de cada 10 casos el origen está en la boca. Las causas digestivas, incluido Helicobacter pylori o el reflujo, son poco frecuentes como origen único.
+q: According to the article, what is the most common single cause of halitosis?
+= Tongue coating on the back of the tongue
+- Gastro-oesophageal reflux
+- Helicobacter pylori infection
+- Chronic tonsillitis with tonsil stones
+x: Tongue coating is the most common single cause and in about 8 out of 10 cases the origin is in the mouth. Digestive causes, including Helicobacter pylori or reflux, are uncommon as the sole origin.
+
+@salud-general-urgencias|hig|enfermedades/halitosis/|de atrás hacia delante
+Q: Un paciente con mal aliento por saburra lingual pregunta al higienista cómo limpiarse la lengua. ¿Qué se le indica?
+= A diario, con limpiador o rascador de atrás hacia delante
+- Solo con colutorio de clorhexidina de forma continuada
+- Una vez por semana, frotando con fuerza de delante hacia atrás
+- Con carbón activado como sustituto del cepillado
+X: La limpieza de la lengua se hace a diario con limpiador o rascador de atrás hacia delante; es una medida sencilla, barata y segura. La clorhexidina no debe usarse de forma continuada sin indicación y el carbón activado no sustituye a la higiene.
+q: A patient with bad breath due to tongue coating asks the hygienist how to clean his tongue. What is he told?
+= Daily, with a tongue cleaner or scraper from back to front
+- Only with chlorhexidine mouthwash on a continuous basis
+- Once a week, scrubbing hard from front to back
+- With activated charcoal as a substitute for brushing
+x: The tongue is cleaned daily with a cleaner or scraper from back to front; it is a simple, cheap and safe measure. Chlorhexidine should not be used continuously without indication and activated charcoal does not replace hygiene.
+
+@salud-general-urgencias|est|enfermedades/halitosis/|posible cetoacidosis
+Q: Joven de 19 años con aliento afrutado, mucha sed, poliuria, vómitos y somnolencia. ¿Qué actitud es correcta?
+= Derivar a urgencias de inmediato por posible cetoacidosis
+- Derivar al dentista para limpieza de la lengua
+- Indicar colutorio de cetilpiridinio y revisar en un mes
+- Solicitar prueba de Helicobacter pylori de forma programada
+X: El aliento afrutado con sed, poliuria, vómitos o somnolencia sugiere cetoacidosis diabética, una urgencia inmediata. Tratarlo como halitosis de origen oral retrasaría un diagnóstico potencialmente grave.
+q: A 19-year-old has fruity breath, marked thirst, polyuria, vomiting and drowsiness. What is the correct course of action?
+= Refer to emergency care immediately for possible ketoacidosis
+- Refer to the dentist for tongue cleaning
+- Recommend a cetylpyridinium mouthwash and review in a month
+- Request a routine Helicobacter pylori test
+x: Fruity breath with thirst, polyuria, vomiting or drowsiness suggests diabetic ketoacidosis, an immediate emergency. Treating it as halitosis of oral origin would delay a potentially serious diagnosis.
+
+@salud-general-urgencias|est|boca-y-salud-general/drogas-y-salud-oral/|posponer el tratamiento electivo
+Q: Hombre de 30 años que acude a una extracción programada y refiere haber consumido cocaína hace tres horas. ¿Cuál es la actitud más prudente?
+= Posponer el tratamiento electivo por el riesgo con el vasoconstrictor
+- Realizar la extracción con doble dosis de anestésico con adrenalina
+- Realizar la extracción tras administrar una benzodiacepina
+- Realizar la extracción sin anestesia local
+X: La cocaína y las anfetaminas aumentan la acción de la adrenalina, con riesgo de subida de tensión, arritmias, isquemia cardiaca e ictus; lo prudente es posponer el tratamiento electivo (muchos textos aconsejan al menos 24 horas) y valorar anestésicos sin vasoconstrictor.
+q: A 30-year-old man attends for a planned extraction and reports having used cocaine three hours earlier. What is the most prudent course of action?
+= Postpone the elective treatment because of the risk with the vasoconstrictor
+- Carry out the extraction with a double dose of anaesthetic with adrenaline
+- Carry out the extraction after giving a benzodiazepine
+- Carry out the extraction without local anaesthesia
+x: Cocaine and amphetamines increase the action of adrenaline, with a risk of raised blood pressure, arrhythmias, cardiac ischaemia and stroke; the prudent course is to postpone elective treatment (many texts advise at least 24 hours) and consider anaesthetics without vasoconstrictor.
+
+@salud-general-urgencias|est|boca-y-salud-general/drogas-y-salud-oral/|se necesita biopsia y estudio
+Q: Mujer de 38 años con consumo intranasal prolongado de cocaína que nota que el líquido le sale por la nariz y tiene una perforación del paladar duro. ¿Qué es necesario?
+= Biopsia y estudio, porque el diagnóstico diferencial incluye tumores y vasculitis
+- Reconstrucción quirúrgica inmediata aunque siga consumiendo
+- Antibiótico empírico y revisión en tres meses
+- Prótesis obturadora sin más estudios
+X: La perforación del paladar por cocaína debe distinguirse de linfoma, carcinoma, granulomatosis con poliangeítis, sífilis terciaria o infecciones por hongos, por lo que se necesita biopsia y estudio. El primer paso es dejar de consumir; la reconstrucción solo se plantea con la lesión estable.
+q: A 38-year-old woman with long-standing intranasal cocaine use notices fluid coming out of her nose and has a perforation of the hard palate. What is necessary?
+= Biopsy and investigation, because the differential diagnosis includes tumours and vasculitis
+- Immediate surgical reconstruction even if she continues using
+- Empirical antibiotics and review in three months
+- An obturator prosthesis without further investigation
+x: Cocaine-induced palatal perforation must be distinguished from lymphoma, carcinoma, granulomatosis with polyangiitis, tertiary syphilis or fungal infections, so biopsy and investigation are needed. The first step is to stop using; reconstruction is only considered once the lesion is stable.
+
+@salud-general-urgencias|est|urgencias/reaccion-alergica-en-el-dentista/|tratan la obstrucción de la vía aérea
+Q: Durante un tratamiento dental, una paciente presenta ronchas, ronquera, pitos y mareo. ¿Cuál es el tratamiento de primera línea?
+= Adrenalina intramuscular en la cara anterolateral del muslo
+- Antihistamínico oral y observar la evolución
+- Corticoide intravenoso antes de cualquier otra medida
+- Ponerla de pie y hacerla caminar para evitar el desmayo
+X: En la anafilaxia la adrenalina intramuscular en el muslo es el tratamiento de primera línea y debe administrarse cuanto antes. Los antihistamínicos alivian el picor pero no tratan la obstrucción de la vía aérea ni la caída de tensión, y ponerla de pie puede precipitar una parada cardiaca.
+q: During dental treatment, a patient develops hives, hoarseness, wheeze and dizziness. What is the first-line treatment?
+= Intramuscular adrenaline into the anterolateral thigh
+- An oral antihistamine and observation
+- An intravenous corticosteroid before any other measure
+- Stand her up and walk her around to prevent fainting
+x: In anaphylaxis, intramuscular adrenaline into the thigh is first-line treatment and should be given as soon as possible. Antihistamines relieve itching but do not treat airway obstruction or a fall in blood pressure, and standing her up may precipitate cardiac arrest.
+
+@salud-general-urgencias|est|urgencias/reaccion-alergica-en-el-dentista/|Desmayo vasovagal
+Q: Hombre de 25 años que, al ver la aguja de la anestesia, se pone pálido, con pulso lento, y se recupera rápidamente al tumbarlo, sin ronchas ni pitos. ¿Qué es lo más probable?
+= Desmayo vasovagal
+- Anafilaxia por el anestésico local
+- Toxicidad por inyección intravascular del anestésico
+- Angioedema hereditario
+X: El desmayo vasovagal es la urgencia más frecuente en la consulta: ocurre al ver la aguja o con el pinchazo, con pulso lento, palidez y recuperación rápida al tumbarse, sin ronchas ni pitos. La alergia verdadera a los anestésicos locales es muy rara.
+q: A 25-year-old man becomes pale with a slow pulse on seeing the anaesthetic needle and recovers quickly when laid flat, with no hives or wheeze. What is the most likely cause?
+= Vasovagal syncope
+- Anaphylaxis to the local anaesthetic
+- Toxicity from intravascular injection of the anaesthetic
+- Hereditary angioedema
+x: Vasovagal syncope is the most common emergency in the surgery: it happens on seeing the needle or with the injection, with a slow pulse, pallor and rapid recovery when lying down, without hives or wheeze. True allergy to local anaesthetics is very rare.
+
+@pruebas-tratamientos-farmacos|est|pruebas/radiacion-en-odontologia-dosis-y-proteccion/|embarazo no contraindica
+Q: Mujer embarazada de 24 semanas con sospecha de absceso dental que necesita una radiografía periapical para el diagnóstico. ¿Qué se le indica?
+= Puede hacerse si está justificada, porque la dosis al útero es despreciable
+- Debe aplazarse hasta después del parto en cualquier caso
+- Solo puede hacerse con TC de haz cónico de campo pequeño
+- Está contraindicada durante todo el segundo y tercer trimestre
+X: El embarazo no contraindica una radiografía dental justificada: la dosis que llega al útero es despreciable. Se aplaza lo que no sea necesario, pero un absceso que necesita diagnóstico no debe quedar sin estudiar por miedo a los rayos.
+q: A woman who is 24 weeks pregnant with a suspected dental abscess needs a periapical radiograph for diagnosis. What is she told?
+= It can be taken if justified, because the dose to the uterus is negligible
+- It must be postponed until after delivery in any case
+- It can only be done with small-field cone-beam CT
+- It is contraindicated throughout the second and third trimesters
+x: Pregnancy does not contraindicate a justified dental radiograph: the dose reaching the uterus is negligible. Anything unnecessary is postponed, but an abscess that needs diagnosis should not go uninvestigated for fear of X-rays.
+
+@pruebas-tratamientos-farmacos|est|pruebas/radiacion-en-odontologia-dosis-y-proteccion/|puede estorbar
+Q: ¿Qué recomiendan hoy organismos como la AAOMR sobre el collarín tiroideo en radiología dental?
+= Dejar de usarlo de forma sistemática, porque protege poco y puede obligar a repetir
+- Usarlo siempre, sobre todo en la ortopantomografía
+- Usarlo solo junto con el delantal plomado en todos los pacientes
+- Sustituirlo por un aumento del tiempo de exposición
+X: Con buena colimación el collarín protege poco y puede estorbar: si se interpone en el haz, típico en ortopantomografía, obliga a repetir la imagen y aumenta la dosis. La AAOMR recomienda dejar de usar sistemáticamente el collarín y el delantal.
+q: What do bodies such as the AAOMR now recommend about the thyroid collar in dental radiography?
+= Stop using it routinely, because it protects little and may force a retake
+- Always use it, especially for panoramic radiographs
+- Use it only together with a lead apron in every patient
+- Replace it with a longer exposure time
+x: With good collimation the collar protects little and may get in the way: if it falls within the beam, typically in panoramic radiography, the image must be retaken and the dose rises. The AAOMR recommends stopping the routine use of both the collar and the apron.
+
+@pruebas-tratamientos-farmacos|hig|pruebas/radiacion-en-odontologia-dosis-y-proteccion/|No hay radiografías de rutina
+Q: En el seguimiento de la caries, ¿cómo se decide la frecuencia de las radiografías de aleta de mordida?
+= Según el riesgo de caries, tras una exploración clínica
+- Cada 6 meses en todos los pacientes, por protocolo
+- Una vez al año a todos los adultos sin excepción
+- Solo cuando el paciente refiere dolor
+X: No hay radiografías de rutina a intervalos fijos: la frecuencia de las aletas de mordida se basa en el riesgo de caries, con intervalos orientativos más cortos en riesgo alto y más largos en riesgo bajo, siempre tras una exploración clínica. Esperar al dolor retrasa la detección.
+q: In caries monitoring, how is the frequency of bitewing radiographs decided?
+= According to caries risk, after a clinical examination
+- Every 6 months in all patients, by protocol
+- Once a year for every adult without exception
+- Only when the patient reports pain
+x: There are no routine radiographs at fixed intervals: the frequency of bitewings is based on caries risk, with shorter guide intervals at high risk and longer ones at low risk, always after a clinical examination. Waiting for pain delays detection.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/endodoncia-regenerativa/|permanente inmaduro
+Q: Niño de 9 años con un incisivo central superior permanente de raíz corta y ápice abierto que se ha oscurecido y tiene una fístula tras un golpe hace meses. ¿Qué tratamiento puede permitir que la raíz siga creciendo?
+= Endodoncia regenerativa o revitalización
+- Endodoncia convencional con limado completo del conducto
+- Apicoformación con tapón de MTA
+- Implante dental inmediato
+X: La endodoncia regenerativa está indicada en el diente permanente inmaduro con necrosis pulpar y puede permitir, en parte de los casos, aumentar la longitud y el grosor de la raíz. El tapón de MTA cura con tasas similares pero la raíz no crece, y los implantes no se colocan hasta la edad adulta.
+q: A 9-year-old boy has a permanent upper central incisor with a short root and open apex that has darkened and has a sinus tract after a knock months ago. Which treatment may allow the root to keep growing?
+= Regenerative endodontics or revitalisation
+- Conventional root canal treatment with full canal filing
+- Apexification with an MTA plug
+- An immediate dental implant
+x: Regenerative endodontics is indicated in the immature permanent tooth with pulp necrosis and may, in some cases, increase root length and thickness. The MTA plug heals at similar rates but the root does not grow, and implants are not placed until adulthood.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/endodoncia-regenerativa/|sin vasoconstrictor
+Q: En la segunda sesión de una endodoncia regenerativa, ¿por qué se usa anestesia sin vasoconstrictor?
+= Para facilitar el sangrado que formará el coágulo en el conducto
+- Para evitar que la minociclina tiña la corona
+- Para que el hipoclorito actúe a mayor concentración
+- Para poder limar con fuerza las paredes del conducto
+X: Se usa anestesia sin vasoconstrictor para facilitar el sangrado inducido desde la punta de la raíz; el coágulo sirve de andamio para las células madre. En este tratamiento las paredes finas no se liman.
+q: In the second visit of regenerative endodontic treatment, why is anaesthetic without vasoconstrictor used?
+= To facilitate the bleeding that will form the clot in the canal
+- To prevent minocycline from staining the crown
+- So that the hypochlorite works at a higher concentration
+- So that the canal walls can be filed vigorously
+x: Anaesthetic without vasoconstrictor is used to facilitate induced bleeding from the root tip; the clot acts as a scaffold for stem cells. In this treatment the thin walls are not filed.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/rehabilitacion-completa-sobre-implantes/|no queda cemento escondido
+Q: En la rehabilitación completa sobre implantes, ¿por qué se prefieren casi siempre las prótesis atornilladas?
+= Porque se pueden retirar para revisar y no dejan cemento escondido bajo la encía
+- Porque son más baratas que las cementadas y no necesitan revisiones
+- Porque el paciente puede quitárselas cada noche para limpiarlas
+- Porque eliminan el riesgo de periimplantitis
+X: Las prótesis atornilladas permiten que el dentista las retire para limpiarlas, repararlas o tratar un implante, y no queda cemento escondido bajo la encía, un factor de riesgo de periimplantitis. El paciente no se las quita y no eliminan el riesgo de periimplantitis.
+q: In full-arch implant rehabilitation, why are screw-retained prostheses almost always preferred?
+= Because they can be removed for review and leave no hidden cement under the gum
+- Because they are cheaper than cemented ones and need no reviews
+- Because the patient can remove them every night to clean them
+- Because they eliminate the risk of peri-implantitis
+x: Screw-retained prostheses allow the dentist to remove them for cleaning, repair or treatment of an implant, and no cement is left hidden under the gum, a risk factor for peri-implantitis. The patient does not remove them and they do not eliminate the risk of peri-implantitis.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/rehabilitacion-completa-sobre-implantes/|la periimplantitis empieza
+Q: Paciente de 68 años con una prótesis fija de arcada completa sobre implantes que pregunta si puede dejar el mantenimiento porque «todo va bien». ¿Qué le explica el higienista dental?
+= Debe mantener las revisiones, porque la periimplantitis empieza sin dolor
+- Puede dejarlas, porque los implantes no tienen caries ni necesitan cuidados
+- Solo debe acudir si se le afloja un tornillo
+- Puede sustituir las revisiones por un colutorio diario
+X: El mantenimiento profesional periódico es imprescindible porque la periimplantitis empieza sin dolor; pensar que los implantes no necesitan cuidados es un error frecuente. La higiene diaria incluye cepillos interdentales, monopenacho o irrigador bajo la prótesis.
+q: A 68-year-old patient with a full-arch fixed implant prosthesis asks whether he can stop maintenance because "everything is fine". What does the dental hygienist explain?
+= He should keep attending, because peri-implantitis starts without pain
+- He can stop, because implants do not get caries or need any care
+- He only needs to come if a screw becomes loose
+- He can replace the check-ups with a daily mouthwash
+x: Regular professional maintenance is essential because peri-implantitis starts without pain; thinking that implants need no care is a common mistake. Daily hygiene includes interdental brushes, single-tuft brushes or an irrigator under the prosthesis.
+
+@pruebas-tratamientos-farmacos|est|farmacos/analgesicos-para-el-dolor-dental/|ibuprofeno más paracetamol
+Q: En un adulto sin contraindicaciones con dolor dental agudo, ¿qué opción analgésica es la más eficaz según las revisiones y la guía de la ADA de 2024?
+= Ibuprofeno combinado con paracetamol
+- Codeína sola
+- Tramadol combinado con paracetamol
+- Un antibiótico asociado a paracetamol
+X: La combinación de ibuprofeno y paracetamol es más eficaz que cualquier opioide o combinación con opioide en el dolor dental agudo, con menos efectos adversos. El antibiótico no es un analgésico.
+q: In an adult with no contraindications and acute dental pain, which analgesic option is the most effective according to reviews and the 2024 ADA guideline?
+= Ibuprofen combined with paracetamol
+- Codeine alone
+- Tramadol combined with paracetamol
+- An antibiotic combined with paracetamol
+x: The combination of ibuprofen and paracetamol is more effective than any opioid or opioid combination for acute dental pain, with fewer adverse effects. An antibiotic is not an analgesic.
+
+@pruebas-tratamientos-farmacos|est|farmacos/analgesicos-para-el-dolor-dental/|agranulocitosis
+Q: Mujer de 50 años que toma metamizol desde hace cuatro días por dolor tras una extracción y presenta fiebre, dolor de garganta y llagas en la boca. ¿Qué debe hacer?
+= Suspender el metamizol y consultar ese día para un análisis de sangre
+- Añadir paracetamol para la fiebre y seguir con el metamizol
+- Iniciar un antibiótico por posible infección del alvéolo
+- Aplicar un gel anestésico en las llagas y continuar igual
+X: El metamizol puede causar agranulocitosis, rara pero grave, incluso tras pocas tomas; ante fiebre, dolor de garganta o llagas hay que suspenderlo y consultar enseguida para hacer un análisis de sangre. Seguir tomándolo puede ser peligroso.
+q: A 50-year-old woman has been taking metamizole for four days for pain after an extraction and develops fever, sore throat and mouth ulcers. What should she do?
+= Stop the metamizole and seek care that day for a blood test
+- Add paracetamol for the fever and continue the metamizole
+- Start an antibiotic for possible socket infection
+- Apply an anaesthetic gel to the ulcers and carry on as before
+x: Metamizole can cause agranulocytosis, which is rare but serious, even after a few doses; with fever, sore throat or ulcers it must be stopped and medical advice sought at once for a blood test. Continuing it can be dangerous.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antirresortivos-y-riesgo-de-osteonecrosis/|rebote
+Q: Mujer de 70 años con osteoporosis tratada con denosumab semestral que, por miedo a la osteonecrosis, quiere dejarlo antes de una extracción. ¿Qué se le explica?
+= No debe suspenderlo por su cuenta: hacerlo sin plan causa fracturas por rebote
+- Debe suspenderlo seis meses antes de cualquier tratamiento dental
+- Puede dejarlo sin riesgo porque su efecto dura años en el hueso
+- Debe pedir un CTX en sangre para decidir si lo suspende
+X: El denosumab no se acumula en el hueso y su interrupción sin plan provoca un rebote de pérdida ósea con riesgo de fracturas vertebrales múltiples; la decisión corresponde al médico que lo prescribe junto con el dentista. El CTX no sirve para predecir el riesgo.
+q: A 70-year-old woman with osteoporosis on six-monthly denosumab wants to stop it before an extraction for fear of osteonecrosis. What is she told?
+= She should not stop it herself: stopping without a plan causes rebound fractures
+- She must stop it six months before any dental treatment
+- She can stop it safely because its effect lasts for years in the bone
+- She should have a blood CTX test to decide whether to stop it
+x: Denosumab does not accumulate in bone and stopping it without a plan causes rebound bone loss with a risk of multiple vertebral fractures; the decision rests with the prescribing doctor together with the dentist. CTX is not useful for predicting risk.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antirresortivos-y-riesgo-de-osteonecrosis/|antes de la primera dosis
+Q: Hombre de 66 años con mieloma múltiple que va a empezar ácido zoledrónico a dosis oncológicas. ¿Cuál es la actitud dental recomendada?
+= Revisión dental preferente antes de la primera dosis y extracciones necesarias previas
+- Ninguna medida especial, porque el riesgo es igual que en la osteoporosis
+- Colocar implantes antes de empezar para evitar prótesis removibles
+- Esperar a que aparezcan síntomas en la boca para valorar
+X: Con dosis oncológicas el riesgo de osteonecrosis es cientos de veces mayor que en la osteoporosis, del orden del 1-5 %; se recomienda revisión dental preferente antes de la primera dosis, con las extracciones necesarias hechas antes y tiempo para cicatrizar. La mayoría de las guías desaconsejan implantes con dosis oncológicas.
+q: A 66-year-old man with multiple myeloma is about to start zoledronic acid at oncological doses. What dental approach is recommended?
+= A priority dental check-up before the first dose, with any necessary extractions done beforehand
+- No special measures, because the risk is the same as in osteoporosis
+- Placing implants before starting to avoid removable dentures
+- Waiting for oral symptoms to appear before assessing
+x: With oncological doses the risk of osteonecrosis is hundreds of times greater than in osteoporosis, around 1-5%; a priority dental check-up before the first dose is recommended, with necessary extractions done beforehand and time allowed for healing. Most guidelines advise against implants at oncological doses.
+
+@guias-historia|est|novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/|primer ensayo en humanos
+Q: ¿Cuál es la situación del anticuerpo anti-USAG-1 (TRG-035) en diciembre de 2026, según la ficha?
+= Está en un primer ensayo en humanos de fase 1 centrado en la seguridad
+- Está aprobado en Japón para niños con agenesias múltiples
+- Está disponible en España dentro de la cartera infantil
+- Ha demostrado eficacia en adultos que perdieron dientes por periodontitis
+X: En septiembre de 2024 empezó en Kioto el primer ensayo en humanos, de fase 1, cuyo objetivo es la seguridad y no si hace crecer dientes; no está aprobado en ningún país. La pérdida de dientes por caries o periodontitis no es su objetivo inicial.
+q: According to the article, what is the status of the anti-USAG-1 antibody (TRG-035) in December 2026?
+= It is in a first-in-human phase 1 trial focused on safety
+- It is approved in Japan for children with multiple tooth agenesis
+- It is available in Spain within the children's dental services
+- It has shown efficacy in adults who lost teeth to periodontitis
+x: In September 2024 the first-in-human phase 1 trial began in Kyoto, aimed at safety rather than at whether it grows teeth; it is not approved in any country. Tooth loss from caries or periodontitis is not its initial target.
+
+@guias-historia|est|novedades/farmacos-para-hacer-crecer-dientes-anti-usag-1/|frena ambas vías
+Q: ¿Cuál es el mecanismo por el que el bloqueo de USAG-1 podría favorecer la formación de dientes?
+= USAG-1 frena las vías BMP y Wnt; al neutralizarla se suelta ese freno
+- USAG-1 estimula a los osteoclastos; al bloquearla se forma más hueso
+- USAG-1 es un factor de crecimiento que se inyecta en el germen dental
+- USAG-1 activa las células madre de la pulpa de los dientes de leche
+X: USAG-1 es una proteína que frena las vías BMP y Wnt, claves en el desarrollo dental; el anticuerpo la neutraliza y gérmenes detenidos podrían terminar de formarse. Los anticuerpos que bloqueaban sobre todo la interacción con BMP fueron mejor tolerados.
+q: By what mechanism might blocking USAG-1 promote tooth formation?
+= USAG-1 brakes the BMP and Wnt pathways; neutralising it releases that brake
+- USAG-1 stimulates osteoclasts; blocking it produces more bone
+- USAG-1 is a growth factor injected into the tooth germ
+- USAG-1 activates the pulp stem cells of primary teeth
+x: USAG-1 is a protein that brakes the BMP and Wnt pathways, key to tooth development; the antibody neutralises it so that arrested tooth germs might complete their formation. Antibodies that mainly blocked the interaction with BMP were better tolerated.
+
+@guias-historia|est|historia/la-odontologia-adhesiva/|ácido fosfórico
+Q: ¿Qué aportó Michael Buonocore en 1955 a la odontología?
+= El grabado del esmalte con ácido fosfórico para adherir resina
+- La resina Bis-GMA, base de los composites
+- El cemento de ionómero de vidrio con liberación de flúor
+- La descripción de la capa híbrida en la dentina
+X: Buonocore demostró en 1955 que grabar el esmalte con ácido fosfórico aumentaba mucho la adhesión de la resina, que se ancla micromecánicamente. El Bis-GMA fue obra de Bowen, el ionómero de vidrio de Wilson y Kent, y la capa híbrida de Nakabayashi.
+q: What did Michael Buonocore contribute to dentistry in 1955?
+= Etching enamel with phosphoric acid to bond resin
+- Bis-GMA resin, the basis of composites
+- Fluoride-releasing glass ionomer cement
+- The description of the hybrid layer in dentine
+x: In 1955 Buonocore showed that etching enamel with phosphoric acid greatly increased resin adhesion, with micromechanical anchorage. Bis-GMA was Bowen's work, glass ionomer that of Wilson and Kent, and the hybrid layer Nakabayashi's.
+
+@guias-historia|est|historia/la-odontologia-adhesiva/|extensión por prevención
+Q: ¿Qué cambio de filosofía restauradora trajo la odontología adhesiva respecto a las normas de G. V. Black?
+= Pasar de la extensión por prevención a la prevención en lugar de extensión
+- Pasar de los empastes estéticos a los metálicos en dientes posteriores
+- Pasar de la mínima intervención a cavidades más amplias y retentivas
+- Pasar de la adhesión química a la retención mecánica exclusiva
+X: Black proponía ampliar la cavidad a los surcos sanos (extensión por prevención) porque la amalgama y el oro no se pegan; la adhesión permitió cavidades pequeñas y una odontología de mínima intervención. Las demás opciones describen el camino inverso.
+q: What change in restorative philosophy did adhesive dentistry bring compared with G. V. Black's rules?
+= Moving from extension for prevention to prevention instead of extension
+- Moving from tooth-coloured fillings to metal ones in posterior teeth
+- Moving from minimal intervention to larger, more retentive cavities
+- Moving from chemical adhesion to purely mechanical retention
+x: Black advocated extending the cavity into sound fissures (extension for prevention) because amalgam and gold do not bond; adhesion allowed small cavities and minimally invasive dentistry. The other options describe the reverse path.
+
+@guias-historia|est|personajes/frederick-mckay-y-h-trendley-dean/|estudio de las 21 ciudades
+Q: ¿Qué encontró H. Trendley Dean en el estudio de las 21 ciudades publicado en 1942?
+= Que con alrededor de 1 ppm de flúor había mucha menos caries y solo fluorosis muy leve
+- Que el flúor del agua no influía en la caries pero sí en la fluorosis
+- Que con más de 4 ppm de flúor desaparecía la fluorosis
+- Que las manchas marrones se debían a un exceso de hierro en el agua
+X: Dean halló que, con alrededor de 1 ppm de flúor, la caries era mucho menor que en las ciudades con agua pobre en flúor y la fluorosis se limitaba a formas muy leves, lo que sugería una concentración óptima. La fluorosis se debe al exceso de flúor, no de hierro.
+q: What did H. Trendley Dean find in the 21 cities study published in 1942?
+= That with about 1 ppm of fluoride there was far less caries and only very mild fluorosis
+- That water fluoride had no effect on caries but did affect fluorosis
+- That with more than 4 ppm of fluoride, fluorosis disappeared
+- That the brown stains were due to excess iron in the water
+x: Dean found that with about 1 ppm of fluoride caries was much lower than in cities with fluoride-poor water and fluorosis was limited to very mild forms, suggesting an optimal concentration. Fluorosis is due to excess fluoride, not iron.
+
+@guias-historia|est|personajes/frederick-mckay-y-h-trendley-dean/|primera ciudad que añade flúor
+Q: ¿Qué ocurrió en Grand Rapids (Míchigan) el 25 de enero de 1945?
+= Fue la primera ciudad que añadió flúor al agua de forma controlada
+- Se describió por primera vez el esmalte moteado
+- Se cambió la fuente de agua para eliminar las manchas
+- Se halló flúor en el agua al analizarla un químico de ALCOA
+X: Grand Rapids fue la primera ciudad en fluorar el agua de forma controlada, en un ensayo comparado con Muskegon. El cambio de fuente de agua ocurrió en Oakley (1925) y el hallazgo de Churchill fue en Bauxite (1931).
+q: What happened in Grand Rapids, Michigan, on 25 January 1945?
+= It became the first city to add fluoride to its water in a controlled way
+- Mottled enamel was described for the first time
+- The water source was changed to eliminate the stains
+- Fluoride was found in the water when analysed by an ALCOA chemist
+x: Grand Rapids was the first city to fluoridate its water in a controlled way, in a trial compared with Muskegon. The change of water source took place in Oakley (1925) and Churchill's finding was in Bauxite (1931).

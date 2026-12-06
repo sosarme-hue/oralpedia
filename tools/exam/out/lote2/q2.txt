@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/desarrollo-y-erupcion-de-los-dientes/|el protagonista es el
+Q: Según los conocimientos actuales, ¿qué estructura es el principal motor de la erupción dentaria?
+= El folículo dental, que regula la reabsorción ósea por encima y la formación de hueso por debajo
+- La raíz en formación, que empuja al diente hacia la boca al alargarse
+- El ligamento periodontal maduro, que tracciona del diente tras su erupción
+- La vaina epitelial de Hertwig, que eleva la corona al fragmentarse
+X: La ficha explica que el protagonista es el folículo dental: su parte superior atrae osteoclastos y su parte inferior estimula la formación de hueso; sin folículo el diente no erupciona. La idea de que la raíz «empuja» es la creencia clásica que hoy se considera superada.
+q: According to current knowledge, which structure is the main driver of tooth eruption?
+= The dental follicle, which regulates bone resorption above and bone formation below
+- The developing root, which pushes the tooth into the mouth as it lengthens
+- The mature periodontal ligament, which pulls the tooth after eruption
+- Hertwig's epithelial root sheath, which lifts the crown as it fragments
+x: The article explains that the key player is the dental follicle: its upper part recruits osteoclasts and its lower part stimulates bone formation; without a follicle the tooth does not erupt. The idea that the root "pushes" the tooth is the classic belief now considered outdated.
+
+@boca-higiene|est|boca-y-salud/desarrollo-y-erupcion-de-los-dientes/|no se palpa el abultamiento
+Q: Niña de 11 años en una revisión: no se palpa el abultamiento del canino superior derecho en el vestíbulo y existe asimetría con el lado izquierdo. ¿Cuál es la conducta adecuada?
+= Pedir una radiografía y valorar la extracción a tiempo del canino de leche
+- Esperar sin pruebas hasta los 15 años, porque la erupción del canino es muy variable
+- Iniciar directamente ortodoncia fija para traccionar el canino permanente
+- Extraer el primer premolar superior para abrir espacio al canino
+X: Si a los 10-11 años no se palpa el canino o hay asimetría, se pide una radiografía; la extracción a tiempo del canino temporal puede favorecer que el permanente se corrija. Esperar sin estudiarlo deja pasar el momento en que la medida interceptiva es útil.
+q: An 11-year-old girl at a check-up: the bulge of the upper right canine cannot be palpated in the buccal sulcus and there is asymmetry with the left side. What is the appropriate course of action?
+= Request a radiograph and consider timely extraction of the primary canine
+- Wait without investigations until age 15, as canine eruption is highly variable
+- Start fixed orthodontics straight away to pull the permanent canine into place
+- Extract the upper first premolar to create space for the canine
+x: If the canine cannot be palpated at 10-11 years or there is asymmetry, a radiograph is requested; timely extraction of the primary canine may help the permanent tooth correct itself. Waiting without investigation misses the window in which this interceptive measure works.
+
+@boca-higiene|hig|boca-y-salud/desarrollo-y-erupcion-de-los-dientes/|Ingesta excesiva de flúor
+Q: En educación sanitaria a familias, ¿qué causa la fluorosis dental?
+= La ingesta excesiva de flúor durante la formación del esmalte, sobre todo hasta los 6-8 años
+- La aplicación profesional de barniz de flúor en dientes ya erupcionados
+- El uso de tetraciclinas durante el embarazo o antes de los 8 años
+- Una infección o un golpe en el diente de leche que daña al permanente
+X: La fluorosis se debe a ingerir demasiado flúor mientras se forma el esmalte (sobre todo hasta los 6-8 años) y afecta a varios dientes de forma simétrica. Las tetraciclinas causan otro defecto distinto: bandas grises o marrones.
+q: When educating families, what causes dental fluorosis?
+= Excessive fluoride ingestion while enamel is forming, especially up to 6-8 years of age
+- Professional application of fluoride varnish on teeth that have already erupted
+- Tetracycline use during pregnancy or before 8 years of age
+- An infection or injury to a primary tooth that damages the permanent successor
+x: Fluorosis results from swallowing too much fluoride while enamel is forming (mainly up to 6-8 years) and affects several teeth symmetrically. Tetracyclines cause a different defect: grey or brown bands.
+
+@boca-higiene|est|boca-y-salud/odontologia-higiene-dental-y-atencion-primaria-quien-hace-que/|no tiene especialidades odontológicas oficiales
+Q: ¿Qué afirmación describe correctamente la situación de las especialidades odontológicas en España?
+= No existen especialidades odontológicas oficiales; ortodoncia o periodoncia se aprenden en posgrados
+- La ortodoncia y la cirugía bucal son especialidades oficiales con vía de residencia propia
+- El cirujano oral y maxilofacial es un dentista con un máster de dos años
+- La endodoncia es especialidad oficial desde la Ley 44/2003
+X: A diferencia de otros países, España no tiene especialidades odontológicas oficiales: ortodoncia, periodoncia o endodoncia se cursan como posgrados sin título reconocido por el Estado. El cirujano oral y maxilofacial es otra figura: un médico especialista formado por vía MIR.
+q: Which statement correctly describes the status of dental specialties in Spain?
+= There are no official dental specialties; orthodontics or periodontics are learnt in postgraduate courses
+- Orthodontics and oral surgery are official specialties with their own residency pathway
+- The oral and maxillofacial surgeon is a dentist with a two-year master's degree
+- Endodontics has been an official specialty since Law 44/2003
+x: Unlike other countries, Spain has no official dental specialties: orthodontics, periodontics or endodontics are taken as postgraduate courses without a state-recognised specialist title. The oral and maxillofacial surgeon is a different professional: a medical specialist trained through the MIR residency.
+
+@boca-higiene|est|boca-y-salud/odontologia-higiene-dental-y-atencion-primaria-quien-hace-que/|no justifica antibióticos
+Q: Hombre de 40 años acude al centro de salud por dolor de muelas sin fiebre, sin hinchazón y con buen estado general; no tiene cita con el dentista hasta dentro de unos días. ¿Qué es lo más adecuado?
+= Analgesia y derivación al dentista, sin antibiótico, porque el dolor solo no lo justifica
+- Pautar un antibiótico para que llegue al dentista sin infección
+- Pautar antibiótico y analgésico y citarle solo si no mejora
+- Derivarle a urgencias hospitalarias de cirugía maxilofacial
+X: El dolor dental por sí solo no justifica antibióticos; se reservan para la afectación general o la infección que se extiende, siempre junto con el tratamiento del foco. Dar antibiótico «por si acaso» no trata la causa y fomenta resistencias.
+q: A 40-year-old man attends his health centre with toothache, no fever, no swelling and good general condition; he cannot see a dentist for a few days. What is most appropriate?
+= Analgesia and referral to the dentist, without antibiotics, because pain alone does not justify them
+- Prescribe an antibiotic so that he reaches the dentist free of infection
+- Prescribe an antibiotic plus analgesic and only review him if he does not improve
+- Refer him to the hospital emergency maxillofacial service
+x: Dental pain on its own does not justify antibiotics; they are reserved for systemic involvement or spreading infection, always together with treatment of the source. Giving antibiotics "just in case" does not treat the cause and promotes resistance.
+
+@boca-higiene|hig|higiene-bucodental/la-higienista-dental-profesion-y-competencias/|Prescribir medicamentos
+Q: ¿Cuál de estas actuaciones NO puede realizar un higienista dental en España?
+= Prescribir medicamentos o administrar anestesia local
+- Aplicar selladores de fosas y fisuras indicados por el dentista
+- Registrar índices de placa y de sangrado
+- Realizar educación sanitaria individual y comunitaria
+X: En España el higienista no puede diagnosticar, establecer el plan de tratamiento, prescribir ni anestesiar. Los selladores, los índices y la educación sanitaria forman parte de sus funciones según el Real Decreto 1594/1994; la anestesia sí la pueden administrar higienistas británicos con formación, lo que puede confundir.
+q: Which of these actions may a dental hygienist NOT carry out in Spain?
+= Prescribe medicines or administer local anaesthesia
+- Place fissure sealants as indicated by the dentist
+- Record plaque and bleeding indices
+- Provide individual and community health education
+x: In Spain the hygienist may not diagnose, set a treatment plan, prescribe or give anaesthesia. Sealants, indices and health education are among their functions under Royal Decree 1594/1994; UK hygienists with training may give local anaesthesia, which can cause confusion.
+
+@boca-higiene|hig|higiene-bucodental/la-higienista-dental-profesion-y-competencias/|Derivación para valorar biopsia
+Q: Durante una cita de higiene, la higienista observa en un fumador de 60 años una mancha blanca en el borde lateral de la lengua que el paciente nota desde hace más de un mes. ¿Qué debe hacer?
+= Registrarla y derivarlo para que se valore una biopsia
+- Pulir la zona y revisarla en la siguiente cita de mantenimiento a los seis meses
+- Indicar un colutorio de clorhexidina durante dos semanas y no derivar
+- Tranquilizarle, porque las manchas blancas en fumadores son siempre benignas
+X: Toda úlcera, mancha blanca o roja o bulto que no cura en 3 semanas debe derivarse para valorar biopsia. Esperar a la siguiente revisión retrasa el diagnóstico de una posible lesión maligna.
+q: During a hygiene appointment, the hygienist notices a white patch on the lateral border of the tongue in a 60-year-old smoker, who says it has been there for over a month. What should she do?
+= Record it and refer him so that a biopsy can be considered
+- Polish the area and review it at the next six-monthly maintenance visit
+- Recommend a chlorhexidine mouthwash for two weeks without referral
+- Reassure him, because white patches in smokers are always benign
+x: Any ulcer, white or red patch or lump that has not healed within 3 weeks must be referred for assessment for biopsy. Waiting until the next check-up delays the diagnosis of a possibly malignant lesion.
+
+@boca-higiene|est|higiene-bucodental/la-higienista-dental-profesion-y-competencias/|Alfred C. Fones
+Q: ¿Con quién se asocia el origen de la profesión de higienista dental?
+= Con Alfred C. Fones, que formó en 1906 a su ayudante Irene Newman y abrió la primera escuela en 1913
+- Con G. V. Black, que creó la figura del higienista al sistematizar la odontología operatoria
+- Con el General Dental Council británico, que reguló la profesión en 1913
+- Con Otto Walkhoff, que formó a higienistas para hacer radiografías dentales
+X: El dentista estadounidense Alfred C. Fones formó a Irene Newman en 1906, acuñó el término dental hygienist y abrió la primera escuela en 1913. G. V. Black es conocido por la odontología operatoria y la amalgama, no por la higiene dental.
+q: Who is associated with the origin of the dental hygienist profession?
+= Alfred C. Fones, who trained his assistant Irene Newman in 1906 and opened the first school in 1913
+- G. V. Black, who created the hygienist role when he systematised operative dentistry
+- The UK General Dental Council, which regulated the profession in 1913
+- Otto Walkhoff, who trained hygienists to take dental radiographs
+x: The American dentist Alfred C. Fones trained Irene Newman in 1906, coined the term dental hygienist and opened the first school in 1913. G. V. Black is known for operative dentistry and amalgam, not for dental hygiene.
+
+@salud-general-urgencias|est|sintomas/hormigueo-o-adormecimiento-del-labio-o-la-barbilla/|barbilla entumecida
+Q: Mujer de 64 años con antecedente de cáncer de mama refiere desde hace tres semanas la barbilla y el labio inferior izquierdo dormidos, sin ningún tratamiento dental reciente. ¿Qué debe sospecharse y cómo actuar?
+= Síndrome de la barbilla entumecida; valoración rápida para descartar metástasis o recaída
+- Parestesia tardía por la anestesia de una revisión dental antigua; esperar
+- Ansiedad con hiperventilación; enseñar técnicas de respiración
+- Prótesis apoyada sobre el agujero mentoniano; ajustar la dentadura y no estudiar más
+X: Un adormecimiento sin causa dental en una persona con antecedente de cáncer puede ser el primer signo de una recaída (síndrome de la barbilla entumecida) y requiere estudio preferente o por vía rápida. La ansiedad con hiperventilación da hormigueo alrededor de la boca de ambos lados, no un territorio mentoniano unilateral.
+q: A 64-year-old woman with a history of breast cancer reports three weeks of numbness of the left chin and lower lip, with no recent dental treatment. What should be suspected and how should it be managed?
+= Numb chin syndrome; prompt assessment to rule out metastasis or relapse
+- Delayed paraesthesia from the anaesthetic at an old dental check-up; wait
+- Anxiety with hyperventilation; teach breathing techniques
+- A denture resting on the mental foramen; adjust it and investigate no further
+x: Numbness without a dental cause in someone with a history of cancer may be the first sign of relapse (numb chin syndrome) and needs urgent or fast-track assessment. Anxiety with hyperventilation causes bilateral tingling around the mouth, not a one-sided mental nerve territory.
+
+@salud-general-urgencias|est|sintomas/hormigueo-o-adormecimiento-del-labio-o-la-barbilla/|retirar el implante o el material
+Q: Hombre de 55 años al que esta mañana se le colocó un implante en un premolar inferior; al pasar la anestesia nota el labio dormido y quemazón. ¿Qué es lo más recomendable?
+= Avisar ese mismo día para valorar retirar el implante cuanto antes, idealmente en las primeras 24-30 horas
+- Esperar tres meses antes de reevaluar, como en las lesiones tras extraer un cordal
+- Tomar suplementos vitamínicos para acelerar la recuperación del nervio
+- Aplicar calor local intenso sobre el labio para estimular la sensibilidad
+X: En las lesiones por implante o material de endodoncia el tiempo importa: se recomienda retirarlos lo antes posible, idealmente en las primeras 24-30 horas. El plazo de 3 meses se refiere a las lesiones tras extraer un cordal, y los suplementos no han demostrado acelerar la recuperación.
+q: A 55-year-old man had an implant placed in a lower premolar site this morning; as the anaesthetic wears off he notices a numb lip and a burning sensation. What is most advisable?
+= Contact the dentist that same day so that removal of the implant can be considered as soon as possible, ideally within 24-30 hours
+- Wait three months before reassessment, as for injuries after wisdom tooth removal
+- Take vitamin supplements to speed up nerve recovery
+- Apply intense heat to the lip to stimulate sensation
+x: In injuries caused by an implant or endodontic material time matters: removal as soon as possible, ideally within the first 24-30 hours, is recommended. The 3-month window applies to injuries after third molar extraction, and supplements have not been shown to speed recovery.
+
+@caries-pulpa|est|enfermedades/periodontitis-apical/|solo el estudio histológico lo hace
+Q: En una periodontitis apical, ¿qué permite distinguir si la lesión es un granuloma, un absceso o un quiste radicular?
+= Solo el estudio histológico
+- El tamaño de la imagen radiolúcida en la radiografía periapical
+- La respuesta a las pruebas de vitalidad pulpar
+- El índice periapical (PAI) de Ørstavik
+X: La ficha insiste en que la radiografía no permite distinguir granuloma, absceso y quiste: solo la histología lo hace. El PAI gradúa la imagen radiográfica de 1 a 5, pero no identifica el tipo histológico.
+q: In apical periodontitis, what allows one to tell whether the lesion is a granuloma, an abscess or a radicular cyst?
+= Only histological examination
+- The size of the radiolucency on the periapical radiograph
+- The response to pulp sensibility tests
+- Ørstavik's periapical index (PAI)
+x: The article stresses that the radiograph cannot distinguish granuloma, abscess and cyst: only histology can. The PAI grades the radiographic appearance from 1 to 5 but does not identify the histological type.
+
+@caries-pulpa|est|enfermedades/periodontitis-apical/|confirmar que la pulpa está necrótica
+Q: Mujer de 48 años con una imagen radiolúcida en el ápice de un incisivo inferior sin caries ni restauraciones, que responde con normalidad al frío y a la prueba eléctrica. ¿Qué actitud es correcta?
+= No hacer endodoncia: antes de tratar hay que confirmar que la pulpa está necrótica
+- Hacer la endodoncia cuanto antes porque toda sombra apical es periodontitis apical
+- Pautar antibiótico y repetir la radiografía en una semana
+- Extraer el diente para evitar que la lesión crezca
+X: Tratar con endodoncia un diente vital porque «tiene una sombra» es un error clásico; un diente vital con imagen apical obliga a pensar en otras causas, como la displasia cementoósea periapical, frecuente en incisivos inferiores de mujeres de mediana edad. Los antibióticos no tienen papel aquí.
+q: A 48-year-old woman has a periapical radiolucency on a lower incisor with no caries or restorations, which responds normally to cold and electric testing. What is the correct approach?
+= Do not perform root canal treatment: necrosis of the pulp must be confirmed before treating
+- Perform root canal treatment promptly because every apical shadow is apical periodontitis
+- Prescribe an antibiotic and repeat the radiograph in a week
+- Extract the tooth to stop the lesion from growing
+x: Root-treating a vital tooth because it "has a shadow" is a classic mistake; a vital tooth with an apical image points to other causes, such as periapical cemento-osseous dysplasia, common in the lower incisors of middle-aged women. Antibiotics have no role here.
+
+@caries-pulpa|est|enfermedades/periodontitis-apical/|hasta 4 años
+Q: Tras la endodoncia de un diente con periodontitis apical, ¿qué seguimiento recomienda la Sociedad Europea de Endodoncia?
+= Revisión clínica y radiográfica al año y, si la lesión ha disminuido sin desaparecer, vigilar hasta 4 años
+- Radiografía a la semana; si la lesión persiste, extracción
+- Ninguna revisión si el diente no duele
+- Tomografía de haz cónico cada tres meses durante el primer año
+X: El hueso tarda en regenerarse, por eso la ESE recomienda control al año y, si la lesión está en curación, hasta 4 años. Que el diente no duela no garantiza la curación, ya que la forma crónica es asintomática.
+q: After root canal treatment of a tooth with apical periodontitis, what follow-up does the European Society of Endodontology recommend?
+= Clinical and radiographic review at one year and, if the lesion has shrunk without disappearing, monitoring for up to 4 years
+- A radiograph after one week; if the lesion persists, extraction
+- No review if the tooth is not painful
+- Cone beam CT every three months during the first year
+x: Bone takes time to heal, so the ESE recommends review at one year and, if the lesion is healing, up to 4 years. An absence of pain does not guarantee healing, because the chronic form is asymptomatic.
+
+@mucosa-cancer|est|enfermedades/candidiasis-oral/|apenas se absorbe
+Q: Varón de 76 años anticoagulado con warfarina presenta un muguet leve tras un ciclo de antibiótico. ¿Qué antifúngico tópico es preferible?
+= Nistatina en suspensión, porque apenas se absorbe y no tiene esa interacción
+- Miconazol en gel oral, porque al ser tópico no pasa a la sangre
+- Fluconazol oral, porque no interacciona con los anticoagulantes
+- Miconazol en comprimido mucoadhesivo, que evita la interacción del gel
+X: El miconazol, incluso en gel oral, se absorbe y potencia mucho el efecto de la warfarina, con riesgo de hemorragias graves; el fluconazol también interacciona con los antivitamina K. La nistatina apenas se absorbe y no tiene estas interacciones.
+q: A 76-year-old man taking warfarin develops mild thrush after a course of antibiotics. Which topical antifungal is preferable?
+= Nystatin suspension, because it is barely absorbed and lacks that interaction
+- Miconazole oral gel, because being topical it does not reach the bloodstream
+- Oral fluconazole, because it does not interact with anticoagulants
+- Miconazole mucoadhesive tablet, which avoids the interaction seen with the gel
+x: Miconazole, even as an oral gel, is absorbed and greatly potentiates warfarin, with a risk of serious bleeding; fluconazole also interacts with vitamin K antagonists. Nystatin is barely absorbed and has none of these interactions.
+
+@mucosa-cancer|hig|enfermedades/candidiasis-oral/|enjuagarse la boca con agua y escupir
+Q: Un chico de 19 años con asma que usa corticoide inhalado presenta placas blancas que se desprenden en el paladar. ¿Qué consejo preventivo debe darle la higienista?
+= Enjuagarse la boca con agua y escupir después de cada uso del inhalador
+- Dejar de usar el inhalador hasta que desaparezcan las placas
+- Usar a diario un colutorio con alcohol para eliminar los hongos
+- Cepillarse los dientes justo antes de usar el inhalador y no después
+X: Para prevenir la candidiasis por corticoides inhalados hay que enjuagarse con agua y escupir tras cada uso y emplear cámara espaciadora si está indicada. Suspender el inhalador por cuenta propia es peligroso, y los colutorios con alcohol no son tratamiento e irritan la mucosa.
+q: A 19-year-old with asthma who uses an inhaled corticosteroid has white plaques on the palate that wipe off. What preventive advice should the hygienist give?
+= Rinse the mouth with water and spit out after each use of the inhaler
+- Stop using the inhaler until the plaques have gone
+- Use an alcohol-based mouthwash every day to kill the fungi
+- Brush the teeth just before using the inhaler rather than afterwards
+x: To prevent candidiasis from inhaled corticosteroids, patients should rinse with water and spit after each use and use a spacer if indicated. Stopping the inhaler on one's own is dangerous, and alcohol mouthwashes are not a treatment and irritate the mucosa.
+
+@mucosa-cancer|hig|enfermedades/candidiasis-oral/|retirarla por la noche
+Q: Mujer de 80 años portadora de dentadura completa superior, con enrojecimiento asintomático del paladar bajo la prótesis, que duerme con ella puesta. ¿Qué medida es clave para evitar que la estomatitis protésica recidive?
+= Retirar la prótesis por la noche y cepillarla y desinfectarla a diario
+- Aplicar un antifúngico en la mucosa sin necesidad de tratar la dentadura
+- Llevar la prótesis también de noche para que el paladar no se irrite
+- Enjuagar la prótesis solo con agua una vez por semana
+X: Sin tratar la dentadura, la estomatitis protésica casi siempre recidiva: hay que retirarla por la noche, cepillarla a diario, desinfectarla y revisar su ajuste. El antifúngico solo sobre la mucosa deja intacta la biopelícula de la resina porosa.
+q: An 80-year-old woman with an upper complete denture has painless redness of the palate under the denture and sleeps wearing it. Which measure is key to prevent denture stomatitis from recurring?
+= Remove the denture at night and brush and disinfect it daily
+- Apply an antifungal to the mucosa with no need to treat the denture
+- Also wear the denture at night so that the palate is not irritated
+- Rinse the denture with water only once a week
+x: If the denture is not treated, denture stomatitis almost always recurs: it must be removed at night, brushed daily, disinfected and checked for fit. An antifungal applied only to the mucosa leaves the biofilm on the porous resin untouched.
+
+@mucosa-cancer|est|enfermedades/tumores-de-las-glandulas-salivales/|la mayoría son malignos
+Q: ¿Cómo varía la probabilidad de malignidad de un tumor salival según la glándula en la que asienta?
+= Cuanto más pequeña es la glándula, más probable es que sea maligno: en sublingual y glándulas menores la mayoría lo son
+- Es igual en todas las glándulas, alrededor de la mitad de los casos
+- Es máxima en la parótida, donde la mayoría de los tumores son carcinomas
+- Las glándulas menores del paladar solo desarrollan tumores benignos
+X: En la parótida alrededor del 75-80 % de los tumores son benignos, en la submandibular aproximadamente la mitad, y en la sublingual y las glándulas menores la mayoría son malignos. Aunque la parótida concentra la mayoría de los tumores, la mayor parte son benignos.
+q: How does the likelihood of malignancy of a salivary tumour vary according to the gland involved?
+= The smaller the gland, the more likely the tumour is malignant: most in the sublingual and minor glands are
+- It is the same in all glands, about half of cases
+- It is highest in the parotid, where most tumours are carcinomas
+- Minor glands of the palate only develop benign tumours
+x: In the parotid around 75-80 % of tumours are benign, in the submandibular gland about half, and in the sublingual and minor glands most are malignant. Although the parotid hosts most tumours, the majority there are benign.
+
+@mucosa-cancer|est|enfermedades/tumores-de-las-glandulas-salivales/|sospecha de cáncer
+Q: Hombre de 63 años con un bulto parotídeo de años de evolución que en el último mes ha crecido deprisa, duele y se acompaña de incapacidad para cerrar el ojo del mismo lado. ¿Cuál es la actitud correcta?
+= Derivación urgente a cirugía oral y maxilofacial u otorrinolaringología por sospecha de cáncer
+- Antibiótico y revisión en tres semanas, porque probablemente es una parotiditis
+- Biopsia abierta con bisturí en la consulta para acelerar el diagnóstico
+- Vigilancia con ecografía anual, como en el tumor de Warthin
+X: Dolor, crecimiento rápido y parálisis facial sugieren malignidad y obligan a derivar con carácter urgente. Ante un bulto parotídeo no se hace biopsia abierta, porque puede dañar el nervio facial y sembrar células tumorales.
+q: A 63-year-old man has had a parotid lump for years which in the last month has grown quickly, become painful and is accompanied by inability to close the eye on the same side. What is the correct management?
+= Urgent referral to oral and maxillofacial surgery or ENT for suspected cancer
+- Antibiotics and review in three weeks, as it is probably parotitis
+- Open surgical biopsy in the clinic to speed up diagnosis
+- Annual ultrasound surveillance, as for a Warthin tumour
+x: Pain, rapid growth and facial palsy suggest malignancy and require urgent referral. An open biopsy is not performed on a parotid lump because it may damage the facial nerve and seed tumour cells.
+
+@cirugia-atm|est|enfermedades/deformidades-dentofaciales/|contacto prematuro
+Q: ¿Qué caracteriza a la pseudoclase III frente a una clase III esquelética verdadera?
+= Una mordida cruzada anterior por un contacto prematuro que desvía la mandíbula hacia delante
+- Una mandíbula de tamaño excesivo por herencia familiar
+- Una hipoplasia maxilar visible en la cefalometría
+- Un prognatismo que aparece en la edad adulta con manos y pies grandes
+X: En la pseudoclase III la mordida cruzada anterior se debe a un contacto prematuro que desvía la mandíbula; en relación céntrica los incisivos encajan borde a borde. El prognatismo de aparición adulta con manos y pies grandes orienta a acromegalia.
+q: What characterises a pseudo-Class III compared with a true skeletal Class III?
+= An anterior crossbite caused by a premature contact that shifts the mandible forward
+- An excessively large mandible due to family inheritance
+- Maxillary hypoplasia visible on cephalometry
+- Prognathism appearing in adulthood with large hands and feet
+x: In pseudo-Class III the anterior crossbite is due to a premature contact that deviates the mandible; in centric relation the incisors meet edge to edge. Prognathism appearing in adulthood with large hands and feet points to acromegaly.
+
+@cirugia-atm|est|enfermedades/deformidades-dentofaciales/|Prognatismo de aparición en la edad adulta
+Q: Varón de 47 años nota que en los últimos años la mordida ha cambiado, la mandíbula se ha adelantado, los dientes se han separado y le aprietan los anillos y los zapatos. ¿Qué diagnóstico debe descartarse primero?
+= Acromegalia; derivar al médico de familia y a endocrinología
+- Pseudoclase III por contacto prematuro; ajustar la oclusión
+- Clase III genética; iniciar directamente alineadores
+- Hábito de respiración oral; derivar a otorrinolaringología
+X: Un prognatismo de aparición adulta con manos y pies grandes y separación de los dientes obliga a pensar en acromegalia y a derivar al médico de familia y a endocrinología. Iniciar alineadores sin un diagnóstico que descarte un problema óseo es un error que la ficha desaconseja.
+q: A 47-year-old man notices that over recent years his bite has changed, his lower jaw has moved forward, gaps have appeared between his teeth and his rings and shoes feel tight. Which diagnosis must be ruled out first?
+= Acromegaly; refer to the GP and to endocrinology
+- Pseudo-Class III from a premature contact; adjust the occlusion
+- Genetic Class III; start clear aligners straight away
+- Mouth-breathing habit; refer to ENT
+x: Adult-onset prognathism with large hands and feet and spacing of the teeth should raise suspicion of acromegaly and prompt referral to the GP and endocrinology. Starting aligners without a diagnosis that excludes a skeletal problem is a mistake the article warns against.
+
+@ortodoncia-infantil|est|enfermedades/erupcion-dental-sintomas-y-mitos/|tiene otra causa que hay que buscar
+Q: Lactante de 9 meses al que le está saliendo un incisivo; los padres refieren fiebre de 39 °C desde ayer y la atribuyen a los dientes. ¿Cuál es la interpretación correcta?
+= La erupción puede subir unas décimas, pero una fiebre de 38 °C o más tiene otra causa que hay que buscar
+- La fiebre alta es típica de la erupción de los incisivos y no requiere valoración
+- La fiebre se debe a la inflamación de la encía y cede con un gel de benzocaína
+- La fiebre alta solo es preocupante si dura más de una semana durante la erupción
+X: Los estudios no han encontrado asociación entre la erupción y la fiebre alta; atribuirla a los dientes puede retrasar el diagnóstico de una otitis, una infección urinaria o incluso una meningitis. Los geles de benzocaína deben evitarse por el riesgo de metahemoglobinemia.
+q: A 9-month-old infant is cutting an incisor; the parents report a temperature of 39 °C since yesterday and blame the teeth. What is the correct interpretation?
+= Teething may raise the temperature slightly, but a fever of 38 °C or more has another cause that must be sought
+- High fever is typical of incisor eruption and needs no assessment
+- The fever is due to gum inflammation and settles with a benzocaine gel
+- High fever is only worrying during teething if it lasts more than a week
+x: Studies have found no association between teething and high fever; blaming the teeth may delay the diagnosis of otitis, a urinary infection or even meningitis. Benzocaine gels should be avoided because of the risk of methaemoglobinaemia.
+
+@ortodoncia-infantil|est|enfermedades/erupcion-dental-sintomas-y-mitos/|se resuelve solo cuando el diente rompe la encía
+Q: Niño de 11 meses con un abultamiento azulado y blando en la encía, justo donde va a salir un incisivo, sin fiebre ni otras molestias. ¿Cuál es la actitud habitual?
+= Tranquilizar: es un quiste de erupción que casi siempre se resuelve solo al salir el diente
+- Pinchar el abultamiento en casa para que el diente salga antes
+- Derivar urgentemente porque sugiere un tumor maligno de la encía
+- Pautar antibiótico por sospecha de absceso dental
+X: El quiste o hematoma de erupción es un abultamiento azulado y blando por acumulación de líquido o sangre en el saco del diente y casi siempre se resuelve cuando el diente rompe la encía. Solo se deriva de forma preferente si es grande, doloroso o sangra mucho.
+q: An 11-month-old boy has a soft bluish swelling on the gum exactly where an incisor is about to erupt, with no fever or other symptoms. What is the usual approach?
+= Reassure: it is an eruption cyst that almost always resolves on its own when the tooth emerges
+- Puncture the swelling at home so that the tooth comes through sooner
+- Refer urgently because it suggests a malignant gum tumour
+- Prescribe antibiotics for a suspected dental abscess
+x: An eruption cyst or haematoma is a soft bluish swelling caused by fluid or blood collecting in the sac around the tooth, and it almost always resolves when the tooth breaks through the gum. It is only referred (non-urgently) if it is large, painful or bleeds a lot.
+
+@ortodoncia-infantil|hig|enfermedades/erupcion-dental-sintomas-y-mitos/|pasta de 1.000 ppm de flúor
+Q: Aprovechando la erupción del primer diente, ¿qué recomendación de higiene oral es la correcta?
+= Cepillar desde el primer diente dos veces al día con pasta de 1.000 ppm de flúor
+- Esperar a que salgan todos los dientes de leche para empezar a cepillar
+- Limpiar solo con una gasa húmeda y sin pasta hasta los 3 años
+- Usar pasta sin flúor hasta que salgan los molares permanentes
+X: La erupción es el momento de empezar a prevenir la caries: cepillado desde el primer diente dos veces al día con pasta de 1.000 ppm de flúor, sin mojar el chupete en azúcar ni dormir al bebé con biberones azucarados. Retrasar el cepillado o evitar el flúor deja los dientes recién salidos sin protección.
+q: Taking advantage of the eruption of the first tooth, which oral hygiene recommendation is correct?
+= Brush twice a day from the first tooth with 1,000 ppm fluoride toothpaste
+- Wait until all the primary teeth have erupted before starting to brush
+- Clean only with a damp gauze and no toothpaste until age 3
+- Use fluoride-free toothpaste until the permanent molars erupt
+x: Eruption is the time to start preventing caries: brushing twice a day from the first tooth with 1,000 ppm fluoride toothpaste, not dipping the dummy in sugar and not putting the baby to sleep with sugary bottles. Delaying brushing or avoiding fluoride leaves newly erupted teeth unprotected.
+
+@cirugia-atm|est|enfermedades/dolor-dental-que-no-viene-del-diente/|aparece con el esfuerzo
+Q: Hombre de 61 años, fumador y diabético, consulta por dolor en las muelas inferiores izquierdas que aparece al subir cuestas y cede al pararse; la exploración dental y las radiografías son normales. ¿Qué es lo más adecuado?
+= Sospechar origen cardiaco y hacer una valoración urgente, con ECG; 112 si hay opresión torácica o disnea
+- Hacer la endodoncia del molar más sospechoso para descartar pulpitis
+- Pautar antibiótico por posible infección dental oculta
+- Indicar una férula de descarga por probable bruxismo
+X: Un dolor mandibular o en muelas inferiores que aparece con el esfuerzo y cede en reposo, con factores de riesgo cardiovascular, orienta a angina y requiere valoración urgente. Tratar dientes sanos «para probar» no está indicado y puede añadir una lesión nerviosa.
+q: A 61-year-old man who smokes and has diabetes complains of pain in his lower left molars that comes on when walking uphill and eases when he stops; dental examination and radiographs are normal. What is most appropriate?
+= Suspect a cardiac origin and arrange urgent assessment, including an ECG; call 112 if there is chest tightness or breathlessness
+- Root-treat the most suspicious molar to rule out pulpitis
+- Prescribe an antibiotic for a possible hidden dental infection
+- Provide an occlusal splint for probable bruxism
+x: Jaw or lower molar pain that appears on exertion and settles at rest, in someone with cardiovascular risk factors, points to angina and needs urgent assessment. Treating healthy teeth "to see if it helps" is not indicated and may add a nerve injury.
+
+@cirugia-atm|est|enfermedades/dolor-dental-que-no-viene-del-diente/|claudicación mandibular
+Q: Mujer de 74 años refiere dolor en las muelas al masticar que la obliga a parar, una cefalea nueva y visión borrosa en los últimos días. ¿Qué sospecha diagnóstica exige actuar el mismo día?
+= Arteritis de células gigantes, por el riesgo de pérdida de visión
+- Neuralgia del trigémino, por las descargas al masticar
+- Dolor miofascial masticatorio, por la sobrecarga de los maseteros
+- Sinusitis maxilar aguda, por el dolor en varias muelas
+X: En mayores de 50 años, la claudicación mandibular con cefalea nueva y alteraciones visuales sugiere arteritis de células gigantes; se piden VSG y PCR y se deriva a urgencias el mismo día, porque necesita corticoides urgentes. La neuralgia del trigémino produce descargas de segundos, no un dolor que obliga a dejar de masticar.
+q: A 74-year-old woman reports pain in her molars when chewing that forces her to stop, a new headache and blurred vision over the last few days. Which suspected diagnosis requires action the same day?
+= Giant cell arteritis, because of the risk of visual loss
+- Trigeminal neuralgia, because of electric shocks on chewing
+- Masticatory myofascial pain, from overloaded masseter muscles
+- Acute maxillary sinusitis, because several molars hurt
+x: In people over 50, jaw claudication with a new headache and visual disturbance suggests giant cell arteritis; ESR and CRP are requested and same-day emergency referral is made because urgent corticosteroids are needed. Trigeminal neuralgia causes shocks lasting seconds, not pain that forces the person to stop chewing.
+
+@salud-general-urgencias|est|boca-y-salud-general/farmacos-que-afectan-a-la-boca/|Fenitoína, ciclosporina, antagonistas del calcio
+Q: ¿Qué grupo de fármacos se asocia con más frecuencia al agrandamiento gingival?
+= Fenitoína, ciclosporina y antagonistas del calcio como nifedipino o amlodipino
+- Metronidazol, claritromicina y terbinafina
+- Bifosfonatos, denosumab y antiangiogénicos
+- Clozapina, pilocarpina e inhibidores de la colinesterasa
+X: El crecimiento de las encías se asocia sobre todo a fenitoína, ciclosporina y antagonistas del calcio, y la placa lo agrava. Metronidazol, claritromicina y terbinafina alteran el gusto, y los antirresortivos se relacionan con la osteonecrosis.
+q: Which group of drugs is most often associated with gingival enlargement?
+= Phenytoin, ciclosporin and calcium channel blockers such as nifedipine or amlodipine
+- Metronidazole, clarithromycin and terbinafine
+- Bisphosphonates, denosumab and anti-angiogenic agents
+- Clozapine, pilocarpine and cholinesterase inhibitors
+x: Gingival overgrowth is mainly associated with phenytoin, ciclosporin and calcium channel blockers, and plaque makes it worse. Metronidazole, clarithromycin and terbinafine alter taste, and antiresorptives are linked to osteonecrosis.
+
+@salud-general-urgencias|hig|boca-y-salud-general/farmacos-que-afectan-a-la-boca/|reforzar el flúor
+Q: Hombre de 82 años polimedicado (antidepresivo, diurético y antimuscarínico urinario) con boca seca y varias caries de raíz. Además de que el médico revise la medicación, ¿qué medida preventiva corresponde en la cita de higiene?
+= Reforzar el flúor (barniz o dentífrico de alta concentración si lo indica el dentista) y recomendar chicles sin azúcar
+- Recomendar caramelos con azúcar para estimular la saliva
+- Indicar que suspenda por su cuenta el antidepresivo
+- Pautar colutorios con alcohol para compensar la falta de saliva
+X: La boca seca multiplica la caries radicular; ayudan beber agua a sorbos, chicles o caramelos sin azúcar, sustitutos de saliva y reforzar el flúor. Ningún fármaco debe suspenderse sin hablar con quien lo recetó, y los caramelos con azúcar aumentan la caries.
+q: An 82-year-old man on multiple medicines (an antidepressant, a diuretic and a urinary antimuscarinic) has a dry mouth and several root caries lesions. Besides the doctor reviewing his medication, which preventive measure belongs in the hygiene appointment?
+= Boost fluoride (varnish, or high-concentration toothpaste if the dentist prescribes it) and recommend sugar-free chewing gum
+- Recommend sugary sweets to stimulate saliva
+- Tell him to stop the antidepressant on his own
+- Prescribe alcohol-based mouthwashes to make up for the lack of saliva
+x: Dry mouth multiplies root caries; sipping water, sugar-free gum or sweets, saliva substitutes and extra fluoride all help. No medicine should be stopped without speaking to the prescriber, and sugary sweets increase caries.
+
+@salud-general-urgencias|est|boca-y-salud-general/farmacos-que-afectan-a-la-boca/|posible angioedema o anafilaxia
+Q: Mujer de 66 años en tratamiento con un IECA desde hace años presenta de forma brusca hinchazón de la lengua y los labios con dificultad para hablar y respirar. ¿Qué debe hacerse?
+= Llamar al 112: es un posible angioedema, que puede aparecer tras años de tratamiento
+- Pedir cita con el dentista porque es una reacción liquenoide
+- Esperar 48 horas, porque el angioedema por IECA solo aparece al empezar el fármaco
+- Suspender el IECA y acudir al médico de familia en una semana
+X: Los IECA pueden causar angioedema incluso tras años de tratamiento; la hinchazón brusca de lengua o garganta con dificultad para respirar es una urgencia (112). Creer que solo ocurre al iniciar el fármaco es el error más tentador.
+q: A 66-year-old woman who has taken an ACE inhibitor for years suddenly develops swelling of the tongue and lips with difficulty speaking and breathing. What should be done?
+= Call 112: this is possible angio-oedema, which can appear after years of treatment
+- Book a dental appointment because it is a lichenoid reaction
+- Wait 48 hours, because ACE-inhibitor angio-oedema only appears when the drug is started
+- Stop the ACE inhibitor and see the GP in a week
+x: ACE inhibitors can cause angio-oedema even after years of treatment; sudden swelling of the tongue or throat with difficulty breathing is an emergency (112). Believing that it only occurs when the drug is started is the most tempting error.
+
+@salud-general-urgencias|est|urgencias/traumatismo-facial-fracturas/|siente inclinado hacia delante
+Q: Joven de 22 años consciente, sin dolor de cuello, que sangra por la boca tras un puñetazo y tiene la mandíbula móvil por los dos lados. ¿En qué postura conviene colocarlo mientras llega a urgencias?
+= Sentado e inclinado hacia delante, para que la sangre y la saliva salgan
+- Tumbado boca arriba con la cabeza hacia atrás
+- Tumbado boca arriba con las piernas elevadas
+- De pie con la cabeza echada hacia atrás para frenar el sangrado
+X: Si está consciente y sin sospecha de lesión cervical, debe sentarse inclinado hacia delante para que la sangre y la saliva no vayan a la garganta. Una mandíbula rota por los dos lados puede dejar que la lengua caiga hacia atrás al tumbarse boca arriba.
+q: A conscious 22-year-old with no neck pain is bleeding from the mouth after a punch and his mandible is mobile on both sides. In what position should he be placed while getting to the emergency department?
+= Sitting up and leaning forward, so that blood and saliva drain out
+- Lying on his back with the head tilted back
+- Lying on his back with the legs raised
+- Standing with the head tilted back to stop the bleeding
+x: If he is conscious and there is no suspicion of neck injury, he should sit leaning forward so that blood and saliva do not run into the throat. A mandible broken on both sides can allow the tongue to fall back when lying supine.
+
+@salud-general-urgencias|est|urgencias/traumatismo-facial-fracturas/|músculo atrapado en un niño
+Q: Niño de 9 años recibe un balonazo en el ojo; apenas tiene hematoma, pero presenta náuseas, bradicardia y no puede mirar hacia arriba. ¿Qué indica este cuadro?
+= Fractura del suelo de la órbita con músculo atrapado, una urgencia quirúrgica
+- Contusión leve sin fractura, que se trata con frío en casa
+- Fractura nasal aislada, que se recoloca en unos días
+- Luxación de la articulación temporomandibular
+X: En un niño, una fractura del suelo de la órbita puede atrapar un músculo aunque casi no haya hematoma; las náuseas, la bradicardia y la imposibilidad de mirar hacia arriba la convierten en una urgencia quirúrgica. Que el aspecto externo sea leve no descarta la gravedad.
+q: A 9-year-old boy is hit in the eye by a ball; there is hardly any bruising, but he has nausea, bradycardia and cannot look upwards. What does this picture indicate?
+= An orbital floor fracture with an entrapped muscle, a surgical emergency
+- A mild contusion without fracture, treated with cold compresses at home
+- An isolated nasal fracture, reduced a few days later
+- Dislocation of the temporomandibular joint
+x: In a child, an orbital floor fracture can trap a muscle even with very little bruising; nausea, bradycardia and inability to look upwards make it a surgical emergency. A mild external appearance does not rule out severity.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ecografia-de-glandulas-salivales-y-cuello/|lóbulo profundo de la parótida
+Q: ¿Cuál es una limitación de la ecografía de glándulas salivales y cuello?
+= No ve bien el lóbulo profundo de la parótida ni el espacio parafaríngeo
+- Usa una dosis de radiación que impide repetirla en niños
+- No distingue entre lesiones sólidas y quísticas
+- No permite guiar una punción-aspiración con aguja fina
+X: La ecografía tiene zonas ciegas: el lóbulo profundo de la parótida, el espacio parafaríngeo, la base del cráneo y el hueso; para la extensión tumoral se necesitan TAC o RM. No usa radiación, distingue bien sólido de quístico y sirve para guiar la punción.
+q: What is a limitation of ultrasound of the salivary glands and neck?
+= It does not show the deep lobe of the parotid or the parapharyngeal space well
+- It uses a radiation dose that prevents repeating it in children
+- It cannot distinguish solid from cystic lesions
+- It cannot be used to guide fine-needle aspiration
+x: Ultrasound has blind spots: the deep lobe of the parotid, the parapharyngeal space, the skull base and bone; CT or MRI are needed for tumour extent. It uses no radiation, distinguishes solid from cystic well and can guide aspiration.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ecografia-de-glandulas-salivales-y-cuello/|sombra acústica
+Q: En la ecografía de una glándula submandibular se ve una imagen brillante con sombra acústica dentro del conducto, que está dilatado por detrás. ¿Qué sugiere este hallazgo?
+= Un cálculo salival
+- Un adenoma pleomorfo
+- Un ganglio reactivo con hilio graso
+- Un absceso glandular
+X: Una imagen brillante con sombra acústica en un conducto, con dilatación por detrás, es la imagen típica del cálculo salival. El adenoma pleomorfo suele verse como un nódulo sólido bien delimitado dentro de la glándula, sin sombra acústica.
+q: Ultrasound of a submandibular gland shows a bright echo with acoustic shadowing inside the duct, which is dilated behind it. What does this finding suggest?
+= A salivary stone
+- A pleomorphic adenoma
+- A reactive lymph node with a fatty hilum
+- A glandular abscess
+x: A bright echo with acoustic shadowing in a duct, with dilatation behind it, is the typical appearance of a salivary stone. A pleomorphic adenoma usually appears as a well-defined solid nodule within the gland, without acoustic shadowing.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ecografia-de-glandulas-salivales-y-cuello/|No pedir TAC como primera prueba
+Q: Una niña de 6 años tiene episodios repetidos de hinchazón de la parótida. ¿Qué prueba de imagen conviene pedir primero?
+= Ecografía, porque suele bastar y no irradia
+- TAC con contraste, por ser la más completa
+- Sialografía convencional con contraste
+- Ortopantomografía, que muestra bien las glándulas
+X: La ficha advierte que no se pida TAC como primera prueba en un niño con parotiditis: la ecografía suele bastar, muestra el patrón típico de la parotiditis recurrente y descarta cálculos o tumores sin radiación. La ortopantomografía no sirve para estudiar las glándulas salivales.
+q: A 6-year-old girl has repeated episodes of parotid swelling. Which imaging test should be requested first?
+= Ultrasound, because it is usually sufficient and involves no radiation
+- Contrast-enhanced CT, as it is the most complete
+- Conventional contrast sialography
+- Panoramic radiograph, which shows the glands well
+x: The article warns against requesting CT as the first test in a child with parotitis: ultrasound is usually sufficient, shows the typical pattern of recurrent parotitis and rules out stones or tumours without radiation. A panoramic radiograph is not useful for studying the salivary glands.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-apical/|3 mm del ápice
+Q: En la microcirugía endodóntica moderna, ¿cuánto se reseca habitualmente del extremo de la raíz?
+= Unos 3 mm, la zona donde se concentran la mayoría de las ramificaciones
+- Aproximadamente la mitad de la raíz, para eliminar todo el conducto infectado
+- Solo el tejido inflamado, sin cortar la raíz
+- Unos 10 mm, con un corte muy inclinado
+X: Se resecan unos 3 mm del ápice porque ahí se concentran la mayoría de las ramificaciones, y se prepara una cavidad retrógrada de unos 3 mm con ultrasonidos. El corte muy inclinado era propio de la apicectomía tradicional, con peores resultados.
+q: In modern endodontic microsurgery, how much of the root end is usually resected?
+= About 3 mm, the zone where most ramifications are concentrated
+- About half of the root, to remove the whole infected canal
+- Only the inflamed tissue, without cutting the root
+- About 10 mm, with a steeply bevelled cut
+x: About 3 mm of the apex is resected because that is where most ramifications lie, and a root-end cavity of about 3 mm is prepared with ultrasonic tips. A steep bevel belonged to traditional apicectomy, which had poorer results.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-apical/|Fractura vertical de la raíz
+Q: ¿En cuál de estas situaciones NO está indicada la cirugía apical?
+= Fractura vertical de la raíz
+- Periodontitis apical persistente tras un retratamiento correcto
+- Instrumento fracturado imposible de superar por el conducto
+- Material extruido fuera de la raíz que mantiene la inflamación
+X: La fractura vertical de la raíz o una fisura que llega a ella contraindica la cirugía apical. Las demás situaciones son indicaciones recogidas en la ficha.
+q: In which of these situations is apical surgery NOT indicated?
+= Vertical root fracture
+- Persistent apical periodontitis after a correct retreatment
+- A fractured instrument that cannot be bypassed through the canal
+- Material extruded beyond the root that sustains inflammation
+x: A vertical root fracture or a crack extending into the root contraindicates apical surgery. The other situations are indications listed in the article.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-apical/|Perno, corona o puente
+Q: Mujer de 52 años con un incisivo superior endodonciado de forma correcta, con perno y corona recientes, que mantiene una lesión apical persistente. Retirar el perno supone un riesgo alto de fractura. ¿Qué opción es más adecuada?
+= Cirugía apical con técnica microquirúrgica
+- Antibiótico de larga duración hasta que cure la lesión
+- Extracción inmediata y colocación de un implante
+- Retratamiento obligatorio, retirando el perno a cualquier coste
+X: La cirugía apical está indicada cuando hay un perno, una corona o un puente cuya retirada supone un riesgo alto de fractura, sobre todo con una endodoncia previa correcta. El retratamiento es preferible cuando la endodoncia es deficiente y el conducto es accesible, que no es el caso.
+q: A 52-year-old woman has an upper incisor with an adequate root filling, a recent post and crown and a persistent apical lesion. Removing the post carries a high risk of fracture. Which option is most appropriate?
+= Apical surgery using a microsurgical technique
+- A long course of antibiotics until the lesion heals
+- Immediate extraction and placement of an implant
+- Mandatory retreatment, removing the post at any cost
+x: Apical surgery is indicated when a post, crown or bridge carries a high risk of fracture on removal, especially when the previous root treatment is adequate. Retreatment is preferable when the root filling is deficient and the canal is accessible, which is not the case here.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/sobredentaduras-sobre-implantes/|primera opción
+Q: ¿Qué establecieron los consensos de McGill (2002) y York (2009) sobre la mandíbula desdentada?
+= Que la sobredentadura sobre dos implantes debería ser la primera opción de tratamiento
+- Que todo desdentado debe recibir una prótesis fija sobre seis implantes
+- Que un único implante es el estándar en la mandíbula
+- Que la dentadura convencional ofrece la misma satisfacción que la sobredentadura
+X: Ambos consensos consideran la sobredentadura sobre dos implantes la primera opción para la mandíbula desdentada cuando la salud, el hueso, la persona y el coste lo permiten. Un solo implante se plantea solo en casos seleccionados y la evidencia es limitada.
+q: What did the McGill (2002) and York (2009) consensus statements establish about the edentulous mandible?
+= That a two-implant overdenture should be the first-choice treatment
+- That every edentulous patient should receive a fixed prosthesis on six implants
+- That a single implant is the standard in the mandible
+- That a conventional denture gives the same satisfaction as an overdenture
+x: Both statements consider a two-implant overdenture the first choice for the edentulous mandible when health, bone, the patient and cost allow it. A single implant is considered only in selected cases and the evidence is limited.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/sobredentaduras-sobre-implantes/|Duerme sin ella
+Q: Mujer de 74 años con sobredentadura inferior sobre dos implantes pregunta en la cita de higiene cómo cuidarla. ¿Qué instrucción es correcta?
+= Quitarla dos veces al día para limpiar prótesis, anclajes y encía alrededor de cada implante, y dormir sin ella
+- No retirarla nunca, porque al estar sobre implantes no acumula placa
+- Dormir con ella puesta para proteger los anclajes
+- Limpiar solo la prótesis; los implantes de titanio no necesitan cepillado
+X: Hay que quitarla para limpiarla dos veces al día (prótesis con cepillo de prótesis, anclajes con cepillo blando o monopenacho) y dormir sin ella salvo indicación del dentista. Pensar que con implantes ya no hace falta limpiar es un error frecuente que favorece la mucositis y la periimplantitis.
+q: A 74-year-old woman with a lower overdenture on two implants asks at her hygiene appointment how to look after it. Which instruction is correct?
+= Remove it twice a day to clean the denture, the attachments and the gum around each implant, and sleep without it
+- Never remove it, because being on implants it does not collect plaque
+- Sleep with it in place to protect the attachments
+- Clean only the denture; titanium implants do not need brushing
+x: It should be removed for cleaning twice a day (denture with a denture brush, attachments with a soft or single-tufted brush) and left out at night unless the dentist advises otherwise. Thinking that implants no longer need cleaning is a common mistake that promotes mucositis and peri-implantitis.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/sobredentaduras-sobre-implantes/|cuatro implantes
+Q: Cuando se planifica una sobredentadura en el maxilar superior, ¿qué se recomienda en general?
+= Cuatro implantes o más, porque en el maxilar se pierden más implantes que en la mandíbula
+- Dos implantes, igual que en la mandíbula
+- Un solo implante en la línea media
+- Evitar siempre retirar el paladar de la prótesis
+X: Las revisiones muestran más pérdida de implantes en el maxilar, sobre todo con menos de cuatro, por lo que se recomiendan en general cuatro o más. El estándar de dos implantes corresponde a la mandíbula; retirar el paladar puede ser una ventaja para el gusto y las náuseas.
+q: When planning an overdenture in the upper jaw, what is generally recommended?
+= Four or more implants, because more implants are lost in the maxilla than in the mandible
+- Two implants, as in the mandible
+- A single midline implant
+- Always avoid removing the palate from the denture
+x: Reviews show greater implant loss in the maxilla, especially with fewer than four, so four or more are generally recommended. The two-implant standard applies to the mandible; removing the palate can be an advantage for taste and gagging.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fluoruro-diamino-de-plata/|cuando la caries ya ha llegado a la pulpa
+Q: Niño de 4 años con un molar temporal cariado que le despierta por la noche y presenta una fístula en la encía. Los padres piden «la pintura que para la caries». ¿Qué es correcto?
+= El fluoruro diamino de plata no sirve cuando la caries ya ha llegado a la pulpa; necesita otro tratamiento
+- Es la mejor opción, porque el fluoruro diamino de plata también cura el absceso
+- Basta con aplicarlo cada seis meses para que desaparezca la fístula
+- Conviene aplicarlo y añadir yoduro potásico para eliminar la infección
+X: El dolor espontáneo nocturno y la fístula indican afectación pulpar o absceso; el fluoruro diamino de plata no sirve entonces y hace falta pulpotomía, endodoncia o extracción. Usarlo esperando que cure la infección es un error frecuente.
+q: A 4-year-old boy has a carious primary molar that wakes him at night and a sinus tract on the gum. His parents ask for "the paint that stops decay". What is correct?
+= Silver diamine fluoride is of no use once caries has reached the pulp; another treatment is needed
+- It is the best option, because silver diamine fluoride also cures the abscess
+- Applying it every six months is enough to make the sinus tract disappear
+- It should be applied with potassium iodide to eliminate the infection
+x: Spontaneous night pain and a sinus tract indicate pulpal involvement or an abscess; silver diamine fluoride is then of no use and pulpotomy, root canal treatment or extraction is needed. Using it in the hope of curing the infection is a common mistake.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/fluoruro-diamino-de-plata/|el SDF detiene lesiones
+Q: ¿En qué se diferencian el barniz de flúor y el fluoruro diamino de plata?
+= El barniz previene y remineraliza lesiones iniciales; el fluoruro diamino de plata detiene lesiones cavitadas
+- Ambos tiñen de negro la lesión y tienen las mismas indicaciones
+- El barniz detiene caries cavitadas y el fluoruro diamino de plata solo previene
+- El fluoruro diamino de plata solo se usa en adultos y el barniz solo en niños
+X: Confundirlos es un error frecuente: el barniz previene y remineraliza lesiones iniciales no cavitadas y no tiñe, mientras que el fluoruro diamino de plata detiene lesiones cavitadas y tiñe de negro el tejido cariado. Ambos se usan en niños y en adultos.
+q: How do fluoride varnish and silver diamine fluoride differ?
+= Varnish prevents and remineralises early lesions; silver diamine fluoride arrests cavitated lesions
+- Both stain the lesion black and have the same indications
+- Varnish arrests cavitated caries and silver diamine fluoride only prevents it
+- Silver diamine fluoride is used only in adults and varnish only in children
+x: Mixing them up is a common mistake: varnish prevents and remineralises early non-cavitated lesions and does not stain, whereas silver diamine fluoride arrests cavitated lesions and stains carious tissue black. Both are used in children and adults.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/fluoruro-diamino-de-plata/|tiñe de negro
+Q: Antes de aplicar fluoruro diamino de plata en un niño, ¿qué es lo más importante explicar a la familia?
+= Que el tejido cariado tratado quedará teñido de negro de forma permanente, aunque el esmalte sano no se tiñe
+- Que el diente tratado quedará reconstruido y no necesitará más controles
+- Que hará falta anestesia y torno para eliminar la caries antes
+- Que tras la aplicación ya no será necesario cambiar la dieta ni la higiene
+X: La tinción negra permanente de la lesión es la principal causa de insatisfacción si no se avisa, por eso el consentimiento con fotos es el paso más importante. Una caries detenida no es un diente reconstruido, y el SDF no cambia la causa: hacen falta flúor, higiene y control de azúcares.
+q: Before applying silver diamine fluoride in a child, what is most important to explain to the family?
+= That the treated carious tissue will be stained black permanently, although healthy enamel is not stained
+- That the treated tooth will be rebuilt and will not need further check-ups
+- That anaesthesia and a drill will be needed to remove the caries first
+- That after application there will be no need to change diet or hygiene
+x: Permanent black staining of the lesion is the main cause of dissatisfaction if families are not warned, so consent with photographs is the most important step. An arrested lesion is not a restored tooth, and SDF does not change the cause: fluoride, hygiene and sugar control are still needed.
+
+@pruebas-tratamientos-farmacos|est|farmacos/benzodiacepinas-y-oxido-nitroso-para-la-ansiedad-dental/|flumazenil
+Q: Durante una sedación intravenosa con midazolam, ¿qué fármaco debe estar disponible como antídoto?
+= Flumazenil
+- Naloxona
+- Atropina
+- Adrenalina
+X: El antídoto de las benzodiacepinas es el flumazenil, que debe estar disponible junto con oxígeno, pulsioximetría y material de vía aérea. La naloxona revierte los opioides, no las benzodiacepinas.
+q: During intravenous sedation with midazolam, which drug must be available as an antidote?
+= Flumazenil
+- Naloxone
+- Atropine
+- Adrenaline
+x: The antidote to benzodiazepines is flumazenil, which must be available together with oxygen, pulse oximetry and airway equipment. Naloxone reverses opioids, not benzodiazepines.
+
+@pruebas-tratamientos-farmacos|est|farmacos/benzodiacepinas-y-oxido-nitroso-para-la-ansiedad-dental/|elevan mucho los niveles de midazolam
+Q: Paciente de 38 años con fobia dental está tomando claritromicina por una infección respiratoria y tiene programada una sedación con midazolam. ¿Qué riesgo hay que tener en cuenta?
+= La claritromicina inhibe el CYP3A4 y eleva mucho los niveles de midazolam, con más riesgo de sedación excesiva
+- La claritromicina anula el efecto del midazolam y la sedación no funcionará
+- No hay interacción relevante entre antibióticos y benzodiacepinas
+- La claritromicina solo interacciona con el óxido nitroso
+X: Los inhibidores del CYP3A4, como claritromicina, eritromicina o los antifúngicos azólicos, elevan mucho los niveles de midazolam y aumentan el riesgo de sedación excesiva y depresión respiratoria. El efecto es el contrario a anular la sedación.
+q: A 38-year-old patient with dental phobia is taking clarithromycin for a chest infection and is booked for sedation with midazolam. What risk must be taken into account?
+= Clarithromycin inhibits CYP3A4 and markedly raises midazolam levels, increasing the risk of oversedation
+- Clarithromycin cancels the effect of midazolam, so the sedation will not work
+- There is no relevant interaction between antibiotics and benzodiazepines
+- Clarithromycin only interacts with nitrous oxide
+x: CYP3A4 inhibitors such as clarithromycin, erythromycin or azole antifungals markedly raise midazolam levels and increase the risk of oversedation and respiratory depression. The effect is the opposite of cancelling the sedation.
+
+@guias-historia|est|novedades/regeneracion-pulpar-y-celulas-madre-dentales/|no es una pulpa auténtica
+Q: Según la histología, ¿qué tejido se forma en el conducto tras una revitalización de un diente inmaduro necrótico?
+= Un tejido de reparación parecido a cemento, hueso y tejido conectivo, que no es una pulpa auténtica
+- Una pulpa idéntica a la original, con odontoblastos funcionales
+- Esmalte nuevo que sella el ápice
+- Un tejido inerte similar a la gutapercha
+X: Lo que se forma tras la revitalización no es una pulpa auténtica, sino tejido de reparación; por eso la sensibilidad solo vuelve en una parte de los dientes. Aun así, la técnica cura la infección en más del 90 % de los casos y a menudo permite que la raíz siga creciendo.
+q: According to histology, what tissue forms in the canal after revitalisation of an immature necrotic tooth?
+= A repair tissue resembling cementum, bone and connective tissue, which is not true pulp
+- A pulp identical to the original, with functioning odontoblasts
+- New enamel that seals the apex
+- An inert tissue similar to gutta-percha
+x: What forms after revitalisation is not true pulp but repair tissue; that is why sensibility returns in only some teeth. Even so, the technique heals the infection in over 90 % of cases and often allows the root to keep developing.
+
+@guias-historia|est|novedades/regeneracion-pulpar-y-celulas-madre-dentales/|no existe ningún tratamiento aprobado
+Q: Una madre pregunta en la consulta si debe contratar un banco privado para congelar la pulpa de los dientes de leche de su hijo de 7 años «para el futuro». ¿Qué se le debe explicar?
+= Que hoy no existe ningún tratamiento aprobado que use esas células ni garantía de que lleguen a servir
+- Que es una práctica recomendada por la Sociedad Europea de Endodoncia
+- Que las terapias con células madre dentales ya están autorizadas por la EMA
+- Que solo sirve si se congela el diente entero con la raíz
+X: Ninguna terapia con células madre dentales está aprobada por la EMA ni por la FDA, y la ISSCR advierte contra las ofertas comerciales no probadas. La ESE acepta la revitalización sin células cultivadas, no los bancos de dientes.
+q: A mother asks whether she should pay a private bank to freeze the pulp from her 7-year-old son's primary teeth "for the future". What should she be told?
+= That at present there is no approved treatment using those cells and no guarantee they will ever be useful
+- That it is a practice recommended by the European Society of Endodontology
+- That dental stem cell therapies are already authorised by the EMA
+- That it only works if the whole tooth is frozen with its root
+x: No dental stem cell therapy is approved by the EMA or the FDA, and the ISSCR warns against unproven commercial offers. The ESE accepts revitalisation without cultured cells, not tooth banking.
+
+@guias-historia|est|historia/la-amalgama-dos-siglos-de-controversia/|mercurio que llega al medio ambiente
+Q: ¿Cuál es el motivo principal por el que la Unión Europea prohíbe la amalgama desde el 1 de enero de 2025, salvo necesidad médica?
+= El mercurio que llega al medio ambiente, no la intoxicación de quien la lleva
+- Los ensayos de 2006, que demostraron efectos neurológicos en niños
+- Su menor duración frente a los composites
+- Las alergias generalizadas a la plata en la población
+X: La retirada se debe al mercurio que llega al medio ambiente y puede acumularse como metilmercurio en los peces. Los ensayos de Nueva Inglaterra y Casa Pia de 2006 no encontraron efectos neurológicos y, además, mostraron que la amalgama duraba más que el composite.
+q: What is the main reason why the European Union has banned amalgam since 1 January 2025, except where medically necessary?
+= The mercury released into the environment, not poisoning of the person who has the filling
+- The 2006 trials, which showed neurological effects in children
+- Its shorter lifespan compared with composites
+- Widespread allergy to silver in the population
+x: The phase-out is due to mercury entering the environment, where it can accumulate as methylmercury in fish. The 2006 New England and Casa Pia trials found no neurological effects and also showed that amalgam lasted longer than composite.
+
+@guias-historia|est|historia/la-amalgama-dos-siglos-de-controversia/|no aporta beneficio
+Q: Hombre de 45 años con varias amalgamas antiguas en buen estado pide que se las cambien todas por miedo al mercurio. ¿Qué debe explicársele?
+= Que retirar una amalgama en buen estado no aporta beneficio y el fresado libera más vapor de mercurio
+- Que hay que retirarlas todas por la prohibición europea de 2025
+- Que deben cambiarse porque causan esclerosis múltiple
+- Que conviene retirarlas para prevenir la caries secundaria
+X: Retirar una amalgama en buen estado no aporta beneficio, libera más vapor de mercurio durante el fresado y sacrifica tejido sano; solo se cambia si está fracturada, tiene caries o hay una alergia documentada. La prohibición de 2025 se refiere a colocar amalgamas nuevas, no a retirar las existentes.
+q: A 45-year-old man with several old amalgam fillings in good condition asks to have them all replaced because he fears mercury. What should he be told?
+= That removing a sound amalgam brings no benefit and drilling releases more mercury vapour
+- That they must all be removed because of the 2025 European ban
+- That they must be replaced because they cause multiple sclerosis
+- That they should be removed to prevent secondary caries
+x: Removing a sound amalgam brings no benefit, releases more mercury vapour during drilling and sacrifices healthy tissue; it is only replaced if fractured, decayed or if there is a documented allergy. The 2025 ban concerns placing new amalgams, not removing existing ones.
+
+@guias-historia|est|personajes/otto-walkhoff-y-la-radiografia-dental/|primera radiografía dental
+Q: ¿Por qué se recuerda a Otto Walkhoff en la historia de la odontología?
+= Por obtener en enero de 1896 la primera radiografía dental conocida, con una exposición de unos 25 minutos
+- Por descubrir los rayos X, lo que le valió el primer Premio Nobel de Física
+- Por inventar la película dental empaquetada en 1920
+- Por fundar la primera escuela de higienistas dentales
+X: Walkhoff se colocó en la boca una placa fotográfica envuelta y se expuso unos 25 minutos, apenas dos semanas después del anuncio de Röntgen. Los rayos X los descubrió Röntgen, que recibió el primer Nobel de Física; Walkhoff fue el primero en aplicarlos a los dientes.
+q: Why is Otto Walkhoff remembered in the history of dentistry?
+= For obtaining the first known dental radiograph in January 1896, with an exposure of about 25 minutes
+- For discovering X-rays, which earned him the first Nobel Prize in Physics
+- For inventing packaged dental film in 1920
+- For founding the first school for dental hygienists
+x: Walkhoff placed a wrapped photographic plate in his own mouth and was exposed for about 25 minutes, barely two weeks after Röntgen's announcement. X-rays were discovered by Röntgen, who received the first Nobel Prize in Physics; Walkhoff was the first to apply them to teeth.
+
+@guias-historia|est|personajes/otto-walkhoff-y-la-radiografia-dental/|paraclorofenol alcanforado
+Q: Además de la radiología, ¿qué aportación de Walkhoff a la endodoncia recoge la historia?
+= La introducción del paraclorofenol alcanforado como medicación de conductos y de una pasta de yodoformo
+- El desarrollo del MTA para la obturación retrógrada
+- La técnica de revitalización mediante sangrado apical
+- La clasificación de la periodontitis apical que usa hoy la AAE
+X: Walkhoff introdujo a finales del siglo XIX el paraclorofenol alcanforado y, ya en el siglo XX, la pasta de yodoformo («pasta de Walkhoff»), hoy sustituidos en gran medida por el hidróxido de calcio y cementos actuales. El MTA y la revitalización son desarrollos muy posteriores.
+q: Besides radiology, what contribution of Walkhoff to endodontics is recorded in history?
+= The introduction of camphorated parachlorophenol as a root canal medicament and of an iodoform paste
+- The development of MTA for root-end filling
+- The revitalisation technique based on inducing apical bleeding
+- The classification of apical periodontitis used by the AAE today
+x: Walkhoff introduced camphorated parachlorophenol in the late nineteenth century and, in the twentieth, an iodoform paste ("Walkhoff's paste"), now largely replaced by calcium hydroxide and modern sealers. MTA and revitalisation are much later developments.

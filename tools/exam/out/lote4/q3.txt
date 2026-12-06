@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/microbioma-oral-y-biofilm/|hipótesis de la placa ecológica
+Q: Según la hipótesis de la placa ecológica (Marsh, 1994), ¿por qué aparecen la caries y la enfermedad periodontal?
+= Porque un cambio del ambiente favorece a los microorganismos que mejor se adaptan a él
+- Porque llega a la boca un microorganismo extraño que no forma parte de la flora habitual
+- Porque el biofilm desaparece y deja la superficie del diente sin protección bacteriana
+- Porque la saliva pierde por completo su capacidad de arrastrar las bacterias
+X: La hipótesis de la placa ecológica sostiene que la enfermedad no se debe a la llegada de un microbio extraño, sino a un cambio del ambiente (azúcar frecuente, inflamación) que favorece a ciertas especies. La idea de un patógeno externo es precisamente la que esta hipótesis supera.
+q: According to the ecological plaque hypothesis (Marsh, 1994), why do caries and periodontal disease develop?
+= Because a change in the environment favours the microorganisms best adapted to it
+- Because a foreign microorganism that is not part of the usual flora reaches the mouth
+- Because the biofilm disappears and leaves the tooth surface without bacterial protection
+- Because saliva completely loses its ability to wash bacteria away
+x: The ecological plaque hypothesis holds that disease is not caused by the arrival of a foreign microbe, but by an environmental change (frequent sugar, inflammation) that favours certain species. The idea of an external pathogen is precisely what this hypothesis moved beyond.
+
+@boca-higiene|est|boca-y-salud/microbioma-oral-y-biofilm/|gingivitis en 10 a 21 días
+Q: Un estudiante de 22 años con encías sanas deja de cepillarse durante un experimento supervisado. Según el estudio clásico de Löe, Theilade y Jensen (1965), ¿qué cabe esperar?
+= Gingivitis en 10 a 21 días, que desaparece al reanudar la higiene
+- Periodontitis con pérdida de hueso en las primeras dos semanas
+- Caries de esmalte visibles en las caras libres al cabo de una semana
+- Gingivitis a los 6 meses, que ya no revierte aunque vuelva a cepillarse
+X: El experimento de gingivitis experimental demostró que sin higiene aparece gingivitis en 10 a 21 días y que revierte al reanudar el cepillado. No produjo periodontitis ni pérdida ósea en ese plazo.
+q: A 22-year-old student with healthy gums stops brushing during a supervised experiment. According to the classic study by Löe, Theilade and Jensen (1965), what would be expected?
+= Gingivitis within 10 to 21 days, which resolves when oral hygiene is resumed
+- Periodontitis with bone loss within the first two weeks
+- Visible enamel caries on the smooth surfaces after one week
+- Gingivitis at 6 months, which no longer reverses even if brushing resumes
+x: The experimental gingivitis study showed that without hygiene gingivitis appears within 10 to 21 days and reverses when brushing resumes. It did not produce periodontitis or bone loss in that time.
+
+@boca-higiene|hig|boca-y-salud/microbioma-oral-y-biofilm/|se elimina sobre todo de forma mecánica
+Q: Un paciente pregunta a la higienista si puede sustituir el cepillado por un colutorio antiséptico diario. ¿Qué respuesta se ajusta a la evidencia?
+= No, porque la matriz del biofilm frena a los antisépticos y la placa se elimina sobre todo de forma mecánica
+- Sí, porque los colutorios penetran mejor en el biofilm que las cerdas del cepillo
+- Sí, siempre que el colutorio contenga clorhexidina y se use de forma indefinida
+- No, porque los colutorios solo actúan sobre el sarro y no sobre la placa blanda
+X: Dentro del biofilm las bacterias resisten mucho mejor a los antimicrobianos porque la matriz frena su penetración; por eso la placa se desorganiza con cepillo y limpieza interdental. La clorhexidina solo se usa cuando está indicada y durante un tiempo limitado.
+q: A patient asks the dental hygienist whether he can replace toothbrushing with a daily antiseptic mouthwash. Which answer matches the evidence?
+= No, because the biofilm matrix hinders antiseptics and plaque is removed mainly by mechanical means
+- Yes, because mouthwashes penetrate the biofilm better than toothbrush bristles
+- Yes, provided the mouthwash contains chlorhexidine and is used indefinitely
+- No, because mouthwashes act only on calculus and not on soft plaque
+x: Inside the biofilm bacteria are far more resistant to antimicrobials because the matrix hinders their penetration; plaque is therefore disrupted with a toothbrush and interdental cleaning. Chlorhexidine is used only when indicated and for a limited time.
+
+@boca-higiene|hig|higiene-bucodental/higiene-oral-en-bebes-y-ninos-pequenos/|grano de arroz
+Q: Madre de un niño de 18 meses con ocho dientes pregunta qué pasta y cuánta debe usar. ¿Qué se le recomienda?
+= Pasta de 1.000 ppm de flúor, en cantidad de un grano de arroz, dos veces al día
+- Pasta infantil de 500 ppm de flúor, en cantidad de un guisante, una vez al día
+- Pasta sin flúor hasta los 3 años, para evitar cualquier riesgo de fluorosis
+- Pasta de 1.450 ppm de flúor, cubriendo todo el cabezal del cepillo
+X: Desde el primer diente hasta los 3 años se recomienda pasta de 1.000 ppm en cantidad de un grano de arroz, dos veces al día. Las pastas de 500 ppm protegen menos y ya no se recomiendan.
+q: The mother of an 18-month-old with eight teeth asks which toothpaste to use and how much. What is recommended?
+= A 1,000 ppm fluoride toothpaste, a smear the size of a grain of rice, twice a day
+- A 500 ppm children's toothpaste, a pea-sized amount, once a day
+- A fluoride-free toothpaste until age 3, to avoid any risk of fluorosis
+- A 1,450 ppm fluoride toothpaste covering the whole brush head
+x: From the first tooth until age 3, a 1,000 ppm toothpaste in a grain-of-rice amount twice daily is recommended. 500 ppm toothpastes protect less and are no longer recommended.
+
+@boca-higiene|hig|higiene-bucodental/higiene-oral-en-bebes-y-ninos-pequenos/|el adulto repasa hasta los 7-8 años
+Q: El padre de una niña de 4 años dice que ella ya se cepilla sola y bien. ¿Qué consejo es el correcto?
+= Que la deje practicar, pero que un adulto cepille o repase hasta los 7-8 años
+- Que la deje cepillarse sola, porque a los 4 años ya tiene la destreza suficiente
+- Que el adulto cepille solo por la mañana y ella sola por la noche
+- Que sustituya el repaso del adulto por un colutorio fluorado diario
+X: A los 4 años el niño aún no tiene destreza suficiente: el adulto cepilla o repasa hasta los 7-8 años. Si solo se consigue un cepillado, el más importante es el de la noche.
+q: The father of a 4-year-old girl says she already brushes on her own and does it well. What is the correct advice?
+= Let her practise, but an adult should brush or go over her teeth until age 7-8
+- Let her brush alone, because at age 4 she already has enough dexterity
+- The adult should brush only in the morning and she alone at night
+- Replace the adult's check with a daily fluoride mouthrinse
+x: At age 4 a child does not yet have enough dexterity: an adult brushes or goes over the teeth until age 7-8. If only one brushing is achieved, the night-time one matters most.
+
+@boca-higiene|est|higiene-bucodental/higiene-oral-en-bebes-y-ninos-pequenos/|no causa fiebre alta ni diarrea
+Q: Lactante de 8 meses con 39,5 °C y diarrea; la familia lo atribuye a que le están saliendo los dientes. ¿Cuál es la actitud adecuada?
+= Explicar que la erupción no causa fiebre alta ni diarrea y buscar otra causa con el pediatra
+- Confirmar que es una erupción complicada y aplicar un gel de benzocaína en la encía
+- Recomendar un collar de ámbar y revisar al niño cuando termine de salir el diente
+- Atribuirlo a la erupción y pautar un antibiótico para la inflamación de la encía
+X: La erupción da molestias leves y babeo, pero no fiebre alta ni diarrea: si aparecen, hay que buscar otra causa. La FDA desaconseja los geles de benzocaína en menores de 2 años y los collares de ámbar.
+q: An 8-month-old infant has a temperature of 39.5 °C and diarrhoea; the family attribute it to teething. What is the appropriate approach?
+= Explain that teething does not cause high fever or diarrhoea and look for another cause with the paediatrician
+- Confirm it is complicated teething and apply a benzocaine gel to the gum
+- Recommend an amber necklace and review the child once the tooth has erupted
+- Attribute it to teething and prescribe an antibiotic for the gum inflammation
+x: Teething causes mild discomfort and drooling, but not high fever or diarrhoea: if these appear, another cause must be sought. The FDA advises against benzocaine gels in children under 2 and against amber necklaces.
+
+@salud-general-urgencias|est|sintomas/bulto-en-la-boca-o-en-la-encia/|no desaparece en 3 semanas
+Q: Hombre de 63 años, fumador, con un bulto duro e indoloro en el borde lateral de la lengua desde hace 5 semanas. ¿Cuál es la actitud correcta?
+= Derivar por vía rápida a cirugía oral y maxilofacial para valorar biopsia
+- Tranquilizar, porque al no doler es casi seguro que se trata de una lesión benigna
+- Pautar un antifúngico de prueba y revisar dentro de dos meses
+- Recomendar un colutorio antiséptico y repetir la exploración en la próxima revisión
+X: Un bulto que no desaparece en 3 semanas, duro y en un fumador debe valorarse por vía rápida de sospecha de cáncer. El dolor no distingue lo benigno de lo grave: el cáncer oral inicial suele ser indoloro, y los tratamientos «de prueba» retrasan el diagnóstico.
+q: A 63-year-old male smoker has a hard, painless lump on the lateral border of the tongue that has been present for 5 weeks. What is the correct approach?
+= Refer urgently via the fast-track pathway to oral and maxillofacial surgery to consider biopsy
+- Reassure him, because as it is painless it is almost certainly a benign lesion
+- Prescribe a trial antifungal and review in two months
+- Recommend an antiseptic mouthwash and repeat the examination at the next check-up
+x: A lump that has not gone within 3 weeks, is hard and occurs in a smoker must be assessed via the suspected cancer fast-track pathway. Pain does not distinguish benign from serious disease: early oral cancer is usually painless, and trial treatments delay diagnosis.
+
+@salud-general-urgencias|est|sintomas/bulto-en-la-boca-o-en-la-encia/|Variante normal
+Q: Mujer de 50 años nota con la lengua un bulto duro en la línea media del paladar, cubierto de mucosa normal, que su dentista ya había visto hace años sin cambios. ¿Qué es lo más probable?
+= Un torus palatino, variante normal que solo se trata si molesta o impide una prótesis
+- Un tumor de glándula salival menor que requiere extirpación urgente
+- Un mucocele del paladar que se vacía y se vuelve a llenar
+- Un granuloma piógeno que suele sangrar con facilidad
+X: El torus palatino es un bulto óseo duro, cubierto de mucosa normal, en la línea media del paladar y estable durante años; es una variante normal. Los tumores salivales del paladar suelen ser laterales y crecer; si el bulto es nuevo o crece, debe verse.
+q: A 50-year-old woman feels with her tongue a hard lump in the midline of the palate, covered by normal mucosa, which her dentist noted years ago with no change. What is the most likely diagnosis?
+= A palatal torus, a normal variant treated only if it is bothersome or prevents a denture
+- A minor salivary gland tumour requiring urgent excision
+- A palatal mucocele that empties and refills
+- A pyogenic granuloma that tends to bleed easily
+x: A palatal torus is a hard bony lump covered by normal mucosa in the midline of the palate and stable for years; it is a normal variant. Palatal salivary tumours are usually lateral and grow; if the lump is new or growing, it should be assessed.
+
+@salud-general-urgencias|hig|sintomas/bulto-en-la-boca-o-en-la-encia/|detecta primero un bulto nuevo
+Q: Durante una limpieza, la higienista dental observa en la mejilla de un paciente un nódulo que no figuraba en la ficha. ¿Cuál es la actuación adecuada?
+= Registrarlo, informar al paciente y avisar al dentista para que lo valore
+- Cauterizarlo en la misma sesión para evitar que crezca
+- Recomendar un colutorio y no anotarlo si el paciente no refiere dolor
+- Esperar a la limpieza del año siguiente para ver si ha cambiado
+X: El higienista, que ve la boca con detalle en cada limpieza, es a menudo quien detecta primero un bulto nuevo y avisa al dentista. Esperar o restarle importancia porque no duele retrasa el diagnóstico.
+q: During a scale and polish, the dental hygienist notices a nodule on a patient's cheek that was not recorded in the notes. What is the appropriate action?
+= Record it, inform the patient and alert the dentist so that it can be assessed
+- Cauterise it at the same appointment to stop it growing
+- Recommend a mouthwash and not record it if the patient reports no pain
+- Wait until next year's cleaning to see whether it has changed
+x: The hygienist, who examines the mouth in detail at every cleaning, is often the first to detect a new lump and alert the dentist. Waiting or dismissing it because it is painless delays diagnosis.
+
+@caries-pulpa|est|enfermedades/hipersensibilidad-dentinaria/|teoría hidrodinámica
+Q: ¿Qué mecanismo explica, según la teoría más aceptada, el dolor de la hipersensibilidad dentinaria?
+= El movimiento rápido del líquido de los túbulos dentinarios abiertos, que activa terminaciones nerviosas
+- La inflamación irreversible de la pulpa causada por bacterias de la placa
+- La desmineralización del esmalte por caída del pH por debajo del nivel crítico
+- La compresión del ligamento periodontal al morder sobre el diente afectado
+X: La teoría hidrodinámica de Brännström atribuye el dolor al desplazamiento del líquido de los túbulos abiertos, que activa nervios en el límite pulpa-dentina. La inflamación pulpar corresponde a la pulpitis, que es un diagnóstico diferencial.
+q: According to the most widely accepted theory, what mechanism explains the pain of dentine hypersensitivity?
+= Rapid movement of fluid within open dentinal tubules, which activates nerve endings
+- Irreversible inflammation of the pulp caused by plaque bacteria
+- Enamel demineralisation due to pH falling below the critical level
+- Compression of the periodontal ligament when biting on the affected tooth
+x: Brännström's hydrodynamic theory attributes the pain to fluid movement in open tubules, which activates nerves at the pulp-dentine border. Pulpal inflammation corresponds to pulpitis, which is a differential diagnosis.
+
+@caries-pulpa|est|enfermedades/hipersensibilidad-dentinaria/|no es típico de hipersensibilidad dentinaria
+Q: Mujer de 38 años refiere dolor con el frío en un único molar que dura varios minutos y a veces la despierta por la noche. ¿Qué es lo correcto?
+= Considerar que no es típico de hipersensibilidad y derivar al dentista de forma preferente
+- Diagnosticar hipersensibilidad y pautar un dentífrico desensibilizante durante un mes
+- Recomendar un cepillo más duro para eliminar mejor la placa de esa zona
+- Indicar un colutorio antiséptico y revisar en la siguiente revisión habitual
+X: El dolor que dura minutos, nocturno o en un solo diente no es típico de hipersensibilidad dentinaria y obliga a descartar pulpitis, caries o fisura; se deriva de forma preferente. La hipersensibilidad es un diagnóstico de exclusión.
+q: A 38-year-old woman reports pain with cold in a single molar that lasts several minutes and sometimes wakes her at night. What is correct?
+= Recognise that this is not typical of hypersensitivity and refer to the dentist as a priority
+- Diagnose hypersensitivity and prescribe a desensitising toothpaste for a month
+- Recommend a harder toothbrush to remove plaque more effectively in that area
+- Advise an antiseptic mouthwash and review at the next routine check-up
+x: Pain that lasts minutes, occurs at night or affects a single tooth is not typical of dentine hypersensitivity and requires pulpitis, caries or a crack to be ruled out; it warrants priority referral. Hypersensitivity is a diagnosis of exclusion.
+
+@caries-pulpa|hig|enfermedades/hipersensibilidad-dentinaria/|durante al menos 2-4 semanas
+Q: ¿Cómo debe indicar la higienista el uso de un dentífrico desensibilizante para que sea eficaz?
+= A diario, dos veces al día, durante al menos 2-4 semanas, escupiendo sin enjuagar
+- Solo los días con dolor, enjuagando bien con agua después del cepillado
+- Una vez por semana, dejándolo actuar toda la noche en una férula
+- Durante tres días seguidos, porque su efecto es inmediato y duradero
+X: Los dentífricos desensibilizantes necesitan uso diario dos veces al día durante al menos 2-4 semanas, y se escupe sin enjuagar; si se dejan, la sensibilidad suele volver. Su efecto no es inmediato.
+q: How should the dental hygienist advise use of a desensitising toothpaste so that it is effective?
+= Daily, twice a day, for at least 2-4 weeks, spitting out without rinsing
+- Only on days with pain, rinsing well with water after brushing
+- Once a week, leaving it to act overnight in a tray
+- For three consecutive days, because its effect is immediate and lasting
+x: Desensitising toothpastes need daily use twice a day for at least 2-4 weeks, spitting without rinsing; if stopped, sensitivity usually returns. Their effect is not immediate.
+
+@periodoncia-implantes|est|enfermedades/periodontitis-en-jovenes/|el cociente pérdida ósea/edad es 1,5
+Q: Joven de 20 años con una pérdida ósea del 30 % en su peor diente. ¿Qué grado de periodontitis le corresponde según la clasificación de 2017?
+= Grado C, porque el cociente pérdida ósea/edad es 1,5
+- Grado A, porque a esa edad la progresión siempre es lenta
+- Grado B, porque el cociente pérdida ósea/edad es inferior a 1
+- No se gradúa, porque la clasificación de 2017 solo se aplica a mayores de 35 años
+X: Un 30 % de pérdida a los 20 años da un cociente de 1,5, por encima de 1,0, lo que corresponde al grado C. El grado B se asocia a destrucción acorde con la placa y cociente ≤ 1.
+q: A 20-year-old has 30% bone loss at the worst tooth. Which periodontitis grade applies under the 2017 classification?
+= Grade C, because the bone loss/age ratio is 1.5
+- Grade A, because at that age progression is always slow
+- Grade B, because the bone loss/age ratio is below 1
+- It is not graded, because the 2017 classification applies only to those over 35
+x: 30% loss at age 20 gives a ratio of 1.5, above 1.0, which corresponds to grade C. Grade B is associated with destruction consistent with plaque levels and a ratio of ≤ 1.
+
+@periodoncia-implantes|est|enfermedades/periodontitis-en-jovenes/|clon JP2
+Q: ¿Qué bacteria se ha relacionado especialmente con la periodontitis de patrón molar-incisivo en jóvenes, por producir una leucotoxina?
+= Aggregatibacter actinomycetemcomitans, con su clon JP2 muy leucotóxico
+- Streptococcus mutans, por su capacidad de producir ácido
+- Candida albicans, por su crecimiento tras tomar antibióticos
+- Lactobacillus, por su tolerancia a un pH bajo
+X: A. actinomycetemcomitans produce una leucotoxina que destruye neutrófilos, y el clon JP2 aumentó con fuerza el riesgo de pérdida de inserción en adolescentes marroquíes. S. mutans y los lactobacilos se asocian a la caries.
+q: Which bacterium has been particularly linked to molar-incisor pattern periodontitis in young people because it produces a leukotoxin?
+= Aggregatibacter actinomycetemcomitans, with its highly leukotoxic JP2 clone
+- Streptococcus mutans, because of its ability to produce acid
+- Candida albicans, because of its overgrowth after antibiotics
+- Lactobacillus, because of its tolerance of low pH
+x: A. actinomycetemcomitans produces a leukotoxin that destroys neutrophils, and the JP2 clone strongly increased the risk of attachment loss in Moroccan adolescents. S. mutans and lactobacilli are associated with caries.
+
+@periodoncia-implantes|hig|enfermedades/periodontitis-en-jovenes/|Cribado de familiares
+Q: A un chico de 16 años se le diagnostica periodontitis de grado C con patrón molar-incisivo. Además de su tratamiento, ¿qué medida preventiva recomienda la higienista para la familia?
+= Cribado periodontal de los familiares de primer grado, como sus hermanos
+- Antibiótico preventivo para todos los convivientes del domicilio
+- Ninguna, porque no existe agregación familiar en esta enfermedad
+- Ortodoncia preventiva en los hermanos para evitar que los dientes se separen
+X: La periodontitis de los jóvenes muestra agregación familiar, por lo que se recomienda el cribado de familiares de primer grado. Los antibióticos sin instrumentación no funcionan y favorecen resistencias.
+q: A 16-year-old boy is diagnosed with grade C periodontitis with a molar-incisor pattern. Besides his treatment, what preventive measure does the hygienist recommend for the family?
+= Periodontal screening of first-degree relatives, such as his siblings
+- Preventive antibiotics for everyone living in the household
+- None, because there is no familial aggregation in this disease
+- Preventive orthodontics for the siblings to stop the teeth drifting apart
+x: Periodontitis in young people shows familial aggregation, so screening of first-degree relatives is recommended. Antibiotics without instrumentation do not work and encourage resistance.
+
+@mucosa-cancer|est|enfermedades/mucocele-y-ranula/|junto con las glándulas salivales menores
+Q: Niña de 11 años con una burbuja azulada en la cara interna del labio inferior que se vacía y se vuelve a llenar desde hace dos meses. Si se opta por cirugía, ¿qué debe incluir?
+= La extirpación del mucocele junto con las glándulas salivales menores que lo alimentan
+- El drenaje con aguja de la lesión, que suele ser curativo
+- La extirpación de la glándula sublingual del mismo lado
+- Un antibiótico previo, porque se trata de una infección glandular
+X: El mucocele es un pseudoquiste de extravasación; si se extirpa sin las glándulas salivales menores que lo alimentan, reaparece. El drenaje se sigue de recidiva y no es una infección.
+q: An 11-year-old girl has had a bluish blister on the inner surface of the lower lip that empties and refills for two months. If surgery is chosen, what should it include?
+= Excision of the mucocele together with the minor salivary glands that feed it
+- Needle drainage of the lesion, which is usually curative
+- Excision of the sublingual gland on the same side
+- A preceding antibiotic course, because it is a glandular infection
+x: A mucocele is an extravasation pseudocyst; if excised without the minor salivary glands that feed it, it recurs. Drainage is followed by recurrence, and it is not an infection.
+
+@mucosa-cancer|est|enfermedades/mucocele-y-ranula/|extirpación de la glándula sublingual
+Q: En el tratamiento de la ránula, ¿qué técnica se asocia a menos recidivas?
+= La extirpación de la glándula sublingual por vía oral
+- La marsupialización de la ránula
+- La extirpación de la ránula dejando la glándula
+- La punción-aspiración repetida del contenido
+X: En la serie de Zhao, la recidiva fue del 1,2 % al quitar la glándula sublingual, frente al 66,7 % con marsupialización y al 57,7 % extirpando solo la ránula. Hay que tratar la glándula de origen.
+q: In the treatment of a ranula, which technique is associated with the fewest recurrences?
+= Excision of the sublingual gland via an intraoral approach
+- Marsupialisation of the ranula
+- Excision of the ranula leaving the gland in place
+- Repeated needle aspiration of the contents
+x: In Zhao's series, recurrence was 1.2% when the sublingual gland was removed, compared with 66.7% after marsupialisation and 57.7% after excising the ranula alone. The gland of origin must be treated.
+
+@mucosa-cancer|est|enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos/|persiste más de 8 semanas
+Q: Según la definición AAOMS 2022 de osteonecrosis de los maxilares por medicamentos, ¿durante cuánto tiempo debe persistir el hueso expuesto o sondable?
+= Más de 8 semanas
+- Más de 3 semanas
+- Más de 6 meses
+- Más de 72 horas
+X: La definición exige hueso expuesto o sondable que persiste más de 8 semanas, con antirresortivos o antiangiogénicos y sin radioterapia en los maxilares. Las 3 semanas son el plazo de la regla para úlceras o bultos que no curan.
+q: According to the AAOMS 2022 definition of medication-related osteonecrosis of the jaw, for how long must exposed or probeable bone persist?
+= More than 8 weeks
+- More than 3 weeks
+- More than 6 months
+- More than 72 hours
+x: The definition requires exposed or probeable bone persisting for more than 8 weeks, with antiresorptive or antiangiogenic treatment and no radiotherapy to the jaws. Three weeks is the rule for ulcers or lumps that fail to heal.
+
+@mucosa-cancer|est|enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos/|rebote de pérdida ósea
+Q: Mujer de 72 años con osteoporosis en tratamiento con denosumab cada 6 meses necesita una extracción y pregunta si debe dejar el fármaco por su cuenta. ¿Qué se le explica?
+= Que no lo suspenda: su retirada puede causar un rebote de pérdida ósea con fracturas vertebrales
+- Que lo suspenda un año antes, porque así desaparece el riesgo de osteonecrosis
+- Que lo deje sin consultar, ya que su efecto desaparece sin consecuencias
+- Que la extracción está prohibida mientras reciba este fármaco
+X: El denosumab no debe suspenderse sin el prescriptor: su retirada puede provocar un rebote de pérdida ósea y fracturas vertebrales múltiples. Se aconseja programar la cirugía hacia el final del intervalo entre dosis y coordinar con quien lo prescribe.
+q: A 72-year-old woman with osteoporosis receiving denosumab every 6 months needs an extraction and asks whether she should stop the drug herself. What is she told?
+= Not to stop it: withdrawal can cause rebound bone loss with vertebral fractures
+- To stop it a year beforehand, because that removes the risk of osteonecrosis
+- To stop it without asking, since its effect wears off without consequences
+- That extraction is forbidden while she is on this drug
+x: Denosumab should not be stopped without the prescriber: withdrawal can cause rebound bone loss and multiple vertebral fractures. Surgery is best scheduled towards the end of the dosing interval, in coordination with the prescriber.
+
+@mucosa-cancer|est|enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos/|dolor e infección
+Q: Hombre de 66 años con metástasis óseas tratado con ácido zoledrónico presenta hueso mandibular expuesto con enrojecimiento, pus y dolor, sin fractura ni fístula cutánea. ¿Qué estadio AAOMS 2022 le corresponde?
+= Estadio 2
+- Estadio 0
+- Estadio 1
+- Estadio 3
+X: El estadio 2 es hueso expuesto con dolor e infección. El estadio 1 es hueso expuesto sin síntomas ni infección, y el 3 añade fractura, fístula cutánea, comunicación con el seno u osteólisis extensa.
+q: A 66-year-old man with bone metastases treated with zoledronic acid presents with exposed mandibular bone, redness, pus and pain, without fracture or skin fistula. Which AAOMS 2022 stage applies?
+= Stage 2
+- Stage 0
+- Stage 1
+- Stage 3
+x: Stage 2 is exposed bone with pain and infection. Stage 1 is exposed bone without symptoms or infection, and stage 3 adds fracture, skin fistula, sinus communication or extensive osteolysis.
+
+@ortodoncia-infantil|est|enfermedades/mordida-cruzada/|desplazamiento funcional
+Q: Niño de 8 años con mordida cruzada posterior derecha; en reposo y al primer contacto la mandíbula está centrada, pero se desvía hacia la derecha al cerrar del todo. ¿Qué es lo más probable y qué se suele hacer?
+= Maxilar estrecho por igual en ambos lados con desplazamiento funcional; expansión del maxilar en la dentición mixta
+- Asimetría mandibular verdadera; cirugía ortognática al terminar el crecimiento
+- Clase III esquelética; esperar a la edad adulta sin ninguna intervención
+- Mordida en tijera; extracción de los primeros molares superiores
+X: Si la mandíbula está centrada en reposo y solo se desvía al cerrar, se trata de un desplazamiento funcional, casi siempre por un maxilar simétricamente estrecho; se suele tratar pronto con expansión. En la asimetría verdadera el mentón está desviado también en reposo y con la boca abierta.
+q: An 8-year-old boy has a right posterior crossbite; at rest and at first contact the mandible is centred, but it shifts to the right on full closure. What is most likely and what is usually done?
+= A symmetrically narrow maxilla with a functional shift; maxillary expansion in the mixed dentition
+- True mandibular asymmetry; orthognathic surgery once growth is complete
+- Skeletal Class III; wait until adulthood without any intervention
+- Scissor bite; extraction of the upper first molars
+x: If the mandible is centred at rest and deviates only on closure, this is a functional shift, almost always due to a symmetrically narrow maxilla; it is usually treated early with expansion. In true asymmetry the chin is also deviated at rest and with the mouth open.
+
+@ortodoncia-infantil|est|enfermedades/mordida-cruzada/|probablemente es más eficaz que la placa removible
+Q: Según la revisión Cochrane de Agostino y colaboradores (2014), ¿qué aparato probablemente corrige mejor la mordida cruzada posterior en la dentición mixta?
+= El quad-hélix, frente a la placa removible con tornillo
+- La placa removible con tornillo, frente al quad-hélix
+- Los alineadores transparentes, frente a cualquier aparato fijo
+- La máscara facial de protracción, frente a cualquier expansor
+X: La revisión concluyó, con pruebas de calidad baja a moderada, que el quad-hélix probablemente es más eficaz que la placa removible. Los alineadores tienen limitaciones para la expansión ósea real, y la máscara facial se usa en la clase III esquelética.
+q: According to the Cochrane review by Agostino and colleagues (2014), which appliance probably corrects posterior crossbite better in the mixed dentition?
+= The quad-helix, compared with the removable expansion plate
+- The removable expansion plate, compared with the quad-helix
+- Clear aligners, compared with any fixed appliance
+- The protraction face mask, compared with any expander
+x: The review concluded, with low- to moderate-quality evidence, that the quad-helix is probably more effective than the removable plate. Aligners have limitations for true skeletal expansion, and the face mask is used in skeletal Class III.
+
+@pruebas-tratamientos-farmacos|est|enfermedades/problemas-con-la-dentadura-postiza/|no cura en 3 semanas
+Q: Hombre de 78 años, portador de prótesis completa inferior, con una úlcera indurada de bordes elevados bajo la dentadura que no ha curado en 3 semanas pese a retocar la prótesis. ¿Qué procede?
+= Derivar de forma preferente por sospecha de cáncer oral para valorar biopsia
+- Rebasar la prótesis y revisar dentro de seis meses
+- Pautar un antifúngico y esperar otras tres semanas
+- Aconsejar más adhesivo para que la prótesis no se mueva sobre la úlcera
+X: Una úlcera indurada que no cura en 3 semanas pese a quitar la causa sugiere cáncer oral y requiere derivación preferente y biopsia. La úlcera traumática, en cambio, cura al retocar la prótesis.
+q: A 78-year-old man wearing a complete lower denture has an indurated ulcer with raised edges under the denture that has not healed in 3 weeks despite adjustment. What should be done?
+= Refer as a priority for suspected oral cancer to consider biopsy
+- Reline the denture and review in six months
+- Prescribe an antifungal and wait another three weeks
+- Advise more adhesive so that the denture does not move over the ulcer
+x: An indurated ulcer that does not heal in 3 weeks despite removing the cause suggests oral cancer and requires priority referral and biopsy. A traumatic ulcer, by contrast, heals once the denture is adjusted.
+
+@pruebas-tratamientos-farmacos|est|enfermedades/problemas-con-la-dentadura-postiza/|sobredentadura sobre dos implantes
+Q: Según los consensos de McGill (2002) y York (2009), ¿qué se propone como primera opción para la mandíbula desdentada?
+= La sobredentadura sobre dos implantes frente a la dentadura convencional
+- La dentadura convencional con adhesivo de uso diario
+- La rehabilitación fija sobre seis implantes en todos los casos
+- El rebase blando de la prótesis cada tres meses
+X: Ambos consensos propusieron la sobredentadura sobre dos implantes como primera opción por su mejora en estabilidad, satisfacción y calidad de vida. El adhesivo no corrige una prótesis desajustada.
+q: According to the McGill (2002) and York (2009) consensus statements, what is proposed as the first-choice option for the edentulous mandible?
+= A two-implant overdenture rather than a conventional denture
+- A conventional denture with daily adhesive
+- A fixed full-arch restoration on six implants in every case
+- A soft reline of the denture every three months
+x: Both consensus statements proposed the two-implant overdenture as first choice because of improved stability, satisfaction and quality of life. Adhesive does not correct an ill-fitting denture.
+
+@pruebas-tratamientos-farmacos|hig|enfermedades/problemas-con-la-dentadura-postiza/|No dormir con la prótesis
+Q: ¿Qué consejo de cuidado de la dentadura completa da correctamente la higienista para prevenir la estomatitis protésica?
+= Limpiarla a diario, quitársela por la noche y no usar agua muy caliente ni productos abrasivos
+- Dormir con ella puesta para que la encía no cambie de forma
+- Limpiarla con agua hirviendo una vez por semana para desinfectarla
+- Usar cada vez más adhesivo en lugar de acudir a revisión
+X: La higiene deficiente y dormir con la prótesis favorecen la estomatitis; se limpia a diario y se retira por la noche. El agua muy caliente la deforma y el adhesivo no compensa un mal ajuste.
+q: Which complete denture care advice does the dental hygienist correctly give to prevent denture stomatitis?
+= Clean it daily, remove it at night and avoid very hot water and abrasive products
+- Sleep with it in so that the gum does not change shape
+- Clean it with boiling water once a week to disinfect it
+- Use more and more adhesive instead of attending a check-up
+x: Poor hygiene and sleeping with the denture in favour stomatitis; it should be cleaned daily and removed at night. Very hot water warps it, and adhesive does not make up for poor fit.
+
+@salud-general-urgencias|est|boca-y-salud-general/salud-oral-en-el-embarazo/|el analgésico de elección
+Q: Embarazada de 31 semanas con dolor de muelas en espera de su cita con el dentista. ¿Qué analgésico es el de elección?
+= Paracetamol, evitando los antiinflamatorios no esteroideos en esta etapa
+- Ibuprofeno, por ser el más eficaz para el dolor dental en cualquier trimestre
+- Un opioide, porque los AINE y el paracetamol están contraindicados en el embarazo
+- Ningún analgésico, hasta que el dentista haya tratado el diente
+X: El paracetamol es el analgésico de elección en el embarazo. Los AINE se evitan sobre todo a partir de la semana 20 por el riesgo para los riñones fetales y el cierre precoz del conducto arterioso, y están contraindicados en el tercer trimestre.
+q: A woman who is 31 weeks pregnant has toothache while awaiting her dental appointment. Which analgesic is the first choice?
+= Paracetamol, avoiding non-steroidal anti-inflammatory drugs at this stage
+- Ibuprofen, as it is the most effective for dental pain in any trimester
+- An opioid, because NSAIDs and paracetamol are contraindicated in pregnancy
+- No analgesic at all until the dentist has treated the tooth
+x: Paracetamol is the analgesic of choice in pregnancy. NSAIDs are avoided especially from week 20 because of the risk to the fetal kidneys and premature closure of the ductus arteriosus, and are contraindicated in the third trimester.
+
+@salud-general-urgencias|est|boca-y-salud-general/salud-oral-en-el-embarazo/|la tasa de parto prematuro
+Q: ¿Qué mostró el ensayo OPT (Michalowicz y colaboradores, 2006) sobre el tratamiento periodontal en embarazadas?
+= Que el raspado en el segundo trimestre era seguro y mejoraba la encía, pero no redujo el parto prematuro
+- Que el raspado en el embarazo reducía a la mitad la tasa de parto prematuro
+- Que el tratamiento periodontal en el embarazo aumentaba el riesgo de aborto
+- Que la periodontitis materna no tiene ninguna asociación con el resultado del embarazo
+X: El ensayo OPT demostró que el raspado y alisado radicular en el segundo trimestre es seguro y mejora la encía, pero no redujo la prematuridad. La asociación observacional existe pero es modesta, por lo que se trata por la salud de la madre.
+q: What did the OPT trial (Michalowicz and colleagues, 2006) show about periodontal treatment in pregnant women?
+= That scaling in the second trimester was safe and improved the gums, but did not reduce preterm birth
+- That scaling during pregnancy halved the rate of preterm birth
+- That periodontal treatment during pregnancy increased the risk of miscarriage
+- That maternal periodontitis has no association at all with pregnancy outcome
+x: The OPT trial showed that scaling and root planing in the second trimester is safe and improves the gums, but did not reduce prematurity. The observational association exists but is modest, so treatment is given for the mother's health.
+
+@salud-general-urgencias|hig|boca-y-salud-general/salud-oral-en-el-embarazo/|no cepillarse enseguida
+Q: Embarazada de 10 semanas con vómitos frecuentes pregunta a la higienista qué hacer con los dientes después de vomitar. ¿Qué se le aconseja?
+= No cepillarse enseguida: enjuagar con agua o colutorio fluorado y esperar alrededor de una hora
+- Cepillarse de inmediato con fuerza para retirar todo el ácido de los dientes
+- Enjuagar con zumo de limón para neutralizar el ácido gástrico
+- Dejar de usar pasta fluorada hasta que terminen las náuseas
+X: Tras vomitar el esmalte está reblandecido y cepillarse enseguida lo arrastra; se enjuaga con agua, colutorio fluorado o bicarbonato y se espera alrededor de una hora. El cepillado diario con pasta de 1.450 ppm se mantiene.
+q: A woman who is 10 weeks pregnant with frequent vomiting asks the dental hygienist what to do for her teeth after vomiting. What is she advised?
+= Not to brush straight away: rinse with water or a fluoride mouthrinse and wait about an hour
+- Brush vigorously at once to remove all the acid from the teeth
+- Rinse with lemon juice to neutralise the stomach acid
+- Stop using fluoride toothpaste until the nausea ends
+x: After vomiting the enamel is softened and brushing straight away removes it; she should rinse with water, a fluoride mouthrinse or bicarbonate and wait about an hour. Daily brushing with 1,450 ppm toothpaste continues.
+
+@salud-general-urgencias|est|urgencias/dolor-de-muelas-intenso-que-hacer/|no dar antibióticos
+Q: Adulto sano de 34 años con pulpitis irreversible, sin hinchazón ni fiebre, pide un antibiótico para el dolor. Según la guía de la ADA de 2019, ¿qué procede?
+= No dar antibióticos; tratar el diente y usar analgesia, como ibuprofeno con paracetamol
+- Dar un antibiótico de amplio espectro durante una semana antes de cualquier tratamiento
+- Dar un antibiótico y un opioide, y aplazar el tratamiento dental hasta que ceda el dolor
+- Dar el antibiótico que le sobró de otra ocasión para no retrasar el alivio
+X: La guía de la ADA recomienda no dar antibióticos a adultos sanos con pulpitis irreversible o absceso localizado sin afectación general; el dolor se cura tratando el diente. Las revisiones Cochrane no encontraron que el antibiótico reduzca el dolor.
+q: A healthy 34-year-old adult with irreversible pulpitis, without swelling or fever, asks for an antibiotic for the pain. According to the 2019 ADA guideline, what should be done?
+= Not prescribe antibiotics; treat the tooth and use analgesia such as ibuprofen with paracetamol
+- Prescribe a broad-spectrum antibiotic for a week before any treatment
+- Prescribe an antibiotic and an opioid, and postpone dental treatment until the pain settles
+- Use antibiotics left over from a previous occasion so as not to delay relief
+x: The ADA guideline recommends not giving antibiotics to healthy adults with irreversible pulpitis or a localised abscess without systemic involvement; the pain is cured by treating the tooth. Cochrane reviews found no evidence that antibiotics reduce pain.
+
+@salud-general-urgencias|est|urgencias/dolor-de-muelas-intenso-que-hacer/|puede ser un problema del corazón
+Q: Hombre de 58 años acude por «dolor de muelas» en la mandíbula que aparece al subir escaleras, con opresión en el pecho y sudor frío. ¿Qué hay que hacer?
+= Llamar al 112, porque puede ser un problema del corazón
+- Pedir cita con el dentista para el día siguiente y tomar un analgésico
+- Aplicar calor en la mejilla y repetir el analgésico si no cede
+- Poner una aspirina sobre la encía del diente más dolorido
+X: Un dolor mandibular con opresión torácica, falta de aire o sudor frío puede ser de origen cardiaco y obliga a llamar al 112. Aplicar calor o una aspirina sobre la encía está desaconsejado.
+q: A 58-year-old man presents with "toothache" in the jaw that comes on when climbing stairs, with chest tightness and a cold sweat. What should be done?
+= Call 112, because it may be a heart problem
+- Book a dental appointment for the next day and take an analgesic
+- Apply heat to the cheek and repeat the analgesic if it does not settle
+- Place an aspirin on the gum of the most painful tooth
+x: Jaw pain with chest tightness, breathlessness or a cold sweat may be cardiac in origin and requires calling 112 (the emergency number in Spain). Applying heat or an aspirin to the gum is advised against.
+
+@pruebas-tratamientos-farmacos|hig|pruebas/indices-de-placa-y-de-sangrado/|por debajo del 15-20 %
+Q: La higienista registra el índice de O'Leary de un paciente: 24 superficies teñidas de 96 exploradas. ¿Cómo se interpreta?
+= Un 25 %, por encima del objetivo habitual de menos del 15-20 %: hay que revisar la técnica de higiene
+- Un 25 %, que indica gingivitis generalizada según la clasificación de 2017
+- Un 75 %, que indica un control de placa excelente
+- Un 25 %, que confirma pérdida de inserción y obliga a hacer radiografías
+X: El índice de O'Leary se calcula como superficies con placa ÷ superficies exploradas × 100 (24/96 = 25 %); el objetivo práctico suele ser menos del 15-20 %. La gingivitis se define por el porcentaje de sangrado, no de placa, y los índices no miden la pérdida de hueso.
+q: The hygienist records a patient's O'Leary index: 24 stained surfaces out of 96 examined. How is it interpreted?
+= 25%, above the usual target of under 15-20%: oral hygiene technique needs reviewing
+- 25%, which indicates generalised gingivitis under the 2017 classification
+- 75%, which indicates excellent plaque control
+- 25%, which confirms attachment loss and requires radiographs
+x: The O'Leary index is calculated as surfaces with plaque ÷ surfaces examined × 100 (24/96 = 25%); the practical target is usually below 15-20%. Gingivitis is defined by the bleeding percentage, not plaque, and the indices do not measure bone loss.
+
+@pruebas-tratamientos-farmacos|hig|pruebas/indices-de-placa-y-de-sangrado/|aparecen falsos positivos
+Q: ¿Por qué el sangrado al sondaje debe registrarse con una fuerza ligera, de alrededor de 0,25 N?
+= Porque con más presión la sonda atraviesa tejido sano y aparecen falsos positivos
+- Porque con más presión la encía deja de sangrar y aparecen falsos negativos
+- Porque una presión mayor está contraindicada en pacientes anticoagulados
+- Porque así se mide también la pérdida de hueso sin radiografía
+X: Con una presión excesiva la sonda penetra en tejido sano y provoca sangrado que no refleja inflamación, es decir, falsos positivos. Los índices de sangrado no miden la pérdida ósea.
+q: Why should bleeding on probing be recorded with a light force of about 0.25 N?
+= Because with more pressure the probe penetrates healthy tissue and false positives appear
+- Because with more pressure the gum stops bleeding and false negatives appear
+- Because greater pressure is contraindicated in anticoagulated patients
+- Because this also measures bone loss without a radiograph
+x: With excessive pressure the probe penetrates healthy tissue and causes bleeding that does not reflect inflammation, that is, false positives. Bleeding indices do not measure bone loss.
+
+@pruebas-tratamientos-farmacos|est|pruebas/indices-de-placa-y-de-sangrado/|Gingivitis localizada
+Q: Paciente de 45 años, no fumador, con sondaje de 3 mm o menos en toda la boca, sin pérdida de inserción y sangrado al sondaje en el 22 % de los puntos. ¿Cuál es el diagnóstico según la clasificación AAP/EFP 2017?
+= Gingivitis localizada
+- Salud gingival
+- Gingivitis generalizada
+- Periodontitis estable
+X: Sin pérdida de inserción, un sangrado del 10 al 30 % corresponde a gingivitis localizada; por debajo del 10 % sería salud y por encima del 30 %, gingivitis generalizada. La periodontitis estable se aplica a personas ya tratadas de periodontitis.
+q: A 45-year-old non-smoker has probing depths of 3 mm or less throughout, no attachment loss and bleeding on probing at 22% of sites. What is the diagnosis under the 2017 AAP/EFP classification?
+= Localised gingivitis
+- Gingival health
+- Generalised gingivitis
+- Stable periodontitis
+x: Without attachment loss, bleeding at 10 to 30% of sites corresponds to localised gingivitis; below 10% would be health and above 30% generalised gingivitis. Stable periodontitis applies to people already treated for periodontitis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-sangre-antes-de-un-tratamiento-dental/|idealmente en las 24 horas previas
+Q: Mujer de 74 años en tratamiento con acenocumarol, con control estable, necesita una extracción sencilla. ¿Qué recomienda la guía SDCEP sobre el INR?
+= Medirlo idealmente en las 24 horas previas y, si es menor de 4, extraer sin suspender el anticoagulante con hemostasia local
+- Suspender el acenocumarol una semana antes y no medir el INR
+- Medirlo un mes antes y extraer sea cual sea el resultado
+- Sustituir siempre el acenocumarol por aspirina tres días antes
+X: La guía SDCEP recomienda medir el INR idealmente en las 24 horas previas (hasta 72 h si el control es estable); con INR por debajo de 4 la mayoría de las extracciones se hacen sin suspender el anticoagulante. Suspenderlo expone a ictus o trombosis.
+q: A 74-year-old woman on acenocoumarol with stable control needs a simple extraction. What does the SDCEP guidance recommend regarding the INR?
+= Check it ideally within the previous 24 hours and, if below 4, extract without stopping the anticoagulant, using local haemostasis
+- Stop acenocoumarol a week beforehand and not check the INR
+- Check it a month beforehand and extract whatever the result
+- Always replace acenocoumarol with aspirin three days beforehand
+x: SDCEP guidance recommends checking the INR ideally within the previous 24 hours (up to 72 h if control is stable); with an INR below 4 most extractions are performed without stopping the anticoagulant. Stopping it exposes the patient to stroke or thrombosis.
+
+@pruebas-tratamientos-farmacos|est|pruebas/analisis-de-sangre-antes-de-un-tratamiento-dental/|hora de la última toma
+Q: Hombre de 69 años que toma apixabán va a someterse a una extracción. ¿Qué análisis de coagulación se necesita?
+= Ninguno de rutina; se planifica según la hora de la última toma y la función renal
+- Un INR en las 24 horas previas, igual que con el acenocumarol
+- Un tiempo de sangría, que predice bien el sangrado quirúrgico
+- Un TTPa, que cuantifica con exactitud el efecto del apixabán
+X: Con anticoagulantes directos el INR, el tiempo de protrombina y el TTPa no cuantifican bien su efecto, así que no se piden; cuentan la hora de la última toma y la función renal. El tiempo de sangría está obsoleto.
+q: A 69-year-old man taking apixaban is due to have an extraction. Which coagulation test is needed?
+= None routinely; planning is based on the time of the last dose and renal function
+- An INR within the previous 24 hours, as with acenocoumarol
+- A bleeding time, which predicts surgical bleeding well
+- An aPTT, which accurately quantifies the effect of apixaban
+x: With direct oral anticoagulants, the INR, prothrombin time and aPTT do not quantify their effect well, so they are not requested; what matters is the time of the last dose and renal function. Bleeding time is obsolete.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/extraccion-de-las-muelas-del-juicio/|no causan el apiñamiento
+Q: Varón de 23 años con un tercer molar inferior incluido, sin síntomas ni patología, pide que se lo quiten para que no se le tuerzan los incisivos. ¿Qué es lo correcto?
+= Explicar que las muelas del juicio no causan el apiñamiento y que se puede vigilar con revisiones
+- Extraerlo de inmediato, porque es la causa principal del apiñamiento anterior
+- Extraer los cuatro terceros molares de forma profiláctica, como recomienda el NICE
+- Pautar un antibiótico preventivo y extraerlo cuando aparezcan síntomas
+X: Los estudios no han demostrado que quitar las muelas del juicio evite el apiñamiento, y el NICE desaconseja la extracción profiláctica de muelas sanas. La vigilancia activa con revisiones es una alternativa válida.
+q: A 23-year-old man with an impacted lower third molar, without symptoms or pathology, asks for it to be removed so that his incisors do not become crooked. What is correct?
+= Explain that wisdom teeth do not cause crowding and that it can be monitored with check-ups
+- Extract it at once, because it is the main cause of anterior crowding
+- Extract all four third molars prophylactically, as NICE recommends
+- Prescribe a preventive antibiotic and extract it when symptoms appear
+x: Studies have not shown that removing wisdom teeth prevents crowding, and NICE advises against prophylactic removal of healthy wisdom teeth. Active monitoring with check-ups is a valid alternative.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/extraccion-de-las-muelas-del-juicio/|menos lesiones del nervio dentario inferior
+Q: Mujer de 30 años con pericoronaritis de repetición en un tercer molar inferior cuya raíz está en contacto íntimo con el conducto del nervio dentario inferior, sin caries pulpar. ¿Qué alternativa a la extracción completa puede plantearse?
+= La coronectomía, que extrae solo la corona y se asocia a menos lesiones del nervio
+- La operculectomía, que elimina definitivamente cualquier riesgo de recidiva
+- El tratamiento con antibióticos de larga duración sin intervención
+- La extracción del segundo molar vecino para dar espacio a la muela del juicio
+X: Cuando la raíz está pegada al nervio, la coronectomía deja las raíces vitales en el hueso y produce menos lesiones del nervio dentario inferior. No está indicada si hay caries pulpar, infección activa o raíces móviles; la operculectomía tiene recidivas frecuentes.
+q: A 30-year-old woman has recurrent pericoronitis around a lower third molar whose root is in intimate contact with the inferior alveolar nerve canal, without pulpal caries. What alternative to full extraction may be considered?
+= Coronectomy, which removes only the crown and is associated with fewer nerve injuries
+- Operculectomy, which permanently removes any risk of recurrence
+- Long-term antibiotic treatment without intervention
+- Extraction of the adjacent second molar to make room for the wisdom tooth
+x: When the root lies against the nerve, coronectomy leaves the vital roots in the bone and causes fewer inferior alveolar nerve injuries. It is not indicated if there is pulpal caries, active infection or mobile roots; operculectomy has frequent recurrences.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/blanqueamiento-dental/|No en menores de 18 años
+Q: Una chica de 16 años, sin caries ni problemas de encías, quiere un blanqueamiento domiciliario con férulas y gel de peróxido de carbamida al 16 %. ¿Qué establece la normativa de la Unión Europea?
+= Que los productos de más del 0,1 % de peróxido de hidrógeno no se usan en menores de 18 años
+- Que puede usarlo si lo compra en una farmacia sin receta
+- Que puede hacerlo en un centro de estética con productos de hasta el 6 %
+- Que solo necesita el consentimiento de sus padres para cualquier concentración
+X: La Directiva 2011/84/UE limita los productos de más del 0,1 % de peróxido de hidrógeno (hasta el 6 %) a su uso con intervención del dentista y no en menores de 18 años. El peróxido de carbamida al 16 % libera en torno al 6 % de peróxido de hidrógeno.
+q: A 16-year-old girl with no caries or gum problems wants home tray whitening with a 16% carbamide peroxide gel. What do European Union regulations establish?
+= That products with more than 0.1% hydrogen peroxide are not used in people under 18
+- That she may use it if she buys it from a pharmacy without a prescription
+- That she may have it done at a beauty salon with products of up to 6%
+- That she only needs her parents' consent for any concentration
+x: Directive 2011/84/EU restricts products containing more than 0.1% hydrogen peroxide (up to 6%) to use with a dentist's involvement and not in people under 18. 16% carbamide peroxide releases about 6% hydrogen peroxide.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/blanqueamiento-dental/|el oxígeno residual reduce la adhesión
+Q: Tras un blanqueamiento, un paciente quiere cambiar ese mismo día un composite anterior para igualar el color. ¿Qué se recomienda?
+= Esperar unas 2 semanas antes de pegar el composite, porque el oxígeno residual reduce la adhesión
+- Cambiarlo en la misma sesión, porque el diente blanqueado se adhiere mejor
+- No cambiarlo nunca, porque el blanqueamiento también aclara el composite
+- Esperar 6 meses, porque el peróxido destruye la dentina superficial
+X: El blanqueamiento no cambia el color de las restauraciones, y conviene esperar unas 2 semanas antes de pegar composite porque el oxígeno residual reduce la adhesión. Además, el efecto inmediato se debe en parte a la deshidratación, que se pierde en días.
+q: After whitening, a patient wants an anterior composite replaced the same day to match the colour. What is recommended?
+= Wait about 2 weeks before bonding the composite, because residual oxygen reduces adhesion
+- Replace it at the same appointment, because the bleached tooth bonds better
+- Never replace it, because whitening also lightens the composite
+- Wait 6 months, because peroxide destroys the superficial dentine
+x: Whitening does not change the colour of restorations, and bonding composite should be delayed for about 2 weeks because residual oxygen reduces adhesion. Moreover, the immediate effect is partly due to dehydration, which is lost within days.
+
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-odontologia/|Prótesis valvular
+Q: Mujer de 64 años portadora de una prótesis valvular aórtica, sin alergias, que va a someterse a una extracción. Según la ESC 2023, ¿qué procede?
+= Profilaxis recomendada: una dosis única de amoxicilina entre 30 y 60 minutos antes del procedimiento
+- No dar profilaxis, porque las prótesis valvulares no se consideran de alto riesgo
+- Una semana de amoxicilina empezando tres días antes de la extracción
+- Clindamicina en dosis única, por ser la opción con menos efectos adversos
+X: La prótesis valvular es una cardiopatía de alto riesgo y la extracción manipula la encía, por lo que la profilaxis está recomendada como dosis única antes del procedimiento. Las pautas de varios días no tienen base y la clindamicina se retiró por sus riesgos.
+q: A 64-year-old woman with a prosthetic aortic valve and no allergies is due to have an extraction. According to the ESC 2023, what should be done?
+= Prophylaxis is recommended: a single dose of amoxicillin 30 to 60 minutes before the procedure
+- No prophylaxis, because prosthetic valves are not considered high risk
+- A week of amoxicillin starting three days before the extraction
+- A single dose of clindamycin, as it is the option with the fewest adverse effects
+x: A prosthetic valve is a high-risk cardiac condition and extraction involves manipulation of the gingiva, so a single pre-procedure dose is recommended. Multi-day regimens have no basis and clindamycin was withdrawn because of its risks.
+
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-odontologia/|no son, por sí solos, motivo de profilaxis
+Q: Hombre de 71 años con marcapasos y un stent coronario va a recibir un raspado y alisado radicular. Le recetaron antibiótico antes del dentista hace años. ¿Qué es lo correcto?
+= No necesita profilaxis antibiótica de forma sistemática por estas condiciones
+- Necesita profilaxis porque el raspado manipula la encía en cualquier paciente
+- Necesita una semana de antibiótico después de cada sesión de raspado
+- Necesita profilaxis solo si además toma antiagregantes
+X: Los marcapasos, los stents, los soplos funcionales o tomar antiagregantes no son, por sí solos, motivo de profilaxis; esta se reserva para cardiopatías de alto riesgo. Muchas personas arrastran recomendaciones antiguas que conviene revisar.
+q: A 71-year-old man with a pacemaker and a coronary stent is due to have root surface debridement. Years ago he was prescribed antibiotics before dental visits. What is correct?
+= He does not routinely need antibiotic prophylaxis for these conditions
+- He needs prophylaxis because scaling manipulates the gingiva in any patient
+- He needs a week of antibiotics after each scaling session
+- He needs prophylaxis only if he also takes antiplatelet drugs
+x: Pacemakers, stents, functional murmurs or taking antiplatelet drugs are not, on their own, a reason for prophylaxis; it is reserved for high-risk cardiac conditions. Many people carry forward outdated recommendations that should be reviewed.
+
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-odontologia/|Ambas retiraron la clindamicina
+Q: En una persona de alto riesgo de endocarditis con alergia a la penicilina, ¿qué antibiótico han dejado de recomendar tanto la ESC 2023 como la AHA 2021 para la profilaxis?
+= La clindamicina, por su riesgo de diarrea por C. difficile y reacciones graves
+- La cefalexina, por su riesgo de reacción cruzada en cualquier alergia
+- La azitromicina, por su escasa absorción por vía oral
+- La amoxicilina, por su elevado índice de resistencias
+X: Ambas guías retiraron la clindamicina por el riesgo de diarrea por C. difficile y reacciones adversas graves. La ESC propone cefalosporinas si la alergia no fue grave y la AHA añade azitromicina, claritromicina o doxiciclina.
+q: In a person at high risk of endocarditis with penicillin allergy, which antibiotic have both the ESC 2023 and the AHA 2021 stopped recommending for prophylaxis?
+= Clindamycin, because of its risk of C. difficile diarrhoea and serious reactions
+- Cefalexin, because of its risk of cross-reactivity in any allergy
+- Azithromycin, because of its poor oral absorption
+- Amoxicillin, because of its high resistance rate
+x: Both guidelines withdrew clindamycin because of the risk of C. difficile diarrhoea and serious adverse reactions. The ESC proposes cephalosporins if the allergy was not severe and the AHA adds azithromycin, clarithromycin or doxycycline.
+
+@guias-historia|est|guias/guias-del-sdcep/|osteoporosis tratada 5 años o más
+Q: Mujer de 69 años con osteoporosis en tratamiento con alendronato desde hace 7 años, sin corticoides. ¿En qué grupo de riesgo de osteonecrosis la sitúa la guía del SDCEP?
+= Alto riesgo, por llevar 5 años o más de tratamiento para la osteoporosis
+- Bajo riesgo, porque los bifosfonatos orales nunca se consideran de alto riesgo
+- Sin riesgo, porque solo el tratamiento oncológico predispone a la osteonecrosis
+- Riesgo intermedio, categoría reservada a los bifosfonatos orales
+X: El SDCEP considera de alto riesgo el tratamiento oncológico, la osteoporosis tratada 5 años o más, el uso simultáneo de corticoides y la osteonecrosis previa. Con menos de 5 años de bifosfonato y sin corticoides sería de bajo riesgo.
+q: A 69-year-old woman with osteoporosis has been taking alendronic acid for 7 years, without corticosteroids. In which osteonecrosis risk group does the SDCEP guidance place her?
+= High risk, because she has had 5 years or more of treatment for osteoporosis
+- Low risk, because oral bisphosphonates are never considered high risk
+- No risk, because only cancer treatment predisposes to osteonecrosis
+- Intermediate risk, a category reserved for oral bisphosphonates
+x: SDCEP considers high risk to be cancer treatment, osteoporosis treated for 5 years or more, concurrent systemic corticosteroids and previous osteonecrosis. Under 5 years of bisphosphonate without corticosteroids would be low risk.
+
+@guias-historia|est|guias/guias-del-sdcep/|NHS Education for Scotland
+Q: ¿Qué es el SDCEP?
+= Un programa creado en 2004, dependiente de NHS Education for Scotland, que elabora guías prácticas y gratuitas para la consulta dental
+- Una sociedad científica privada de periodoncia con sede en Londres
+- Un organismo europeo que regula la venta de materiales dentales
+- Una revista británica que publica revisiones sistemáticas en odontología
+X: El Scottish Dental Clinical Effectiveness Programme nació en 2004, forma parte de NHS Education for Scotland y trabaja en Dundee; su proceso de elaboración está acreditado por NICE. No es una sociedad científica ni un regulador.
+q: What is SDCEP?
+= A programme created in 2004, part of NHS Education for Scotland, which produces practical, free guidance for dental practice
+- A private periodontal scientific society based in London
+- A European body that regulates the sale of dental materials
+- A British journal that publishes systematic reviews in dentistry
+x: The Scottish Dental Clinical Effectiveness Programme was created in 2004, is part of NHS Education for Scotland and is based in Dundee; its development process is accredited by NICE. It is neither a scientific society nor a regulator.
+
+@guias-historia|est|novedades/fin-de-la-amalgama-en-la-union-europea-2025/|sustituir amalgamas en buen estado
+Q: Mujer de 52 años con tres amalgamas en buen estado, sin caries secundaria ni lesiones en la mucosa, pregunta si debe quitárselas tras la prohibición europea de 2025. ¿Qué se le responde?
+= Que no: la prohibición afecta a colocar empastes nuevos y ninguna autoridad aconseja sustituir amalgamas en buen estado
+- Que sí: el Reglamento obliga a retirar todas las amalgamas antes de julio de 2026
+- Que sí: conviene retirarlas para desintoxicar el organismo con quelantes
+- Que solo debe retirarlas si está embarazada, aprovechando el segundo trimestre
+X: El Reglamento (UE) 2024/1849 prohíbe colocar amalgama nueva salvo necesidad estricta, pero no obliga ni recomienda retirar las existentes. Retirarlas sin motivo hace perder diente sano, y durante el embarazo no se recomienda salvo necesidad.
+q: A 52-year-old woman with three amalgam fillings in good condition, with no secondary caries or mucosal lesions, asks whether she should have them removed after the 2025 European ban. What is she told?
+= No: the ban concerns placing new fillings and no authority advises replacing sound amalgams
+- Yes: the Regulation requires all amalgams to be removed before July 2026
+- Yes: they should be removed to detoxify the body with chelating agents
+- Only if she is pregnant, taking advantage of the second trimester
+x: Regulation (EU) 2024/1849 bans placing new amalgam unless strictly necessary, but it neither requires nor recommends removing existing fillings. Removing them without reason sacrifices sound tooth tissue, and removal during pregnancy is not recommended unless necessary.
+
+@guias-historia|est|novedades/fin-de-la-amalgama-en-la-union-europea-2025/|ciclo ambiental del mercurio
+Q: ¿Cuál fue el motivo principal de la prohibición de la amalgama dental en la Unión Europea desde 2025?
+= El ciclo ambiental del mercurio, que se transforma en metilmercurio y se acumula en los peces
+- La demostración en ensayos de que las amalgamas colocadas causan daño neurológico
+- Su menor duración en comparación con los composites en las muelas
+- Una relación causal probada entre la amalgama y la esclerosis múltiple
+X: La retirada responde a motivos ambientales: el mercurio de la odontología llega al agua y al aire y se transforma en metilmercurio. Los ensayos en niños de 2006, el SCENIHR y la FDA no encontraron daños para la salud general por las amalgamas colocadas.
+q: What was the main reason for the ban on dental amalgam in the European Union from 2025?
+= The environmental mercury cycle, as mercury is converted into methylmercury and accumulates in fish
+- Trial evidence that placed amalgams cause neurological harm
+- Its shorter lifespan compared with composites in molars
+- A proven causal link between amalgam and multiple sclerosis
+x: The phase-out is driven by environmental concerns: mercury from dentistry reaches water and air and is converted into methylmercury. The 2006 trials in children, SCENIHR and the FDA found no harm to general health from placed amalgams.
+
+@guias-historia|est|personajes/ambroise-pare/|yema de huevo, aceite de rosas
+Q: ¿Qué cambio introdujo Ambroise Paré tras el asedio de Turín (1537) en el tratamiento de las heridas por arma de fuego?
+= Sustituyó el aceite hirviendo por un ungüento de yema de huevo, aceite de rosas y trementina
+- Introdujo la cauterización sistemática de las heridas con hierros candentes
+- Comenzó a suturar las heridas con hilo de oro tras lavarlas con vino
+- Empezó a amputar de forma precoz todo miembro herido por pólvora
+X: Al acabársele el aceite de saúco hirviendo, Paré curó a los heridos con yema de huevo, aceite de rosas y trementina, y comprobó que evolucionaban mejor. También sustituyó la cauterización de las amputaciones por la ligadura de las arterias.
+q: What change did Ambroise Paré introduce after the siege of Turin (1537) in the treatment of gunshot wounds?
+= He replaced boiling oil with an ointment of egg yolk, oil of roses and turpentine
+- He introduced systematic cauterisation of wounds with red-hot irons
+- He began suturing wounds with gold thread after washing them with wine
+- He started early amputation of every limb wounded by gunpowder
+x: When he ran out of boiling elder oil, Paré treated the wounded with egg yolk, oil of roses and turpentine and found that they did better. He also replaced cauterisation in amputations with ligation of the arteries.
+
+@guias-historia|est|personajes/ambroise-pare/|Placas de oro o plata
+Q: ¿Qué describió Ambroise Paré para cerrar las perforaciones del paladar causadas por la sífilis o por heridas?
+= Obturadores: placas de oro o plata con una esponja
+- Injertos de hueso de la cadera fijados con alambre
+- Colgajos de la mejilla rotados hacia el paladar
+- Coronas de marfil unidas a los molares con hilo de oro
+X: En sus Œuvres (1575) Paré describió obturadores palatinos de oro o plata con una esponja, precedente de los obturadores protésicos actuales. El hilo de oro lo empleaba para sujetar dientes artificiales, no para cerrar el paladar.
+q: What did Ambroise Paré describe for closing palatal perforations caused by syphilis or wounds?
+= Obturators: gold or silver plates with a sponge
+- Bone grafts from the hip secured with wire
+- Cheek flaps rotated onto the palate
+- Ivory crowns tied to the molars with gold thread
+x: In his Œuvres (1575) Paré described palatal obturators of gold or silver with a sponge, a forerunner of today's prosthetic obturators. He used gold thread to secure artificial teeth, not to close the palate.
+
+@guias-historia|est|personajes/hugo-obwegeser/|osteotomía sagital de la rama mandibular
+Q: ¿Qué técnica describieron Richard Trauner y Hugo Obwegeser en 1957?
+= La osteotomía sagital de la rama mandibular por vía intraoral
+- La osteotomía Le Fort I con abordaje cutáneo
+- La distracción osteogénica de la mandíbula en niños
+- La fijación con placas y tornillos de las fracturas mandibulares
+X: En 1957 Trauner y Obwegeser publicaron la osteotomía sagital de la rama, que se realiza por dentro de la boca, sin cicatrices en la cara. Obwegeser popularizó después el avance maxilar con Le Fort I, y la fijación con placas llegó en los años ochenta.
+q: Which technique did Richard Trauner and Hugo Obwegeser describe in 1957?
+= The sagittal split osteotomy of the mandibular ramus via an intraoral approach
+- The Le Fort I osteotomy via a skin incision
+- Distraction osteogenesis of the mandible in children
+- Plate and screw fixation of mandibular fractures
+x: In 1957 Trauner and Obwegeser published the sagittal split ramus osteotomy, performed from inside the mouth with no facial scars. Obwegeser later popularised maxillary advancement with Le Fort I, and plate fixation arrived in the 1980s.
+
+@guias-historia|est|personajes/hugo-obwegeser/|alteración de la sensibilidad
+Q: Paciente de 24 años operado de prognatismo con osteotomía sagital bilateral de la rama refiere adormecimiento del labio inferior y del mentón. ¿Qué estructura se relaciona con esta complicación?
+= El nervio dentario inferior, que pasa cerca del corte sagital
+- El nervio facial, que discurre por la cara interna de la rama
+- El nervio lingual, responsable de la sensibilidad de la barbilla
+- El nervio infraorbitario, lesionado por la osteotomía mandibular
+X: El corte sagital pasa cerca del conducto del nervio dentario inferior, que da sensibilidad al labio inferior y al mentón; la alteración de la sensibilidad es frecuente al principio y suele mejorar, aunque en parte de los pacientes persiste. El nervio lingual inerva la lengua, no la barbilla.
+q: A 24-year-old patient who underwent bilateral sagittal split ramus osteotomy for mandibular prognathism reports numbness of the lower lip and chin. Which structure is related to this complication?
+= The inferior alveolar nerve, which runs close to the sagittal cut
+- The facial nerve, which runs along the inner surface of the ramus
+- The lingual nerve, responsible for sensation of the chin
+- The infraorbital nerve, injured by the mandibular osteotomy
+x: The sagittal cut passes close to the inferior alveolar nerve canal, which supplies sensation to the lower lip and chin; altered sensation is common at first and usually improves, although it persists in some patients. The lingual nerve supplies the tongue, not the chin.

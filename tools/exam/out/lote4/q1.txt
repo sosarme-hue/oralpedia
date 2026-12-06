@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/la-articulacion-temporomandibular/|nervio auriculotemporal
+Q: ¿Qué nervio aporta sobre todo la sensibilidad de la articulación temporomandibular y explica que su dolor se irradie al oído y a la sien?
+= El nervio auriculotemporal, rama de V3
+- El nervio facial, rama cigomática
+- El nervio glosofaríngeo, rama timpánica
+- El nervio maxilar, rama infraorbitaria
+X: La sensibilidad de la ATM depende sobre todo del nervio auriculotemporal, rama de la tercera división del trigémino, que también inerva parte del oído y la sien. El facial es tentador por su cercanía, pero es sobre todo motor de la mímica y no inerva la articulación.
+q: Which nerve mainly supplies sensation to the temporomandibular joint and explains why its pain radiates to the ear and temple?
+= The auriculotemporal nerve, a branch of V3
+- The facial nerve, zygomatic branch
+- The glossopharyngeal nerve, tympanic branch
+- The maxillary nerve, infraorbital branch
+x: TMJ sensation depends mainly on the auriculotemporal nerve, a branch of the third division of the trigeminal nerve, which also supplies part of the ear and temple. The facial nerve is tempting because of its proximity, but it is mainly motor to the muscles of facial expression and does not supply the joint.
+
+@boca-higiene|est|boca-y-salud/la-articulacion-temporomandibular/|arteritis de células gigantes
+Q: Hombre de 72 años consulta en su centro de salud por dolor mandibular al masticar que le obliga a parar, cefalea temporal de reciente comienzo y sensibilidad sobre la arteria temporal. ¿Cuál es la actitud más adecuada?
+= Valoración médica o urgencias el mismo día por sospecha de arteritis de células gigantes
+- Dieta blanda, calor local y revisión en cuatro a seis semanas
+- Derivación normal al dentista para valorar una férula de descarga
+- Resonancia magnética de la ATM programada para estudiar el disco
+X: En mayores de 50 años, la claudicación mandibular con cefalea nueva y sensibilidad de la arteria temporal hace sospechar una arteritis de células gigantes, que requiere estudio el mismo día. Tratarlo como un trastorno temporomandibular con autocuidado retrasaría un diagnóstico con riesgo importante.
+q: A 72-year-old man attends his GP surgery with jaw pain on chewing that forces him to stop, a new-onset temporal headache and tenderness over the temporal artery. What is the most appropriate course of action?
+= Same-day medical assessment or A&E for suspected giant cell arteritis
+- Soft diet, local heat and review in four to six weeks
+- Routine dental referral to consider an occlusal splint
+- Scheduled TMJ magnetic resonance imaging to study the disc
+x: In people over 50, jaw claudication with a new headache and temporal artery tenderness suggests giant cell arteritis, which needs same-day investigation. Managing it as a temporomandibular disorder with self-care would delay a diagnosis that carries significant risk.
+
+@boca-higiene|est|boca-y-salud/la-articulacion-temporomandibular/|no necesita tratamiento
+Q: Mujer de 26 años nota un chasquido en la articulación temporomandibular derecha al abrir la boca, sin dolor ni limitación de la apertura. ¿Qué le corresponde según la ficha?
+= Explicar que es frecuente y que en la mayoría de los casos no necesita tratamiento
+- Ajuste oclusal tallando los dientes para recolocar el cóndilo
+- Ortodoncia preventiva para evitar la progresión a bloqueo
+- Resonancia magnética urgente para valorar una cirugía del disco
+X: Un chasquido sin dolor ni limitación es muy frecuente y casi nunca progresa; basta con explicar y vigilar. El ajuste oclusal es el distractor más tentador, pero las revisiones actuales no apoyan tallar los dientes para prevenir ni tratar los trastornos temporomandibulares.
+q: A 26-year-old woman notices a click in her right temporomandibular joint on opening, with no pain and no limitation of opening. What is appropriate according to the article?
+= Explain that it is common and in most cases needs no treatment
+- Occlusal adjustment by grinding teeth to reposition the condyle
+- Preventive orthodontics to avoid progression to locking
+- Urgent magnetic resonance imaging to plan disc surgery
+x: A painless click without limitation is very common and rarely progresses; explanation and monitoring are enough. Occlusal adjustment is the most tempting distractor, but current reviews do not support grinding teeth to prevent or treat temporomandibular disorders.
+
+@boca-higiene|hig|higiene-bucodental/limpieza-de-la-lengua/|arrastra hacia delante
+Q: Al enseñar a un paciente a usar un raspador lingual, ¿qué técnica es la recomendada?
+= Apoyarlo lo más atrás que tolere en el centro del dorso y arrastrar hacia delante con presión suave
+- Colocarlo en la punta de la lengua y empujar hacia atrás con presión firme
+- Frotar en círculos los bordes laterales hasta que la lengua quede rosa
+- Rasparlo de lado a lado sobre la punta, varias veces al día
+X: Se apoya el raspador lo más atrás que se tolere, en el centro del dorso, y se arrastra hacia delante con presión suave, de tres a cinco veces, sacando la lengua y respirando por la nariz. Empujar hacia atrás con fuerza aumenta la náusea y el daño; no hay que intentar eliminar el color natural.
+q: When teaching a patient to use a tongue scraper, which technique is recommended?
+= Place it as far back as tolerated in the centre of the dorsum and draw it forwards with gentle pressure
+- Place it at the tip of the tongue and push it backwards with firm pressure
+- Rub the lateral borders in circles until the tongue looks pink
+- Scrape from side to side across the tip, several times a day
+x: The scraper is placed as far back as tolerated in the centre of the dorsum and drawn forwards with gentle pressure, three to five times, with the tongue out and breathing through the nose. Pushing backwards firmly increases gagging and injury, and the natural colour should not be scraped away.
+
+@boca-higiene|hig|higiene-bucodental/limpieza-de-la-lengua/|saburra lingual, sola, explicaba
+Q: Según la serie de Quirynen y colaboradores con 2.000 pacientes de una consulta de halitosis, ¿cuál fue la causa principal del mal aliento?
+= La saburra del dorso de la lengua
+- La amigdalitis crónica con cálculos amigdalinos
+- La sinusitis crónica y el goteo posnasal
+- El reflujo gastroesofágico no controlado
+X: En esa serie la causa era oral en el 76 % de los casos y la saburra lingual, sola, explicaba el 43 %. Las causas fuera de la boca, como amígdalas, senos o reflujo, son minoritarias aunque se piense a menudo en ellas.
+q: According to the series by Quirynen and colleagues of 2,000 patients at a halitosis clinic, what was the main cause of bad breath?
+= Coating on the dorsum of the tongue
+- Chronic tonsillitis with tonsil stones
+- Chronic sinusitis and postnasal drip
+- Uncontrolled gastro-oesophageal reflux
+x: In that series the cause was oral in 76% of cases and tongue coating alone explained 43%. Causes outside the mouth, such as tonsils, sinuses or reflux, are a minority even though people often suspect them.
+
+@boca-higiene|est|higiene-bucodental/limpieza-de-la-lengua/|Mancha blanca que
+Q: Paciente de 58 años, fumador, presenta en el borde de la lengua una mancha blanca que no se desprende al limpiarla y que persiste desde hace más de tres semanas. ¿Qué es lo indicado?
+= Derivar para valorar una leucoplasia u otra lesión, sin seguir raspando
+- Intensificar la limpieza lingual con raspador dos veces al día
+- Pautar un colutorio antiséptico y revisar en tres meses
+- Tranquilizar porque se trata de saburra por el tabaco
+X: Una mancha blanca que no se desprende puede ser leucoplasia, liquen plano u otra lesión y debe derivarse si persiste más de tres semanas. La saburra, en cambio, se quita fácilmente; ocultar un cambio persistente con limpiezas más intensas está desaconsejado.
+q: A 58-year-old smoker has a white patch on the border of the tongue that does not come off with cleaning and has persisted for more than three weeks. What is indicated?
+= Refer to assess leukoplakia or another lesion, without further scraping
+- Intensify tongue cleaning with a scraper twice a day
+- Prescribe an antiseptic mouthwash and review in three months
+- Reassure him that it is tongue coating due to smoking
+x: A white patch that does not wipe off may be leukoplakia, lichen planus or another lesion and should be referred if it persists beyond three weeks. Tongue coating, by contrast, comes off easily; masking a persistent change with ever harder cleaning is discouraged.
+
+@salud-general-urgencias|est|sintomas/llagas-en-la-boca/|indolora y dura
+Q: ¿Cuál de estas características de una úlcera oral es un signo de alarma de posible cáncer?
+= Úlcera única, indolora y dura al tacto, que no cura en tres semanas
+- Úlcera muy dolorosa en la cara interna del labio que cura en diez días
+- Varias úlceras pequeñas recurrentes con halo rojo en mucosa móvil
+- Úlcera junto a un diente roto que cura al pulir el borde
+X: El cáncer oral inicial a menudo no duele y se presenta como una úlcera única, persistente e indurada, de bordes elevados. Las aftas y las úlceras traumáticas duelen mucho y curan en una o dos semanas o al eliminar la causa.
+q: Which of these features of an oral ulcer is a warning sign of possible cancer?
+= A single, painless ulcer that feels hard and has not healed in three weeks
+- A very painful ulcer inside the lip that heals in ten days
+- Several small recurrent ulcers with a red halo on movable mucosa
+- An ulcer next to a broken tooth that heals once the edge is smoothed
+x: Early oral cancer is often painless and presents as a single, persistent, indurated ulcer with raised edges. Aphthous and traumatic ulcers are very painful and heal in one or two weeks or once the cause is removed.
+
+@salud-general-urgencias|est|sintomas/llagas-en-la-boca/|síndrome de Stevens-Johnson
+Q: Mujer de 34 años que empezó un fármaco nuevo hace diez días acude con llagas extensas en la boca, fiebre alta, ampollas en la piel y ojos rojos y dolorosos. ¿Qué debe hacerse?
+= Enviarla a urgencias el mismo día por posible síndrome de Stevens-Johnson
+- Pautar corticoide tópico y revisar en dos o tres semanas
+- Pedir hemograma, ferritina y anticuerpos de celiaquía de forma programada
+- Derivar de forma preferente a cirugía maxilofacial para biopsia
+X: Llagas con fiebre alta, ampollas o despegamiento de la piel y ojos rojos y dolorosos tras un fármaco nuevo sugieren un síndrome de Stevens-Johnson y requieren urgencias el mismo día. La analítica programada de aftas es adecuada en aftas recurrentes, no en este cuadro grave.
+q: A 34-year-old woman who started a new medicine ten days ago presents with extensive mouth ulcers, high fever, skin blisters and red, painful eyes. What should be done?
+= Send her to A&E the same day for possible Stevens-Johnson syndrome
+- Prescribe a topical corticosteroid and review in two or three weeks
+- Arrange a routine full blood count, ferritin and coeliac antibodies
+- Make a soon referral to maxillofacial surgery for biopsy
+x: Ulcers with high fever, skin blistering or peeling and red, painful eyes after a new medicine suggest Stevens-Johnson syndrome and need same-day emergency care. Routine blood tests are appropriate for recurrent aphthae, not for this serious picture.
+
+@salud-general-urgencias|est|sintomas/llagas-en-la-boca/|encía y paladar duro
+Q: Adulto de 30 años presenta un racimo de pequeñas vesículas y erosiones en el paladar duro. ¿Qué diagnóstico orienta mejor esta localización?
+= Herpes simple recurrente intraoral
+- Afta menor de la estomatitis aftosa recurrente
+- Úlcera traumática por mordisco
+- Mucositis por quimioterapia
+X: Las lesiones en encía y paladar duro, mucosa queratinizada, son más propias del herpes recurrente, que en adultos forma racimos de vesículas. Las aftas, el distractor más tentador, aparecen típicamente en mucosa móvil (labios, mejillas, bordes y cara inferior de la lengua).
+q: A 30-year-old adult has a cluster of small vesicles and erosions on the hard palate. Which diagnosis does this site best suggest?
+= Recurrent intraoral herpes simplex
+- Minor aphtha of recurrent aphthous stomatitis
+- Traumatic ulcer from a bite
+- Chemotherapy-induced mucositis
+x: Lesions on the gingiva and hard palate, which are keratinised mucosa, are more typical of recurrent herpes, which in adults forms clusters of vesicles. Aphthae, the most tempting distractor, typically appear on movable mucosa (lips, cheeks, borders and underside of the tongue).
+
+@caries-pulpa|hig|enfermedades/lesiones-de-mancha-blanca-y-caries-incipiente/|no hay que pincharla
+Q: Al explorar una mancha blanca activa en el esmalte, ¿por qué no debe presionarse con una sonda afilada?
+= Porque puede romper la capa superficial intacta y facilitar la cavitación
+- Porque la sonda arrastra flúor y frena la remineralización
+- Porque provoca dolor intenso al tratarse de dentina expuesta
+- Porque la lesión es contagiosa y la sonda la extiende a otros dientes
+X: En la mancha blanca el mineral se pierde bajo una capa superficial relativamente intacta; romperla con una sonda afilada facilita que se forme una cavidad. La lesión no duele, de modo que el argumento del dolor es erróneo.
+q: When examining an active white spot lesion on enamel, why should it not be pressed with a sharp probe?
+= Because it can break the intact surface layer and promote cavitation
+- Because the probe removes fluoride and halts remineralisation
+- Because it causes severe pain as the dentine is exposed
+- Because the lesion is contagious and the probe spreads it to other teeth
+x: In a white spot lesion mineral is lost beneath a relatively intact surface layer; breaking it with a sharp probe promotes cavitation. The lesion is painless, so the pain argument is wrong.
+
+@caries-pulpa|hig|enfermedades/lesiones-de-mancha-blanca-y-caries-incipiente/|esperar unos meses
+Q: Adolescente de 15 años a quien acaban de retirar los brackets presenta manchas blancas alrededor de donde estaban. Las lesiones no progresan. ¿Qué es lo más adecuado al principio?
+= Esperar unos meses con buena higiene y dentífrico fluorado antes de plantear tratamientos estéticos
+- Colocar carillas de composite de inmediato para tapar las manchas
+- Indicar blanqueamiento dental para tratar la desmineralización
+- Recomendar cepillado con bicarbonato o carbón activado para borrarlas
+X: Muchas lesiones mejoran solas en los primeros meses tras retirar la ortodoncia, por lo que se suele esperar con buena higiene y flúor. El blanqueamiento puede disimular el contraste pero no trata la lesión, y el carbón o el bicarbonato pueden desgastar el esmalte.
+q: A 15-year-old has just had brackets removed and has white spots around where they were. The lesions are not progressing. What is most appropriate initially?
+= Wait a few months with good hygiene and fluoride toothpaste before considering cosmetic treatment
+- Place composite veneers straight away to cover the spots
+- Recommend tooth whitening to treat the demineralisation
+- Advise brushing with bicarbonate or activated charcoal to remove them
+x: Many lesions improve on their own in the first months after orthodontic debonding, so it is usual to wait with good hygiene and fluoride. Whitening may mask the contrast but does not treat the lesion, and charcoal or bicarbonate can wear enamel.
+
+@caries-pulpa|est|enfermedades/lesiones-de-mancha-blanca-y-caries-incipiente/|simétricas
+Q: Niño de 9 años con líneas blancas difusas y simétricas en dientes homólogos, presentes desde la erupción y a menudo en los bordes. ¿Qué diagnóstico es más probable?
+= Fluorosis dental
+- Mancha blanca de caries activa
+- Hipomineralización incisivo-molar
+- Hipoplasia localizada de Turner
+X: Las opacidades difusas, simétricas en dientes homólogos y presentes desde la erupción orientan a fluorosis. La hipomineralización incisivo-molar produce opacidades bien delimitadas en primeros molares e incisivos, y la caries aparece en zonas de placa con el tiempo.
+q: A 9-year-old has diffuse, symmetrical white lines on homologous teeth, present since eruption and often at the edges. What is the most likely diagnosis?
+= Dental fluorosis
+- Active carious white spot lesion
+- Molar-incisor hypomineralisation
+- Localised Turner hypoplasia
+x: Diffuse opacities that are symmetrical on homologous teeth and present since eruption suggest fluorosis. Molar-incisor hypomineralisation produces well-demarcated opacities on first molars and incisors, and caries appears over time in plaque-stagnation areas.
+
+@periodoncia-implantes|hig|enfermedades/periodontitis/|limpieza interdental diaria
+Q: En la prevención de la periodontitis, ¿qué medida de higiene en casa se añade al cepillado dos veces al día con dentífrico fluorado?
+= Limpieza interdental diaria
+- Colutorio antiséptico diario de forma indefinida
+- Cepillado con cepillo de cerdas duras
+- Irrigador oral en lugar del cepillado nocturno
+X: La prevención incluye tratar la gingivitis con cepillado dos veces al día y limpieza interdental diaria. El colutorio es el distractor más tentador, pero la periodontitis no se cura con un colutorio: el biofilm debe retirarse mecánicamente.
+q: In preventing periodontitis, which home-care measure is added to twice-daily brushing with fluoride toothpaste?
+= Daily interdental cleaning
+- A daily antiseptic mouthwash indefinitely
+- Brushing with a hard-bristled toothbrush
+- An oral irrigator instead of night-time brushing
+x: Prevention includes treating gingivitis with twice-daily brushing and daily interdental cleaning. Mouthwash is the most tempting distractor, but periodontitis is not cured by a mouthwash: biofilm must be removed mechanically.
+
+@periodoncia-implantes|est|enfermedades/periodontitis/|retrasa el diagnóstico
+Q: Hombre de 48 años que fuma 20 cigarrillos al día presenta pérdida de inserción y bolsas profundas pese a que sus encías apenas sangran. ¿Qué explica este hallazgo?
+= El tabaco hace que las encías sangren menos, lo que retrasa el diagnóstico
+- La ausencia de sangrado indica que la periodontitis está inactiva
+- El tabaco protege frente a la inflamación gingival y la periodontitis
+- La falta de sangrado descarta la periodontitis y sugiere recesión traumática
+X: Los fumadores tienen varias veces más riesgo de periodontitis y responden peor al tratamiento, pero sus encías sangran menos, lo que retrasa el diagnóstico. Interpretar la falta de sangrado como enfermedad inactiva es el error más tentador.
+q: A 48-year-old man who smokes 20 cigarettes a day has attachment loss and deep pockets even though his gums barely bleed. What explains this finding?
+= Smoking makes the gums bleed less, which delays diagnosis
+- The lack of bleeding shows that the periodontitis is inactive
+- Smoking protects against gingival inflammation and periodontitis
+- The lack of bleeding rules out periodontitis and suggests traumatic recession
+x: Smokers have several times the risk of periodontitis and respond worse to treatment, but their gums bleed less, which delays diagnosis. Reading the lack of bleeding as inactive disease is the most tempting mistake.
+
+@periodoncia-implantes|est|enfermedades/periodontitis/|no los recomienda de forma rutinaria
+Q: ¿Qué recomienda la guía S3 de la EFP sobre los antibióticos sistémicos en el tratamiento de la periodontitis?
+= No usarlos de forma rutinaria; solo en casos concretos y siempre junto a la instrumentación
+- Usarlos en todos los pacientes antes del raspado para reducir las bolsas
+- Sustituir el raspado por antibióticos en los estadios I y II
+- Prescribirlos solos en el mantenimiento periodontal de cada visita
+X: La guía de la EFP no los recomienda de forma rutinaria por el riesgo de resistencias y efectos adversos; pueden considerarse en situaciones concretas, junto a la instrumentación y nunca solos. Lo que funciona es retirar el biofilm de las raíces.
+q: What does the EFP S3 guideline recommend about systemic antibiotics in the treatment of periodontitis?
+= Not to use them routinely; only in specific cases and always alongside instrumentation
+- Use them in all patients before scaling to reduce pockets
+- Replace scaling with antibiotics in stages I and II
+- Prescribe them alone at every periodontal maintenance visit
+x: The EFP guideline does not recommend them routinely because of the risk of resistance and adverse effects; they may be considered in specific situations, alongside instrumentation and never alone. What works is removing biofilm from the root surfaces.
+
+@mucosa-cancer|hig|enfermedades/lengua-vellosa-negra/|una o dos veces al día
+Q: Ante una persona con lengua vellosa negra, ¿qué medida de higiene se recomienda?
+= Limpiar la lengua una o dos veces al día, de atrás hacia delante, con limpiador lingual o cepillo suave
+- Raspar con fuerza con un cepillo duro hasta eliminar todo el color
+- Enjuagues prolongados con peróxido de hidrógeno para blanquear la lengua
+- Evitar tocar la lengua y esperar a que desaparezca sola
+X: El tratamiento se basa en corregir los factores y limpiar la lengua de atrás hacia delante con un limpiador o cepillo suave, sin hacer daño. Los colutorios oxidantes prolongados y el raspado enérgico están desaconsejados.
+q: Which hygiene measure is recommended for a person with black hairy tongue?
+= Clean the tongue once or twice a day, from back to front, with a tongue cleaner or soft brush
+- Scrape firmly with a hard brush until all the colour has gone
+- Prolonged hydrogen peroxide rinses to whiten the tongue
+- Avoid touching the tongue and wait for it to clear by itself
+x: Treatment is based on correcting contributing factors and cleaning the tongue from back to front with a tongue cleaner or soft brush, without causing injury. Prolonged oxidising mouthwashes and vigorous scraping are discouraged.
+
+@mucosa-cancer|est|enfermedades/lengua-vellosa-negra/|se elimina al rascar
+Q: Varón de 45 años presenta la lengua negra dos días después de tomar subsalicilato de bismuto. Las papilas no están alargadas y la tinción sale al rascar. ¿Qué es lo más probable?
+= Pseudolengua vellosa negra por tinción del bismuto
+- Lengua vellosa negra por alargamiento de las papilas
+- Melanoma oral que requiere biopsia urgente
+- Leucoplasia vellosa por virus de Epstein-Barr
+X: La tinción superficial sin alargamiento de papilas, relacionada con un producto como el bismuto, se elimina al rascar y desaparece al dejarlo. La lengua vellosa verdadera tiene papilas alargadas con aspecto de pelos.
+q: A 45-year-old man has a black tongue two days after taking bismuth subsalicylate. The papillae are not elongated and the staining comes off when scraped. What is the most likely cause?
+= Pseudo-black hairy tongue due to bismuth staining
+- Black hairy tongue due to elongated papillae
+- Oral melanoma requiring urgent biopsy
+- Hairy leukoplakia due to Epstein-Barr virus
+x: Superficial staining without elongated papillae, linked to a product such as bismuth, comes off when scraped and disappears once the product is stopped. True hairy tongue has elongated, hair-like papillae.
+
+@mucosa-cancer|est|enfermedades/tumores-odontogenicos-ameloblastoma-y-otros/|pompas de jabón
+Q: Hombre de 38 años con una ortopantomografía que muestra en la zona posterior de la mandíbula una imagen radiotransparente multilocular «en pompas de jabón» con reabsorción de las raíces vecinas. ¿Qué diagnóstico se sospecha primero?
+= Ameloblastoma convencional
+- Odontoma compuesto
+- Cementoblastoma
+- Tumor odontogénico adenomatoide
+X: El ameloblastoma convencional aparece en adultos en la mandíbula posterior, con imagen multilocular «en pompas de jabón» y reabsorción radicular. El odontoma compuesto contiene pequeños dientecillos y es más típico del maxilar anterior en jóvenes.
+q: A 38-year-old man has a panoramic radiograph showing a multilocular radiolucency with a "soap-bubble" appearance in the posterior mandible, with resorption of adjacent roots. Which diagnosis should be suspected first?
+= Conventional ameloblastoma
+- Compound odontoma
+- Cementoblastoma
+- Adenomatoid odontogenic tumour
+x: Conventional ameloblastoma occurs in adults in the posterior mandible, with a multilocular "soap-bubble" image and root resorption. Compound odontoma contains small tooth-like structures and is more typical of the anterior maxilla in young people.
+
+@mucosa-cancer|est|enfermedades/tumores-odontogenicos-ameloblastoma-y-otros/|recidivas mucho más frecuentes
+Q: ¿Por qué el raspado o la enucleación no son el tratamiento de referencia del ameloblastoma convencional?
+= Porque infiltra el hueso más allá del límite radiológico y se asocian a recidivas mucho más frecuentes
+- Porque el tumor da metástasis pulmonares precoces en la mayoría de los casos
+- Porque es un hamartoma que deja de crecer y no necesita cirugía
+- Porque responde mejor a la radioterapia exclusiva que a la cirugía
+X: El ameloblastoma infiltra el hueso esponjoso más allá de lo visible, por lo que se trata con resección con márgenes de hueso sano; los tratamientos conservadores se asocian a recidivas mucho más frecuentes. No da metástasis en la práctica, salvo la variante metastatizante excepcional.
+q: Why are curettage or enucleation not the reference treatment for conventional ameloblastoma?
+= Because it infiltrates bone beyond the radiological margin and they are associated with far more recurrences
+- Because the tumour causes early lung metastases in most cases
+- Because it is a hamartoma that stops growing and needs no surgery
+- Because it responds better to radiotherapy alone than to surgery
+x: Ameloblastoma infiltrates cancellous bone beyond what is visible, so it is treated by resection with margins of healthy bone; conservative treatments are associated with far more recurrences. In practice it does not metastasise, apart from the exceptional metastasising variant.
+
+@mucosa-cancer|est|enfermedades/tumores-odontogenicos-ameloblastoma-y-otros/|impide la erupción
+Q: Niña de 11 años a la que no le sale un incisivo permanente y conserva el temporal. La radiografía muestra una masa con pequeños «dientecillos» en el maxilar anterior. ¿Qué lesión es la más probable?
+= Odontoma compuesto
+- Ameloblastoma uniquístico
+- Mixoma odontogénico
+- Carcinoma ameloblástico
+X: El odontoma compuesto contiene pequeños dientecillos, es más frecuente en el maxilar anterior y se descubre porque impide la erupción de un diente o retrasa la caída del temporal. Se extirpa con facilidad y casi nunca recidiva.
+q: An 11-year-old girl has a permanent incisor that has not erupted and still has the primary tooth. The radiograph shows a mass with small tooth-like structures in the anterior maxilla. What is the most likely lesion?
+= Compound odontoma
+- Unicystic ameloblastoma
+- Odontogenic myxoma
+- Ameloblastic carcinoma
+x: Compound odontoma contains small tooth-like structures, is more frequent in the anterior maxilla and is found because it prevents eruption of a tooth or delays shedding of the primary tooth. It is easily removed and almost never recurs.
+
+@ortodoncia-infantil|est|enfermedades/maloclusiones-clases-de-angle/|inclinados hacia atrás
+Q: Paciente de 13 años con relación molar de clase II, incisivos centrales superiores inclinados hacia atrás, laterales hacia delante y mordida muy profunda. ¿Cómo se clasifica según Angle?
+= Clase II división 2
+- Clase II división 1
+- Clase III con mordida cruzada anterior
+- Clase I con apiñamiento anterior
+X: La clase II división 2 se caracteriza por incisivos centrales superiores retroinclinados, a menudo con laterales hacia delante, y mordida muy profunda. En la división 1, en cambio, los incisivos superiores están proinclinados con resalte aumentado.
+q: A 13-year-old patient has a Class II molar relationship, retroclined upper central incisors, proclined laterals and a very deep bite. How is this classified according to Angle?
+= Class II division 2
+- Class II division 1
+- Class III with anterior crossbite
+- Class I with anterior crowding
+x: Class II division 2 is characterised by retroclined upper central incisors, often with proclined laterals, and a very deep bite. In division 1, by contrast, the upper incisors are proclined with an increased overjet.
+
+@ortodoncia-infantil|est|enfermedades/maloclusiones-clases-de-angle/|reduce los traumatismos de los incisivos
+Q: Según la revisión Cochrane de Batista y colaboradores, ¿qué aporta el tratamiento temprano en dos fases de la clase II con resalte aumentado frente al tratamiento único en la adolescencia?
+= Reduce los traumatismos de los incisivos, sin otras ventajas claras en el resultado final
+- Elimina la necesidad de retención tras la ortodoncia
+- Previene los trastornos temporomandibulares en la edad adulta
+- Consigue un resultado final claramente mejor en todos los aspectos
+X: La revisión concluyó que el tratamiento temprano en dos fases reduce los traumatismos de los incisivos, pero no aporta otras ventajas claras. La ortodoncia no ha demostrado prevenir los trastornos temporomandibulares, y la retención sigue siendo necesaria.
+q: According to the Cochrane review by Batista and colleagues, what does early two-phase treatment of Class II with increased overjet offer compared with a single course in adolescence?
+= It reduces incisor trauma, without other clear advantages in the final outcome
+- It removes the need for retention after orthodontics
+- It prevents temporomandibular disorders in adulthood
+- It achieves a clearly better final result in every respect
+x: The review concluded that early two-phase treatment reduces incisor trauma but offers no other clear advantages. Orthodontics has not been shown to prevent temporomandibular disorders, and retention is still needed.
+
+@pruebas-tratamientos-farmacos|est|enfermedades/perdida-de-dientes-y-edentulismo/|sobredentadura mandibular sobre dos implantes
+Q: Mujer de 74 años, desdentada total, con una prótesis completa inferior muy inestable que le impide comer bien. ¿Qué tratamiento señalaron los consensos de McGill y York como primera elección para la arcada inferior?
+= Sobredentadura mandibular sobre dos implantes
+- Nueva prótesis completa convencional con adhesivo
+- Rehabilitación fija completa sobre seis implantes
+- Puente fijo sobre las raíces que queden
+X: El Consenso de McGill (2002), ratificado en York (2009), concluyó que la sobredentadura mandibular sobre dos implantes debería ser la primera elección frente a la prótesis completa convencional inferior por su mejora en satisfacción y calidad de vida.
+q: A 74-year-old fully edentulous woman has a very unstable lower complete denture that stops her eating properly. Which treatment did the McGill and York consensus statements identify as first choice for the lower arch?
+= A mandibular overdenture on two implants
+- A new conventional complete denture with adhesive
+- A full fixed rehabilitation on six implants
+- A fixed bridge on any remaining roots
+x: The McGill Consensus (2002), endorsed at York (2009), concluded that a mandibular two-implant overdenture should be first choice over a conventional lower complete denture because of improved satisfaction and quality of life.
+
+@pruebas-tratamientos-farmacos|est|enfermedades/perdida-de-dientes-y-edentulismo/|dentición funcional
+Q: ¿Qué se entiende por dentición funcional según la OMS y la FDI?
+= Conservar al menos 20 dientes naturales bien repartidos
+- Conservar los 32 dientes permanentes, incluidas las muelas del juicio
+- Tener todos los molares, aunque falten los incisivos
+- Llevar prótesis completa bien ajustada en ambas arcadas
+X: La dentición funcional supone conservar al menos 20 dientes naturales bien repartidos, lo que en general permite masticar sin prótesis. El concepto de arcada acortada muestra que no siempre hay que reponer todos los molares.
+q: What is meant by a functional dentition according to the WHO and FDI?
+= Keeping at least 20 well-distributed natural teeth
+- Keeping all 32 permanent teeth, including wisdom teeth
+- Having all the molars, even if incisors are missing
+- Wearing a well-fitting complete denture in both arches
+x: A functional dentition means keeping at least 20 well-distributed natural teeth, which generally allows chewing without a denture. The shortened dental arch concept shows that not all molars always need replacing.
+
+@salud-general-urgencias|est|boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/|por debajo de 4
+Q: Hombre de 70 años en tratamiento con acenocumarol por fibrilación auricular necesita una extracción simple. Su INR del día anterior es 2,6. ¿Qué es lo correcto?
+= Mantener el acenocumarol y extraer con medidas locales de hemostasia
+- Suspender el acenocumarol cinco días antes y sustituirlo por heparina
+- Posponer la extracción hasta que el INR sea normal sin anticoagulante
+- Suspender el acenocumarol solo el día de la extracción sin avisar al médico
+X: Con antivitamina K se mantiene el fármaco y, si el INR está por debajo de 4, se hacen extracciones con medidas locales. La terapia puente con heparina no está indicada en tratamientos dentales: aumenta el sangrado sin reducir las embolias.
+q: A 70-year-old man taking acenocoumarol for atrial fibrillation needs a simple extraction. His INR from the previous day is 2.6. What is correct?
+= Continue acenocoumarol and extract using local haemostatic measures
+- Stop acenocoumarol five days before and bridge with heparin
+- Postpone the extraction until the INR is normal off anticoagulation
+- Stop acenocoumarol only on the day of extraction without telling the doctor
+x: With vitamin K antagonists the drug is continued and, if the INR is below 4, extractions are carried out with local measures. Heparin bridging is not indicated for dental treatment: it increases bleeding without reducing emboli.
+
+@salud-general-urgencias|est|boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/|Miconazol (también en gel oral)
+Q: Paciente anticoagulado con warfarina presenta una candidiasis oral. ¿Qué antifúngico debe evitarse por potenciar intensamente el efecto del anticoagulante?
+= Miconazol, también en gel oral
+- Nistatina en suspensión
+- Paracetamol asociado a nistatina
+- Clorhexidina en colutorio
+X: El miconazol (también en gel oral) y el fluconazol potencian intensamente los antivitamina K, y el miconazol oral está contraindicado con warfarina. Muchos piensan que el gel tópico es seguro, pero la ficha lo incluye expresamente.
+q: A patient anticoagulated with warfarin develops oral candidiasis. Which antifungal should be avoided because it strongly potentiates the anticoagulant?
+= Miconazole, including the oral gel
+- Nystatin suspension
+- Paracetamol combined with nystatin
+- Chlorhexidine mouthwash
+x: Miconazole (including the oral gel) and fluconazole strongly potentiate vitamin K antagonists, and oral miconazole is contraindicated with warfarin. Many assume the topical gel is safe, but the article specifically includes it.
+
+@salud-general-urgencias|est|boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/|stent
+Q: Mujer de 62 años con doble antiagregación tras un stent coronario colocado hace tres meses necesita una extracción. ¿Cuál es la actitud correcta?
+= Mantener la doble antiagregación y controlar el sangrado con medidas locales
+- Suspender ambos antiagregantes una semana antes de la extracción
+- Retirar el clopidogrel y mantener solo el ácido acetilsalicílico
+- Sustituir la antiagregación por heparina de bajo peso molecular
+X: La doble antiagregación se mantiene; nunca debe suspenderse un antiagregante en los meses siguientes a un stent sin hablar con el cardiólogo por el grave riesgo de trombosis del stent. El sangrado oral se controla con presión, sutura y hemostáticos locales.
+q: A 62-year-old woman on dual antiplatelet therapy after a coronary stent placed three months ago needs an extraction. What is the correct approach?
+= Continue dual antiplatelet therapy and control bleeding with local measures
+- Stop both antiplatelet agents one week before the extraction
+- Withdraw clopidogrel and keep only aspirin
+- Replace antiplatelet therapy with low-molecular-weight heparin
+x: Dual antiplatelet therapy is continued; an antiplatelet should never be stopped in the months after a stent without speaking to the cardiologist, because of the serious risk of stent thrombosis. Oral bleeding is controlled with pressure, sutures and local haemostatic agents.
+
+@salud-general-urgencias|est|boca-y-salud-general/la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia/|no dar antibióticos
+Q: Hombre de 40 años acude a su médico de familia por dolor de muelas intenso por una caries profunda, sin fiebre, hinchazón ni ganglios. ¿Qué recomienda la guía de la ADA de 2019?
+= No dar antibióticos, pautar analgesia y derivar al dentista para tratar el diente
+- Amoxicilina durante siete días y revisión en dos semanas
+- Metronidazol solo para cubrir anaerobios y esperar a que ceda
+- Antibiótico y analgesia, sin necesidad de valoración dental
+X: En adultos con dolor de origen pulpar o periapical sin afectación general, la guía recomienda no dar antibióticos: el dolor se controla con analgésicos y el tratamiento es dental. El antibiótico se reserva para la infección con afectación general o extensión, junto al tratamiento del foco.
+q: A 40-year-old man sees his GP with severe toothache from deep caries, with no fever, swelling or lymph nodes. What does the 2019 ADA guideline recommend?
+= No antibiotics, prescribe analgesia and refer to the dentist to treat the tooth
+- Amoxicillin for seven days and review in two weeks
+- Metronidazole alone to cover anaerobes and wait for it to settle
+- Antibiotics and analgesia, with no need for dental assessment
+x: In adults with pulpal or periapical pain without systemic involvement, the guideline recommends no antibiotics: pain is controlled with analgesics and treatment is dental. Antibiotics are reserved for infection with systemic involvement or spread, together with treatment of the source.
+
+@salud-general-urgencias|est|boca-y-salud-general/la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia/|frenillo del labio desgarrado
+Q: En la consulta de pediatría, un bebé que aún no camina presenta un frenillo del labio desgarrado sin explicación clara. ¿Qué debe considerarse?
+= Un posible signo de maltrato, a valorar con los protocolos de protección de la infancia
+- Una lesión habitual del gateo que no requiere ninguna actuación
+- Una manifestación típica de la enfermedad boca-mano-pie
+- Un signo precoz de caries de la primera infancia
+X: En niños pequeños, las lesiones orales inexplicadas, como un frenillo labial desgarrado en un bebé que aún no camina, pueden ser un signo de maltrato y deben valorarse con los protocolos de protección de la infancia.
+q: In the paediatric clinic, a baby who is not yet walking has a torn labial frenum with no clear explanation. What should be considered?
+= A possible sign of abuse, to be assessed using child protection procedures
+- A common crawling injury that needs no action
+- A typical manifestation of hand, foot and mouth disease
+- An early sign of early childhood caries
+x: In young children, unexplained oral injuries, such as a torn labial frenum in a baby who is not yet walking, can be a sign of abuse and should be assessed using child protection procedures.
+
+@pruebas-tratamientos-farmacos|hig|pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion/|Placa blanca que se desprende
+Q: Durante una revisión, la higienista detecta en la mejilla de un portador de prótesis una placa blanca que se desprende al raspar. ¿Cuál es la interpretación habitual?
+= Probable candidiasis, que se trata y se revisa
+- Posible leucoplasia, que requiere derivar para biopsia
+- Posible eritroplasia de alto riesgo, con derivación preferente
+- Variante normal, como los gránulos de Fordyce
+X: Una placa blanca que se desprende al raspar es probablemente una candidiasis, que se trata y se revisa. La leucoplasia es una placa blanca que no se desprende y sin causa, y es la que obliga a derivar para biopsia.
+q: During a check-up, the hygienist finds a white plaque on the cheek of a denture wearer that wipes off when scraped. What is the usual interpretation?
+= Probable candidiasis, which is treated and reviewed
+- Possible leukoplakia, requiring referral for biopsy
+- Possible high-risk erythroplakia, with soon referral
+- A normal variant, such as Fordyce granules
+x: A white plaque that wipes off on scraping is probably candidiasis, which is treated and reviewed. Leukoplakia is a white plaque that does not wipe off and has no cause, and it is the one requiring referral for biopsy.
+
+@pruebas-tratamientos-farmacos|est|pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion/|Kerala
+Q: ¿Qué mostró el ensayo aleatorizado de Kerala (India) sobre el cribado visual del cáncer oral?
+= Redujo la mortalidad por cáncer oral en torno a un tercio en consumidores de tabaco o alcohol
+- Redujo la mortalidad a la mitad en toda la población, fumadora o no
+- Demostró que la autoexploración mensual sustituye a la exploración profesional
+- No encontró ningún efecto en ningún subgrupo de la población
+X: En Kerala, la inspección visual repetida por trabajadores entrenados redujo la mortalidad en torno a un tercio en consumidores de tabaco o alcohol, sin un efecto claro en el conjunto de la población. La autoexploración es un complemento, no un sustituto.
+q: What did the randomised Kerala (India) trial show about visual screening for oral cancer?
+= It reduced oral cancer mortality by about a third in tobacco or alcohol users
+- It halved mortality in the whole population, smokers or not
+- It showed that monthly self-examination can replace professional examination
+- It found no effect in any subgroup of the population
+x: In Kerala, repeated visual inspection by trained workers reduced mortality by about a third in tobacco or alcohol users, with no clear effect in the population as a whole. Self-examination is a complement, not a substitute.
+
+@pruebas-tratamientos-farmacos|est|pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion/|revisa en 2 a 3 semanas
+Q: Mujer de 66 años con una úlcera en el borde de la lengua junto a un diente roto con bordes cortantes. ¿Qué se hace en primer lugar?
+= Eliminar la causa traumática y revisar en 2 a 3 semanas; si no cura, derivar para biopsia
+- Biopsia inmediata sin modificar el diente
+- Colutorio tras colutorio durante meses hasta que cure
+- Tranquilizar y no revisar, porque la causa es evidente
+X: Ante una lesión con causa traumática evidente se elimina la causa y se revisa en 2-3 semanas; si no ha curado, se deriva para biopsia. Tratar una úlcera persistente con un colutorio tras otro durante meses es un error señalado expresamente.
+q: A 66-year-old woman has an ulcer on the border of the tongue next to a broken tooth with sharp edges. What is done first?
+= Remove the traumatic cause and review in 2 to 3 weeks; if it has not healed, refer for biopsy
+- Immediate biopsy without altering the tooth
+- One mouthwash after another for months until it heals
+- Reassure and do not review, as the cause is obvious
+x: For a lesion with an obvious traumatic cause, the cause is removed and the lesion reviewed in 2-3 weeks; if it has not healed, it is referred for biopsy. Treating a persistent ulcer with one mouthwash after another for months is a mistake the article specifically mentions.
+
+@pruebas-tratamientos-farmacos|est|pruebas/escaner-intraoral-y-fotografia-clinica/|No usan radiación
+Q: Un paciente pregunta si el escaneado intraoral le expone a radiación. ¿Qué es correcto?
+= No usa radiación; sus riesgos son mínimos y el principal es de privacidad de los datos
+- Emite una dosis baja de rayos X similar a una aleta de mordida
+- Emite radiación ionizante solo cuando se usa la función de detección de caries
+- Requiere protector tiroideo por la luz infrarroja que proyecta
+X: Ni el escáner intraoral ni la fotografía clínica usan radiación; los riesgos son mínimos y el principal es de privacidad, porque las imágenes son datos de salud protegidos. La luz infrarroja de algunos escáneres no es radiación ionizante.
+q: A patient asks whether intraoral scanning exposes him to radiation. What is correct?
+= It uses no radiation; its risks are minimal and the main one concerns data privacy
+- It emits a low dose of X-rays similar to a bitewing
+- It emits ionising radiation only when the caries detection function is used
+- It requires a thyroid collar because of the infrared light it projects
+x: Neither intraoral scanning nor clinical photography uses radiation; risks are minimal and the main one concerns privacy, as the images are protected health data. The infrared light of some scanners is not ionising radiation.
+
+@pruebas-tratamientos-farmacos|est|pruebas/escaner-intraoral-y-fotografia-clinica/|no retrasa la derivación
+Q: Una enfermera de familia fotografía con consentimiento una úlcera indurada en el suelo de la boca de un paciente de 70 años que dura cuatro semanas. ¿Qué debe hacer después?
+= Derivar por la vía de sospecha de cáncer; la foto no retrasa la derivación
+- Enviar la foto por móvil al dentista y esperar su opinión antes de derivar
+- Repetir la foto en tres semanas para comparar antes de decidir
+- Archivar la foto en la historia y citar en la revisión anual
+X: En atención primaria se puede fotografiar una lesión para documentarla, pero la foto no retrasa la derivación si cumple criterios de sospecha; una úlcera que no cura en 3 semanas necesita valoración presencial y biopsia.
+q: A practice nurse photographs, with consent, an indurated ulcer on the floor of the mouth of a 70-year-old patient that has lasted four weeks. What should she do next?
+= Refer via the suspected cancer pathway; the photograph does not delay referral
+- Send the photo by phone to the dentist and wait for an opinion before referring
+- Repeat the photograph in three weeks for comparison before deciding
+- File the photo in the records and book the annual review
+x: In primary care a lesion can be photographed for documentation, but the photograph must not delay referral if suspicion criteria are met; an ulcer that has not healed in 3 weeks needs in-person assessment and biopsy.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/alargamiento-coronario/|inserción tisular supracrestal
+Q: ¿Cómo se denomina, desde la clasificación de 2017, la antigua «anchura biológica» que se respeta en el alargamiento coronario?
+= Inserción tisular supracrestal
+- Encía queratinizada adherida
+- Efecto férula periodontal
+- Espacio del ligamento periodontal
+X: La banda formada por el epitelio de unión y la inserción conectiva, antes llamada anchura biológica, se denomina desde 2017 inserción tisular supracrestal. El efecto férula se refiere a la pared dental sana que abraza la corona, no a los tejidos blandos.
+q: Since the 2017 classification, what is the former "biological width", respected in crown lengthening, called?
+= Supracrestal tissue attachment
+- Attached keratinised gingiva
+- Periodontal ferrule effect
+- Periodontal ligament space
+x: The band formed by the junctional epithelium and connective tissue attachment, formerly called biological width, has been called supracrestal tissue attachment since 2017. The ferrule effect refers to the sound tooth wall embraced by the crown, not to soft tissue.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/alargamiento-coronario/|Extrusión ortodóncica
+Q: Mujer de 35 años con una fractura subgingival en un incisivo central superior que requiere más estructura dental supragingival. En zona estética, ¿qué alternativa al alargamiento coronario evita quitar hueso a los dientes vecinos?
+= Extrusión ortodóncica del diente
+- Gingivectomía aislada sin tocar el hueso
+- Restauración directa por debajo de la encía
+- Osteotomía extensa de los dientes contiguos
+X: La extrusión ortodóncica se plantea en dientes anteriores porque no quita hueso al diente vecino ni alarga los contiguos, aunque requiere aparatos y retención. Una gingivectomía aislada cuando el hueso está demasiado cerca hace que la encía vuelva a crecer.
+q: A 35-year-old woman has a subgingival fracture of an upper central incisor that needs more supragingival tooth structure. In the aesthetic zone, which alternative to crown lengthening avoids removing bone from adjacent teeth?
+= Orthodontic extrusion of the tooth
+- Gingivectomy alone without touching the bone
+- Direct restoration placed below the gingiva
+- Extensive ostectomy around the adjacent teeth
+x: Orthodontic extrusion is considered for anterior teeth because it does not remove bone from the neighbouring tooth or lengthen adjacent teeth, although it requires appliances and retention. Gingivectomy alone when the bone is too close leads to gingival regrowth.
+
+@pruebas-tratamientos-farmacos|hig|tratamientos/retenedores/|solo agua
+Q: Una adolescente que lleva un retenedor termoplástico removible pregunta qué puede beber con él puesto. ¿Qué se le aconseja?
+= Solo agua, porque las bebidas azucaradas o ácidas quedan atrapadas contra el esmalte
+- Cualquier bebida si se enjuaga después con agua caliente
+- Zumos naturales sí, pero no refrescos con gas
+- Bebidas sin azúcar, porque no producen erosión
+X: Los retenedores removibles no deben llevarse mientras se toman bebidas azucaradas o ácidas; solo agua, porque el líquido queda atrapado contra el esmalte y favorece caries y erosión. Las bebidas sin azúcar pueden ser ácidas, y el agua caliente deforma el retenedor.
+q: A teenager wearing a removable thermoplastic retainer asks what she can drink with it in. What is the advice?
+= Only water, because sugary or acidic drinks are trapped against the enamel
+- Any drink, provided she rinses afterwards with hot water
+- Fruit juices are fine, but not fizzy drinks
+- Sugar-free drinks, because they do not cause erosion
+x: Removable retainers should not be worn while drinking sugary or acidic drinks; only water, because the liquid is trapped against the enamel and promotes caries and erosion. Sugar-free drinks may still be acidic, and hot water distorts the retainer.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/retenedores/|calidad baja o muy baja
+Q: ¿Qué concluyó la revisión Cochrane sobre los procedimientos de retención tras la ortodoncia?
+= Que las pruebas son de calidad baja o muy baja y no permiten afirmar que un tipo de retenedor sea claramente mejor
+- Que el retenedor fijo es claramente superior a cualquier removible
+- Que la placa de Hawley consigue la mejor estabilidad a largo plazo
+- Que la fibrotomía supracrestal puede sustituir al retenedor
+X: La revisión Cochrane encontró pruebas de calidad baja o muy baja, con pequeñas diferencias de estabilidad entre tipos; lo que más importa es usar algún tipo de retención de forma constante. La fibrotomía es un complemento, no un sustituto.
+q: What did the Cochrane review on retention procedures after orthodontics conclude?
+= That the evidence is of low or very low quality and does not show that one type of retainer is clearly better
+- That fixed retainers are clearly superior to any removable retainer
+- That the Hawley plate achieves the best long-term stability
+- That supracrestal fibrotomy can replace the retainer
+x: The Cochrane review found low or very low quality evidence, with small differences in stability between types; what matters most is consistently using some form of retention. Fibrotomy is an adjunct, not a substitute.
+
+@pruebas-tratamientos-farmacos|est|farmacos/metronidazol/|no las afecta
+Q: ¿Por qué el metronidazol no actúa sobre las bacterias aerobias?
+= Porque solo las anaerobias reducen su grupo nitro y generan los compuestos que rompen el ADN
+- Porque las aerobias carecen de pared celular y no puede penetrar en ellas
+- Porque solo inhibe la síntesis de la pared en bacterias grampositivas
+- Porque las aerobias lo eliminan mediante betalactamasas
+X: El metronidazol es un profármaco que las anaerobias activan al reducir su grupo nitro, generando compuestos que rompen el ADN bacteriano; las bacterias que viven con oxígeno no hacen esa reducción. Las betalactamasas afectan a las penicilinas, no al metronidazol.
+q: Why does metronidazole not act against aerobic bacteria?
+= Because only anaerobes reduce its nitro group and generate the compounds that break DNA
+- Because aerobes lack a cell wall and it cannot penetrate them
+- Because it only inhibits cell wall synthesis in Gram-positive bacteria
+- Because aerobes inactivate it with beta-lactamases
+x: Metronidazole is a prodrug activated by anaerobes when they reduce its nitro group, generating compounds that break bacterial DNA; bacteria living with oxygen do not carry out this reduction. Beta-lactamases affect penicillins, not metronidazole.
+
+@pruebas-tratamientos-farmacos|est|farmacos/metronidazol/|gingivitis necrosante
+Q: Hombre de 24 años con estrés y tabaquismo acude con encías muy dolorosas, sangrantes, papilas con úlceras «en sacabocados», mal aliento intenso, fiebre y ganglios. ¿Cuál es el papel del metronidazol?
+= Primera elección como complemento del desbridamiento en la enfermedad necrosante con afectación general
+- Tratamiento único que sustituye al desbridamiento y la higiene
+- Fármaco contraindicado en esta enfermedad por su espectro
+- Solo indicado si el cuadro no mejora con amoxicilina en una semana
+X: En las enfermedades periodontales necrosantes con fiebre, ganglios o mal estado general, el metronidazol es la primera elección como complemento del desbridamiento. Nunca sustituye al tratamiento local, y deben investigarse factores como VIH, estrés, tabaco o desnutrición.
+q: A 24-year-old man who is stressed and smokes presents with very painful, bleeding gums, "punched-out" ulcerated papillae, severe halitosis, fever and lymph nodes. What is the role of metronidazole?
+= First choice as an adjunct to debridement in necrotising disease with systemic involvement
+- Sole treatment replacing debridement and hygiene
+- A drug contraindicated in this disease because of its spectrum
+- Only indicated if the condition fails to improve on amoxicillin within a week
+x: In necrotising periodontal disease with fever, lymph nodes or general malaise, metronidazole is first choice as an adjunct to debridement. It never replaces local treatment, and factors such as HIV, stress, smoking or malnutrition should be investigated.
+
+@pruebas-tratamientos-farmacos|est|farmacos/metronidazol/|Aumento marcado del INR
+Q: Mujer de 76 años en tratamiento con acenocumarol tiene una pericoronaritis y se plantea metronidazol. ¿Qué riesgo principal hay que tener en cuenta?
+= Aumento marcado del INR y riesgo de hemorragia
+- Descenso del INR con riesgo de trombosis
+- Toxicidad por litio con temblor y confusión
+- Reacción psicótica por interacción con disulfiram
+X: El metronidazol potencia mucho el acenocumarol y la warfarina, con aumento marcado del INR y riesgo de hemorragia; se evita si hay alternativa o se controla el INR estrechamente. Olvidar el anticoagulante es uno de los errores más peligrosos en la consulta dental.
+q: A 76-year-old woman taking acenocoumarol has pericoronitis and metronidazole is being considered. What is the main risk to bear in mind?
+= A marked rise in INR and risk of haemorrhage
+- A fall in INR with risk of thrombosis
+- Lithium toxicity with tremor and confusion
+- A psychotic reaction due to interaction with disulfiram
+x: Metronidazole strongly potentiates acenocoumarol and warfarin, with a marked rise in INR and risk of haemorrhage; it is avoided if there is an alternative or the INR is closely monitored. Forgetting the anticoagulant is one of the most dangerous mistakes in the dental surgery.
+
+@guias-historia|hig|guias/guia-de-fluor-y-prevencion-de-la-caries/|grano de arroz
+Q: Unos padres preguntan qué pasta y qué cantidad usar con su hija de 18 meses. Según la EAPD 2019 y la SEOP, ¿qué se recomienda?
+= Pasta de 1.000 ppm en cantidad de un grano de arroz, cepillando los padres dos veces al día
+- Pasta infantil de 500 ppm en cantidad de un guisante, una vez al día
+- Pasta sin flúor hasta los 3 años para evitar que la trague
+- Pasta de 1.450 ppm en cantidad de 1-2 cm, cepillando la niña sola
+X: Desde el primer diente hasta los 2-3 años se recomienda pasta de 1.000 ppm en cantidad de un grano de arroz, cepillada por los padres dos veces al día. Las pastas de menos de 1.000 ppm no han demostrado protección suficiente.
+q: Parents ask which toothpaste and how much to use for their 18-month-old daughter. According to EAPD 2019 and SEOP, what is recommended?
+= 1,000 ppm toothpaste in a rice-grain amount, brushed by the parents twice a day
+- 500 ppm children's toothpaste in a pea-sized amount, once a day
+- Fluoride-free toothpaste until age 3 to avoid swallowing
+- 1,450 ppm toothpaste in a 1-2 cm amount, with the child brushing alone
+x: From the first tooth until 2-3 years, 1,000 ppm toothpaste in a rice-grain amount, brushed by the parents twice a day, is recommended. Toothpastes below 1,000 ppm have not shown sufficient protection.
+
+@guias-historia|hig|guias/guia-de-fluor-y-prevencion-de-la-caries/|escupir sin enjuagar
+Q: Tras cepillarse con pasta fluorada, ¿qué debe hacer un adulto para aprovechar mejor el efecto del flúor?
+= Escupir sin enjuagar con agua
+- Enjuagarse bien con agua para retirar los restos de pasta
+- Enjuagarse con colutorio fluorado justo después como sustituto
+- Comer algo para que el flúor se trague y actúe por vía sistémica
+X: El flúor actúa sobre todo de forma tópica, por lo que todas las guías aconsejan escupir sin enjuagar; enjuagarse con agua arrastra el flúor. Pensar que el colutorio sustituye al cepillado es un error frecuente.
+q: After brushing with fluoride toothpaste, what should an adult do to make the most of the fluoride effect?
+= Spit out without rinsing with water
+- Rinse thoroughly with water to remove toothpaste residue
+- Rinse with fluoride mouthwash straight afterwards as a substitute
+- Eat something so the fluoride is swallowed and acts systemically
+x: Fluoride acts mainly topically, so all guidelines advise spitting without rinsing; rinsing with water washes the fluoride away. Believing that mouthwash replaces brushing is a common mistake.
+
+@guias-historia|est|guias/guia-de-fluor-y-prevencion-de-la-caries/|Servicio de Información Toxicológica
+Q: Niño de 3 años que se ha tragado una cantidad importante de pasta dentífrica fluorada. ¿A quién deben llamar los padres según la guía?
+= Al Servicio de Información Toxicológica, o al 112 si hay vómitos repetidos o malestar general
+- Al dentista habitual para pedir cita en la semana siguiente
+- A nadie, porque el flúor de la pasta nunca es tóxico
+- Al pediatra para solicitar un suplemento de calcio programado
+X: Si un niño se traga una cantidad importante de pasta, colutorio o comprimidos de flúor, hay que llamar al Servicio de Información Toxicológica o al 112 si hay vómitos repetidos o malestar general. A las cantidades recomendadas el flúor es seguro, pero la ingesta abundante puede intoxicar.
+q: A 3-year-old has swallowed a significant amount of fluoride toothpaste. Whom should the parents call according to the guideline?
+= The Toxicology Information Service, or 112 if there is repeated vomiting or general malaise
+- Their usual dentist to book an appointment the following week
+- Nobody, because toothpaste fluoride is never toxic
+- The paediatrician to request a planned calcium supplement
+x: If a child swallows a significant amount of toothpaste, mouthwash or fluoride tablets, the Toxicology Information Service should be called, or 112 if there is repeated vomiting or malaise. At recommended amounts fluoride is safe, but large ingestion can cause poisoning.
+
+@guias-historia|est|novedades/vacunacion-frente-al-vph-y-cancer-orofaringeo/|Bulto en el cuello
+Q: Hombre de 52 años, no fumador, consulta por un bulto en el cuello sin dolor de varias semanas. ¿Qué cáncer encaja mejor con este perfil y forma de debut?
+= Cáncer orofaríngeo relacionado con el VPH
+- Cáncer de lengua móvil ligado al tabaco y alcohol
+- Carcinoma ameloblástico de la mandíbula
+- Papiloma oral por VPH de bajo riesgo
+X: El cáncer orofaríngeo por VPH afecta típicamente a hombres de 40-65 años, a menudo no fumadores, y su primer síntoma frecuente es un bulto en el cuello sin dolor. El cáncer de lengua móvil sigue ligado sobre todo al tabaco y al alcohol.
+q: A 52-year-old non-smoking man presents with a painless lump in the neck of several weeks' duration. Which cancer best fits this profile and presentation?
+= HPV-related oropharyngeal cancer
+- Cancer of the mobile tongue linked to tobacco and alcohol
+- Ameloblastic carcinoma of the mandible
+- Oral papilloma due to low-risk HPV
+x: HPV-related oropharyngeal cancer typically affects men aged 40-65, often non-smokers, and its common first symptom is a painless neck lump. Cancer of the mobile tongue remains linked mainly to tobacco and alcohol.
+
+@guias-historia|est|novedades/vacunacion-frente-al-vph-y-cancer-orofaringeo/|no hay datos directos
+Q: ¿Cuál es el estado actual de la evidencia sobre la vacuna del VPH y el cáncer orofaríngeo?
+= Reduce mucho la infección oral por tipos vacunales, pero aún no hay datos directos de reducción del cáncer
+- Ha demostrado en ensayos una reducción directa del cáncer orofaríngeo del 93 %
+- No reduce la infección oral por VPH, solo la cervical
+- La EMA incluye el cáncer orofaríngeo en la ficha técnica desde 2020
+X: Los estudios muestran reducciones del 93 % y 88 % de la infección oral por tipos vacunales, pero aún no hay datos directos de reducción del cáncer, que tarda décadas en aparecer. La indicación orofaríngea es de la FDA; en la Unión Europea no figura en la ficha técnica.
+q: What is the current state of the evidence on the HPV vaccine and oropharyngeal cancer?
+= It greatly reduces oral infection with vaccine types, but there are no direct data yet on cancer reduction
+- Trials have shown a direct 93% reduction in oropharyngeal cancer
+- It does not reduce oral HPV infection, only cervical infection
+- The EMA has included oropharyngeal cancer in the product information since 2020
+x: Studies show 93% and 88% reductions in oral infection with vaccine types, but there are no direct data yet on cancer reduction, which takes decades to appear. The oropharyngeal indication is from the FDA; it is not in the EU product information.
+
+@guias-historia|est|personajes/abulcasis/|hilo de oro o de plata
+Q: ¿Qué proponía Abulcasis en el al-Tasrif para los dientes flojos?
+= Ferulizarlos atándolos a los dientes vecinos con hilo de oro o de plata
+- Extraerlos todos de inmediato para evitar el dolor
+- Cauterizarlos con hierro candente hasta fijarlos al hueso
+- Sustituirlos por implantes de hueso de buey atornillados
+X: Abulcasis proponía ferulizar los dientes flojos atándolos a los vecinos con hilo de oro o de plata, una idea que recuerda a las ferulizaciones actuales. El hueso de buey lo usaba para sustituir dientes perdidos, sujetos con hilo de oro, no como implantes.
+q: What did Abulcasis propose in the al-Tasrif for loose teeth?
+= Splinting them by tying them to adjacent teeth with gold or silver wire
+- Extracting them all straight away to avoid pain
+- Cauterising them with a hot iron until fixed to the bone
+- Replacing them with screwed ox-bone implants
+x: Abulcasis proposed splinting loose teeth by tying them to the neighbouring teeth with gold or silver wire, an idea reminiscent of modern splinting. He used ox bone to replace lost teeth, held with gold wire, not as implants.
+
+@guias-historia|est|personajes/abulcasis/|raspadores
+Q: Entre las aportaciones de Abulcasis, ¿cuál se considera un antecedente directo de la tartrectomía actual?
+= Raspar el sarro de los dientes, por dentro y por fuera, con raspadores de formas distintas que dibujó
+- Aplicar cauterios en la encía para disolver el cálculo
+- Limar los dientes irregulares que herían la lengua
+- Reducir la luxación de la mandíbula con una maniobra manual
+X: Abulcasis recomendaba raspar el cálculo por dentro y por fuera con una serie de raspadores que ilustró, antecedente directo de la tartrectomía. Limar dientes irregulares y reducir la luxación mandibular también los describió, pero no tienen relación con el sarro.
+q: Which contribution of Abulcasis is considered a direct forerunner of modern scaling?
+= Scraping calculus from the teeth, inside and outside, with differently shaped scrapers that he illustrated
+- Applying cautery to the gingiva to dissolve calculus
+- Filing irregular teeth that injured the tongue
+- Reducing mandibular dislocation with a manual manoeuvre
+x: Abulcasis recommended scraping calculus from inside and outside with a set of scrapers that he illustrated, a direct forerunner of scaling. He also described filing irregular teeth and reducing mandibular dislocation, but these are unrelated to calculus.
+
+@guias-historia|est|personajes/rafael-l-bowen-y-el-composite/|tratado con silano
+Q: ¿Qué combinación desarrolló Rafael L. Bowen y dio origen al composite dental?
+= Resina Bis-GMA con un relleno de sílice tratado con silano
+- Resina acrílica PMMA sin relleno con grabado ácido
+- Cemento de silicato con partículas de plata
+- Ionómero de vidrio con monómeros de metacrilato
+X: Bowen sintetizó el Bis-GMA y lo combinó con un relleno de sílice tratado con silano, que se une químicamente a la resina; así nació el composite. La resina acrílica sin relleno contraía mucho y se teñía, y el grabado ácido fue aportación de Buonocore.
+q: Which combination did Rafael L. Bowen develop that gave rise to dental composite?
+= Bis-GMA resin with a silane-treated silica filler
+- Unfilled PMMA acrylic resin with acid etching
+- Silicate cement with silver particles
+- Glass ionomer with methacrylate monomers
+x: Bowen synthesised Bis-GMA and combined it with a silane-treated silica filler that bonds chemically to the resin; thus composite was born. Unfilled acrylic resin shrank a lot and stained, and acid etching was Buonocore's contribution.
+
+@guias-historia|est|personajes/rafael-l-bowen-y-el-composite/|caries secundaria
+Q: Un paciente con varios empastes de composite recientes sigue tomando azúcar con frecuencia y no usa flúor. ¿Qué problema es probable según la ficha de Bowen?
+= Caries secundaria en el borde del empaste, porque el material no cura la enfermedad
+- Intoxicación por bisfenol A liberado de forma continua por el composite
+- Disolución completa del composite en pocos meses como los silicatos
+- Ninguno, porque el composite libera flúor y protege por sí solo
+X: Ningún material sustituye a la prevención: sin control del azúcar y del biofilm, y sin flúor, aparece caries secundaria en el borde del empaste. La exposición a bisfenol A es muy baja y transitoria según los comités científicos europeos.
+q: A patient with several recent composite fillings still consumes sugar frequently and does not use fluoride. Which problem is likely according to the Bowen article?
+= Secondary caries at the filling margin, because the material does not cure the disease
+- Bisphenol A poisoning from continuous release by the composite
+- Complete dissolution of the composite within months, like silicates
+- None, because composite releases fluoride and protects on its own
+x: No material replaces prevention: without control of sugar and biofilm, and without fluoride, secondary caries appears at the filling margin. Bisphenol A exposure is very low and transient according to European scientific committees.

@@ -1,0 +1,699 @@
+@boca-higiene|est|boca-y-salud/la-lengua-y-el-gusto/|se desvíe hacia el lado afectado
+Q: Varón de 55 años operado de un tumor cervical derecho. Al pedirle que saque la lengua, esta se desvía claramente hacia la derecha. ¿Qué nervio es más probable que esté lesionado?
+= Nervio hipogloso derecho
+- Nervio hipogloso izquierdo
+- Nervio lingual derecho
+- Nervio glosofaríngeo derecho
+X: La lesión del hipogloso (XII), nervio motor de la lengua, hace que esta se desvíe hacia el lado afectado al sacarla. El nervio lingual es sensitivo y su lesión no altera la motilidad.
+q: A 55-year-old man has had surgery for a right-sided neck tumour. When asked to stick out his tongue, it deviates clearly to the right. Which nerve is most likely to be injured?
+= Right hypoglossal nerve
+- Left hypoglossal nerve
+- Right lingual nerve
+- Right glossopharyngeal nerve
+x: Injury to the hypoglossal nerve (XII), the motor nerve of the tongue, makes it deviate towards the affected side on protrusion. The lingual nerve is sensory and its injury does not affect tongue movement.
+
+@boca-higiene|est|boca-y-salud/la-lengua-y-el-gusto/|Cuerda del tímpano
+Q: Tras una cirugía del oído medio, una mujer de 40 años nota que ha perdido el gusto en la punta de la lengua de ese lado. ¿Qué estructura transporta el gusto de los dos tercios anteriores?
+= La cuerda del tímpano, rama del nervio facial
+- El nervio glosofaríngeo (IX)
+- El nervio hipogloso (XII)
+- El nervio vago a través de la epiglotis
+X: El gusto de los dos tercios anteriores viaja por la cuerda del tímpano (rama del facial), que atraviesa el oído medio; por eso esa cirugía puede alterarlo. El glosofaríngeo recoge el gusto del tercio posterior.
+q: After middle ear surgery, a 40-year-old woman notices loss of taste at the tip of her tongue on that side. Which structure carries taste from the anterior two-thirds?
+= The chorda tympani, a branch of the facial nerve
+- The glossopharyngeal nerve (IX)
+- The hypoglossal nerve (XII)
+- The vagus nerve via the epiglottis
+x: Taste from the anterior two-thirds travels in the chorda tympani (a branch of the facial nerve), which crosses the middle ear; this is why such surgery can affect it. The glossopharyngeal nerve carries taste from the posterior third.
+
+@boca-higiene|hig|boca-y-salud/la-lengua-y-el-gusto/|no desaparecen en
+Q: Durante una limpieza, la higienista observa en el borde lateral de la lengua de un fumador de 58 años una mancha blanca que él nota desde hace un mes. ¿Cuál es la actuación adecuada?
+= Avisar al dentista para derivar y valorar una biopsia
+- Enseñar limpieza de la lengua y revisar en un año
+- Recomendar un colutorio y esperar otros dos meses
+- Tranquilizar porque es la capa blanca de la mañana
+X: Una mancha blanca o roja, úlcera o bulto de la lengua que no desaparece en 3 semanas debe derivarse para valorar biopsia, sobre todo en fumadores mayores de 40 años. La capa blanquecina matinal es difusa y desaparece con la limpieza.
+q: During a scale and polish, the hygienist notices a white patch on the lateral border of the tongue of a 58-year-old smoker, who has been aware of it for a month. What is the appropriate action?
+= Inform the dentist so the patient is referred and a biopsy considered
+- Teach tongue cleaning and review in a year
+- Recommend a mouthwash and wait another two months
+- Reassure him that it is the normal morning white coating
+x: A white or red patch, ulcer or lump on the tongue that does not resolve within 3 weeks must be referred for possible biopsy, especially in smokers over 40. The normal morning coating is diffuse and disappears with cleaning.
+
+@boca-higiene|hig|higiene-bucodental/limpieza-interdental-hilo-cepillos-y-otros/|la papila rellena por completo el espacio
+Q: Al revisar las troneras de una paciente joven, la higienista comprueba que en una zona la papila rellena por completo el espacio interdental (tronera tipo I). ¿Qué instrumento es el indicado?
+= El hilo dental, o el cepillo interdental más fino si pasa sin forzar
+- Un cepillo interdental grande para abrir el espacio
+- Un palillo de madera triangular aplicado con fuerza
+- Un cepillo unipenacho como único método interdental
+X: En la tronera tipo I la papila ocupa todo el espacio, por lo que el hilo es la opción, o el cepillo interdental más fino si entra sin forzar. Forzar un cepillo grande o un palillo de madera daña la papila.
+q: When assessing a young patient's embrasures, the hygienist finds an area where the papilla completely fills the interdental space (type I embrasure). Which device is indicated?
+= Dental floss, or the finest interdental brush if it passes without force
+- A large interdental brush to open up the space
+- A triangular wooden stick used firmly
+- A single-tufted brush as the only interdental method
+x: In a type I embrasure the papilla fills the whole space, so floss is the option, or the finest interdental brush if it enters without force. Forcing a large brush or a wooden stick damages the papilla.
+
+@boca-higiene|hig|higiene-bucodental/limpieza-interdental-hilo-cepillos-y-otros/|sin girarlo
+Q: ¿Cuál es la técnica correcta para usar un cepillo interdental de tamaño adecuado?
+= Introducirlo a la altura de la encía y moverlo 2 o 3 veces hacia dentro y fuera, sin girarlo
+- Introducirlo junto al punto de contacto y girarlo varias veces sobre su eje
+- Elegir el tamaño que entre forzando un poco para que limpie mejor
+- Pasarlo una sola vez por semana por cada espacio, sin moverlo
+X: El cepillo se introduce a la altura de la encía y se mueve 2 o 3 veces hacia dentro y hacia fuera, sin girarlo; si hay que forzar, es demasiado grande. Girarlo o forzarlo daña la encía y dobla el alambre.
+q: What is the correct technique for using a correctly sized interdental brush?
+= Insert it at gum level and move it in and out 2 or 3 times, without twisting it
+- Insert it next to the contact point and twist it several times on its axis
+- Choose a size that goes in with slight force so it cleans better
+- Pass it through each space once a week, without moving it
+x: The brush is inserted at gum level and moved in and out 2 or 3 times without twisting; if it has to be forced, it is too large. Twisting or forcing it injures the gum and bends the wire.
+
+@boca-higiene|hig|higiene-bucodental/limpieza-interdental-hilo-cepillos-y-otros/|suele disminuir en una o dos semanas
+Q: Una mujer de 34 años empezó hace tres días a usar cepillos interdentales y le sangran las encías al pasarlos. Pregunta si debe dejarlo. ¿Qué se le aconseja?
+= Continuar a diario: el sangrado suele disminuir en una o dos semanas y, si persiste, consultar
+- Suspender la limpieza interdental hasta que la encía deje de sangrar
+- Sustituir los cepillos interdentales por un colutorio diario
+- Cambiar a un cepillo interdental más grande para limpiar más deprisa
+X: El sangrado inicial refleja inflamación y suele disminuir en una o dos semanas de limpieza diaria; abandonar por el sangrado es un error frecuente. El colutorio no retira la placa adherida entre los dientes.
+q: A 34-year-old woman started using interdental brushes three days ago and her gums bleed when she uses them. She asks whether she should stop. What is the advice?
+= Carry on daily: bleeding usually decreases within one or two weeks and, if it persists, seek advice
+- Stop interdental cleaning until the gum no longer bleeds
+- Replace the interdental brushes with a daily mouthwash
+- Switch to a larger interdental brush to clean faster
+x: Initial bleeding reflects inflammation and usually decreases after one or two weeks of daily cleaning; giving up because of bleeding is a common mistake. Mouthwash does not remove plaque attached between the teeth.
+
+@salud-general-urgencias|hig|sintomas/encias-inflamadas-o-retraidas/|del lado contrario a la mano dominante
+Q: Varón diestro de 35 años con retracción en caninos y premolares del lado izquierdo, escalones en cuña y un cepillo con las cerdas abiertas. No tiene bolsas. ¿Cuál es la causa más probable y qué se recomienda?
+= Cepillado traumático: cepillo suave y técnica sin restregar en horizontal
+- Periodontitis: raspado y alisado radicular urgente
+- Envejecimiento: no hay nada que corregir
+- Agrandamiento por fármacos: revisar la medicación
+X: La retracción en caninos y premolares del lado contrario a la mano dominante con escalones en cuña y cepillo gastado sugiere cepillado traumático, que se corrige con cepillo suave y técnica adecuada. Sin bolsas ni movilidad no orienta a periodontitis.
+q: A right-handed 35-year-old man has recession on the left canines and premolars, wedge-shaped notches and a toothbrush with splayed bristles. He has no pockets. What is the most likely cause and what is recommended?
+= Traumatic toothbrushing: a soft brush and a technique without horizontal scrubbing
+- Periodontitis: urgent scaling and root planing
+- Ageing: there is nothing to correct
+- Drug-induced overgrowth: review his medication
+x: Recession on the canines and premolars on the side opposite the dominant hand, with wedge-shaped notches and a worn brush, suggests traumatic brushing, corrected with a soft brush and proper technique. Without pockets or mobility, periodontitis is unlikely.
+
+@salud-general-urgencias|est|sintomas/encias-inflamadas-o-retraidas/|valorar con el especialista que lo prescribió
+Q: Mujer de 62 años trasplantada renal, en tratamiento con ciclosporina y amlodipino, presenta encía firme y abultada entre los dientes anteriores. ¿Qué actitud es la correcta en atención primaria?
+= Reforzar el control de placa y valorar alternativas con el especialista prescriptor
+- Suspender la ciclosporina de inmediato hasta que la encía mejore
+- Pautar un antibiótico sistémico y revisar en una semana
+- Derivar por vía urgente de cáncer oral para biopsia
+X: Ante un agrandamiento por fenitoína, ciclosporina o antagonistas del calcio se valoran alternativas con el especialista que lo prescribió, nunca suspendiendo por cuenta propia, y el control de la placa es imprescindible. No es una infección que requiera antibióticos.
+q: A 62-year-old kidney transplant recipient taking ciclosporin and amlodipine has firm, enlarged gingiva between the front teeth. What is the correct approach in primary care?
+= Reinforce plaque control and discuss alternatives with the prescribing specialist
+- Stop the ciclosporin immediately until the gum improves
+- Prescribe a systemic antibiotic and review in a week
+- Refer urgently via the oral cancer pathway for biopsy
+x: In overgrowth caused by phenytoin, ciclosporin or calcium channel blockers, alternatives are discussed with the prescribing specialist, never stopped by the patient, and plaque control is essential. It is not an infection requiring antibiotics.
+
+@caries-pulpa|hig|enfermedades/caries-dental/|dos o más veces al año
+Q: Según la ficha, ¿con qué frecuencia se recomienda aplicar barniz de flúor a las personas con riesgo de caries?
+= Dos o más veces al año
+- Una vez cada dos años
+- Una única vez tras la erupción de los molares
+- Una vez al mes durante el primer año
+X: La prevención en personas de riesgo incluye barniz de flúor dos o más veces al año, junto con selladores en fisuras profundas. Una aplicación única o cada dos años es insuficiente para el riesgo alto.
+q: According to the article, how often should fluoride varnish be applied to people at risk of caries?
+= Twice a year or more
+- Once every two years
+- A single time after the molars erupt
+- Once a month during the first year
+x: Prevention in at-risk people includes fluoride varnish twice a year or more, together with sealants on deep fissures. A single application or one every two years is insufficient for high risk.
+
+@caries-pulpa|hig|enfermedades/caries-dental/|escupir sin enjuagar
+Q: Un adulto pregunta cómo sacar el máximo partido a su dentífrico fluorado. ¿Qué consejo es correcto?
+= Cepillarse dos veces al día, la última antes de dormir, y escupir sin enjuagar
+- Cepillarse una vez al día y enjuagarse bien con agua después
+- Cepillarse tras cada comida con dentífrico sin flúor y enjuagar
+- Usar dentífrico de 500 ppm y enjuagarse con colutorio después
+X: El cepillado dos veces al día con dentífrico fluorado, la última antes de dormir, y escupir sin enjuagar mantiene más flúor en la boca. Enjuagarse con agua arrastra el flúor del dentífrico.
+q: An adult asks how to get the most out of his fluoride toothpaste. Which advice is correct?
+= Brush twice a day, the last time before bed, and spit without rinsing
+- Brush once a day and rinse well with water afterwards
+- Brush after every meal with fluoride-free toothpaste and rinse
+- Use a 500 ppm toothpaste and rinse with mouthwash afterwards
+x: Brushing twice daily with fluoride toothpaste, the last time before bed, and spitting without rinsing keeps more fluoride in the mouth. Rinsing with water washes away the toothpaste fluoride.
+
+@caries-pulpa|est|enfermedades/caries-dental/|rugosa, blanquecina o amarillenta
+Q: En un adolescente se observa, cerca del margen gingival de un premolar, una lesión blanca, mate y rugosa cubierta de placa, sin cavidad. ¿Cómo se interpreta y maneja?
+= Lesión de caries inicial activa: flúor, control del biofilm y de azúcares
+- Lesión detenida: no requiere ninguna medida
+- Fluorosis dental: blanqueamiento como primera opción
+- Caries en dentina: empaste de composite inmediato
+X: Una lesión activa es mate, rugosa, blanquecina o amarillenta y suele tener placa; en esmalte sin cavidad se trata sin torno con flúor y control del biofilm. La detenida es brillante, lisa y dura; la fluorosis es difusa y simétrica.
+q: In a teenager, a white, matt, rough lesion covered with plaque is seen near the gingival margin of a premolar, without cavitation. How is it interpreted and managed?
+= Active early carious lesion: fluoride, biofilm control and sugar control
+- Arrested lesion: no measures are needed
+- Dental fluorosis: bleaching as first choice
+- Dentine caries: immediate composite filling
+x: An active lesion is matt, rough, whitish or yellowish and usually plaque-covered; in non-cavitated enamel it is managed without drilling using fluoride and biofilm control. An arrested lesion is shiny, smooth and hard; fluorosis is diffuse and symmetrical.
+
+@caries-pulpa|est|enfermedades/lesiones-endoperiodontales/|primer paso imprescindible
+Q: Varón de 45 años sin periodontitis con un primer molar inferior con caries profunda antigua, que no responde al frío ni a la prueba eléctrica y presenta una bolsa estrecha y profunda en una sola cara. ¿Qué se hace primero?
+= Endodoncia del molar y revaloración periodontal posterior
+- Raspado radicular agresivo de la bolsa antes de tocar la pulpa
+- Extracción inmediata por pronóstico desesperanzador
+- Antibiótico sistémico durante dos semanas como único tratamiento
+X: Con pulpa necrosada la endodoncia es el primer paso imprescindible, y muchas bolsas de origen pulpar se cierran en semanas. Un raspado agresivo previo puede eliminar ligamento que todavía podía reinsertarse.
+q: A 45-year-old man without periodontitis has a lower first molar with long-standing deep caries, no response to cold or electric testing, and a narrow, deep pocket on a single surface. What is done first?
+= Root canal treatment of the molar followed by periodontal reassessment
+- Aggressive root scaling of the pocket before treating the pulp
+- Immediate extraction because the prognosis is hopeless
+- A two-week systemic antibiotic course as the only treatment
+x: With a necrotic pulp, root canal treatment is the essential first step, and many pockets of pulpal origin close within weeks. Aggressive scaling beforehand can remove ligament that could still reattach.
+
+@caries-pulpa|est|enfermedades/lesiones-endoperiodontales/|si la raíz está dañada y si el paciente tiene periodontitis
+Q: La clasificación de lesiones endoperiodontales del World Workshop de 2017 se basa en dos criterios principales. ¿Cuáles son?
+= Si la raíz está dañada y si el paciente tiene periodontitis
+- Si la lesión empezó en la pulpa o en el periodonto
+- El número de raíces del diente y su vitalidad pulpar
+- La presencia de fístula y el tamaño de la lesión apical
+X: La clasificación de 2017 atiende a lo que importa para el pronóstico: daño radicular y presencia de periodontitis, con grados según la bolsa. El origen era el criterio de Simon (1972), difícil de establecer en la práctica.
+q: The 2017 World Workshop classification of endo-periodontal lesions is based on two main criteria. What are they?
+= Whether the root is damaged and whether the patient has periodontitis
+- Whether the lesion started in the pulp or the periodontium
+- The number of roots and the pulp vitality of the tooth
+- The presence of a sinus tract and the size of the apical lesion
+x: The 2017 classification focuses on what matters for prognosis: root damage and the presence of periodontitis, with grades according to the pocket. Origin was Simon's 1972 criterion, which is hard to establish in practice.
+
+@caries-pulpa|est|enfermedades/lesiones-endoperiodontales/|doble fístula
+Q: Mujer de 63 años con un segundo premolar superior endodonciado y con poste; presenta una bolsa estrecha y profunda, doble fístula y una imagen en halo alrededor de la raíz. ¿Cuál es el diagnóstico más probable?
+= Fractura radicular vertical, con pronóstico generalmente desfavorable
+- Periodontitis apical que curará con un retratamiento
+- Absceso periodontal en una pulpa vital
+- Quiste de los maxilares independiente del diente
+X: Una bolsa estrecha y profunda en un diente endodonciado con poste, con imagen en «J» o en halo y doble fístula, sugiere fractura radicular vertical, que suele acabar en extracción. El absceso periodontal aparece en dientes con pulpa vital.
+q: A 63-year-old woman has a root-filled upper second premolar with a post; there is a narrow, deep pocket, two sinus tracts and a halo-shaped radiolucency around the root. What is the most likely diagnosis?
+= Vertical root fracture, generally with an unfavourable prognosis
+- Apical periodontitis that will heal with retreatment
+- Periodontal abscess on a vital pulp
+- A jaw cyst unrelated to the tooth
+x: A narrow, deep pocket on a root-filled tooth with a post, a J-shaped or halo image and a double sinus tract suggest vertical root fracture, which usually ends in extraction. A periodontal abscess occurs in teeth with a vital pulp.
+
+@mucosa-cancer|est|enfermedades/penfigo-vulgar-y-penfigoide-de-mucosas/|nunca en formol
+Q: Ante la sospecha de pénfigo o penfigoide, ¿cómo debe tomarse y enviarse la muestra para inmunofluorescencia directa?
+= De mucosa perilesional, en fresco o en medio especial, nunca en formol
+- Del centro de la úlcera, fijada en formol como cualquier biopsia
+- Del centro de la úlcera, en suero salino caliente
+- Mediante citología por cepillado, sin necesidad de biopsia
+X: La biopsia se toma del borde de una lesión reciente con epitelio adherido; la muestra para inmunofluorescencia directa va en fresco o en medio de Michel o suero salino, nunca en formol. En el centro de la úlcera el epitelio ya se ha perdido.
+q: When pemphigus or pemphigoid is suspected, how should the specimen for direct immunofluorescence be taken and sent?
+= From perilesional mucosa, fresh or in special medium, never in formalin
+- From the centre of the ulcer, fixed in formalin like any biopsy
+- From the centre of the ulcer, in warm saline
+- By brush cytology, with no need for a biopsy
+x: The biopsy is taken from the edge of a recent lesion with attached epithelium; the direct immunofluorescence specimen goes fresh or in Michel's medium or saline, never in formalin. At the centre of the ulcer the epithelium has already been lost.
+
+@mucosa-cancer|est|enfermedades/penfigo-vulgar-y-penfigoide-de-mucosas/|IgG, IgA o C3
+Q: Mujer de 70 años con encías rojas que se descaman al cepillarse, ampollas hemorrágicas ocasionales y ojos rojos con sensación de arenilla. ¿Qué patrón de inmunofluorescencia directa se espera?
+= Depósito lineal de IgG, IgA o C3 a lo largo de la membrana basal
+- Depósito intercelular de IgG en «red de pescar» en el epitelio
+- Fibrinógeno en banda en la unión epitelio-conjuntivo
+- Inmunofluorescencia sin depósitos, típica de las aftas
+X: La gingivitis descamativa con afectación ocular orienta a penfigoide de mucosas, con depósito lineal en la membrana basal. El patrón intercelular en red es del pénfigo vulgar y el fibrinógeno, del liquen plano.
+q: A 70-year-old woman has red gums that peel when brushing, occasional blood-filled blisters and red, gritty eyes. Which direct immunofluorescence pattern is expected?
+= Linear deposition of IgG, IgA or C3 along the basement membrane
+- Intercellular IgG deposition in a fishnet pattern in the epithelium
+- Band-like fibrinogen at the epithelial-connective tissue junction
+- No deposits, typical of aphthous ulcers
+x: Desquamative gingivitis with eye involvement points to mucous membrane pemphigoid, with linear deposition along the basement membrane. The intercellular fishnet pattern belongs to pemphigus vulgaris, and fibrinogen to lichen planus.
+
+@mucosa-cancer|est|enfermedades/penfigo-vulgar-y-penfigoide-de-mucosas/|tratamiento de primera línea
+Q: Según la guía de la EADV de 2020 y el consenso internacional, ¿qué fármaco es de primera línea en el pénfigo vulgar moderado o grave?
+= Rituximab
+- Dapsona
+- Doxiciclina
+- Clorhexidina
+X: El rituximab, anticuerpo frente al CD20, es el tratamiento de primera línea en el pénfigo moderado o grave y logró más remisiones que el corticoide solo en el ensayo Ritux 3. La dapsona y las tetraciclinas se usan en el penfigoide de bajo riesgo.
+q: According to the 2020 EADV guideline and the international consensus, which drug is first-line in moderate or severe pemphigus vulgaris?
+= Rituximab
+- Dapsone
+- Doxycycline
+- Chlorhexidine
+x: Rituximab, an anti-CD20 antibody, is first-line treatment in moderate or severe pemphigus and achieved more remissions than corticosteroid alone in the Ritux 3 trial. Dapsone and tetracyclines are used in low-risk pemphigoid.
+
+@mucosa-cancer|est|enfermedades/cancer-de-orofaringe-y-vph/|no encadenar antibióticos
+Q: Varón de 48 años, no fumador, con un bulto indoloro y algo quístico en la parte alta y lateral del cuello desde hace 4 semanas, sin fiebre ni infección aparente. ¿Qué debe hacer su médico de familia?
+= Derivar de forma preferente a ORL por la vía de sospecha de cáncer
+- Pautar otro ciclo de antibiótico y reevaluar en un mes
+- Tranquilizar porque sin tabaco no hay riesgo de cáncer
+- Solicitar una prueba de VPH en saliva antes de derivar
+X: Un bulto cervical persistente más de 3 semanas sin causa infecciosa debe derivarse a ORL; en adultos un «quiste» cervical nuevo es una metástasis hasta que se demuestre lo contrario. No hay que encadenar antibióticos, y el tumor VPH-positivo aparece a menudo en no fumadores.
+q: A 48-year-old non-smoker has had a painless, somewhat cystic lump in the upper lateral neck for 4 weeks, with no fever or obvious infection. What should his GP do?
+= Refer him promptly to ENT via the suspected cancer pathway
+- Prescribe another course of antibiotics and review in a month
+- Reassure him that without tobacco there is no cancer risk
+- Request a saliva HPV test before referring
+x: A neck lump persisting more than 3 weeks without an infective cause must be referred to ENT; in adults a new neck "cyst" is a metastasis until proven otherwise. Antibiotics should not be repeated, and HPV-positive tumours often occur in non-smokers.
+
+@mucosa-cancer|est|enfermedades/cancer-de-orofaringe-y-vph/|inmunohistoquímica de p16
+Q: ¿Qué estudio recomienda la guía del College of American Pathologists en todo carcinoma escamoso de orofaringe?
+= Inmunohistoquímica de p16
+- Serología de anticuerpos frente al VPH
+- Prueba de VPH en enjuague oral
+- Determinación de PD-L1 como marcador viral
+X: Se recomienda inmunohistoquímica de p16 en todo carcinoma escamoso de orofaringe, y muchas unidades lo confirman con ADN o ARN del VPH. Las pruebas de VPH en saliva o enjuague no están validadas.
+q: Which test does the College of American Pathologists guideline recommend in every oropharyngeal squamous cell carcinoma?
+= p16 immunohistochemistry
+- HPV antibody serology
+- HPV testing on an oral rinse
+- PD-L1 testing as a viral marker
+x: p16 immunohistochemistry is recommended in every oropharyngeal squamous cell carcinoma, and many units confirm it with HPV DNA or RNA. Saliva or rinse HPV tests are not validated.
+
+@mucosa-cancer|est|enfermedades/cancer-de-orofaringe-y-vph/|extraer los dientes sin futuro
+Q: Un paciente con cáncer de orofaringe va a recibir radioterapia. ¿Qué preparación dental es la adecuada?
+= Revisión completa y extracción de los dientes sin futuro unas 2 semanas antes
+- Esperar a terminar la radioterapia para hacer cualquier extracción
+- Extraer todos los dientes de forma preventiva, sanos o no
+- Ninguna, porque la boca no se afecta en la radioterapia de orofaringe
+X: Antes de la radioterapia se tratan caries y encías y se extraen los dientes sin futuro idealmente unas 2 semanas antes, para reducir el riesgo de osteorradionecrosis. Las extracciones posteriores en hueso irradiado son de mayor riesgo.
+q: A patient with oropharyngeal cancer is about to start radiotherapy. What dental preparation is appropriate?
+= A full check-up and extraction of teeth with no future about 2 weeks beforehand
+- Wait until radiotherapy has finished before any extraction
+- Extract all teeth preventively, healthy or not
+- None, because the mouth is not affected by oropharyngeal radiotherapy
+x: Before radiotherapy, caries and gum disease are treated and hopeless teeth are extracted ideally about 2 weeks beforehand to reduce the risk of osteoradionecrosis. Later extractions in irradiated bone carry a higher risk.
+
+@periodoncia-implantes|hig|enfermedades/periimplantitis/|Sangrado sin pérdida ósea progresiva
+Q: En el mantenimiento de una mujer de 65 años, la higienista detecta sangrado al sondaje suave alrededor de un implante; la radiografía no muestra pérdida ósea respecto a la de referencia. ¿Qué se sospecha?
+= Mucositis periimplantaria, reversible con higiene y limpieza profesional
+- Periimplantitis avanzada que obliga a retirar el implante
+- Fracaso de la osteointegración del implante
+- Salud periimplantaria, sin necesidad de actuar
+X: El sangrado sin pérdida ósea progresiva define la mucositis periimplantaria, reversible con buena higiene y limpieza profesional. La periimplantitis añade pérdida de hueso más allá de la remodelación inicial.
+q: At a maintenance visit for a 65-year-old woman, the hygienist finds bleeding on gentle probing around an implant; the radiograph shows no bone loss compared with the baseline. What is suspected?
+= Peri-implant mucositis, reversible with oral hygiene and professional cleaning
+- Advanced peri-implantitis requiring implant removal
+- Failure of osseointegration of the implant
+- Peri-implant health, needing no action
+x: Bleeding without progressive bone loss defines peri-implant mucositis, which is reversible with good hygiene and professional cleaning. Peri-implantitis adds bone loss beyond initial remodelling.
+
+@periodoncia-implantes|est|enfermedades/periimplantitis/|Sin registros previos
+Q: En un paciente sin registros previos de su implante, ¿qué hallazgos permiten diagnosticar periimplantitis según el Workshop de 2017?
+= Sangrado o supuración, profundidad de sondaje de 6 mm o más y hueso a 3 mm o más de la porción intraósea
+- Sangrado al sondaje aislado con profundidad de 3 mm
+- Movilidad de la corona con nivel óseo conservado
+- Dolor espontáneo y sensibilidad al frío alrededor del implante
+X: Sin registros previos se exige sangrado o supuración al sondaje suave, sondaje de 6 mm o más y nivel óseo 3 mm o más por debajo de la parte más coronal de la porción intraósea. La movilidad de la corona con hueso conservado sugiere un problema del tornillo o del pilar.
+q: In a patient with no previous records of their implant, which findings allow peri-implantitis to be diagnosed according to the 2017 Workshop?
+= Bleeding or suppuration, probing depth of 6 mm or more and bone 3 mm or more below the intraosseous part
+- Isolated bleeding on probing with a 3 mm probing depth
+- Crown mobility with preserved bone level
+- Spontaneous pain and cold sensitivity around the implant
+x: Without previous records, bleeding or suppuration on gentle probing, probing depth of 6 mm or more and bone level 3 mm or more below the most coronal intraosseous part are required. Crown mobility with preserved bone suggests a screw or abutment problem.
+
+@periodoncia-implantes|est|enfermedades/periimplantitis/|Antecedente de periodontitis
+Q: ¿Cuál es el factor de riesgo de periimplantitis con más pruebas científicas?
+= El antecedente de periodontitis
+- La sobrecarga oclusal por bruxismo
+- La edad avanzada del paciente
+- El uso de implantes de titanio
+X: El antecedente de periodontitis es el factor con más pruebas, sobre todo si no está controlada. El papel directo de la sobrecarga oclusal es discutido.
+q: Which risk factor for peri-implantitis has the strongest scientific evidence?
+= A history of periodontitis
+- Occlusal overload due to bruxism
+- Advanced patient age
+- The use of titanium implants
+x: A history of periodontitis is the factor with the most evidence, especially when uncontrolled. The direct role of occlusal overload is debated.
+
+@ortodoncia-infantil|est|enfermedades/perdida-prematura-de-dientes-temporales/|fosfatasa alcalina baja
+Q: Niño de 3 años al que se le han caído dos incisivos inferiores de leche sin golpe previo. Los dientes salieron enteros, con la raíz larga sin reabsorber y sin inflamación de la encía. ¿Qué diagnóstico hay que descartar?
+= Hipofosfatasia, con fosfatasa alcalina baja
+- Caída natural adelantada sin importancia
+- Agenesia de los incisivos permanentes
+- Caries de la primera infancia
+X: Un diente de leche que se cae entero, con raíz sin reabsorber y antes de los 4-5 años, sugiere hipofosfatasia y obliga a pedir fosfatasa alcalina. En la caída natural la raíz está reabsorbida y el sucesor a punto de salir.
+q: A 3-year-old boy has lost two lower primary incisors without any trauma. The teeth came out whole, with long unresorbed roots and no gum inflammation. Which diagnosis must be ruled out?
+= Hypophosphatasia, with low alkaline phosphatase
+- Early natural exfoliation of no concern
+- Agenesis of the permanent incisors
+- Early childhood caries
+x: A primary tooth that falls out whole, with an unresorbed root, before 4-5 years suggests hypophosphatasia and requires alkaline phosphatase testing. In natural exfoliation the root is resorbed and the successor is about to erupt.
+
+@ortodoncia-infantil|est|enfermedades/perdida-prematura-de-dientes-temporales/|no se reimplantan
+Q: Una niña de 2 años se cae en el parque y se le sale entero un incisivo superior de leche. La madre lo trae en la mano y pregunta si se puede volver a colocar. ¿Qué se responde?
+= No se reimplanta, porque puede dañar el germen del definitivo; valoración por el dentista el mismo día
+- Reimplantarlo de inmediato y ferulizarlo durante dos semanas
+- Conservarlo en leche y reimplantarlo en la consulta en 24 horas
+- Reimplantarlo solo si el diente estuvo menos de una hora fuera
+X: Los dientes temporales avulsionados no se reimplantan (guías de la IADT, 2020) porque puede dañarse el germen del permanente. El golpe con diente arrancado requiere ver al dentista el mismo día.
+q: A 2-year-old girl falls in the park and an upper primary incisor comes out whole. Her mother brings it in her hand and asks whether it can be put back. What is the answer?
+= It is not replanted, as this may damage the permanent tooth germ; see a dentist the same day
+- Replant it immediately and splint it for two weeks
+- Store it in milk and replant it at the surgery within 24 hours
+- Replant it only if it has been out of the mouth for less than an hour
+x: Avulsed primary teeth are not replanted (IADT guidelines, 2020) because the permanent tooth germ may be damaged. Trauma with a knocked-out tooth needs a dentist the same day.
+
+@ortodoncia-infantil|hig|enfermedades/perdida-prematura-de-dientes-temporales/|un grano de arroz en menores de 2 años
+Q: Para prevenir la caries y la pérdida prematura de dientes de leche, ¿qué cantidad de dentífrico de 1.000 ppm de flúor se recomienda en un niño de 18 meses?
+= Una cantidad como un grano de arroz
+- Una cantidad como un guisante
+- Cubrir toda la longitud del cepillo
+- Ninguna: dentífrico sin flúor hasta los 3 años
+X: Desde el primer diente se cepilla dos veces al día con dentífrico de 1.000 ppm: un grano de arroz en menores de 2 años y un guisante de 2 a 6 años. Evitar el flúor quitaría la principal medida preventiva.
+q: To prevent caries and premature loss of primary teeth, how much 1,000 ppm fluoride toothpaste is recommended for an 18-month-old child?
+= An amount the size of a grain of rice
+- An amount the size of a pea
+- Enough to cover the whole brush head
+- None: fluoride-free toothpaste until age 3
+x: From the first tooth, brushing twice daily with 1,000 ppm toothpaste is advised: a grain of rice under 2 years and a pea from 2 to 6. Avoiding fluoride would remove the main preventive measure.
+
+@salud-general-urgencias|est|enfermedades/alergias-en-odontologia-latex-metales-y-materiales/|reacción vasovagal o de ansiedad
+Q: Mujer de 30 años que, al recibir la anestesia local para un empaste, se pone pálida, con sudor frío, y se desmaya; no hay habones ni hinchazón y se recupera al tumbarla. ¿Cómo se interpreta?
+= Reacción vasovagal o de ansiedad, que no debe etiquetarse como alergia
+- Anafilaxia a la articaína que contraindica cualquier anestésico local
+- Alergia a los sulfitos que obliga a evitar el vasoconstrictor
+- Toxicidad del anestésico por inyección intravascular
+X: La palidez, el sudor frío y el desmayo al recibir la anestesia suelen ser una reacción vasovagal o de ansiedad; la alergia IgE verdadera a los anestésicos es muy rara. La toxicidad da síntomas neurológicos como hormigueo peribucal o convulsiones.
+q: A 30-year-old woman receiving local anaesthetic for a filling becomes pale and clammy and faints; there are no hives or swelling, and she recovers when laid flat. How is this interpreted?
+= A vasovagal or anxiety reaction, which should not be labelled as allergy
+- Anaphylaxis to articaine contraindicating any local anaesthetic
+- Sulphite allergy requiring avoidance of the vasoconstrictor
+- Anaesthetic toxicity from intravascular injection
+x: Pallor, cold sweat and fainting on receiving local anaesthetic are usually a vasovagal or anxiety reaction; true IgE allergy to local anaesthetics is very rare. Toxicity produces neurological symptoms such as perioral tingling or seizures.
+
+@salud-general-urgencias|est|enfermedades/alergias-en-odontologia-latex-metales-y-materiales/|adrenalina intramuscular
+Q: Durante una tartrectomía, un varón de 50 años presenta habones, hinchazón de labios y sibilancias. ¿Cuál es la primera medida?
+= Adrenalina intramuscular en la cara anterolateral del muslo y llamar al 112
+- Antihistamínico oral y observar la evolución durante una hora
+- Corticoide intravenoso como tratamiento único
+- Suspender el tratamiento y citarlo con Alergología
+X: La anafilaxia se trata sin demora con adrenalina intramuscular en el muslo, oxígeno, posición adecuada y llamada al 112. Los antihistamínicos y los corticoides no sustituyen a la adrenalina.
+q: During a scale and polish, a 50-year-old man develops hives, lip swelling and wheezing. What is the first measure?
+= Intramuscular adrenaline into the anterolateral thigh and call 112
+- An oral antihistamine and observe for an hour
+- Intravenous corticosteroid as the only treatment
+- Stop the procedure and book him with Allergy services
+x: Anaphylaxis is treated without delay with intramuscular adrenaline into the thigh, oxygen, appropriate positioning and a call to 112. Antihistamines and corticosteroids do not replace adrenaline.
+
+@salud-general-urgencias|est|enfermedades/alergias-en-odontologia-latex-metales-y-materiales/|espina bífida o malformaciones urológicas
+Q: Joven de 19 años con espina bífida, operado muchas veces desde la infancia, acude a su primera revisión dental. ¿Qué alergia debe tenerse especialmente en cuenta al preparar la consulta?
+= Alergia al látex: atenderlo con guantes de nitrilo y dique sin látex
+- Alergia al titanio: evitar cualquier implante futuro
+- Alergia al flúor: no aplicar barniz ni dentífrico fluorado
+- Alergia a la amalgama: retirar todos sus empastes metálicos
+X: Las personas con espina bífida o malformaciones urológicas operadas muchas veces son un grupo clásico de alto riesgo de alergia al látex, por lo que se atienden en un entorno sin látex. La alergia al titanio es excepcional.
+q: A 19-year-old with spina bifida, who has had many operations since childhood, attends his first dental check-up. Which allergy must be particularly considered when preparing the surgery?
+= Latex allergy: treat him with nitrile gloves and a latex-free dam
+- Titanium allergy: avoid any future implant
+- Fluoride allergy: do not apply varnish or fluoride toothpaste
+- Amalgam allergy: remove all his metal fillings
+x: People with spina bifida or urological malformations who have had many operations are a classic high-risk group for latex allergy, so they are treated in a latex-free setting. Titanium allergy is exceptional.
+
+@salud-general-urgencias|hig|boca-y-salud-general/discapacidad-y-atencion-dental-adaptada/|retirar el exceso con una gasa
+Q: Un cuidador pregunta cómo cepillar los dientes de un adulto con parálisis cerebral que no sabe escupir. ¿Qué se le recomienda?
+= Pasta fluorada en poca cantidad, retirando el exceso con una gasa, y cabeza algo inclinada hacia delante
+- Cepillar sin dentífrico para evitar cualquier riesgo de tragarlo
+- Usar la cantidad habitual y enjuagar con abundante agua
+- Sustituir el cepillado por clorhexidina en espray a diario y sin límite
+X: Si la persona no escupe se usa poca pasta fluorada y se retira el exceso con una gasa, con la cabeza apoyada y algo inclinada hacia delante para evitar la aspiración. La clorhexidina solo se usa cuando la indica el dentista y por periodos limitados.
+q: A carer asks how to brush the teeth of an adult with cerebral palsy who cannot spit. What is recommended?
+= A small amount of fluoride toothpaste, removing the excess with gauze, with the head tilted slightly forward
+- Brush without toothpaste to avoid any risk of swallowing it
+- Use the usual amount and rinse with plenty of water
+- Replace brushing with daily chlorhexidine spray with no time limit
+x: If the person cannot spit, a small amount of fluoride toothpaste is used and the excess removed with gauze, with the head supported and tilted slightly forward to avoid aspiration. Chlorhexidine is used only when the dentist advises and for limited periods.
+
+@salud-general-urgencias|est|boca-y-salud-general/discapacidad-y-atencion-dental-adaptada/|para descartar dolor dental
+Q: Varón de 40 años con discapacidad intelectual que, desde hace dos semanas, rechaza la comida, duerme mal y se golpea la mejilla. No hay otra causa aparente. ¿Qué se recomienda?
+= Derivar de forma preferente al dentista para descartar dolor dental
+- Atribuirlo a su discapacidad y ajustar el tratamiento psiquiátrico
+- Esperar a la próxima anestesia general programada
+- Pautar un antibiótico por si fuera una infección dental
+X: Un cambio de conducta, el rechazo de la comida o las autolesiones en la cara sin otra causa requieren dentista preferente para descartar dolor dental. No debe atribuirse a la discapacidad sin descartarlo ni darse antibióticos «por si acaso».
+q: A 40-year-old man with intellectual disability has, for two weeks, been refusing food, sleeping poorly and hitting his cheek. There is no other apparent cause. What is recommended?
+= Refer him promptly to a dentist to rule out dental pain
+- Attribute it to his disability and adjust his psychiatric treatment
+- Wait for the next scheduled general anaesthetic
+- Prescribe an antibiotic in case it is a dental infection
+x: A change in behaviour, food refusal or facial self-injury without another cause requires a prompt dental assessment to rule out dental pain. It should not be attributed to the disability without ruling this out, nor should antibiotics be given "just in case".
+
+@salud-general-urgencias|est|urgencias/dolor-tras-una-endodoncia-o-una-extraccion/|alveolo vacío; mal olor
+Q: Varón de 28 años, fumador, al que extrajeron un cordal inferior incluido hace tres días. Presenta dolor intenso y pulsátil irradiado al oído, mal olor y alveolo vacío, sin fiebre ni hinchazón. ¿Diagnóstico y manejo?
+= Alveolitis seca: limpieza e irrigación del alveolo con apósito local y analgesia
+- Infección del alveolo: antibiótico sistémico como tratamiento principal
+- Dolor postoperatorio normal: no precisa revisión
+- Lesión del nervio lingual: derivación a cirugía maxilofacial
+X: El dolor intenso del 2.º al 4.º día con alveolo vacío y mal olor, sin fiebre, es típico de alveolitis seca, que se trata con limpieza, irrigación y apósito. Los antibióticos no alivian el dolor de la alveolitis.
+q: A 28-year-old smoker had an impacted lower wisdom tooth removed three days ago. He has severe throbbing pain radiating to the ear, a foul smell and an empty socket, with no fever or swelling. Diagnosis and management?
+= Dry socket: cleaning and irrigation of the socket with a local dressing and analgesia
+- Socket infection: a systemic antibiotic as the main treatment
+- Normal postoperative pain: no review needed
+- Lingual nerve injury: referral to maxillofacial surgery
+x: Severe pain from day 2 to 4 with an empty socket and foul smell, without fever, is typical of dry socket, treated with cleaning, irrigation and a dressing. Antibiotics do not relieve the pain of dry socket.
+
+@salud-general-urgencias|est|urgencias/dolor-tras-una-endodoncia-o-una-extraccion/|combinados con paracetamol
+Q: Según la guía de la ADA de 2024 para el dolor dental agudo, ¿qué analgesia es la más eficaz en adultos sin contraindicaciones?
+= AINE, solos o combinados con paracetamol
+- Opioides como primera elección
+- Antibióticos asociados al analgésico
+- Paracetamol solo en todos los casos
+X: Los AINE, solos o combinados con paracetamol, son la opción más eficaz; los opioides deben evitarse en la mayoría de los casos. El paracetamol es la alternativa cuando no se pueden tomar AINE.
+q: According to the 2024 ADA guideline on acute dental pain, which analgesia is most effective in adults without contraindications?
+= NSAIDs, alone or combined with paracetamol
+- Opioids as first choice
+- Antibiotics added to the analgesic
+- Paracetamol alone in every case
+x: NSAIDs, alone or combined with paracetamol, are the most effective option; opioids should be avoided in most cases. Paracetamol is the alternative when NSAIDs cannot be taken.
+
+@salud-general-urgencias|est|urgencias/dolor-tras-una-endodoncia-o-una-extraccion/|ajuste de la oclusión
+Q: Dos días después de una endodoncia en un premolar, una mujer de 52 años refiere dolor al cerrar la boca que se alivia al no masticar; al morder nota que ese diente toca antes que los demás. ¿Qué se hace?
+= Ajuste de la oclusión, que suele aliviar el dolor en minutos
+- Antibiótico sistémico durante una semana
+- Retratamiento de conductos inmediato
+- Extracción del diente por fracaso de la endodoncia
+X: La mordida alta da dolor al cerrar y se corrige con un ajuste de la oclusión en unos minutos. Unos días de molestia tras una endodoncia no indican fracaso ni requieren antibióticos.
+q: Two days after root canal treatment on a premolar, a 52-year-old woman reports pain on closing that eases when she does not chew; on biting she feels that tooth touches first. What is done?
+= Occlusal adjustment, which usually relieves the pain within minutes
+- A systemic antibiotic for a week
+- Immediate root canal retreatment
+- Extraction because the root canal treatment has failed
+x: A high bite causes pain on closing and is corrected by occlusal adjustment in a few minutes. A few days of discomfort after root canal treatment do not mean failure or require antibiotics.
+
+@pruebas-tratamientos-farmacos|est|pruebas/citologia-oral-y-pruebas-complementarias-de-cribado/|Biopsia igualmente
+Q: Varón de 66 años, fumador, con una úlcera indurada en el suelo de la boca de 5 semanas de evolución. Una citología por cepillado ha resultado negativa. ¿Cuál es la conducta correcta?
+= Hacer la biopsia igualmente y derivar sin esperar
+- Tranquilizar y repetir la citología en seis meses
+- Confirmar con autofluorescencia antes de decidir
+- Teñir con azul de toluidina y biopsiar solo si se tiñe
+X: Una citología negativa en una lesión sospechosa no descarta displasia ni cáncer, por lo que se hace biopsia igualmente. Ninguna prueba complementaria sustituye a la biopsia, y las luces y tinciones dan muchos falsos positivos.
+q: A 66-year-old smoker has an indurated ulcer on the floor of the mouth that has been present for 5 weeks. A brush cytology has come back negative. What is the correct course of action?
+= Perform a biopsy anyway and refer without waiting
+- Reassure him and repeat the cytology in six months
+- Confirm with autofluorescence before deciding
+- Stain with toluidine blue and biopsy only if it stains
+x: A negative cytology in a suspicious lesion does not exclude dysplasia or cancer, so a biopsy is performed anyway. No adjunctive test replaces biopsy, and lights and stains produce many false positives.
+
+@pruebas-tratamientos-farmacos|est|pruebas/citologia-oral-y-pruebas-complementarias-de-cribado/|Tiñe también úlceras e inflamación
+Q: ¿Cuál es la principal limitación del azul de toluidina como prueba complementaria en lesiones orales?
+= Tiñe también úlceras e inflamación, con muchos falsos positivos
+- Requiere anestesia general para aplicarlo
+- Expone al paciente a radiación ionizante
+- Solo puede usarse en la orofaringe con endoscopio
+X: El azul de toluidina se fija en tejidos inflamados y ulcerados, lo que da falsos positivos (especificidad en torno al 68 % en la revisión Cochrane). Es rápido, indoloro y no usa radiación.
+q: What is the main limitation of toluidine blue as an adjunctive test for oral lesions?
+= It also stains ulcers and inflammation, giving many false positives
+- It requires general anaesthesia to apply
+- It exposes the patient to ionising radiation
+- It can only be used in the oropharynx with an endoscope
+x: Toluidine blue binds to inflamed and ulcerated tissue, giving false positives (specificity around 68% in the Cochrane review). It is quick, painless and uses no radiation.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-periodontal-y-regeneracion/|la guía la recomienda frente al colgajo de acceso solo
+Q: Mujer de 50 años, no fumadora y con buen control de placa, que tras los pasos 1 y 2 del tratamiento periodontal mantiene una bolsa de 7 mm con un defecto intraóseo de 4 mm. ¿Qué indica la guía S3 de la EFP?
+= Cirugía regenerativa con amelogeninas o membranas, con o sin injerto
+- Gingivectomía para eliminar la pseudobolsa
+- Extracción del diente y colocación de un implante
+- Antibiótico sistémico sin nuevo tratamiento mecánico
+X: En defectos intraóseos de 3 mm o más se indica cirugía regenerativa, que la guía recomienda frente al colgajo de acceso solo, con algo más de 1 mm adicional de ganancia de inserción. La gingivectomía se reserva para agrandamientos y pseudobolsas.
+q: A 50-year-old non-smoking woman with good plaque control still has a 7 mm pocket with a 4 mm intrabony defect after steps 1 and 2 of periodontal therapy. What does the EFP S3 guideline indicate?
+= Regenerative surgery with enamel matrix derivative or membranes, with or without a graft
+- Gingivectomy to remove the false pocket
+- Extraction of the tooth and placement of an implant
+- A systemic antibiotic without further mechanical treatment
+x: For intrabony defects of 3 mm or more, regenerative surgery is indicated, which the guideline recommends over access flap alone, with just over 1 mm of additional attachment gain. Gingivectomy is reserved for overgrowth and false pockets.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-periodontal-y-regeneracion/|buen control de placa
+Q: ¿Qué condición previa se exige antes de realizar una cirugía periodontal?
+= Buen control de placa tras una reevaluación, idealmente sin fumar
+- Haber tomado un antibiótico sistémico durante una semana
+- Que la bolsa mida menos de 4 mm de profundidad
+- Haber retirado todos los empastes del cuadrante
+X: La cirugía se hace solo cuando la persona mantiene un buen control de placa, tras una reevaluación y, si es posible, sin fumar. En bolsas poco profundas la cirugía puede causar pérdida de inserción.
+q: Which prerequisite is required before periodontal surgery is carried out?
+= Good plaque control after reassessment, ideally as a non-smoker
+- Having taken a systemic antibiotic for a week
+- A pocket depth of less than 4 mm
+- Removal of all fillings in the quadrant
+x: Surgery is carried out only when the patient maintains good plaque control, after reassessment and, ideally, without smoking. In shallow pockets surgery may cause attachment loss.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/alineadores-transparentes/|20-22 horas al día
+Q: Una paciente de 26 años en tratamiento con alineadores transparentes reconoce que solo los lleva por la noche. ¿Qué se le explica?
+= Deben llevarse unas 20-22 horas al día; si no, los dientes no siguen el plan
+- Llevarlos por la noche basta porque el plástico actúa mientras se duerme
+- Puede compensarlo cambiando de alineador cada tres días
+- El tiempo de uso no influye mientras acuda a las revisiones
+X: Los alineadores dependen de la colaboración y deben llevarse unas 20-22 horas al día, quitándolos solo para comer y para la higiene. Cambiar de alineador cuando el anterior no ajusta es un error frecuente.
+q: A 26-year-old patient wearing clear aligners admits she only wears them at night. What is she told?
+= They must be worn about 20-22 hours a day; otherwise the teeth will not follow the plan
+- Night-time wear is enough because the plastic works during sleep
+- She can make up for it by changing aligners every three days
+- Wearing time does not matter as long as she attends reviews
+x: Aligners depend on patient compliance and must be worn about 20-22 hours a day, removed only for eating and oral hygiene. Moving to the next aligner when the previous one does not fit is a common mistake.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/alineadores-transparentes/|solo agua
+Q: ¿Qué bebida puede tomarse con los alineadores puestos sin aumentar el riesgo de caries y manchas blancas?
+= Solo agua
+- Café con azúcar a sorbos
+- Zumo de naranja natural
+- Refrescos sin cafeína
+X: Las bebidas azucaradas o ácidas quedan atrapadas entre el alineador y el diente y favorecen caries y manchas blancas; con los alineadores puestos, solo agua. El zumo natural también es ácido y contiene azúcares.
+q: Which drink can be taken with aligners in place without increasing the risk of caries and white spot lesions?
+= Water only
+- Sweetened coffee in sips
+- Fresh orange juice
+- Caffeine-free soft drinks
+x: Sugary or acidic drinks become trapped between the aligner and the tooth, promoting caries and white spots; with aligners in, only water. Fresh juice is also acidic and contains sugars.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no/|absceso localizado
+Q: Varón de 40 años, sano, con un absceso localizado en la encía junto a un molar con caries profunda, sin fiebre, ganglios ni trismo. ¿Cuál es el tratamiento indicado según la guía de la ADA de 2019?
+= Drenaje y tratamiento del foco, sin antibiótico sistémico
+- Amoxicilina-clavulánico durante diez días y revisión posterior
+- Clindamicina como primera elección hasta que haya cita
+- Antibiótico y analgésico, retrasando el tratamiento del diente
+X: En adultos inmunocompetentes con absceso localizado sin afectación general no se recomiendan antibióticos: el tratamiento es drenar y eliminar el foco. Recetar antibióticos para retrasar la cita está desaconsejado, y la clindamicina se asocia a más reacciones graves.
+q: A healthy 40-year-old man has a localised gingival abscess next to a molar with deep caries, with no fever, lymphadenopathy or trismus. What treatment is indicated according to the 2019 ADA guideline?
+= Drainage and treatment of the source, without systemic antibiotics
+- Co-amoxiclav for ten days followed by review
+- Clindamycin as first choice until an appointment is available
+- Antibiotic and analgesic, postponing treatment of the tooth
+x: In immunocompetent adults with a localised abscess and no systemic involvement, antibiotics are not recommended: treatment is drainage and removal of the source. Prescribing antibiotics to delay the appointment is discouraged, and clindamycin is linked to more serious reactions.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no/|no hay riego sanguíneo
+Q: ¿Por qué un antibiótico por sí solo no cura la infección de un diente con la pulpa necrótica?
+= Porque dentro de la pulpa muerta no hay riego y el fármaco apenas llega al foco
+- Porque todas las bacterias orales son resistentes a la amoxicilina
+- Porque los antibióticos se inactivan con la saliva
+- Porque las infecciones dentales están causadas por virus
+X: En un diente con pulpa necrótica no hay riego sanguíneo, así que el antibiótico apenas alcanza el foco; sin drenaje, endodoncia o extracción la infección vuelve. Las infecciones dentales son polimicrobianas y bacterianas.
+q: Why does an antibiotic alone not cure the infection of a tooth with a necrotic pulp?
+= Because there is no blood supply in the dead pulp, so the drug barely reaches the source
+- Because all oral bacteria are resistant to amoxicillin
+- Because antibiotics are inactivated by saliva
+- Because dental infections are caused by viruses
+x: In a tooth with a necrotic pulp there is no blood supply, so the antibiotic barely reaches the source; without drainage, root canal treatment or extraction the infection returns. Dental infections are polymicrobial and bacterial.
+
+@guias-historia|est|guias/guia-s3-de-la-efp-para-la-periodontitis/|objetivo final medible
+Q: ¿Cuál es el objetivo final del tratamiento activo de la periodontitis según la guía S3 de la EFP de 2020?
+= Que no queden bolsas de 4 mm o más con sangrado ni bolsas de 6 mm o más
+- Que no quede ninguna bolsa de más de 2 mm en toda la boca
+- Que desaparezca por completo el sangrado gingival de por vida
+- Que se recupere todo el hueso perdido mediante regeneración
+X: La guía fija como objetivo final medible que no queden bolsas de 4 mm o más con sangrado al sondaje ni de 6 mm o más. Las zonas que no lo alcanzan pasan a la etapa 3.
+q: What is the end point of active periodontitis treatment according to the 2020 EFP S3 guideline?
+= No pockets of 4 mm or more with bleeding and no pockets of 6 mm or more
+- No pocket deeper than 2 mm anywhere in the mouth
+- Complete and lifelong absence of gingival bleeding
+- Recovery of all lost bone through regeneration
+x: The guideline sets as a measurable end point that no pockets of 4 mm or more with bleeding on probing, nor of 6 mm or more, remain. Sites that do not achieve it move on to step 3.
+
+@guias-historia|est|guias/guia-s3-de-la-efp-para-la-periodontitis/|recomienda no usar
+Q: ¿Qué coadyuvante de la instrumentación subgingival recomienda no usar la guía S3 de la EFP?
+= Los probióticos
+- La clorhexidina local de liberación lenta
+- Los ultrasonidos en lugar de las curetas
+- La instrumentación de boca completa en 24 horas
+X: La guía recomienda no usar como coadyuvantes láser, terapia fotodinámica, probióticos y otros moduladores. La clorhexidina local puede considerarse, y los ultrasonidos o la boca completa tienen eficacia similar.
+q: Which adjunct to subgingival instrumentation does the EFP S3 guideline recommend against?
+= Probiotics
+- Locally delivered slow-release chlorhexidine
+- Ultrasonic instruments instead of curettes
+- Full-mouth instrumentation within 24 hours
+x: The guideline recommends against lasers, photodynamic therapy, probiotics and other modulators as adjuncts. Local chlorhexidine may be considered, and ultrasonic or full-mouth approaches have similar efficacy.
+
+@guias-historia|est|novedades/cribado-del-cancer-oral-con-nuevas-tecnologias/|consumidores de tabaco o alcohol
+Q: En el ensayo de Kerala (Lancet, 2005), ¿qué demostró la inspección visual repetida de la boca?
+= Redujo la mortalidad por cáncer oral en consumidores de tabaco o alcohol
+- Redujo la mortalidad en toda la población, fumadora o no
+- Demostró que la autofluorescencia supera a la exploración visual
+- No mostró ningún beneficio en ningún subgrupo
+X: La inspección visual redujo la mortalidad en torno a un 34 % en consumidores de tabaco o alcohol, sin reducción significativa en el conjunto de la población. Ninguna tecnología complementaria ha demostrado reducir la mortalidad.
+q: In the Kerala trial (Lancet, 2005), what did repeated visual inspection of the mouth show?
+= It reduced oral cancer mortality in tobacco or alcohol users
+- It reduced mortality in the whole population, smokers or not
+- It showed that autofluorescence outperforms visual examination
+- It showed no benefit in any subgroup
+x: Visual inspection reduced mortality by about 34% in tobacco or alcohol users, with no significant reduction in the population as a whole. No adjunctive technology has been shown to reduce mortality.
+
+@guias-historia|est|novedades/cribado-del-cancer-oral-con-nuevas-tecnologias/|herramienta de triaje
+Q: ¿Cuál es hoy el papel más razonable de la inteligencia artificial aplicada a fotografías de la boca para el cáncer oral?
+= Herramienta de triaje en zonas de alta incidencia, todavía en evaluación
+- Sustituto validado de la biopsia en la consulta general
+- Programa organizado de cribado en toda la Unión Europea
+- Prueba para descartar cáncer en lesiones que no curan
+X: La IA con fotos se considera una herramienta de triaje para decidir a quién derivar en zonas con alta incidencia y pocos especialistas, y sigue en evaluación. En Europa no hay programas organizados de cribado y ninguna tecnología sustituye a la biopsia.
+q: What is currently the most reasonable role of artificial intelligence applied to mouth photographs for oral cancer?
+= A triage tool in high-incidence areas, still under evaluation
+- A validated substitute for biopsy in general practice
+- An organised screening programme across the European Union
+- A test to rule out cancer in non-healing lesions
+x: AI on photographs is considered a triage tool to decide whom to refer in areas with high incidence and few specialists, and it is still under evaluation. There are no organised screening programmes in Europe and no technology replaces biopsy.
+
+@guias-historia|est|historia/la-odontologia-en-espana-de-los-cirujanos-dentistas-a-las-facultades/|Ley 10/1986, de 17 de marzo
+Q: ¿Qué norma creó en España la licenciatura en Odontología y reconoció las profesiones de higienista y protésico dental?
+= La Ley 10/1986, de 17 de marzo
+- La Ley 44/2003 de ordenación de las profesiones sanitarias
+- El Real Decreto 1030/2006 de cartera de servicios
+- La Orden SND/606/2024 de ampliación de la cartera
+X: La Ley 10/1986 creó la licenciatura en Odontología, separada de la medicina como exigían las directivas europeas, y reconoció al higienista y al protésico. El Real Decreto 1594/1994 desarrolló después sus funciones.
+q: Which law created the degree in Dentistry in Spain and recognised the professions of dental hygienist and dental technician?
+= Law 10/1986 of 17 March
+- Law 44/2003 on the regulation of health professions
+- Royal Decree 1030/2006 on the services portfolio
+- Order SND/606/2024 extending the services portfolio
+x: Law 10/1986 created the degree in Dentistry, separate from medicine as required by European directives, and recognised hygienists and dental technicians. Royal Decree 1594/1994 later set out their functions.
+
+@guias-historia|est|historia/la-odontologia-en-espana-de-los-cirujanos-dentistas-a-las-facultades/|Francisco Martínez de Castrillo
+Q: ¿Quién publicó en Valladolid, en 1557, el primer libro dedicado a los dientes escrito en castellano?
+= Francisco Martínez de Castrillo
+- Félix Pérez Arroyo
+- Florestán Aguilar
+- Abulcasis
+X: Martínez de Castrillo publicó en 1557 su «Coloquio breve y compendioso sobre la materia de la dentadura». Pérez Arroyo publicó su tratado en 1799 y Florestán Aguilar impulsó el título de odontólogo en 1901.
+q: Who published the first book devoted to teeth written in Spanish, in Valladolid in 1557?
+= Francisco Martínez de Castrillo
+- Félix Pérez Arroyo
+- Florestán Aguilar
+- Abulcasis
+x: Martínez de Castrillo published his "Coloquio breve y compendioso sobre la materia de la dentadura" in 1557. Pérez Arroyo published his treatise in 1799, and Florestán Aguilar promoted the dentist's degree in 1901.
+
+@guias-historia|est|personajes/harald-loe/|Experimental gingivitis in man
+Q: ¿Qué demostró el estudio «Experimental gingivitis in man» de Löe, Theilade y Jensen (1965)?
+= Que la placa causa la gingivitis y que esta revierte al reanudar la higiene
+- Que la gingivitis se debe sobre todo a la edad y a la herencia
+- Que el sarro actúa solo como irritante mecánico sin bacterias
+- Que la gingivitis progresa siempre a periodontitis en semanas
+X: Los voluntarios que dejaron de limpiarse desarrollaron gingivitis entre 10 y 21 días, y las encías se normalizaron en alrededor de una semana al reanudar la higiene. El propio Löe mostró después que la gingivitis no siempre progresa a periodontitis.
+q: What did the study "Experimental gingivitis in man" by Löe, Theilade and Jensen (1965) show?
+= That plaque causes gingivitis and that it reverses when oral hygiene is resumed
+- That gingivitis is mainly due to age and heredity
+- That calculus acts only as a mechanical irritant without bacteria
+- That gingivitis always progresses to periodontitis within weeks
+x: Volunteers who stopped cleaning developed gingivitis within 10 to 21 days, and their gums returned to normal in about a week once hygiene was resumed. Löe himself later showed that gingivitis does not always progress to periodontitis.
+
+@guias-historia|est|personajes/harald-loe/|plantaciones de té
+Q: ¿Qué aportó el estudio de Löe con trabajadores de las plantaciones de té de Sri Lanka, publicado en 1986?
+= Que no todas las personas tienen el mismo riesgo: unas progresan rápido y otras nada pese a la placa
+- Que la clorhexidina impide la placa aunque no haya cepillado
+- Que la periodontitis es la sexta complicación de la diabetes
+- Que el índice gingival permite medir la gingivitis del embarazo
+X: En Sri Lanka, sin higiene ni odontología, en torno a un 8 % progresó rápido, un 81 % moderadamente y un 11 % no progresó, lo que anticipó los grados de la clasificación actual. La clorhexidina (1970) y la diabetes (1993) fueron otras aportaciones distintas.
+q: What did Löe's study of tea plantation workers in Sri Lanka, published in 1986, contribute?
+= That not everyone has the same risk: some progress rapidly and others not at all despite plaque
+- That chlorhexidine prevents plaque even without toothbrushing
+- That periodontitis is the sixth complication of diabetes
+- That the gingival index can measure pregnancy gingivitis
+x: In Sri Lanka, without oral hygiene or dental care, about 8% progressed rapidly, 81% moderately and 11% not at all, anticipating the grades of the current classification. Chlorhexidine (1970) and diabetes (1993) were separate contributions.

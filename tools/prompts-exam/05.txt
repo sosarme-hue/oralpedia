@@ -1,29 +1,30 @@
-Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Oculopedia (parte 1 de 4). Lee primero /home/user/oculopedia/tools/prompt-exam-ocu.txt (formato y reglas) y síguelo al pie de la letra.
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 2 de Oralpedia (parte 1 de 4). Lee primero /home/user/oralpedia/tools/prompt-exam-oral.txt (formato y reglas) y síguelo al pie de la letra.
 
-Escribe el resultado en /home/user/oculopedia/tools/exam/out/lote2/q1.txt (crea la carpeta si no existe).
+Escribe el resultado en /home/user/oralpedia/tools/exam/out/lote2/q1.txt (crea la carpeta si no existe).
 
 Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
-- src/es/ojo-y-vision/05-la-retina-y-la-macula.md  → ref `ojo-y-vision/la-retina-y-la-macula/`  → cat `ojo-vision-optometria`  (La retina y la mácula)
-- src/es/optometria/03-hipermetropia.md  → ref `optometria/hipermetropia/`  → cat `ojo-vision-optometria`  (Hipermetropía)
-- src/es/optometria/23-fatiga-visual-digital.md  → ref `optometria/fatiga-visual-digital/`  → cat `ojo-vision-optometria`  (Fatiga visual digital)
-- src/es/sintomas/09-picor-de-ojos.md  → ref `sintomas/picor-de-ojos/`  → cat `urgencias`  (Picor de ojos)
-- src/es/enfermedades/07-queratitis-fungica.md  → ref `enfermedades/queratitis-fungica/`  → cat `cornea-superficie`  (Queratitis fúngica)
-- src/es/enfermedades/27-catarata-congenita-e-infantil.md  → ref `enfermedades/catarata-congenita-e-infantil/`  → cat `cristalino-glaucoma`  (Catarata congénita e infantil)
-- src/es/enfermedades/47-atrofia-geografica.md  → ref `enfermedades/atrofia-geografica/`  → cat `retina-macula`  (Atrofia geográfica)
-- src/es/enfermedades/67-hemorragia-vitrea.md  → ref `enfermedades/hemorragia-vitrea/`  → cat `retina-macula`  (Hemorragia vítrea)
-- src/es/enfermedades/87-neuropatias-opticas-hereditarias.md  → ref `enfermedades/neuropatias-opticas-hereditarias/`  → cat `uveitis-neuro`  (Neuropatías ópticas hereditarias)
-- src/es/enfermedades/107-endotropia-infantil.md  → ref `enfermedades/endotropia-infantil/`  → cat `pediatrica-estrabismo`  (Endotropía infantil)
-- src/es/enfermedades/127-celulitis-orbitaria.md  → ref `enfermedades/celulitis-orbitaria/`  → cat `uveitis-neuro`  (Celulitis orbitaria)
-- src/es/enfermedades/147-demencia-parkinson-y-vision.md  → ref `enfermedades/demencia-parkinson-y-vision/`  → cat `uveitis-neuro`  (Demencia, Parkinson y visión)
-- src/es/pruebas/03-exploracion-con-lampara-de-hendidura.md  → ref `pruebas/exploracion-con-lampara-de-hendidura/`  → cat `pruebas-tratamientos-farmacos`  (Exploración con lámpara de hendidura)
-- src/es/pruebas/23-pruebas-geneticas-en-oftalmologia.md  → ref `pruebas/pruebas-geneticas-en-oftalmologia/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas genéticas en oftalmología)
-- src/es/tratamientos/18-toxina-botulinica-en-oftalmologia.md  → ref `tratamientos/toxina-botulinica-en-oftalmologia/`  → cat `pruebas-tratamientos-farmacos`  (Toxina botulínica en oftalmología)
-- src/es/farmacos/12-agonistas-alfa-adrenergicos-e-inhibidores-de-la-rho-quinasa.md  → ref `farmacos/agonistas-alfa-adrenergicos-e-inhibidores-de-la-rho-quinasa/`  → cat `pruebas-tratamientos-farmacos`  (Agonistas alfa-adrenérgicos e inhibidores de la Rho-quinasa)
-- src/es/guias/10-oftalmologia-en-atencion-primaria-criterios-de-derivacion.md  → ref `guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/`  → cat `guias-historia`  (Oftalmología en atención primaria: criterios de derivación)
-- src/es/historia/04-el-abatimiento-de-la-catarata.md  → ref `historia/el-abatimiento-de-la-catarata/`  → cat `guias-historia`  (El abatimiento de la catarata)
-- src/es/personajes/09-herman-snellen.md  → ref `personajes/herman-snellen/`  → cat `guias-historia`  (Herman Snellen)
-- src/es/preguntas-frecuentes/03-las-pantallas-estropean-la-vista.md  → ref `preguntas-frecuentes/las-pantallas-estropean-la-vista/`  → cat `guias-historia`  (¿Las pantallas estropean la vista?)
+- src/es/boca-y-salud/05-la-denticion-temporal-y-permanente.md  → ref `boca-y-salud/la-denticion-temporal-y-permanente/`  → cat `boca-higiene`  (La dentición: temporal y permanente)
+- src/es/boca-y-salud/25-desigualdades-y-acceso-a-la-atencion-dental.md  → ref `boca-y-salud/desigualdades-y-acceso-a-la-atencion-dental/`  → cat `boca-higiene`  (Desigualdades y acceso a la atención dental)
+- src/es/higiene-bucodental/19-programas-de-salud-bucodental-infantil.md  → ref `higiene-bucodental/programas-de-salud-bucodental-infantil/`  → cat `boca-higiene`  (Programas de salud bucodental infantil)
+- src/es/sintomas/19-dientes-desgastados-o-que-se-rompen.md  → ref `sintomas/dientes-desgastados-o-que-se-rompen/`  → cat `salud-general-urgencias`  (Dientes desgastados o que se rompen)
+- src/es/enfermedades/16-necrosis-pulpar.md  → ref `enfermedades/necrosis-pulpar/`  → cat `caries-pulpa`  (Necrosis pulpar)
+- src/es/enfermedades/36-herpes-labial-y-gingivoestomatitis-herpetica.md  → ref `enfermedades/herpes-labial-y-gingivoestomatitis-herpetica/`  → cat `mucosa-cancer`  (Herpes labial y gingivoestomatitis herpética)
+- src/es/enfermedades/56-sialoadenitis-y-parotiditis.md  → ref `enfermedades/sialoadenitis-y-parotiditis/`  → cat `mucosa-cancer`  (Sialoadenitis y parotiditis)
+- src/es/enfermedades/76-fracturas-de-mandibula-y-del-tercio-medio-facial.md  → ref `enfermedades/fracturas-de-mandibula-y-del-tercio-medio-facial/`  → cat `cirugia-atm`  (Fracturas de mandíbula y del tercio medio facial)
+- src/es/enfermedades/96-la-denticion-temporal-y-sus-problemas.md  → ref `enfermedades/la-denticion-temporal-y-sus-problemas/`  → cat `ortodoncia-infantil`  (La dentición temporal y sus problemas)
+- src/es/enfermedades/116-dolor-dentoalveolar-persistente.md  → ref `enfermedades/dolor-dentoalveolar-persistente/`  → cat `cirugia-atm`  (Dolor dentoalveolar persistente)
+- src/es/boca-y-salud-general/15-parkinson-ictus-y-salud-oral.md  → ref `boca-y-salud-general/parkinson-ictus-y-salud-oral/`  → cat `salud-general-urgencias`  (Parkinson, ictus y salud oral)
+- src/es/urgencias/11-mandibula-desencajada.md  → ref `urgencias/mandibula-desencajada/`  → cat `salud-general-urgencias`  (Mandíbula desencajada)
+- src/es/pruebas/15-resonancia-magnetica-de-la-atm.md  → ref `pruebas/resonancia-magnetica-de-la-atm/`  → cat `pruebas-tratamientos-farmacos`  (Resonancia magnética de la ATM)
+- src/es/tratamientos/10-retratamiento-endodontico.md  → ref `tratamientos/retratamiento-endodontico/`  → cat `pruebas-tratamientos-farmacos`  (Retratamiento endodóntico)
+- src/es/tratamientos/30-protesis-completa.md  → ref `tratamientos/protesis-completa/`  → cat `pruebas-tratamientos-farmacos`  (Prótesis completa (dentadura postiza))
+- src/es/tratamientos/50-odontologia-digital-cad-cam-e-impresion-3d.md  → ref `tratamientos/odontologia-digital-cad-cam-e-impresion-3d/`  → cat `pruebas-tratamientos-farmacos`  (Odontología digital: CAD/CAM e impresión 3D)
+- src/es/farmacos/19-acido-tranexamico-y-hemostaticos-locales.md  → ref `farmacos/acido-tranexamico-y-hemostaticos-locales/`  → cat `pruebas-tratamientos-farmacos`  (Ácido tranexámico y hemostáticos locales)
+- src/es/novedades/03-peptidos-autoensamblables-y-regeneracion-del-esmalte.md  → ref `novedades/peptidos-autoensamblables-y-regeneracion-del-esmalte/`  → cat `guias-historia`  (Péptidos autoensamblables y regeneración del esmalte)
+- src/es/historia/09-historia-del-cepillo-y-la-pasta-de-dientes.md  → ref `historia/historia-del-cepillo-y-la-pasta-de-dientes/`  → cat `guias-historia`  (Historia del cepillo y la pasta de dientes)
+- src/es/personajes/14-lucy-hobbs-taylor.md  → ref `personajes/lucy-hobbs-taylor/`  → cat `guias-historia`  (Lucy Hobbs Taylor)
 
-Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de óptica y optometría (nivel `opt`, con la cat indicada para la ficha): refracción, lentes, visión binocular, baja visión, detección y criterios de derivación al oftalmólogo, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
-Comprueba con: cd /home/user/oculopedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50. De las 50, exactamente 10 deben ser de higiene bucodental (nivel `hig`, con la cat indicada para la ficha): prevención, control de placa, técnicas de higiene, flúor y selladores, detección y criterios de derivación al dentista, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Antes de comprobar, si no existe /home/user/oralpedia/dist, ejecuta: cd /home/user/oralpedia && python3 build.py >/dev/null
+Comprueba con: cd /home/user/oralpedia && python3 tools/examenes/parse.py tools/exam/out/lote2 dist
 (ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

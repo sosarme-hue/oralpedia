@@ -5,7 +5,7 @@ img: histor-la-odontologia-adhesiva
 img_alt: Ilustración de un diente con un empaste del color del diente
 img_pie: La adhesión permite unir resinas y cerámicas al esmalte y la dentina sin tallar tanto diente sano.
 grupo: Historia de la odontología
-rel: personajes/michael-buonocore, personajes/robert-bowen-y-el-composite, tratamientos/empastes-de-composite, higiene-bucodental/selladores-de-fosas-y-fisuras, tratamientos/carillas-de-composite-y-de-ceramica, historia/la-amalgama-dos-siglos-de-controversia
+rel: personajes/michael-buonocore, personajes/rafael-l-bowen-y-el-composite, tratamientos/empastes-de-composite, higiene-bucodental/selladores-de-fosas-y-fisuras, tratamientos/carillas-de-composite-y-de-ceramica, historia/la-amalgama-dos-siglos-de-controversia
 ---
 **En resumen**
 
@@ -53,7 +53,7 @@ La técnica tardó más de una década en adoptarse. Sus primeras aplicaciones f
 
 ### Bowen y el composite
 
-El dentista e investigador [Rafael L. Bowen](../../personajes/robert-bowen-y-el-composite/), del National Bureau of Standards estadounidense, sintetizó a finales de los cincuenta un monómero de mayor tamaño, el **Bis-GMA**, que patentó en **1962**. Mezclado con partículas de **relleno inorgánico** (vidrio o cuarzo) tratadas con **silano** para que se unieran a la resina, dio lugar a la **resina compuesta o composite**: más resistente, menos contracción y mejor estética que el acrílico. Los primeros composites se mezclaban a mano (dos pastas); en los setenta llegaron los polimerizados con luz ultravioleta y, poco después, con **luz visible azul**, más segura y eficaz. Las lámparas LED se generalizaron en torno al año 2000.
+El dentista e investigador [Rafael L. Bowen](../../personajes/rafael-l-bowen-y-el-composite/), del National Bureau of Standards estadounidense, sintetizó a finales de los cincuenta un monómero de mayor tamaño, el **Bis-GMA**, que patentó en **1962**. Mezclado con partículas de **relleno inorgánico** (vidrio o cuarzo) tratadas con **silano** para que se unieran a la resina, dio lugar a la **resina compuesta o composite**: más resistente, menos contracción y mejor estética que el acrílico. Los primeros composites se mezclaban a mano (dos pastas); en los setenta llegaron los polimerizados con luz ultravioleta y, poco después, con **luz visible azul**, más segura y eficaz. Las lámparas LED se generalizaron en torno al año 2000.
 
 ### La dentina, el gran reto
 

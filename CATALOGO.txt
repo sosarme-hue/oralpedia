@@ -404,7 +404,7 @@ personajes|people|18|per-ingvar-branemark|per-ingvar-branemark|Per-Ingvar Bråne
 personajes|people|19|harald-loe|harald-loe|Harald Löe|Harald Löe|Personajes|People|person-harald-loe
 personajes|people|20|florestan-aguilar|florestan-aguilar|Florestán Aguilar|Florestán Aguilar|Personajes|People|person-florestan-aguilar
 personajes|people|21|bernhard-gottlieb|bernhard-gottlieb|Bernhard Gottlieb|Bernhard Gottlieb|Personajes|People|person-bernhard-gottlieb
-personajes|people|22|robert-bowen-y-el-composite|robert-bowen-and-composite-resin|Robert Bowen y el composite|Robert Bowen and composite resin|Personajes|People|person-robert-bowen-y-el-composite
+personajes|people|22|rafael-l-bowen-y-el-composite|rafael-l-bowen-and-composite-resin|Rafael L. Bowen y el composite|Rafael L. Bowen and composite resin|Personajes|People|person-rafael-l-bowen-y-el-composi
 personajes|people|23|alan-wilson-y-el-ionomero-de-vidrio|alan-wilson-and-glass-ionomer|Alan Wilson y el ionómero de vidrio|Alan Wilson and glass ionomer|Personajes|People|person-alan-wilson-y-el-ionomero-d
 personajes|people|24|hugo-obwegeser|hugo-obwegeser|Hugo Obwegeser|Hugo Obwegeser|Personajes|People|person-hugo-obwegeser
 personajes|people|25|paul-keyes-y-la-triada-de-la-caries|paul-keyes-and-the-caries-triad|Paul Keyes y la tríada de la caries|Paul Keyes and the caries triad|Personajes|People|person-paul-keyes-y-la-triada-de-l
