@@ -1,0 +1,39 @@
+Lote 079 – Datos que no pude verificar (tratamientos 49-51)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+49 Láser en odontología (ES y EN)
+- Montedori A y cols., Cochrane 2016;9:CD010229 (láser para eliminar caries): número, año y conclusiones (menos anestesia, sin diferencias claras en pérdida de restauraciones, pruebas de baja calidad) de memoria.
+- Guía S3 EFP 2020 (Sanz M y cols., J Clin Periodontol 2020;47 Suppl 22:4-60): que «sugiere no usar» láseres como coadyuvante del raspado, de memoria; conviene comprobar la redacción exacta de la recomendación.
+- Mills MP y cols., J Periodontol 2018;89:737-42 (consenso AAP sobre láser): páginas y conclusión (beneficio modesto, certeza baja) de memoria.
+- Herrera D y cols., guía S3 EFP de enfermedades periimplantarias, J Clin Periodontol 2023;50 Suppl 26:4-76: volumen y páginas de memoria; no se cita ninguna recomendación concreta sobre láser.
+- Zadik Y y cols., Support Care Cancer 2019;27:3969-83, y Elad S y cols., Cancer 2020;126:4423-31 (MASCC/ISOO): poblaciones en las que se recomienda la fotobiomodulación (TPH con acondicionamiento; radioterapia de cabeza y cuello con o sin quimioterapia) de memoria.
+- He LB y cols., J Dent 2012;40:644-53 (luz en el blanqueamiento): autores, volumen y páginas de memoria.
+- Longitudes de onda (erbio 2.780/2.940 nm, CO2 9.300-10.600 nm, diodo 800-980 nm, Nd:YAG 1.064 nm, fotobiomodulación 600-1.000 nm) y clase 4 según IEC 60825-1: conocimiento general, no comprobado en fuente concreta.
+- Afirmaciones sobre cobertura pública (España) y normas de seguridad láser en consultas del Reino Unido (laser protection adviser, local rules): generales, no comprobadas.
+
+50 Odontología digital: CAD/CAM e impresión 3D (ES y EN)
+- Mangano F y cols., BMC Oral Health 2017;17:149; Joda T, Zarone F, Ferrari M, BMC Oral Health 2017;17:124: números de artículo de memoria.
+- Sailer I y cols., Dent Mater 2015;31:603-23: «supervivencia a 5 años en torno al 95 % o superior» en metal-cerámica y cerámicas reforzadas; recuerdo ~95,7 % y ~96,6 %, con circonio ~92 %; cifras redondeadas de memoria.
+- Otto T, Schneider D, Int J Prosthodont 2008;21:53-9: citado sin cifra (recuerdo ~88,7 % a 17 años).
+- Kattadiyil MT, AlHelal A, J Prosthet Dent 2017;117:478-85: de memoria.
+- Mörmann WH, «The evolution of the CEREC system», JADA 2006;137 Suppl:7S-13S: de memoria.
+- Fechas históricas: Duret en los años setenta; primera restauración CEREC en clínica en 1985 (Mörmann y Brandestini, Zúrich): de memoria.
+- Desviaciones de «uno o dos milímetros» en cirugía guiada: orden de magnitud general, sin fuente concreta citada.
+- Ley 10/1986, de 17 de marzo (odontólogos, protésicos e higienistas): título de memoria.
+- «Policy statements on digital dentistry» de la FDI: no comprobé que exista una declaración con ese título; el enlace apunta a la web general de la FDI.
+- Cobertura NHS de coronas y prótesis en bandas de precio (Band 3) y UK Medical Devices Regulations: generales, no comprobadas; URL del NHS sobre precios (nhs.uk/nhs-services/dentists/) no comprobada.
+
+51 Fluoruro diamino de plata (ES y EN)
+- Concentración: SDF 38 % ≈ 44.800 ppm de flúor (coherente con la ficha de barniz de flúor ya publicada); no comprobado en ficha técnica.
+- Origen en Japón a finales de los sesenta y uso desde comienzos de los setenta: de memoria.
+- Indicación autorizada: hipersensibilidad dentinaria (FDA 2014 en EE. UU.; marcado CE en la UE): de memoria; no comprobé que ningún producto figure en CIMA (afirmo que no figura como medicamento).
+- Crystal YO y cols., Pediatr Dent 2017;39:135-45 (AAPD) y Slayton RL y cols., JADA 2018;149:837-49 (ADA): de memoria.
+- Urquhart O y cols., J Dent Res 2019;98:14-26: de memoria.
+- Gao SS y cols., JDR Clin Trans Res 2016;1:201-10: tasa de detención ~81 %, de memoria.
+- Fung MHT y cols., J Dent Res 2018;97:171-8: 30 meses; resultado citado sin cifras (recuerdo ~77 % frente a ~55 %).
+- Oliveira BH y cols., Caries Res 2019;53:24-32; Li R y cols., J Dent 2016;51:15-20: de memoria.
+- CariedAway: Ruff RR y cols., JAMA Netw Open 2023 (no inferioridad del SDF escolar frente a selladores + ART): título exacto, volumen y páginas no comprobados; citado sin volumen.
+- Lista Modelo de Medicamentos Esenciales de la OMS 2021 (22.ª lista) con SDF: de memoria.
+- Manchas cutáneas que desaparecen en días o semanas, irritación gingival que cede en 1-2 días, efecto del yoduro potásico que se pierde con el tiempo: datos generales de las guías, no comprobados en fuente concreta.
+- Cartera de salud bucodental infantil y ampliación de 2022: contenido resumido de memoria; variabilidad por comunidades autónomas no comprobada.
+- Reino Unido: uso fuera de la indicación autorizada, sobre todo en odontopediatría y personas mayores: general, no comprobado.

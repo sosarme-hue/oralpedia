@@ -1,0 +1,49 @@
+Lote 074 – Datos que no pude verificar (tratamientos 29-32, prótesis)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria (o de fichas ya publicadas en Oralpedia) y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+General (las cuatro fichas, ES y EN)
+- Cartera común del SNS (RD 1030/2006): exclusión general de prótesis en adultos e inclusión de implantes solo en procesos oncológicos orales con pérdida dentaria y malformaciones congénitas con anodoncia: de memoria. «Ampliación de 2022» citada sin número de orden ministerial. URL de sanidad.gob.es dejada en la página principal.
+- Ayudas autonómicas/municipales para prótesis en mayores: afirmación genérica, sin comprobar comunidades concretas.
+- NHS (EN): prótesis en Band 3 en Inglaterra e implantes NHS solo en casos limitados vía hospital: afirmaciones generales no comprobadas; URL del NHS dejada en la página principal (nhs.uk).
+- Encuesta de Salud Oral en España 2020 (Bravo Pérez M y cols., RCOE 2020;25(4):12-69): autores y paginación de memoria; solo se cita cualitativamente (descenso del edentulismo), sin cifras.
+
+29 Prótesis parcial removible
+- Vermeulen AH y cols., J Prosthet Dent 1996;76:267-72: «~3 de cada 4 a 5 años y la mitad a 10 años» (recuerdo ~75 % y ~50 %); de memoria.
+- Wöstmann B y cols., Int J Prosthodont 2005;18:139-45: de memoria.
+- Preshaw PM y cols., J Dent 2011;39:711-9: título y páginas de memoria.
+- Abt E, Carr AB, Worthington HV, Cochrane 2012;(2):CD003814: de memoria.
+- Käyser AF, J Oral Rehabil 1981;8:457-62 (arcada dental acortada, ~10 pares de dientes ocluyentes): de memoria.
+- McCracken's Removable Partial Prosthodontics, 13.ª ed. 2016: edición y año de memoria.
+- Clasificación de Kennedy fechada en 1925: de memoria.
+
+30 Prótesis completa
+- OMS GOHSR 2022: ~7 % de adultos y ~23 % de ≥60 años con edentulismo, ~350 millones (coincide con fichas ya publicadas).
+- Adult Dental Health Survey 2009: 6 % frente a 37 % en 1968; cita Steele JG y cols., Br Dent J 2012;213:523-7: de memoria.
+- Tallgren A, J Prosthet Dent 1972;27:120-32: reabsorción mandibular ~4 veces mayor que la maxilar; de memoria.
+- Iinuma T y cols., J Dent Res 2015;94(3 Suppl):28S-36S (riesgo ~doble de neumonía): de memoria.
+- Felton D y cols., J Prosthodont 2011;20 Suppl 1:S1-S12 (guías ACP de cuidado de prótesis completas y adhesivos): de memoria.
+- Gendreau L, Loewy ZG, J Prosthodont 2011;20:251-60: de memoria.
+- Zarb GA y cols., Prosthodontic Treatment for Edentulous Patients, 13.ª ed. 2013: de memoria.
+- Adhesivos con cinc y neuropatía (retirada/reducción del cinc por los fabricantes): sin fecha ni fuente concreta.
+- «Rebase cada pocos años, renovación cada 5-10 años»: orientación clínica general, sin fuente específica.
+- Prótesis digitales «comparables a medio plazo»: afirmación cualitativa sin estudio concreto.
+
+31 Sobredentaduras sobre implantes
+- Consensos de McGill (Feine JS y cols., Gerodontology 2002;19:3-4) y York (Thomason JM y cols., Br Dent J 2009;207:185-6): de memoria.
+- Awad MA y cols., Int J Prosthodont 2003;16:390-6: de memoria.
+- Bryant SR, Walton JN, MacEntee MI, J Dent Res 2015;94:36-43 (1 frente a 2 implantes, 5 años): de memoria.
+- Slot W y cols., J Clin Periodontol 2010;37 Suppl 11:98-110: de memoria.
+- Kern JS y cols., Clin Oral Implants Res 2016;27:174-95 (más pérdida en maxilar, sobre todo con <4 implantes): de memoria, citado sin cifras.
+- Müller F y cols., J Dent Res 2013;92(12 Suppl):154S-160S (sin mejora nutricional): de memoria.
+- Derks J, Tomasi C, J Clin Periodontol 2015;42 Suppl 16:S158-71 (22 % periimplantitis, 43 % mucositis): de memoria.
+- Herrera D y cols., guía S3 EFP enfermedades periimplantarias, J Clin Periodontol 2023;50 Suppl 26:4-76: páginas de memoria.
+- Cambio de insertos «cada uno o dos años»: orientación clínica general, sin fuente concreta.
+
+32 Rehabilitación completa sobre implantes
+- Adell R y cols., Int J Oral Surg 1981;10:387-416: de memoria.
+- Maló P, Rangert B, Nobre M, Clin Implant Dent Relat Res 2003;5 Suppl 1:2-9: de memoria.
+- Papaspyridakos P y cols., Int J Oral Maxillofac Implants 2012;27:102-10 (complicaciones; recubrimiento como la más frecuente) y 2014;29 Suppl:256-70 (protocolos de carga): de memoria, citados sin cifras.
+- Chrcanovic BR y cols., J Oral Maxillofac Surg 2016;74:1949-64 (implantes cigomáticos): de memoria.
+- Berglundh T y cols., J Clin Periodontol 2018;45 Suppl 20:S286-91: de memoria.
+- «Pocas prótesis pasan 10 años sin ninguna complicación» y prótesis definitiva a los 3-6 meses: orientación general, sin cifra verificada.
+- Cierre de cadenas de clínicas de bajo coste en España entre 2018 y 2020 (iDental, Dentix; no se nombran en el texto): fechas de memoria.

@@ -1,0 +1,43 @@
+Lote 072 – Datos que no pude verificar (tratamientos 21-24, cirugía oral e implantes)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria (algunas coinciden con las ya citadas en las fichas publicadas de fracaso de implantes, mucositis y periimplantitis) y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+21 Implantes dentales (ES y EN)
+- Jung RE y cols., Clin Oral Implants Res 2012;23(Suppl 6):2-21: 97,2 % a 5 años y 95,2 % a 10 años (coronas unitarias); de memoria (coinciden con la ficha de fracaso de implantes).
+- Howe MS, Keys W, Richards D, J Dent 2019;84:9-21: «en torno al 96 % a 10 años»; cifra, volumen y páginas de memoria.
+- Derks J y cols., J Dent Res 2015: 7,6 % de pacientes con pérdida de algún implante a 9 años (tomado de la ficha ya publicada).
+- Derks y Tomasi 2015: mucositis 43 %, periimplantitis 22 % (tomado de las fichas ya publicadas).
+- Esposito M y cols., Cochrane 2013 (tiempos de carga, CD003878; antibióticos, CD004152): conclusiones y números de registro de memoria.
+- Consenso de McGill (Feine JS y cols., Gerodontology 2002;19:3-4) y de York (2009): de memoria; el de York se menciona sin referencia completa.
+- Primer paciente de Brånemark en 1965: de memoria.
+- Cartera común del SNS: excepciones (malformaciones congénitas, secuelas de tumores de cabeza y cuello) formuladas de forma genérica; no se ha comprobado la norma exacta ni su redacción vigente. No cito número de orden ministerial.
+- «Tarjeta de implante» (obligación del Reglamento (UE) 2017/745 para implantables; los implantes dentales podrían estar exentos de algunos requisitos): afirmación general, no comprobada. Conviene revisarla.
+- Cobertura NHS (EN): afirmación general, no comprobada.
+
+22 Regeneración ósea e injertos (ES y EN)
+- Schropp L y cols., Int J Periodontics Restorative Dent 2003;23:313-23: ~50 % de anchura en 12 meses, dos tercios en 3 meses; de memoria.
+- Tan WL y cols., Clin Oral Implants Res 2012;23(Suppl 5):1-21: 29-63 % horizontal, 11-22 % vertical a 6 meses; de memoria.
+- Araújo y Lindhe, J Clin Periodontol 2005;32:212-8: de memoria.
+- Atieh MA y cols., Cochrane 2021, CD010176 (preservación del alveolo): año de la actualización, lista de autores, título exacto y conclusiones de memoria.
+- Esposito M y cols., Cochrane 2009, CD003607: conclusiones (implantes cortos preferibles a aumento vertical en mandíbula posterior) de memoria.
+- Jensen SS, Terheyden H, Int J Oral Maxillofac Implants 2009;24(Suppl):218-36: citado cualitativamente.
+- Garcia J y cols., Clin Oral Implants Res 2018;29:328-38 (exposición de membrana): de memoria, citado sin cifras.
+- Dahlin C y cols., Plast Reconstr Surg 1988;81:672-6; Cawood y Howell 1988: de memoria.
+- Plazos de espera (4-9 meses; 6 meses a más de un año en total) y técnica de láminas de Khoury: conocimiento general, sin referencia concreta.
+- Bancos de tejidos y marcado CE: afirmación general.
+
+23 Elevación del seno maxilar (ES y EN)
+- Pjetursson BE y cols., J Clin Periodontol 2008;35(8 Suppl):216-40: 90,1 % a 3 años, 98,3 % con superficies rugosas, perforación 19,5 %, infección ~3 % (recuerdo 2,9 %); de memoria.
+- Tan WC y cols., J Clin Periodontol 2008;35(8 Suppl):241-54: 92,8 % a 3 años, perforación ~4 % (recuerdo 3,8 %); título exacto y páginas de memoria.
+- Esposito M, Felice P, Worthington HV, Cochrane 2014, CD008397: conclusiones de memoria.
+- Raghoebar GM y cols., J Clin Periodontol 2019;46(Suppl 21):307-18: citado sin cifras; datos de memoria.
+- Boyne y James 1980 (J Oral Surg 38:613-6), Summers 1994 (Compendium 15:152-62) y trabajo de Tatum en los años setenta: de memoria.
+- Umbrales de altura residual de la tabla (6-8, 4-6, <4 mm): orientativos, sin referencia concreta.
+- Consejos postoperatorios (no sonarse, aviones, buceo, 2 semanas) y vértigo posicional tras osteótomos: práctica clínica general, sin referencia concreta.
+
+24 Cirugía guiada por ordenador (ES y EN)
+- Tahmaseb A y cols., Clin Oral Implants Res 2018;29(Suppl 16):416-35: 1,2 mm entrada, 1,4 mm ápice, 3,5°; de memoria (búsqueda de comprobación no realizada).
+- Tahmaseb A y cols., Int J Oral Maxillofac Implants 2014;29(Suppl):25-42, y Jung RE y cols. 2009;24(Suppl):92-109: autores y páginas de memoria.
+- Harris D y cols., guía de imagen de la EAO, Clin Oral Implants Res 2012;23:1243-53: de memoria.
+- Block MS y cols., Int J Oral Maxillofac Implants 2017;32:92-9 (navegación dinámica): de memoria.
+- Precisión de la navegación dinámica y de la robótica, menor dolor con cirugía sin colgajo: formulado de forma cualitativa, sin cifras.
+- Margen de seguridad de ~2 mm respecto al nervio: práctica habitual, sin referencia concreta.

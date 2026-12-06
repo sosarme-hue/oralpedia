@@ -1,0 +1,51 @@
+Lote 071 – Datos que no pude verificar (tratamientos 17-20)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI. Las URL son páginas generales de organismos (who.int, nice.org.uk, sdcep.org.uk, sepa.es, perio.org, aaoms.org, nhs.uk, secibonline.com, secomcyc.org, sanidad.gob.es, consejodentistas.es) y no se han comprobado.
+
+17 Mantenimiento periodontal (ES y EN)
+- Sanz M y cols., guía S3 EFP estadios I-III, J Clin Periodontol 2020;47(Suppl 22):4-60, e intervalo de mantenimiento de 3 a 12 meses: de memoria.
+- Herrera D y cols., guía S3 EFP estadio IV, J Clin Periodontol 2022;49(Suppl 24):4-71: de memoria.
+- Chapple ILC y cols. 2018 (S68-77) y Papapanou PN y cols. 2018 (S162-70): páginas de memoria. Criterios de estabilidad (bolsas ≤4 mm, ninguna de 4 mm con sangrado, sangrado <10 %) y objetivo S3 (sin bolsas >4 mm con sangrado ni ≥6 mm): de memoria.
+- Axelsson, Nyström, Lindhe, J Clin Periodontol 2004;31:749-57 (30 años; pérdidas sobre todo por fracturas de dientes endodonciados): de memoria.
+- Hirschfeld y Wasserman, J Periodontol 1978;49:225-37 (600 pacientes, media 22 años): de memoria.
+- Matuliene G y cols., J Clin Periodontol 2008;35:685-95 (bolsas residuales ≥6 mm y tabaquismo intenso, 11 años): de memoria.
+- Lang y Tonetti, Oral Health Prev Dent 2003;1:7-16: de memoria.
+- Trombelli L y cols., J Clin Periodontol 2015;42(Suppl 16):S221-36: de memoria.
+- Wilson TG y cols., J Periodontol 1984 (abandono del mantenimiento): citado sin cifras ni páginas (no incluido en las fuentes).
+- Sanz M y cols., consenso EFP-IDF, J Clin Periodontol 2018;45:138-49: de memoria.
+- Duración de la visita (45-60 min) y recolonización a los 3-4 meses: conocimiento clínico general.
+- Cobertura en España (mantenimiento periodontal de adultos no incluido de forma general) y en el Reino Unido (posible en el NHS cuando es clínicamente necesario; acceso directo a higienistas): afirmaciones generales no comprobadas.
+
+18 Alargamiento coronario (ES y EN)
+- Gargiulo AW y cols., J Periodontol 1961;32:261-7 (≈2 mm de inserción supracrestal): de memoria.
+- Jepsen S y cols., J Clin Periodontol 2018;45(Suppl 20):S219-29 (término «inserción tisular supracrestal»): de memoria.
+- Sorensen y Engelman, J Prosthet Dent 1990;63:529-36 (férula 1,5-2 mm): de memoria; la cifra de 1,5-2 mm procede de la literatura protésica general.
+- Pontoriero y Carnevale, J Periodontol 2001;72:841-8 (rebote mayor en biotipo grueso): de memoria.
+- Deas DE y cols., J Periodontol 2004;75:1288-94 (estabilización hacia los 6 meses): de memoria.
+- Pilalas I, Tsalikis L, Tatakis DN, J Clin Periodontol 2016;43:1094-1108: revista, volumen y páginas de memoria; conclusión resumida de forma general.
+- Coslet JG y cols., Alpha Omegan 1977;70:24-8: de memoria.
+- Distancia orientativa de unos 3 mm hueso-margen y plazos de espera (6-8 semanas posteriores, 3-6 meses estéticos): práctica clínica habitual, sin fuente única.
+- Cobertura NHS (EN) del alargamiento restaurador: afirmación general no comprobada.
+
+19 Extracción dental (ES y EN)
+- OMS, Global Oral Health Status Report 2022: edentulismo ~7 % en ≥20 años y ~23 % («una de cada cuatro») en ≥60 años: de memoria.
+- Lodi G y cols., Cochrane 2021;2:CD003811 (antibióticos reducen infección y alveolitis, NNT alto): citado sin cifras (recuerdo NNT ~19 para infección y ~46 para alveolitis).
+- SDCEP, Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs: citado sin año; creo que la edición vigente es la 2.ª (2022), no comprobado.
+- Ruggiero SL y cols., AAOMS 2022, J Oral Maxillofac Surg 2022;80:920-43: de memoria.
+- Wilson WR y cols., AHA, Circulation 2021;143:e963-78; Delgado V y cols., ESC 2023, Eur Heart J 2023;44:3948-4042; NICE CG64: de memoria.
+- Moore PA y Hersh EV, JADA 2013;144:898-908: de memoria.
+- Frecuencias de complicaciones (alveolitis 1-5 % en extracciones habituales, etc.): rangos orientativos de la literatura general, sin fuente única.
+- Margen de 2-3 semanas entre extracción y radioterapia: práctica habitual, no comprobado en guía concreta.
+- Steele J, O'Sullivan I, Adult Dental Health Survey 2009, Executive Summary, 2011 (EN): referencia de memoria; la afirmación sobre el descenso del edentulismo en el Reino Unido es general.
+- Cartera común del SNS (extracciones incluidas) y bandas de tratamiento del NHS (EN): afirmaciones generales, sin importes.
+
+20 Extracción de las muelas del juicio (ES y EN)
+- NICE TA1 (2000) y su lista de indicaciones; vigencia actual: de memoria.
+- Ghaeminia H y cols., Cochrane 2020;5:CD003879 (pruebas insuficientes): de memoria; búsqueda de comprobación rechazada por cupo agotado.
+- Carter K, Worthington S, J Dent Res 2016;95:267-76 (≈24 % con al menos una muela incluida, «una de cada cuatro»): de memoria.
+- Rood y Shehab, Br J Oral Maxillofac Surg 1990;28:20-5: de memoria.
+- Renton T y cols., Br J Oral Maxillofac Surg 2005;43:7-12 (coronectomía, menos lesión del nervio dentario inferior): de memoria.
+- Frecuencias: alveolitis «del orden de una de cada diez muelas inferiores o más»; lesión del dentario inferior transitoria «pocos casos por cada cien» y permanente «<1 %»; lesión lingual transitoria poco frecuente y permanente rara: rangos generales de la literatura, sin fuente única.
+- Postura de la AAOMS (white paper sobre terceros molares): citada de forma general, sin año ni URL concreta.
+- Efecto de la clorhexidina sobre la alveolitis y uso de corticoides en dosis única: afirmaciones generales sin estudio concreto citado.
+- Se retiró una referencia a los «Parameters of care» del Royal College of Surgeons of England por no poder confirmar su edición.
+- Cobertura SNS (extracción con indicación clínica incluida) y NHS (según criterios NICE): afirmaciones generales.

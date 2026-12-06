@@ -1,0 +1,57 @@
+Lote 070 – Datos que no pude verificar (tratamientos 13-16, periodoncia)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado en el primer intento; todas las referencias y cifras proceden de memoria y deben contrastarse con la fuente primaria. No se cita ningún DOI.
+
+13 Raspado y alisado radicular (ES y EN)
+- Suvan J y cols., J Clin Periodontol 2020;47 Suppl 22:155-75: reducción media de bolsa ≈1,7 mm a 6-8 meses y cierre de bolsas ≈74 %; cifras, coautores y páginas de memoria.
+- Cobb CM, Ann Periodontol 1996;1:443-90: bolsas 4-6 mm (−1,29 mm PD; +0,55 mm CAL) y ≥7 mm (−2,16 mm; +1,19 mm); redondeado, de memoria.
+- Lindhe J y cols., J Clin Periodontol 1982;9:323-36: profundidad crítica ≈2,9 mm para el raspado; de memoria.
+- Moore J, Wilson M, Kieser JB, J Clin Periodontol 1986;13:748-51 (LPS laxamente adherido): páginas de memoria.
+- Tunkel J, Heinecke A, Flemmig TF, J Clin Periodontol 2002;29 Suppl 3:72-81: de memoria.
+- Jervøe-Storm PM y cols., Cochrane 2022 (boca completa frente a cuadrantes): citado sin número de artículo; año y conclusión de memoria.
+- Teughels W y cols., J Clin Periodontol 2020;47 Suppl 22:257-81: páginas de memoria.
+- Recomendaciones EFP S3 sobre adyuvantes (antibióticos «no rutinarios», posible uso en estadio III generalizado en adultos jóvenes; clorhexidina local/colutorio «puede considerarse»; láser, TFD, probióticos, estatinas/metformina en gel no recomendados): resumen de memoria; matices exactos de cada recomendación por comprobar.
+- Reevaluación «6-12 semanas» y endpoint (sin bolsas ≥4 mm con sangrado ni ≥6 mm): de memoria.
+- Simpson TC y cols., Cochrane 2022 CD004714: HbA1c ≈0,4 puntos a 3-4 meses (recuerdo 0,43 %); de memoria.
+- West N y cols., BSP implementation of S3 guideline, J Dent 2021: citado sin volumen ni páginas (recuerdo 106:103562).
+- Lindhe's Clinical Periodontology and Implant Dentistry, 7.ª ed., 2021: edición y año de memoria.
+- Cobertura NHS (EN): afirmación general de que la terapia periodontal no quirúrgica está disponible en el NHS; no comprobada en detalle.
+- Competencias del higienista en España para colaborar en el raspado: formulación prudente, no comprobada frente al RD 1594/1994.
+
+14 Tratamiento periodontal por etapas (ES y EN)
+- Guía S3 EFP 2020: «15 revisiones sistemáticas» y «más de 70 expertos»: cifras de memoria.
+- Herrera D y cols., J Clin Periodontol 2022;49 Suppl 24:4-71 (estadio IV) y sus «cuatro situaciones típicas»: descripción de memoria.
+- Intervalo de mantenimiento 3-12 meses: de memoria (coincide con otras fichas).
+- Hirschfeld L, Wasserman B, J Periodontol 1978;49:225-37: 600 pacientes, media 22 años, 83 % perdió 0-3 dientes, ~4 % «extreme downhill»: de memoria.
+- Lindhe J, Nyman S, J Clin Periodontol 1984;11:504-14: estabilidad a 14 años; de memoria.
+- Axelsson P, Nyström B, Lindhe J, J Clin Periodontol 2004;31:749-57: de memoria (citado ya en otra ficha del proyecto).
+- Afirmación de que la guía S3 ha sido adoptada/adaptada por SEPA y BSP: de memoria.
+- Disponibilidad NHS de los pasos 1, 2 y 4 y derivación de la cirugía a especialistas (EN): afirmación general no comprobada.
+- Mismas dudas sobre Suvan 2020, Simpson 2022 y West 2021 que en la ficha 13.
+
+15 Cirugía periodontal y regeneración (ES y EN)
+- Nibali L y cols., J Clin Periodontol 2020;47 Suppl 22:320-51: «algo más de 1 mm» de ganancia de inserción adicional frente a colgajo de acceso; cifra y páginas de memoria.
+- Jepsen S y cols., J Clin Periodontol 2020;47 Suppl 22:352-74 (furcas): coautores y páginas de memoria.
+- Heitz-Mayfield LJA y cols., J Clin Periodontol 2002;29 Suppl 3:92-102: de memoria.
+- Ramfjord SP, Nissle RR, J Periodontol 1974;45:601-7: de memoria.
+- Nyman S, Lindhe J, Karring T, Rylander H, J Clin Periodontol 1982;9:290-6: de memoria.
+- Cortellini P, Tonetti MS, J Clin Periodontol 2007;34:87-93 (MIST) y M-MIST 2009 (no citado en fuentes); técnicas de preservación de papila 1995 y 1999: años de memoria.
+- Cortellini P, Tonetti MS, Periodontol 2000 2015;68:282-307: de memoria.
+- Cortellini P y cols., J Clin Periodontol 2011;38:915-24 (5 años) y 2020 (10 años, citado sin volumen/páginas): «la gran mayoría seguía en boca» (recuerdo ~92 % a 5 años y ~88 % a 10 años); coste menor que extracción y reposición, de memoria.
+- Umbral de control de placa previo a la cirugía «en torno al 15-20 %»: aproximado, de memoria.
+- Estabilidad de la regeneración «más de 10-20 años en series clínicas»: afirmación general.
+- Postura de la EFP sobre factores de crecimiento y concentrados plaquetarios: formulación prudente, no comprobada.
+- Disponibilidad NHS de cirugía periodontal (EN): afirmación general no comprobada.
+
+16 Injertos de encía y cirugía mucogingival (ES y EN)
+- Jepsen S, Caton JG y cols., J Clin Periodontol 2018;45 Suppl 20:S219-29: de memoria.
+- Cortellini P, Bissada NF, J Periodontol 2018;89 Suppl 1:S204-13: páginas de memoria.
+- Cairo F y cols. 2011 (clasificación RT) y Cairo, Nieri, Pagliaro 2014; Chambrone L y cols., Cochrane 2018 CD007161; Chambrone y Tatakis 2008/2016: tomados de la ficha ya publicada de recesión gingival, más Chambrone L, Tatakis DN, J Periodontol 2015;86(2 Suppl):S8-51 y Kim DM, Neiva R, J Periodontol 2015;86(2 Suppl):S56-72, de memoria.
+- Miller PD, Int J Periodontics Restorative Dent 1985;5:8-13; Langer B, Langer L, J Periodontol 1985;56:715-20; Lang NP, Löe H, J Periodontol 1972;43:623-7; Wennström JL, J Clin Periodontol 1987;14:181-4; Wessel JR, Tatakis DN, J Periodontol 2008;79:425-30: todos de memoria.
+- Técnica de túnel atribuida a Zabalegui y cols. 1999; injerto libre a Björn 1963 y Sullivan y Atkins 1968: años de memoria, no citados en fuentes.
+- «Añadir el injerto de conectivo mantiene mejor la cobertura a largo plazo»: afirmación general basada en estudios a largo plazo no citados específicamente.
+- Cobertura NHS (EN): «la cobertura radicular puramente estética no suele estar disponible en el NHS»: no comprobada.
+
+Común a las cuatro fichas
+- Orden SND/606/2024 y ausencia de tratamiento periodontal/cirugía en la cartera común para adultos: coherente con otras fichas del proyecto, no verificado en el BOE.
+- Enlaces internos recortados a 18 por ficha (la guía pide 8-18); el resto de menciones quedaron como texto.
+- Extensión: la parte de texto (sin fuentes ni URL) de la ficha 13 ES ronda 2.280 palabras, algo por encima del rango alto de 2.000.
