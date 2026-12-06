@@ -105,6 +105,8 @@ In the DC/TMD validation (Schiffman, 2014), the **clinical** criteria had **low 
 - **Painkillers and NSAIDs** in short courses (see [ibuprofen and other NSAIDs](../../farmacos/ibuprofeno-y-otros-aine-en-odontologia/)).
 - A night-time **[occlusal splint](../../tratamientos/ferulas-de-descarga/)** in selected people, especially with bruxism.
 
+> **Chronic pain (over 3 months):** the 2023 *BMJ* guideline (Busse and colleagues) prioritises education, supervised exercise, manual therapy and cognitive behavioural therapy. It makes a conditional recommendation **against** splints and arthrocentesis for chronic pain, because their benefit is small or uncertain, and a strong recommendation against irreversible treatments (bite adjustment, disc surgery). Splints and arthrocentesis are still used in selected cases, such as acute locking of the jaw, after discussion with a specialist.
+
 ### Closed lock (without reduction, with limited opening)
 
 - In the first hours or days, the clinician may attempt a **manual manoeuvre** to recapture the disc; success is inconsistent.

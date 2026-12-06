@@ -105,6 +105,8 @@ La **crepitación sola es poco precisa**: en la validación de los DC/TMD (Schif
 - **Analgésicos y antiinflamatorios** en tandas cortas: ver [ibuprofeno y otros AINE](../../farmacos/ibuprofeno-y-otros-aine-en-odontologia/) y analgésicos para el dolor dental. En personas mayores o con riesgo renal, digestivo o cardiovascular, el médico valorará alternativas (ver interacciones).
 - **[Férula de descarga](../../tratamientos/ferulas-de-descarga/)** en personas seleccionadas, sobre todo con bruxismo.
 
+> **Dolor crónico (más de 3 meses):** la guía del *BMJ* de 2023 (Busse y colaboradores) da prioridad a la educación, el ejercicio supervisado, la terapia manual y la terapia cognitivo-conductual. Hace una recomendación condicional **en contra** de las férulas y de la artrocentesis en el dolor crónico, porque su beneficio es pequeño o incierto, y una recomendación fuerte en contra de los tratamientos irreversibles (tallado de la mordida, cirugía del disco). Las férulas y la artrocentesis siguen usándose en casos seleccionados, como el bloqueo agudo de la apertura, tras comentarlo con el especialista.
+
 ### Tratamiento de la enfermedad de base
 
 En las artritis inflamatorias, el control de la ATM depende del **tratamiento reumatológico** (fármacos modificadores de la enfermedad, biológicos). Comunicar al reumatólogo los síntomas de la ATM ayuda a ajustar el tratamiento. En la **AIJ**, el seguimiento conjunto con **ortodoncia** y **cirugía maxilofacial** permite vigilar el crecimiento y, si hace falta, usar aparatos funcionales.

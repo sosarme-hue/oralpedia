@@ -105,6 +105,8 @@ En la validación de los DC/TMD (Schiffman, 2014), los criterios **clínicos** f
 - **Analgésicos y AINE** en tandas cortas (ver [ibuprofeno y otros AINE](../../farmacos/ibuprofeno-y-otros-aine-en-odontologia/)).
 - **[Férula de descarga](../../tratamientos/ferulas-de-descarga/)** nocturna en personas seleccionadas, sobre todo con bruxismo.
 
+> **Dolor crónico (más de 3 meses):** la guía del *BMJ* de 2023 (Busse y colaboradores) da prioridad a la educación, el ejercicio supervisado, la terapia manual y la terapia cognitivo-conductual. Hace una recomendación condicional **en contra** de las férulas y de la artrocentesis en el dolor crónico, porque su beneficio es pequeño o incierto, y una recomendación fuerte en contra de los tratamientos irreversibles (tallado de la mordida, cirugía del disco). Las férulas y la artrocentesis siguen usándose en casos seleccionados, como el bloqueo agudo de la apertura, tras comentarlo con el especialista.
+
 ### Bloqueo cerrado (sin reducción con limitación)
 
 - En las primeras horas o días, el profesional puede intentar una **maniobra de reducción manual** del disco; tiene éxito irregular.

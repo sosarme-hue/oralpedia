@@ -105,6 +105,8 @@ The clinician asks about pain, noises and rheumatic disease, and examines follow
 - **Painkillers and anti-inflammatories** in short courses: see [ibuprofen and other NSAIDs](../../farmacos/ibuprofeno-y-otros-aine-en-odontologia/) and painkillers for dental pain. In older people or those with kidney, gut or cardiovascular risk, the doctor will consider alternatives (see drug interactions).
 - An **[occlusal splint](../../tratamientos/ferulas-de-descarga/)** in selected people, especially with bruxism.
 
+> **Chronic pain (over 3 months):** the 2023 *BMJ* guideline (Busse and colleagues) prioritises education, supervised exercise, manual therapy and cognitive behavioural therapy. It makes a conditional recommendation **against** splints and arthrocentesis for chronic pain, because their benefit is small or uncertain, and a strong recommendation against irreversible treatments (bite adjustment, disc surgery). Splints and arthrocentesis are still used in selected cases, such as acute locking of the jaw, after discussion with a specialist.
+
 ### Treating the underlying disease
 
 In inflammatory arthritis, TMJ control depends on **rheumatological treatment** (disease-modifying drugs, biologics). Telling the rheumatologist about TMJ symptoms helps to adjust treatment. In **JIA**, joint follow-up with **orthodontics** and **maxillofacial surgery** allows growth to be monitored and, if needed, functional appliances to be used.
