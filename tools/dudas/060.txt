@@ -1,0 +1,48 @@
+Lote 060 – Datos que no pude verificar (pruebas 01-04)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. Ningún DOI citado.
+
+01 La primera visita al dentista: historia y exploración (ES y EN)
+- OMS, Global Oral Health Status Report 2022: «unos 3.500 millones de personas» y caries sin tratar en dientes permanentes como problema de salud más frecuente; de memoria.
+- NICE CG19 (2004): intervalos de 3-12 meses en menores de 18 y 3-24 meses en adultos; de memoria; no comprobé si NICE la ha actualizado o retirado.
+- Fee PA y cols., Cochrane 2020, CD004346 (intervalos de revisión): número de número/año de memoria; conclusión resumida de forma cualitativa.
+- Macey R y cols., Cochrane 2021, CD014546 (exploración visual o visual-táctil para caries de esmalte): número CD y mes de memoria.
+- FGDP (UK) «Clinical Examination and Record-Keeping», 3.ª ed. 2016, y «Selection Criteria for Dental Radiography», 3.ª ed. 2018: ediciones de memoria.
+- Radiation Protection 172 (Comisión Europea, 2012): citado como guía europea de justificación; de memoria.
+- Primera visita «al salir el primer diente y como tarde al año» (SEOP, EAPD, AAPD): recomendación general de memoria; AAPD citada como «edición vigente».
+- Cartera de servicios del SNS: colectivos incluidos (niños, embarazadas, discapacidad, cáncer de cabeza y cuello) y ampliación progresiva desde 2022 según comunidad: descrito en general, sin comprobar la situación de cada comunidad; enlace solo a sanidad.gob.es.
+- Duración de la visita (20-45 min): estimación orientativa, sin fuente.
+- EN: copago NHS en Inglaterra y principios Montgomery/GDC: afirmaciones generales de memoria. NICE CG64 «2008, actualizada 2016»: de memoria.
+
+02 Odontograma y registro dental (ES y EN)
+- Klein, Palmer y Knutson, Public Health Rep 1938;53:751-65: páginas de memoria.
+- Pitts NB y Ekstrand KR, Community Dent Oral Epidemiol 2013;41:e41-52: de memoria.
+- Convención rojo (pendiente) / azul (realizado) en España: tradición docente, sin fuente documental concreta.
+- Encuesta de Salud Oral en España 2020: años de las encuestas previas (1993, 2000, 2005, 2010, 2015) y tendencia descendente de la caries infantil citados de memoria, sin cifras.
+- Ley 41/2002: conservación mínima 5 años desde el alta de cada proceso asistencial; de memoria (art. 17).
+- «Never Event» por extracción del diente equivocado (NHS England): incluido como «wrong site surgery»; de memoria, edición vigente no comprobada.
+- Interpol DVI: odontología como identificador primario junto con huellas y ADN; de memoria.
+- EN: Adult Dental Health Survey 2009 como última encuesta completa; de memoria.
+
+03 Exploración de la mucosa oral y autoexploración (ES y EN)
+- GLOBOCAN 2022 (Bray F y cols., CA Cancer J Clin 2024;74:229-63): ~390.000 casos y ~188.000 muertes por cáncer de labio y cavidad oral; cifras de memoria (recuerdo 389.846 y 188.438).
+- Supervivencia a 5 años >80 % en estadio localizado y <40 % en avanzado: aproximación basada en series tipo SEER, de memoria; no se da fuente concreta en el texto.
+- Sankaranarayanan R y cols., Lancet 2005;365:1927-33 (Kerala): reducción de mortalidad «en torno a un tercio» en consumidores de tabaco o alcohol; de memoria.
+- Brocklehurst P y cols., Cochrane 2013, CD004150: de memoria.
+- Walsh T y cols., Cochrane 2021, CD010173 (exploración clínica) y Walsh T y cols., Cochrane 2021, CD010276 (pruebas complementarias): números, meses y autores de memoria; resultados resumidos cualitativamente (especificidad alta, sensibilidad variable).
+- Warnakulasuriya S y cols., Oral Dis 2021;27:1862-80 (clasificación OMS 2020 de trastornos potencialmente malignos): páginas de memoria.
+- NICE NG12: criterios de derivación (úlcera >3 semanas, bulto cervical persistente, derivación por el dentista de bulto o mancha roja/roja y blanca) de memoria; no comprobé si la actualización de 2025 cambió la redacción.
+- Neville, 5.ª ed. 2023 y Burket's, 13.ª ed. 2021: ediciones de memoria.
+- SEMO / Consejo General de Dentistas: material de autoexploración citado sin título ni año concreto.
+- EN: Cancer Research UK, aumento de la incidencia de cáncer oral en las últimas décadas: de memoria, sin cifra.
+
+04 Sondaje periodontal y periodontograma (ES y EN)
+- Fuerza de sondaje 0,2-0,25 N; sonda OMS con bola de 0,5 mm y banda 3,5-5,5 mm: de memoria (valores estándar de libro).
+- BPE de la BSP, actualización 2019: códigos y versión simplificada en menores (dientes índice 16, 11, 26, 36, 31, 46; códigos 0-2 de 7 a 11 años y completos de 12 a 17) de memoria; el texto exacto de las acciones por código está resumido.
+- OMS 2022: enfermedad periodontal grave ~19 % de adultos, >1.000 millones; de memoria.
+- Definiciones de caso 2017 (salud <10 % BoP; gingivitis ≥10 %; periodontitis) y tabla de estadios: de memoria a partir de Tonetti 2018 / Papapanou 2018 / Chapple 2018; Chapple 2018 páginas S68-S77 de memoria.
+- Lang NP y cols., J Clin Periodontol 1990;17:714-21: VPN ~98 % de la ausencia de sangrado; de memoria.
+- Hamp SE y cols., J Clin Periodontol 1975;2:126-35: de memoria.
+- Reproducibilidad ±1 mm y cambio ≥2 mm como cambio real: consenso de libros de texto, de memoria.
+- Berglundh T y cols., J Clin Periodontol 2018;45(Suppl 20):S286-S291: páginas de memoria.
+- AHA 2021 (Wilson WR y cols., Circulation 2021;143:e963-e978) y NICE CG64: de memoria.
+- Duración del periodontograma (15-30 min): estimación orientativa.

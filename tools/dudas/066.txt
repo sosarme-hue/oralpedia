@@ -1,0 +1,20 @@
+Lote 066 – Datos que no pude verificar (pruebas 25)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. Ningún DOI citado.
+
+25 Análisis de sangre antes de un tratamiento dental (ES y EN)
+- SDCEP, Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs: 2.ª edición de 2022 (año de memoria); INR idealmente en las 24 h previas o hasta 72 h si control estable; tratar sin suspender si INR < 4: de memoria. URL dejada en la página principal sdcep.org.uk.
+- NICE NG45 (2016), Routine preoperative tests for elective surgery: no pruebas rutinarias en cirugía menor ASA 1-2; de memoria (no comprobado si hay actualización posterior).
+- Steffel J y cols., EHRA 2021, Europace 2021;23(10):1612-76: volumen y páginas de memoria.
+- Douketis JD y cols., ACCP, Chest 2022;162(5):e207-e243: páginas de memoria.
+- Ruggiero SL y cols., AAOMS 2022, J Oral Maxillofac Surg 2022;80(5):920-43: CTX no recomendado; páginas de memoria.
+- Sanz M y cols., IDF/EFP, J Clin Periodontol 2018;45(2):138-49: de memoria.
+- ADA Standards of Care in Diabetes—2026, Diabetes Care 2026;49(Suppl 1): número de volumen supuesto, sin páginas; puntos de corte de HbA1c (5,7-6,4 % prediabetes; ≥ 6,5 % diabetes) estables desde hace años.
+- Soriguer F y cols., Di@bet.es, Diabetologia 2012;55(1):88-93: 13,8 % de prevalencia y «alrededor de 4 de cada 10» no diagnosticados (recuerdo ~6 % de 13,8 %); de memoria.
+- Lalla E y cols., J Dent Res 2011;90(7):855-60: citado cualitativamente («muchas personas»), sin cifras; páginas y lugar (clínica universitaria de Nueva York/Columbia) de memoria.
+- Srivastava A y cols., WFH 3.ª ed., Haemophilia 2020;26 Suppl 6:1-158: de memoria.
+- Kohn WG y cols., CDC 2003, MMWR Recomm Rep 2003;52(RR-17):1-61: de memoria.
+- Little and Falace's Dental Management of the Medically Compromised Patient: 10.ª ed. y año 2023 de memoria (no comprobada la edición vigente).
+- Umbrales orientativos de plaquetas (> 50.000/µL para extracciones simples) y neutrófilos (< 1.000/µL de riesgo): valores clásicos de textos clínicos (Little; NIDCR), presentados como referencias frecuentes, no como recomendación de una guía concreta.
+- Rango de INR 2-3 y 2,5-3,5 en algunas válvulas mecánicas: conocimiento estándar.
+- Concordancia del INR capilar con el de laboratorio que empeora con valores altos: conocimiento general, sin fuente específica citada.
+- Afirmación de que la mayor parte de la atención dental en España es privada y de cómo se piden los datos en el Reino Unido (libreta de INR, clínica de anticoagulación): conocimiento general.

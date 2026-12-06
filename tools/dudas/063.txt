@@ -1,0 +1,48 @@
+Lote 063 – Datos que no pude verificar (pruebas 13-16, ES y EN)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las referencias, cifras, volúmenes y páginas proceden de memoria y deben comprobarse con la fuente primaria. No se cita ningún DOI.
+
+13 Telerradiografía lateral y cefalometría / Lateral cephalogram and cephalometric analysis
+- Broadbent BH, Angle Orthod 1931;1(2):45-66 y la publicación simultánea de Hofrath (1931): volumen y páginas de memoria.
+- Isaacson KG y cols., Orthodontic radiographs: guidelines, 4.ª ed., BOS 2015: no comprobé si hay una edición posterior.
+- Nijkamp PG y cols., Eur J Orthod 2008;30:630-5; Devereux L y cols., AJODO 2011;139:e175-81: citados de forma cualitativa (la cefalometría cambia poco el plan); páginas de memoria.
+- Baccetti T, Franchi L, McNamara JA, Semin Orthod 2005;11:119-29 (método CVM): de memoria.
+- Valores de referencia SNA ≈ 82°, SNB ≈ 80°, ANB ≈ 2° ± 2°, Wits ≈ 0 mm mujeres / −1 mm varones, FMA ≈ 25° ± 5°, IMPA ≈ 90° ± 5°, labio inferior ≈ 2 mm tras la línea E: valores clásicos de memoria.
+- Dosis de la telerradiografía ≈ 2-6 µSv, ortopantomografía ≈ 3-25 µSv, periapical < 1,5 µSv a pocos µSv (Ludlow 2008, JADA 139:1237-43; RP 172): rangos aproximados de memoria.
+- Radiación natural media mundial ≈ 2.400 µSv/año (UNSCEAR 2008): de memoria.
+- Proffit, Contemporary Orthodontics 6.ª ed. 2019: no comprobé si existe 7.ª edición.
+- Precisión de la IA para localizar puntos cefalométricos «cercana a la de un experto»: afirmación cualitativa general, sin estudio concreto citado.
+
+14 Tomografía de haz cónico (CBCT) / Cone beam CT
+- European Commission, Radiation Protection 172 (SEDENTEXCT), 2012: vigente según mi conocimiento; no comprobé si hay actualización. URL dejada en la página general op.europa.eu.
+- Harris D y cols., EAO guidelines 2011, Clin Oral Implants Res 2012;23:1243-53: de memoria; no comprobé si la EAO ha publicado un consenso posterior que lo sustituya.
+- AAE/AAOMR 2015 update, J Endod 2015;41:1393-6; Patel S y cols., ESE position statement, Int Endod J 2019;52:1675-8: de memoria.
+- Ludlow JB y cols., Dentomaxillofac Radiol 2015;44:20140197: citado solo con órdenes de magnitud (decenas a cientos de µSv; > 1.000 µSv en algunos campos grandes); no di cifras medias por no poder comprobarlas.
+- Oenning AC y cols., DIMITRA, Pediatr Radiol 2018;48:308-16: de memoria.
+- Leonardi Dutra K y cols., J Endod 2016;42:356-64: citado cualitativamente (mayor exactitud que la periapical).
+- Ghaeminia H y cols., J Craniomaxillofac Surg 2015;43:2158-67 (ensayo multicéntrico sin reducción clara de lesión nerviosa con CBCT): resultado y páginas de memoria.
+- Tamaño de vóxel 0,075-0,4 mm, rotación 10-40 s, FOV pequeño ≤ 5 cm: valores orientativos de memoria.
+- «Campo pequeño ≈ días-semanas de radiación natural; campo grande ≈ varios meses»: cálculo aproximado propio a partir de los rangos anteriores.
+- Mención al control del CSN de las instalaciones dentales de rayos X en España: general, no comprobada la norma concreta.
+- No mencioné la recomendación ADA 2024 sobre collares tiroideos/delantales plomados por no poder verificarla.
+
+15 Resonancia magnética de la ATM / MRI of the jaw joint
+- Sensibilidad/especificidad clínicas DC/TMD (desplazamiento con reducción 34 %/92 %; sin reducción con limitación 80 %/97 %; enfermedad articular degenerativa 55 %/61 %), Schiffman 2014: cifras de memoria.
+- Larheim TA y cols., Radiology 2001;218:428-32: «alrededor de un tercio de voluntarios asintomáticos con desplazamiento del disco», de memoria.
+- Tasaki MM, Westesson PL, Radiology 1993;186:723-9: exactitud «en torno al 90 % o más» para la posición del disco; cifra exacta no comprobada.
+- Ahmad M y cols., OOOOE 2009;107:844-60 (criterios de imagen RDC/TMD): de memoria.
+- Larheim TA y cols., Temporomandibular joint diagnostics using CBCT, Dentomaxillofac Radiol 2015;44:20140235: título y número de artículo de memoria.
+- EMA 2017 (restricción de agentes lineales de gadolinio): de memoria; URL dejada en la página principal de la EMA.
+- Okeson, Management of TMD and Occlusion 8.ª ed. 2019: no comprobé si existe una edición posterior.
+- Duración 20-40 min y equipos de 1,5-3 T: orientativo.
+
+16 Ecografía de glándulas salivales y cuello / Ultrasound of the salivary glands and neck
+- «Alrededor de cuatro de cada cinco tumores de parótida son benignos»: cifra clásica de memoria (series recogidas en la clasificación OMS); no comprobada en la 5.ª ed. OMS 2022.
+- Detección de la mayoría de los cálculos > 2 mm: umbral clásico de memoria, sin cifra de sensibilidad.
+- Jousse-Joulin S y cols., Ann Rheum Dis 2019;78:967-73 (puntuación OMERACT 0-3): de memoria.
+- Shiboski CH y cols., criterios ACR/EULAR 2016, Arthritis Rheumatol 2017;69:35-45: de memoria.
+- Schmidt RL y cols., Am J Clin Pathol 2011;136:45-59: sensibilidad de la PAAF ≈ 80 % y especificidad alta, de memoria. La mayor sensibilidad de la biopsia con aguja gruesa se da sin cifra (recuerdo un metaanálisis de Witt y Schmidt, Laryngoscope 2014, no citado por no poder comprobarlo).
+- Sistema de Milán, 2.ª ed. 2023 (Springer): editores y año de memoria.
+- NICE NG12: recomendación de considerar la vía de sospecha de cáncer oral ante «persistent and unexplained lump in the neck»; redacción de memoria y no comprobé la última actualización de la guía. NICE NG36 (2016, actualizada): año de actualización no comprobado.
+- Bialek EJ y cols., Radiographics 2006;26:745-63: de memoria.
+- Umbral de ganglio «> 1,5 cm que no disminuye en 3 semanas» como señal de alarma: criterio clínico orientativo, sin fuente concreta.
+- Neville, Oral and Maxillofacial Pathology 4.ª ed. 2016: puede haber una 5.ª edición posterior.

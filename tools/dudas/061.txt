@@ -1,0 +1,43 @@
+Lote 061 – Datos que no pude verificar (pruebas 05-08)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. No se ha citado ningún DOI.
+
+05 Índices de placa y de sangrado (ES y EN)
+- Löe H, Theilade E, Jensen SB, J Periodontol 1965;36:177-187: páginas de memoria.
+- Silness y Löe 1964 (Acta Odontol Scand 22:121-135) y Löe y Silness 1963 (21:533-551): volúmenes y páginas de memoria.
+- O'Leary, Drake, Naylor, J Periodontol 1972;43(1):38: página de memoria.
+- Ainamo y Bay, Int Dent J 1975;25:229-235; Mühlemann y Son 1971 (citado solo en tabla, sin referencia); Quigley-Hein 1962 / Turesky 1970 (solo en tabla).
+- Lang y cols. 1986 (J Clin Periodontol 13:590-596), 1990 (17:714-721) y 1991 (18:257-261): datos bibliográficos de memoria; valor predictivo negativo «en torno al 98 %» de memoria.
+- Fuerza de sondaje ~0,25 N y espera de 10-30 s por cuadrante: práctica habitual, no comprobada en fuente concreta.
+- Umbral de sangrado >25 % como riesgo alto (Lang y Tonetti, Oral Health Prev Dent 2003;1:7-16) de memoria.
+- Objetivos de placa (<15-20 %; >30-40 % insuficiente): cifras clínicas orientativas habituales, sin una fuente única; presentadas como objetivos, no umbrales.
+- Definiciones AAP/EFP 2017 (salud <10 % BOP; gingivitis localizada 10-30 %, generalizada >30 %; periodontitis estable): Chapple 2018 y Trombelli 2018, páginas de memoria.
+- EN: BSP BPE «2019 update» citado sin enlace (la BSP no está en la lista de fuentes enlazables); comprobar año de la versión vigente.
+
+06 Pruebas de vitalidad pulpar (ES y EN)
+- Petersson K y cols., Endod Dent Traumatol 1999;15:127-131: sensibilidad/especificidad (frío 83/93 %, eléctrica 72/93 %, calor 86/41 %) de memoria; verificar.
+- Mainkar y Kim, J Endod 2018;44:694-702: citado cualitativamente (mayor precisión de pulsioximetría y flujometría láser Doppler); comprobar.
+- Jafarzadeh y Abbott 2010 (Int Endod J 43:738-762 y 945-958) y Chen y Abbott 2009 (Int J Dent 2009:365785): páginas de memoria.
+- Temperaturas: tetrafluoroetano ~−26 °C, nieve carbónica ~−78 °C; aplicación del frío «hasta unos 15 s»: de memoria.
+- Afirmación sobre marcapasos (fabricantes lo desaconsejan; estudios sin interferencias demostradas): cualitativa, sin cita concreta.
+- AAE 2009 terminología (J Endod 35:1634), Wolters 2017 (Int Endod J 50:825-829), Duncan/ESE 2019 (Int Endod J 52:923-934), Bourguignon/IADT 2020 (Dent Traumatol 36:314-330), Agnihotry Cochrane 2019 (CD004969): datos bibliográficos de memoria.
+- Cohen's Pathways of the Pulp citado sin número de edición (no pude confirmar la vigente).
+- URL de AEDE (https://aede.info/) no comprobada.
+
+07 Detección de caries (ES y EN)
+- OMS GOHSR 2022: ~2.000 millones con caries en dientes permanentes y ~514 millones de niños en temporales; URL con ISBN 9789240061484 de memoria.
+- Año de lanzamiento del ICDAS (2005) y referencia Ismail 2007 (CDOE 35:170-178): de memoria.
+- Códigos ICCMS radiográficos (RA1-3, RB4, RC5-6): de memoria; comprobar descriptores exactos.
+- Criterios de actividad de Nyvad (Caries Res 1999;33:252-260): de memoria.
+- Revisiones Cochrane DTA (Macey 2020 fluorescencia; Macey 2021 visual; Walsh 2021 imagen): citadas sin volumen ni número CD; conclusiones resumidas de forma cualitativa.
+- Schwendicke, Tzschoppe, Paris, J Dent 2015;43:924-933: citado cualitativamente (baja sensibilidad para esmalte, alta especificidad), sin cifras.
+- Intervalo de aletas de mordida según riesgo (6-12 meses en alto; ≥2 años en bajo): orientativo, sin fuente única citada.
+- Martignon 2019 (Br Dent J 227:353-362), Innes 2016 (Adv Dent Res 28:49-57), Schwendicke 2019 Delphi (Clin Oral Investig 23:3691-3703), Fejerskov 3.ª ed. 2015: datos bibliográficos de memoria.
+
+08 Exploración de la ATM y la musculatura (ES y EN)
+- Sensibilidad/especificidad DC/TMD (mialgia 0,90/0,99; artralgia 0,89/0,98; cefalea 0,89/0,87; DD con reducción 0,34/0,92; DD sin reducción con apertura limitada 0,80/0,97; EAD 0,55/0,61; subluxación 0,98/1,00): de memoria; verificar en Schiffman 2014.
+- Fuerzas de palpación (1 kg 2 s / 5 s; 0,5 kg zonas complementarias y polo lateral; 1 kg alrededor del polo) y umbral de apertura limitada <40 mm: de memoria del protocolo DC/TMD.
+- Prevalencia Valesan 2021 (~31 % adultos, ~11 % niños y adolescentes): de memoria.
+- TMD Pain Screener (Gonzalez 2011, JADA 142:1183-1191): «sensibilidad y especificidad muy altas», sin cifras.
+- Protocolo de exploración DC/TMD (Ohrbach y cols., 2013): editor/año de memoria.
+- Guía AAOP (de Leeuw y Klasser) citada sin edición ni año; List y Jensen 2017 (Cephalalgia 37:692-704) y ICOP 2020 (Cephalalgia 40:129-221) de memoria.
+- URL de NICE CKS (cks.nice.org.uk/topics/temporomandibular-disorders-tmds/) no comprobada.

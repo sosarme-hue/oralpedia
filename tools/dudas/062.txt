@@ -1,0 +1,46 @@
+Lote 062 – Datos que no pude verificar (pruebas 09-12)
+Búsquedas web: 0 efectivas. El primer intento devolvió «cupo de búsquedas agotado» (compartido), así que todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. No se ha citado ningún DOI ni URL.
+
+09 Análisis de la oclusión (ES y EN)
+- Okeson, Management of TMD and Occlusion: 8.ª ed. de 2019 (de memoria; comprobar si hay edición posterior).
+- Glossary of Prosthodontic Terms, 10.ª ed., J Prosthet Dent 2023: edición y año de memoria; sin volumen ni páginas.
+- Manfredini D, Lombardo L, Siciliani G. J Oral Rehabil 2017;44(11):908-923: volumen/páginas de memoria.
+- Koh H, Robinson PG. Cochrane 2003, CD003812: de memoria; no comprobé si hay actualización posterior de esa revisión.
+- Schiffman E y cols., DC/TMD, J Oral Facial Pain Headache 2014;28(1):6-27: de memoria.
+- Brook PH, Shaw WC, Eur J Orthod 1989;11(3):309-320 (IOTN): de memoria. Afirmación EN «el NHS usa el IOTN para decidir la ortodoncia en menores de 18»: conocida, no comprobada en la norma vigente.
+- Davies S, Gray RM, BDJ 2001;191(5):235-245 (serie A clinical guide to occlusion): de memoria.
+- Proffit, Contemporary Orthodontics, 6.ª ed. 2019: de memoria.
+- Valores orientativos (resalte 2-3 mm, apertura normal ≥40 mm, shimstock 8-12 µm): cifras clásicas de libros de texto, no contrastadas con una fuente concreta.
+
+10 Radiografía de aleta de mordida (ES y EN)
+- Howard Riley Raper introdujo la aleta de mordida en 1925: de memoria.
+- Intervalos por riesgo (tabla): síntesis aproximada de FGDP Selection Criteria (3.ª ed. 2013, actualización en línea 2018) y ADA/FDA 2012; los intervalos exactos de cada guía difieren ligeramente; no comprobados literalmente. Tampoco comprobé si FGDP ha publicado una 4.ª edición.
+- Edad de la primera aleta (hacia los 4-5 años, cuando contactan los molares temporales): aproximación clínica.
+- Dosis intraoral «<1 a unos 20 µSv» y panorámica «unos 3-25 µSv»: de memoria a partir de la tabla de las Guidance Notes PHE/FGDP 2020 (recuerdo 0,3-21,6 µSv intraoral y 2,7-24,3 µSv panorámica); redondeado.
+- Radiación natural media mundial 2,4 mSv/año (UNSCEAR 2008) y tórax PA ~20 µSv: cifras de referencia habituales, de memoria.
+- Benavides E y cols., JADA 2024;155(4):280-293 (recomendación ADA de no usar rutinariamente delantal plomado ni collarín tiroideo): autores, iniciales (Krecioch JM/JR), volumen y páginas de memoria. La búsqueda para verificarlo fue rechazada por cupo.
+- Schwendicke F, Tzschoppe M, Paris S. J Dent 2015;43(8):924-933: citado solo cualitativamente (alta especificidad, sensibilidad baja-moderada); volumen/páginas de memoria.
+- Códigos radiográficos ICCMS (0, RA1-RA3, RB4, RC5-RC6) y sus profundidades: de memoria; la «actitud orientativa» es una síntesis propia.
+- Pitts NB y cols., ICCMS Guide for Practitioners and Educators, 2014: de memoria.
+- Real Decreto 601/2019, de 18 de octubre: título y fecha de memoria.
+- IA autorizada (FDA) para caries en aletas: afirmación general sin marcas ni fechas.
+- Comisión Europea, Radiation Protection 136 (2004): de memoria; no comprobé si se ha sustituido.
+
+11 Radiografía periapical (ES y EN)
+- ESE Quality guidelines 2006, Int Endod J 39(12):921-930: de memoria; seguimiento al año y hasta 4 años según ese documento.
+- Patel S y cols., ESE position statement CBCT, Int Endod J 2019;52(12):1675-1678: de memoria.
+- Ørstavik D, Kerekes K, Eriksen HM, Endod Dent Traumatol 1986;2(1):20-34 (PAI 1-5): de memoria.
+- Bender IB, Seltzer S, JADA 1961;62:152-160: de memoria.
+- Estrela C y cols., J Endod 2008;34(3):273-279: recuerdo sensibilidades aproximadas de 0,55 (periapical) y 0,28 (panorámica) frente al CBCT; en el texto solo se dan de forma cualitativa.
+- Bourguignon C y cols., IADT 2020 parte 1, Dent Traumatol 2020;36(4):314-330: de memoria.
+- Cohen's Pathways of the Pulp 12.ª ed. 2021 (Berman y Hargreaves, eds.): de memoria.
+- Posición conjunta AAE/AAOMR sobre CBCT (actualización 2015): citada en el texto sin referencia formal.
+
+12 Ortopantomografía (ES y EN)
+- Yrjö Paatero desarrolla la pantomografía desde finales de los años cuarenta; primer Orthopantomograph comercial en Finlandia a comienzos de los sesenta (recuerdo 1961): de memoria.
+- Duración de la rotación 10-20 s y edad mínima orientativa 5-6 años: aproximaciones habituales.
+- Rood JP, Shehab BA, Br J Oral Maxillofac Surg 1990;28(1):20-25: de memoria.
+- White and Pharoah's Oral Radiology 8.ª ed. 2019: de memoria.
+- Calcificaciones carotídeas a la altura de C3-C4: localización clásica, de memoria.
+- Recomendación de no usar collarín tiroideo en panorámica y de no usar delantal rutinario: coherente con Guidance Notes 2020 y ADA 2024, no comprobado literalmente.
+- IR(ME)R 2017, SI 2017 No. 1322 (fichas EN): número de SI de memoria.

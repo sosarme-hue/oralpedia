@@ -1,0 +1,50 @@
+Lote 068 – Datos que no pude verificar (tratamientos 05-08)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. Ningún DOI citado.
+
+05 Remineralización y tratamiento no invasivo de la caries (ES y EN)
+- Marinho 2013 (Cochrane barniz): reducción ~43 % D(M)FS en permanentes y ~37 % d(e/m)fs en temporales; de memoria (coincide con la ficha ya publicada de mancha blanca).
+- Walsh 2019 (Cochrane dentífricos): efecto con >=1.000 ppm y relación dosis-respuesta; cualitativo, de memoria.
+- Urquhart 2019 (J Dent Res 98:14-26) y Slayton 2018 (JADA 149:837-49): ranking por superficie (selladores en oclusales; barniz e infiltración en proximales; 5.000 ppm y SDF en radicular; SDF en cavitadas temporales) resumido de memoria.
+- Splieth 2020 (Caries Res 54:297-305) y Banerjee 2020 (Br Dent J 229:474-82): títulos, volúmenes y páginas de memoria.
+- Schwendicke 2016 (Adv Dent Res 28:58-67): de memoria.
+- Barniz 22.600 ppm (NaF 5 %); colutorios 225-900 ppm; dentífricos 2.800/5.000 ppm con receta: valores estándar, de memoria.
+- OMS 2015, azúcares libres <10 % (idealmente <5 %): de memoria.
+- Cartera común: flúor tópico y selladores en población infantil y ampliación 2022 a embarazadas, discapacidad y cáncer de cabeza y cuello: de memoria; no comprobado el alcance exacto ni el calendario de implantación por CCAA. Título exacto del documento del Ministerio de 2022 no comprobado.
+- EN: disponibilidad de barniz y dentífrico de alta concentración en el NHS según DBOH: afirmación general.
+
+06 Infiltración de resina (ES y EN)
+- Paris, Meyer-Lueckel, Kielbassa, J Dent Res 2007;86:662-6: cita de memoria.
+- Meyer-Lueckel, Bitter, Paris, Caries Res 2012;46:544-8 (3 años) y Paris y cols., J Dent 2020;93:103277 (7 años): citados sin porcentajes de progresión porque no pude comprobarlos (recuerdo aproximado no usado).
+- Dorri 2015 Cochrane CD010431: se cita solo cualitativamente (reducción significativa de la progresión; calidad baja-moderada); no di la OR.
+- Höchli 2017 Eur J Orthod 39:122-33: mejora estética, cualitativo.
+- Introducción clínica «hacia 2009»: de memoria.
+- Protocolo (HCl 15 % ~2 min, etanol, infiltrante ~3 min, segunda aplicación): tiempos aproximados; se remite al fabricante.
+- No consta en la cartera común del SNS: deducción, no comprobada en el texto legal. Marcado UKCA en EN: afirmación general.
+
+07 Incrustaciones: inlays y onlays (ES y EN)
+- Morimoto 2016 J Dent Res 95:985-94: supervivencia «en torno al 90 % o más a los 10 años» en cerámicas; cifra exacta no comprobada (recuerdo ~95 % a 5 años y ~91 % a 10 años).
+- Vagropoulou 2018 J Oral Rehabil 45:903-20 y Angeletaki 2016 J Dent 53:12-21: conclusiones cualitativas, autores y páginas de memoria.
+- Edelhoff y Sorensen 2002 Int J Periodontics Restorative Dent 22:241-9: «dos tercios a tres cuartos» del tejido coronal en corona completa; de memoria.
+- Longevidad de las incrustaciones de oro «varias décadas»: sin cifra ni fuente concreta.
+- Mannocci 2021 (posición ESE sobre restauración de dientes endodonciados), Int Endod J 54:1974-81: de memoria.
+- Reglamento (UE) 2024/1849 de 13 de junio de 2024: fecha de memoria.
+- Afirmación de que las fabricadas con CAD/CAM en clínica no difieren en supervivencia de las de laboratorio: general, sin estudio concreto citado.
+- EN: «available on the NHS only when clinically necessary» (sin especificar banda): no comprobado.
+
+08 Endodoncia o tratamiento de conductos (ES y EN)
+- Tibúrcio-Machado 2021 Int Endod J 54:712-35: ~52 % de personas, ~5 % de dientes y ~39-40 % de dientes endodonciados con periodontitis apical; de memoria.
+- Ng 2007/2008 (Int Endod J 40:921-39 y 41:6-31): éxito agrupado ~68-85 %; asignación de la cifra a la parte 1 y páginas de memoria.
+- Ng 2010 Int Endod J 43:171-89: supervivencia 86-93 % a 2-10 años; de memoria.
+- Salehrabi y Rotstein 2004 J Endod 30:846-50: 97 % a 8 años en ~1,46 millones de dientes; de memoria.
+- Gillen 2011 J Endod 37:895-902: de memoria.
+- Manfredi 2016 Cochrane CD005296: sin diferencias en curación entre una y varias sesiones; de memoria.
+- Pak y White 2011 J Endod 37:429-38: ~40 % a 24 h y ~11 % a 7 días; de memoria.
+- Agnihotry 2019 Cochrane CD004969 (antibióticos en pulpitis irreversible): autores y número de memoria.
+- Lockhart 2019 JADA 150:906-21; Delgado 2023 ESC endocarditis Eur Heart J 44:3948-4042; Duncan 2023 ESE S3 Int Endod J 56 Suppl 3:238-95: páginas de memoria.
+- ESC 2023/AHA 2021: profilaxis en procedimientos con manipulación de la región periapical en pacientes de alto riesgo; redacción de memoria. NICE CG64 (EN): sin profilaxis rutinaria; de memoria.
+- Curación radiográfica de lesiones en 1-4 años: dato clásico (ESE 2006), de memoria.
+- Supervivencia comparable endodoncia frente a implante: afirmación general sin estudio concreto citado.
+- Cartera común del SNS: tratamientos pulpares en dientes permanentes de población infantil-juvenil y extensión con la ampliación de 2022: no comprobado el alcance exacto. Reino Unido: endodoncia en banda 2 del NHS, de memoria.
+- Cohen's Pathways of the Pulp, 12.ª ed. (2021), editores Berman y Hargreaves: de memoria.
+
+Nota de formato: en las ocho fichas he limitado los enlaces internos del cuerpo a 18 (máximo de la guía).
