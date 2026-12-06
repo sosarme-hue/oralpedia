@@ -1,0 +1,43 @@
+Lote 010 – Datos que no pude verificar con fuente primaria (higiene-bucodental 09-12)
+
+09 Higiene oral en bebés y niños pequeños / Oral care for babies and young children
+- Encuesta de Salud Oral en España 2020: «uno de cada tres niños de 5-6 años con caries» y «solo unos 3 de cada 10 dientes temporales cariados tratados» verificados solo en prensa (Redacción Médica, 2021), no en el informe original; la referencia RCOE 2020;25(4) es de memoria.
+- NDEP Inglaterra 2024 (22,4 %; 26,9 % con esmalte; 32,2 % frente a 13,6 % por privación) verificado vía búsqueda en GOV.UK y RCPCH; año de publicación del informe (2025) no comprobado.
+- «La extracción por caries es una de las causas más frecuentes de ingreso programado en niños pequeños en Inglaterra» (solo en la versión EN): afirmación general, sin cifra ni fuente concreta.
+- Marinho 2013 (barniz): reducción del 37 % en dientes temporales, de memoria.
+- Tham 2015 (Acta Paediatr 104(467):62-84): volumen, páginas y dirección de los resultados de memoria.
+- ESPGHAN 2017 (Fidler Mis, JPGN 65:681-96): referencia de memoria.
+- Advertencias FDA de 2018 (benzocaína en dentición; collares de ámbar): año de memoria.
+- Recomendación de retirar el biberón hacia el primer año y de introducir el vaso a los 6 meses atribuida a Delivering Better Oral Health: de memoria.
+- Barniz «al menos dos veces al año desde los 3 años» (DBOH): de memoria.
+- Ampliación de la cartera común de salud bucodental «desde 2022»: formulación general; no comprobé el calendario de implantación por comunidades.
+- URL de la SEOP (odontologiapediatrica.com) y de PrevInfad: no comprobadas.
+
+10 Higiene oral durante la ortodoncia / Oral hygiene during orthodontic treatment
+- Sundararaj 2015 (45,8 % incidencia, 68,4 % prevalencia, 14 estudios) verificado vía búsqueda; páginas (5:433-9) de memoria.
+- Benson 2019 (Cochrane CD003809): año, número y conclusión («baja certeza» para el barniz) de memoria.
+- Sonesson 2014 (Eur J Orthod 36:678-82): resultado (menos lesiones con 5.000 ppm que con 1.450 ppm) y referencia de memoria.
+- DBOH: que considere la ortodoncia fija como grupo de riesgo y proponga colutorio de NaF 0,05 % diario y barniz: de memoria.
+- Uso de alineadores 20-22 h/día y aparición de manchas blancas «en solo un mes»: datos clínicos habituales, sin fuente única.
+- Ausencia de ventaja clara del cepillo eléctrico en ortodoncia: resumido de revisiones sistemáticas que no cito por nombre.
+
+11 Cuidado de implantes en casa / Looking after dental implants at home
+- Derks y Tomasi 2015 (43 %, rango 19-65 %; 22 %, rango 1-47 %; 11 estudios) verificado vía búsqueda.
+- Revisiones más recientes con cifras parecidas (≈46 % y 21 %): vista en un resultado de búsqueda (PubMed 40489307), sin comprobar autores ni año; por eso no la cito en Fuentes.
+- Costa 2012 (J Clin Periodontol 39:173-81): 18 % frente a 43,9 % de periimplantitis a 5 años con y sin mantenimiento, de memoria.
+- Guía S3 de la EFP 2023: referencia verificada (J Clin Periodontol 50 Suppl 26:4-76); el contenido concreto de las recomendaciones de higiene en casa y del intervalo de mantenimiento (3-6 meses como práctica habitual) no lo comprobé en el texto completo.
+- Berglundh 2018 y Schwarz 2018 (consenso del World Workshop 2017): páginas de memoria.
+- Utilidad del irrigador para reducir el sangrado alrededor de implantes: basado en ensayos pequeños (Magnuson 2013, financiado por fabricante), sin cifras en el texto.
+- Edición de Lindhe (7.ª, 2021): de memoria.
+
+12 Cuidado y limpieza de las prótesis removibles / Caring for removable dentures
+- Felton 2011 (ACP, J Prosthodont 20 Suppl 1:S1-12): referencia verificada; recomendaciones (cepillado + inmersión, no agua hirviendo, no hipoclorito, revisión anual) verificadas en resumen secundario; la recomendación de guardarla en agua por la noche NO se pudo confirmar en las guías (consejo habitual, p. ej. NHS).
+- Iinuma 2015: HR 2,38 (IC 1,25-4,56), 524 participantes ≥ 85 años, verificado vía búsqueda; la duración del seguimiento («tres años», solo en la versión ES) no está verificada.
+- OMS 2022: pérdida total de dientes «casi 7 % de adultos» y «23 % de 60 años o más»: de memoria.
+- ESOE 2020: descenso del edentulismo y de las prótesis completas desde 2005 verificado en prensa; «uno de cada tres mayores de 65 lleva prótesis removible» es una declaración del presidente del Consejo (Redacción Médica, 2021), no un dato tabulado comprobado.
+- Adult Dental Health Survey 2009 (Reino Unido): 6 % de adultos edéntulos, de memoria.
+- Gendreau y Loewy 2011 (prevalencia de estomatitis protésica 15-70 %): de memoria.
+- De Souza 2009 (Cochrane CD007395): referencia y conclusión de memoria.
+- Adhesivos con zinc y neuropatía por déficit de cobre; reformulación sin zinc por los fabricantes: de memoria (sin año ni fuente citada).
+- Cobertura pública: «en general no las financia el sistema público salvo programas autonómicos» y «Band 3» del NHS: formulación general, no comprobada por comunidades.
+- URL de SEGER y de la página del NHS sobre dentaduras: no comprobadas.

@@ -1,0 +1,52 @@
+Lote 011 – Datos que no pude verificar con fuente primaria (higiene-bucodental 13-16)
+
+13 Higiene oral en personas dependientes / Mouth care for dependent people
+- Yoneyama 2002: cifras (366 residentes, 11 residencias, neumonía 11 % frente a 19 %, menos muertes) citadas de memoria; no reverificadas en el artículo.
+- Sjögren 2008: reducción absoluta de neumonía «entre 6 y 12 puntos porcentuales» de memoria (recuerdo 6,6-11,7 %).
+- Cochrane Cao 2022 (CD012416.pub3): confirmé que existe y sustituye a Liu 2018; la conclusión (certeza baja o muy baja, efecto incierto) está resumida sin leer el resumen completo. Autores tras Cao Y (Liu C, Lin J) de memoria.
+- CQC «Smiling matters» 2019: «casi la mitad de las residencias sin política de salud oral» de memoria; URL no comprobada.
+- Encuesta de Salud Oral en España 2020: afirmación general sobre conservación de dientes a los 65-74 años, sin cifra; volumen/número de RCOE (25(4)) de memoria.
+- Adult Dental Health Survey 2009 (solo EN): mención general sin cifra.
+- Chalmers 2005 (OHAT, Aust Dent J 50:191-9) y Zimmerman 2014 (Gerontologist 54 Suppl 1:S25-34): referencias de memoria.
+- Relación entre dormir con la prótesis y neumonía («estudios en Japón», Iinuma 2015): mencionada sin cita concreta.
+- Advertencia sobre cabezales de esponja que se desprenden (MHRA 2012): resumida sin citar la alerta.
+- URL de SEGER no comprobada.
+
+14 Limpieza profesional y tartrectomía / Professional cleaning and scaling
+- Cochrane Lamont 2018 (CD004625): resultados verificados en el resumen vía búsqueda.
+- IQuaD (Ramsay CR et al., HTA 2018;22(38)): autores, título largo y número de memoria; diseño (6/12 meses/ninguna, con o sin consejo) de memoria.
+- Axelsson, Nyström, Lindhe 2004 (J Clin Periodontol 31:749-57): referencia de memoria.
+- AHA 2021 (Circulation 143:e963-78) y ESC 2023 (Eur Heart J 44:3948-4042): páginas de memoria.
+- SDCEP «Prevention and treatment of periodontal diseases in primary care» 2014: año de memoria.
+- Plan de ampliación de la cartera 2022: inclusión de la tartrectomía en embarazadas y otros grupos tomada de lo ya publicado en la web; no comprobé el texto oficial.
+- RD 1594/1994 y Ley 10/1986 como marco del higienista: de memoria.
+- Seguridad de ultrasonidos piezoeléctricos con marcapasos/DAI: afirmación general, sin fuente única.
+- EN: «NHS scale and polish solo cuando es clínicamente necesario»: resumen general, sin fuente citada.
+- Duración típica (30-60 min) y frecuencias orientativas de la tabla: orientativas.
+
+15 Barniz de flúor y otros fluoruros profesionales / Fluoride varnish and other professional fluorides
+- Cochrane barniz 2013 (43 % permanentes, 37 % temporales, 22 ensayos, 12.455 niños): verificado vía búsqueda.
+- Cochrane geles 2015 (28 ensayos, ~28 %) y colutorios 2016 (37 ensayos, ~27 %): de memoria.
+- Kashbour 2020 (CD003067): autores y conclusión de memoria.
+- USPSTF 2021 (JAMA 326:2172-8): referencia y grado B de memoria.
+- Weyant 2013 (JADA 144:1279-91): de memoria.
+- DBOH 2021: barniz dos veces al año para todos los niños desde 3 años: de memoria.
+- Frecuencias por grupo (2-4 veces/año, cada 3-6 meses en ortodoncia): orientativas, sin fuente única; no comprobé la frecuencia exacta que recomiendan SEOP 2019 y PrevInfad.
+- Concentraciones: APF 1,23 % = 12.300 ppm; SDF 38 % ≈ 44.800 ppm; colutorios 225/900 ppm: valores estándar, no reverificados.
+- Cartera común: inclusión de «aplicación de flúor tópico» en niños y refuerzo en el plan 2022: de memoria.
+- EN: NHS 111 como vía para intoxicación en Reino Unido; aplicación por dental nurses con formación: de memoria.
+
+16 Selladores de fosas y fisuras / Pit and fissure sealants
+- Cochrane 2017 (CD001830.pub5): existencia y autores verificados; las cifras (40 % → ~6 % a 2 años, beneficio a 4 años, un ensayo a 9 años, 38 ensayos) son de memoria; la búsqueda no las confirmó.
+- ADA/AAPD 2016 (Wright JT et al., JADA 147:672-82): de memoria.
+- CDC: «80 % durante 2 años, 50 % hasta 4 años»: de memoria; URL de la página CDC no comprobada (pudo cambiar).
+- Fleisch 2010 (Pediatrics 126:760-8): de memoria.
+- Encuesta de Salud Oral 2020: «un tercio de los niños de 12 años con caries, CAOD 0,58» tomado de otras fichas de la web; no reverificado.
+- Plan de ampliación 2022: selladores para niños hasta 14 años: de memoria/web.
+- SDCEP «Prevention and management of dental caries in children», 2.ª ed. 2018: año de memoria.
+- URL de SEOP (odontologiapediatrica.com) no comprobada.
+- EN: encuestas de salud oral infantil de Inglaterra (molares concentran la caries): mención general sin cifra.
+
+General
+- Para respetar el máximo de 18 enlaces internos de la guía, quité algunos enlaces internos y dejé el texto sin enlazar.
+- La extensión en castellano (2.020-2.140 palabras de texto, 2.046-2.194 según check.py) roza o supera ligeramente el máximo de 2.100 de la guía, en línea con las fichas 01-08 de la sección.

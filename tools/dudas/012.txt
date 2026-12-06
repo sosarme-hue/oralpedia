@@ -1,0 +1,32 @@
+Dudas del lote 012 (higiene-bucodental 17-20). Datos no verificados del todo con la fuente primaria.
+
+17 Valoración del riesgo de caries / Caries risk assessment
+- Referencias bibliográficas citadas de memoria (volumen y páginas): Mejàre 2014 (Acta Odontol Scand 72:81-91), Featherstone y Chaffee 2018 (Adv Dent Res 29:9-14), Bratthall y Hänsel Petersson 2005 (CDOE 33:256-64), Martignon 2019 (BDJ 227:353-62), Slayton 2018 (JADA 149:837-49). Tellez 2013 sí se comprobó (PubMed 22978796).
+- Ficha de la AAPD sobre riesgo de caries: no se comprobó el año de la última revisión (se cita como «edición vigente»).
+- Tabla de medidas según el riesgo: 2.800 ppm desde los 10 años, colutorio fluorado desde los 8 años y barniz 2-4 veces al año en riesgo alto, resumidos de Delivering Better Oral Health 2021 y NICE CG19 sin releer el texto.
+- Referencia de la ESOE 2020 (RCOE 2020;25(4):12-69): autores y páginas citados de memoria.
+
+18 Control del biofilm y motivación / Plaque control and patient motivation
+- Objetivo práctico del índice de O'Leary por debajo del 15-20 %: es un umbral habitual en docencia, sin una fuente única.
+- Löe 1965: gingivitis en 10-21 días y resolución en aproximadamente una semana, citado de memoria.
+- Conclusiones de Newton y Asimakopoulou 2015 y de Werner 2016 resumidas de memoria; también sus datos bibliográficos.
+- Axelsson 2004 (Karlstad): grupo control solo en los primeros años y pérdidas dentales sobre todo por fractura radicular, citado de memoria.
+- Cifra de unos 1.000 millones de personas con periodontitis grave (OMS 2022): citada de memoria.
+
+19 Programas de salud bucodental infantil / Children's dental health programmes
+- Sí se comprobó (nota de prensa del Ministerio y BOE): plan de ampliación aprobado el 15/06/2022, grupos de 0-5 y 6-14 años, Orden SND/606/2024, más de 1,1 millones de niños atendidos en 2023 (cobertura del 23,33 %) y 180 millones de euros desde 2022. La URL de la nota de prensa sin el prefijo de idioma (/gabinete/notasPrensa.do?id=6457) no se ha comprobado; la verificada lleva /ca/, /en/, etc.
+- Otros colectivos prioritarios del plan (embarazadas, discapacidad, cáncer de cabeza y cuello): no se comprobaron en el texto.
+- PADI: inicio en el País Vasco en 1990 y en Navarra en 1991, edades de 6-7 a 15-16 años y pago por capitación, citados de memoria.
+- ESOE 2020: solo se comprobó la tendencia (caries en el 70-80 % de los jóvenes en 1993 frente al 30-35 % ahora). No hay cifras exactas por edad.
+- Cochrane: barniz 43 % y 37 % (Marinho 2013), enjuagues 27 % (Marinho 2016) y selladores (Ahovuo-Saloranta 2017), citados de memoria. Para los selladores no se dio cifra.
+- Childsmile, nacional desde 2011; Designed to Smile (Gales); ampliación del cepillado supervisado en Inglaterra: citados de memoria y sin fecha concreta.
+- Estrategia y plan de acción de la OMS 2023-2030: se cita con año 2024 y sin URL (no se comprobó el enlace).
+
+20 La higienista dental / The dental hygienist
+- Sí se comprobó: Real Decreto 1594/1994, de 15 de julio; Real Decreto 769/2014, que sustituye al Real Decreto 537/1995; y en el Reino Unido las exenciones de medicamentos en vigor desde el 26/06/2024, con PGD desde 2010.
+- No se comprobó la lista exacta de funciones clínicas del artículo 11 del RD 1594/1994. Está pendiente sobre todo si incluye las radiografías, el pulido de obturaciones y el hilo retractor y dique, y la redacción exacta sobre la supervisión y el ejercicio por cuenta propia.
+- Las 2.000 horas del ciclo formativo, los colegios profesionales autonómicos y la situación «a diciembre de 2026» de que sigue sin ser grado universitario: no se comprobaron.
+- Reino Unido: acceso directo desde 2013 y competencias del Scope of Practice del GDC (anestesia local, radiografías, terapeutas que hacen empastes y extraen dientes temporales), citados de memoria. No se comprobó si el Scope of Practice tiene una edición posterior a la de 2013.
+- Historia: Fones forma a Irene Newman en 1906 y abre la primera escuela en 1913 (citado de memoria).
+- Formación en Países Bajos (grado de 4 años) y en Estados Unidos: citada de memoria.
+- URL de hides.es, ifdh.org y adha.org: dominios no comprobados.

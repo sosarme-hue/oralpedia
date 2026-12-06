@@ -1,0 +1,45 @@
+Lote 019 – Datos que no pude verificar con fuente primaria (enfermedades 01-04: caries)
+
+Verificado por búsqueda web (resúmenes/notas, no texto completo):
+- Encuesta de Salud Oral en España 2020 (RCOE 2020;25(4):12-69): 1 de cada 3 niños de 5-6 años con caries; 3 de cada 10 dientes temporales cariados tratados; 35-44 años: 63 % de dientes afectados tratados (27 % en 1993); media de dientes afectados de 11 a 7 (35-44) y de 21 a 15 (65-74); gradiente socioeconómico en caries. Verificado a través de nota de prensa (Redacción Médica), no del informe; los nombres de los coautores (Almerich Silla, Canorea Díaz) se citan de memoria.
+- NDEP Inglaterra 2024 (5 años): 22,4 % caries en dentina; 26,9 % esmalte y/o dentina; 32,2 % frente a 13,6 % por privación (esta última cifra procede del resumen del RCPCH).
+- GBD 2021: prevalencia estandarizada de caries no tratada en dientes permanentes ~27,5 %; 3,69 mil millones con afecciones orales. No confirmé el volumen ni las páginas del artículo en Lancet 2025 (se cita sin páginas).
+- Pentapati 2019 (Saudi Dent J): 41,5 % (IC 36,9-46,1), 74 estudios; volumen/páginas (31:3-15) de memoria.
+- Revisión de 2021 en IJERPH (caries en mayores, 8-74 % de caries radicular): autores (Chan AKY, Tamrakar M, Jiang CM, et al.) de memoria.
+
+01 Caries dental / Dental caries
+- OMS GOHSR 2022: «~2.000 millones con caries en permanentes» y «514 millones de niños»: de memoria (cifras ampliamente citadas).
+- Marinho 2013 (barniz): reducciones del 43 % (permanente) y 37 % (temporal), de memoria.
+- Ahovuo-Saloranta 2017, Dorri 2015, Schwendicke 2021 (CD013039), Walsh 2019: conclusiones resumidas de memoria; números de revisión de memoria.
+- Slayton 2018 (JADA 149:837-49) y Lockhart 2019 (JADA 150:906-21): volumen y páginas de memoria.
+- pH crítico del esmalte (~5,5) y de dentina/cemento (6,2-6,7): valores de manual.
+- Intervalos de radiografías de aleta de mordida según la FGDP (Reino Unido): resumidos de forma general, no comprobados en la edición vigente.
+- Reglamento (UE) 2024/1849 (prohibición de la amalgama desde el 1-1-2025 con excepción por necesidad médica): de memoria.
+- Ampliación de la cartera común de salud bucodental en España «a partir de 2022»: fecha aproximada, sin comprobar la orden concreta.
+
+02 Caries de la primera infancia / Early childhood caries
+- Uribe 2021 (prevalencia mundial ~48 %): cifra de memoria; volumen y páginas (31:817-30) de memoria.
+- Pitts 2019 (Declaración de Bangkok, Int J Paediatr Dent 29:384-6): páginas de memoria.
+- Criterios de caries grave de la primera infancia de la AAPD: resumidos, no transcritos.
+- Tham 2015 (Acta Paediatr 104(467):62-84) y Peres 2017 (Pediatrics 140:e20162943): resultados y referencias de memoria.
+- Innes 2011 (técnica de Hall, J Dent Res 90:1405-10) e Innes 2015 Cochrane CD005512: de memoria.
+- Ensayos de fluoruro diamino de plata en Hong Kong: citados de forma genérica, sin referencia concreta.
+- EAPD 2019 (1.000 ppm; grano de arroz <2 años, guisante 2-6 años): de memoria; no comprobé las recomendaciones españolas concretas (SEOP/Consejo/PrevInfad) sobre cantidad y concentración.
+- PrevInfad: se cita la web general, sin título ni año exactos del documento vigente.
+- Primera visita al dentista antes de los 12 meses según la SEOP: de memoria.
+- Reino Unido: extracciones bajo anestesia general como uno de los motivos más frecuentes de ingreso programado infantil (formulación prudente, sin cifra); campaña «Dental Check by One» y barniz desde los 3 años en DBOH, de memoria.
+
+03 Caries radicular / Root caries
+- Ekstrand 2013 (Caries Res 47:391-8): diseño y resultado de memoria.
+- Hendre 2017 (Gerodontology 34:411-9) y Wierichs 2015 (J Dent Res 94:261-71): conclusiones de memoria.
+- «Cientos de fármacos» reducen la saliva: formulación genérica.
+- NICE NG48 (2016): recomendaciones resumidas de memoria.
+- Prevalencia de caries radicular en España o en el Reino Unido: no encontré cifra fiable; no se da.
+
+04 Lesiones de mancha blanca / White spot lesions
+- Sundararaj 2015 (incidencia ~46 %, prevalencia ~68 %): cifras de memoria, no verificadas en el artículo.
+- Benson 2019 Cochrane (CD003809): formulación general sobre el barniz durante la ortodoncia; no comprobé el grado de certeza ni la fecha exacta de la última actualización.
+- Höchli 2017 (Eur J Orthod 39:122-33): conclusión de memoria.
+- Pitts y Ekstrand 2013 (ICDAS/ICCMS, Community Dent Oral Epidemiol 41:e41-52): referencia de memoria.
+- Espesor de la capa superficial («unas decenas de micras») y aparición de lesiones «en pocas semanas» con brackets: datos de manual, sin cita concreta.
+- Eficacia limitada del CPP-ACP y resultados de los péptidos autoensamblables: formulación prudente, sin estudio concreto citado.

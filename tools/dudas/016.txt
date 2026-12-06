@@ -1,0 +1,37 @@
+Lote 016 – Datos que no pude verificar con fuente primaria (síntomas 13-16)
+
+Verificados por búsqueda web: Wu 2022 (Oral Dis 28:1431-40; 1,73 % población general, 7,72 % pacientes clínicos, más en mujeres y >50 años); Bensadoun 2010 (Support Care Cancer; trismo 25,4 % con radioterapia convencional y 5 % en los pocos estudios con IMRT); Gurvits y Tan 2014 (WJG 20:10845-50; lengua vellosa 0,6-11,3 %; factores de riesgo); Brown 1996 (Clin Pharmacol Ther; angioedema por IECA 1,6/1.000 personas-año, RR 4,5 en personas negras).
+
+13 Dificultad para abrir la boca / Difficulty opening the mouth
+- Apertura normal «40-55 mm» y equivalencia con «tres dedos»: valores habituales de los manuales, sin fuente única comprobada.
+- Dijkstra 2006 (umbral ≤35 mm): autores, revista y páginas de memoria.
+- Bloqueo cerrado con apertura «25-35 mm»: cifra orientativa de memoria.
+- Pericoronaritis «muy frecuente entre 18 y 30 años»: orientativo, sin cifra contrastada.
+- Rigidez tras extracción que mejora «en 1-2 semanas»: orientativo.
+- Eficacia de los ejercicios de apertura tras radioterapia («mejoran algo, estudios pequeños»): resumen general, sin revisión concreta citada.
+- Okeson (edición vigente; creo que la 8.ª, 2019) y Neville (edición vigente; posible 5.ª ed., 2023): edición no comprobada. Burket's 13.ª ed. 2021: de memoria.
+- SDCEP Management of Acute Dental Problems: no comprobé si hay edición posterior a 2013.
+- EN: mención a NHS 111 para urgencias dentales: general, sin cita.
+
+14 Hinchazón de la cara o del cuello / Swelling of the face or neck
+- Inflamación postextracción con pico a las «48-72 horas»: dato habitual de los manuales, sin fuente concreta.
+- «La infección dental es la causa más frecuente de hinchazón facial»: afirmación general, sin cifra.
+- NICE NG12: la recomendación sobre «bulto en el cuello persistente e inexplicado» para cáncer oral está resumida de memoria; no comprobé la fecha de la última actualización.
+- Maurer 2022 (guía WAO/EAACI de angioedema hereditario) y Ogle 2017 (Dent Clin North Am): volumen y páginas de memoria.
+- Plazo de revisión de un ganglio reactivo «2-4 semanas»: orientativo.
+- EN: enlaces del NHS a Mumps y Angioedema: URL no comprobadas.
+
+15 Ardor o quemazón en la boca / Burning sensation in the mouth
+- Criterios ICOP 2020 (>2 h/día, >3 meses, sin lesiones): de memoria; referencia Cephalalgia 2020;40:129-221 no reverificada.
+- McMillan 2016 Cochrane (CD002779), Jääskeläinen y Woda 2017 (Cephalalgia 37:627-47), ICHD-3 (Cephalalgia 2018;38:1-211), Reamy 2010 (Am Fam Physician 81:627-34): referencias de memoria.
+- Fármacos asociados al ardor (IECA, antirretrovirales) y al déficit de B12 (metformina, IBP): conocimiento general, sin fuente concreta citada.
+- Papel del reflujo «discutido»: afirmación general.
+- Tratamientos del SBA (clonazepam tópico, TCC, fotobiomodulación): resumen general sin cifras de eficacia.
+- EN: enlace NHS Burning mouth syndrome: URL no comprobada.
+
+16 Lengua blanca, negra o depapilada / White, black or smooth tongue
+- Relación de la lengua vellosa con enjuagues oxidantes (peróxido) y la seudolengua negra por subsalicilato de bismuto: de la literatura general (Gurvits menciona el bismuto en el diagnóstico diferencial); no verificado el detalle de los oxidantes.
+- Glositis romboidal media asociada a Candida, tabaco y corticoides inhalados: conocimiento general.
+- «La mayoría de los cánceres de lengua asientan en los bordes»: conocimiento general, sin cifra.
+- Warnakulasuriya 2021 (Oral Dis 27:1862-80) y Pappas 2016 (Clin Infect Dis 62:e1-50): referencias de memoria.
+- Lengua en fresa en escarlatina y Kawasaki: conocimiento general.

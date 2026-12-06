@@ -1,0 +1,28 @@
+Lote 018 · datos no verificados con búsqueda web (citados de memoria de textos de referencia; conviene revisarlos)
+
+21 Labios agrietados y boqueras
+- StatPearls «Angular Cheilitis» (Federico, Basehore, Zito; NBK536929): verificada la existencia; año de la última actualización (2024) no comprobado. Las afirmaciones cualitativas (infección mixta Candida/S. aureus, peso de la dermatitis de contacto y de las carencias, frecuencia en síndrome de Down) se basan en fragmentos de búsqueda; no se citaron cifras de prevalencia por no poder confirmarlas.
+- NICE CKS «Angular cheilitis»: no se encontró en la búsqueda; se cita sin fecha ni URL específica.
+- Warnakulasuriya et al. Oral Dis 2021;27:1862-80 (clasificación OMS de trastornos potencialmente malignos, incluye queilitis actínica): referencia de memoria.
+- MHRA Drug Safety Update 2016 sobre miconazol gel oral y warfarina: año y título de memoria.
+- McCrindle et al. AHA 2017 Kawasaki (Circulation 135:e927-99): de memoria.
+- Ediciones de Neville (4.ª, 2016) y Burket (13.ª, 2021): no comprobado si hay ediciones posteriores.
+
+22 Rechinar de dientes
+- Zieliński et al. 2024 (J Clin Med 13:4259): cifras globales 22 %, 21 % (sueño), 23 % (vigilia) y Europa 21 %/18 % verificadas en búsqueda web.
+- Lobbezoo et al. 2018 (J Oral Rehabil 45:837-44, doi 10.1111/joor.12663): verificada. Lobbezoo et al. 2013 (J Oral Rehabil 40:2-4): de memoria.
+- STAB: Manfredini D et al. J Oral Rehabil 2024;51:29-58: la existencia de la herramienta está verificada, pero volumen y páginas son de memoria.
+- Manfredini et al. 2013 (J Orofac Pain 27:99-110): verificada la referencia (PubMed 23630682); el resumen «vigilia ~1 de cada 4, sueño ~1 de cada 10» es aproximado de memoria (aprox. 22-31 % y ~13 %).
+- Macedo et al. Cochrane 2007 CD005514 (férulas oclusales para el bruxismo del sueño): de memoria; no comprobado si hay actualización.
+- Schiffman DC/TMD 2014 e ICSD-3-TR (AASM 2023): de memoria.
+- URL de la página NHS «Teeth grinding»: no comprobada.
+- No se encontraron datos de prevalencia de bruxismo en España ni en el Reino Unido (se indica en el texto).
+
+23 Dientes de leche que no se caen o permanentes que no salen
+- Khalaf et al. 2014 (J Orthod 41:299-316): 6,4 %, más en mujeres (OR 1,22), 81,6 % leves, dientes más afectados: verificados en búsqueda web.
+- Guía RCS England del canino palatino ectópico (revisión 2022, ediciones enero 2023) y prevalencia ~1,5 %: verificadas; la recomendación de extraer el canino temporal entre 10 y 13 años procede de fuente secundaria (Wikipedia), no del texto de la guía. Palpación del canino desde los 9-10 años: de memoria (Ericson y Kurol).
+- Benson et al. Cochrane 2021 CD012851: referencia verificada; su conclusión («certeza baja») no se comprobó en el texto completo.
+- Ericson y Kurol 1988 (Eur J Orthod 10:283-95), Suri et al. 2004 (AJODO 126:432-45): de memoria.
+- Tabla de edades de erupción, criterio de retraso «hasta 12 meses» y asimetría «> 6 meses», incisivo central a los 8 años, primer diente a los ~6 meses y consulta si no hay dientes a los 15-18 meses: valores docentes habituales, no verificados en una fuente concreta.
+- Frecuencia de molares temporales anquilosados («frecuente en algunas series») y gen PTH1R en el fallo primario de erupción: de memoria.
+- AAPD «Management of the developing dentition and occlusion»: edición vigente no comprobada. Proffit 6.ª ed. 2019 y McDonald and Avery 11.ª ed. 2022: no comprobado si hay ediciones posteriores.

@@ -1,0 +1,29 @@
+Lote 014 – Datos que no pude verificar con fuente primaria (síntomas 05-08)
+
+05 Mal aliento / Bad breath
+- Silva 2018 (31,8 %): verificado en el resumen de PubMed vía búsqueda.
+- Quirynen 2009: «unas tres de cada cuatro personas con causa oral» y saburra como causa aislada más frecuente, de memoria (coherente con la ficha de limpieza de la lengua); no reverificado.
+- Clasificación de Yaegaki y Coil 2000 (J Can Dent Assoc 66:257-61): referencia de memoria.
+- Seemann 2014 (J Breath Res 8:017101), Tangerman y Winkel 2007 (J Clin Periodontol 34:748-55) y Rosenberg 1996 (JADA 127:475-82): volumen y páginas de memoria.
+- Escala organoléptica 0-5 de Rosenberg y descripción de olores en enfermedades sistémicas: conocimiento clínico general, sin fuente única citada.
+
+06 Boca seca / Dry mouth
+- Agostini 2018 (22 %; IC 17-26 %): verificado en el resumen vía búsqueda.
+- Umbrales de hiposalivación (<0,1 ml/min en reposo; <0,5-0,7 ml/min estimulada) y volumen diario de saliva (0,5-1,5 l): cifras habituales en la literatura, no cotejadas con una fuente concreta.
+- Proporción mujer/hombre en Sjögren («unas nueve de cada diez»): de memoria.
+- Osailan 2012 (Clinical Oral Dryness Score), Furness 2011 (CD008934), Nutting 2011 PARSPORT (Lancet Oncol 12:127-36) y Mercadante 2021 (J Clin Oncol 39:2825-43): referencias de memoria, sin verificar volumen/páginas.
+- EN: pasta de 5.000 ppm con receta del dentista en Reino Unido (Delivering Better Oral Health): de memoria.
+
+07 Llagas en la boca / Mouth ulcers
+- Prevalencia de aftas recurrentes «una de cada cinco» y reparto de tipos (80 %, 10-15 %, 5-10 %): cifras habituales (Scully 2006), no reverificadas.
+- GLOBOCAN 2022 (~390.000 casos de cáncer de labio y cavidad oral): de memoria (Bray 2024, CA Cancer J Clin 74:229-63).
+- NICE NG12: criterio de úlcera oral inexplicada >3 semanas de memoria; año de última actualización no comprobado (por eso «con actualizaciones posteriores»).
+- Brocklehurst 2012 (CD005411, intervenciones sistémicas), Edgar 2017, Warnakulasuriya y Kerr 2021 (J Dent Res 100:1313-20) e ICBD 2014: referencias de memoria; la de Warnakulasuriya y Kerr es la menos segura.
+- No incluí cifras de cáncer oral en España: la estimación de REDECAN/SEOM (en torno a 7.600 casos de cavidad oral y faringe en 2024) solo la encontré en prensa secundaria.
+
+08 Manchas blancas o rojas / White or red patches
+- Mello 2018 (TOPM 4,47 %; leucoplasia 4,11 %) y Aguirre-Urizar 2021 (9,8 %): verificados vía búsqueda.
+- Pimenta-Barros 2024 (6,64 %): cifra verificada vía búsqueda; volumen y páginas no verificados (citado como «publicado en línea»).
+- Prevalencia del liquen plano (~1 %, González-Moles 2021, Oral Dis 27:813-28) y de la lengua geográfica (1-3 %): de memoria.
+- Lodi 2016 (CD001829) y Walsh 2021 (CD010276): referencias de memoria; año/número de la revisión Cochrane de pruebas diagnósticas no verificado.
+- NICE NG12: recomendación al dentista ante mancha roja o roja y blanca, de memoria.

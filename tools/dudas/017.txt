@@ -1,0 +1,37 @@
+Lote 017 · datos no verificados con búsqueda web (citados de memoria de textos de referencia; conviene revisarlos)
+
+Verificados con búsqueda: Liu et al. BMJ Open 2016 (17,3 % alteración del gusto, NHANES 2013-2014, ≥40 años); Bartlett et al. J Dent 2013 (29 % BEWE 2-3, 3.187 adultos de 18-35 años, 7 países, cifras más altas en Reino Unido, asociación con reflujo, vómitos, fruta y zumos); Sarikov y Juodzbalys J Oral Maxillofac Res 2014 (lesión del dentario inferior 0,35-8,4 %, permanente muy rara, más riesgo >24 años y cordales horizontales).
+
+17 Mal sabor de boca y alteraciones del gusto
+- Kumbargere Nagraj S et al. Cochrane 2017 CD010470 (Interventions for managing taste disturbances): número, año y conclusión («pruebas de baja calidad» para el zinc) de memoria.
+- Doty RL. Handb Clin Neurol 2019;164:455-79: volumen y páginas de memoria.
+- Whitcroft KL et al. Position paper on olfactory dysfunction: 2023. Rhinology 2023;61(Suppl 33):1-108: suplemento y páginas de memoria.
+- Lista de fármacos con disgeusia (metronidazol, claritromicina, terbinafina, metformina, captopril, litio, antitiroideos) y «síndrome de los piñones»: conocimientos de textos generales, sin fuente concreta comprobada.
+- Afirmación de que «la permanencia de la pérdida de olfato/gusto tras COVID-19 afecta a una minoría»: sin cifra, deliberadamente.
+- No se encontró ni se cita cifra española o británica de prevalencia.
+
+18 Dientes manchados o cambio de color
+- Zhao D et al. Int J Paediatr Dent 2018;28:170-9: prevalencia mundial de HIM 13,1 % (redondeada a «alrededor del 13 %») de memoria.
+- Lygidakis NA et al. Eur Arch Paediatr Dent 2022;23:3-21 (actualización EAPD de HIM): autores y paginación de memoria.
+- Watts A, Addy M. Br Dent J 2001;190:309-16: paginación de memoria.
+- IADT 2020 (Day et al., dentición temporal; Bourguignon et al., fracturas y luxaciones): paginación de memoria; la idea de que el cambio de color solo no justifica la endodoncia en dientes temporales es de la guía, no comprobada literalmente.
+- Directiva 2011/84/UE: umbrales 0,1 % y 6 % de H2O2, primera aplicación por el dentista y prohibición en menores de 18 de memoria; la equivalencia para el Reino Unido (ficha inglesa) también de memoria.
+- Mecanismo del black stain (sulfuro férrico de bacterias cromógenas) y su relación con menor caries: de textos generales.
+
+19 Dientes desgastados o que se rompen
+- Salas MM et al. J Dent 2015;43:42-50: prevalencia de desgaste erosivo en dientes permanentes de niños y adolescentes ≈30 % (30,4 %) de memoria.
+- Bartlett, Ganss, Lussi. Clin Oral Investig 2008;12(Suppl 1):S65-8 (BEWE): paginación de memoria.
+- Loomans B et al. J Adhes Dent 2017;19:111-9 (consenso europeo de desgaste grave): paginación de memoria.
+- Schlueter N et al. Caries Res 2020;54:2-6 (terminología del desgaste erosivo): de memoria.
+- Lobbezoo F et al. J Oral Rehabil 2018;45:837-44: de memoria.
+- URL de la AAE sobre «Cracked teeth» no comprobada (puede haber cambiado).
+- Factores como nadadores en piscinas ácidas o catadores de vino: de textos generales.
+
+20 Hormigueo o adormecimiento del labio o la barbilla
+- «Permanente por debajo del 1 % en la mayoría de las series»: según resumen de una revisión de 2022 (búsqueda), no comprobado en texto completo.
+- Renton T, Yilmaz Z. Int J Oral Maxillofac Surg 2012;41:629-37 y Renton T. Dent Update 2010;37:350-63: referencias de memoria; la recomendación de retirar implante/material en las primeras 24-30 h procede de los trabajos del grupo de Renton, no comprobada literalmente.
+- Haas DA, Lennon D. J Can Dent Assoc 1995;61:319-30: de memoria.
+- Plazo de 3 meses para derivar a unidad de lesiones nerviosas si no mejora: práctica habitual descrita en la literatura británica, sin fuente concreta comprobada.
+- Síndrome de la barbilla entumecida (cánceres asociados: mama, pulmón, próstata, linfomas, leucemias): de textos generales; se retiró la cita de Marinella 2000 por no poder verificarla.
+- Hupp JR et al. Contemporary Oral and Maxillofacial Surgery 7.ª ed. 2019: edición no comprobada como vigente.
+- NICE TA1 (2000) y NG128: vigencia no comprobada en diciembre de 2026.

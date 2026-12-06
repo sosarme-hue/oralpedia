@@ -1,0 +1,38 @@
+Lote 013 – Datos que no pude verificar con fuente primaria (síntomas 01-04)
+
+Comunes a varias fichas
+- Encuesta de Salud Oral en España 2020: cita como RCOE 2020;25(4):12-69 según un registro universitario hallado en la búsqueda; otras fichas del sitio la citan como «25(Supl 1)». Conviene unificar.
+- Cifras de la Encuesta 2020 (bolsas en el 25-34 % de adultos frente al 50-56 % en 1993; bolsas profundas en el 8 % de 35-44 años y el 12 % de 65-74): verificadas solo en prensa (Redacción Médica, 2021), no en el informe original.
+- OMS 2022 (3.500 millones; unos 2.000 millones con caries no tratada en dientes permanentes; enfermedad periodontal grave en unos 1.000 millones, ~19 % de adultos): de memoria, cifras muy difundidas, no reverificadas en el informe.
+- Páginas NHS (Toothache, Sensitive teeth, Gum disease): URL de memoria, no comprobadas.
+
+01 Dolor de muelas / Toothache
+- Adult Dental Health Survey 2009: 8 % dolor «con bastante o mucha frecuencia» y 70 % «nunca o casi nunca» verificados en resúmenes secundarios (no en el informe principal); referencia bibliográfica del informe de 2011 de memoria.
+- Guía ADA 2024 de dolor dental agudo (Carrasco-Labra, JADA 2024;155:102-17): verificada en PubMed vía búsqueda. Primer autor y coautores secundarios en Polk/Urquhart de memoria.
+- Guía ADA 2019 de antibióticos (Lockhart, JADA 2019;150:906-21), Moore 2018 (JADA 149:256-65), Agnihotry Cochrane 2019 (CD004969), Kreiner 2007 (JADA 138:74-9), AAE 2009 (J Endod 35:1634): referencias de memoria, no verificadas.
+- Alveolitis seca «1-5 % de las extracciones»: rango habitual en revisiones, sin fuente única citada.
+- SDCEP Management of Acute Dental Problems 2013: no comprobé si hay edición más reciente.
+- Cohen's Pathways of the Pulp 12.ª ed. 2021: edición/año de memoria.
+- EN: «NHS 111 para encontrar atención dental urgente» y que los GP no ofrecen tratamiento dental: conocimiento general, no verificado con fuente citada.
+
+02 Sensibilidad dental / Tooth sensitivity
+- West 2013 (Escarcel, J Dent 41:841-51): 41,9 % y 3.187 adultos de 18-35 años en siete países, de memoria; la inclusión de España y Reino Unido entre los siete países, de memoria.
+- Splieth y Tachou 2013 (rango <5 % a >50 %), West/Seong/Davies 2015, Bae 2015, Brännström 1986, BEWE 2008, Canadian Advisory Board 2003: referencias de memoria.
+- Mayor frecuencia entre 30 y 50 años y en mujeres: afirmación general de la literatura, sin cifra.
+- Efecto de los dentífricos en «dos a cuatro semanas»: orientativo.
+- Umbral de «más de 30 segundos» como signo de alarma: criterio clínico orientativo, no de una guía concreta.
+
+03 Encías que sangran / Bleeding gums
+- Löe 1965: gingivitis en 10-21 días y vuelta a la normalidad en una semana, de memoria.
+- Umbrales de sangrado al sondaje (<10 %, 10-30 %, >30 %) de Chapple/Trombelli 2018: de memoria (bien establecidos).
+- Herrera 2018, Chapple 2015, Figuero 2013 (J Clin Periodontol 40:457-73), Kassebaum 2014: referencias de memoria.
+- «20-30 minutos de presión» antes de acudir a urgencias: orientativo.
+- EN: tratamiento dental NHS gratuito durante el embarazo y 12 meses después del parto (válido para Inglaterra; no comprobado para Escocia/Gales/Irlanda del Norte en este lote). ADHS 2009 «la mayoría con algún grado de enfermedad de encías»: sin cifra, de memoria.
+
+04 Encías inflamadas o retraídas / Swollen or receding gums
+- Kassab y Cohen 2003: «más de la mitad de los adultos y la gran mayoría de los mayores de 65 con alguna recesión»: cifras resumidas de memoria (el artículo cita ~50 % de 18-64 y ~88 % de ≥65 años); no verificado.
+- Cairo 2011 (RT1-RT3) y su adopción en el consenso 2017 (Jepsen 2018): de memoria.
+- Chambrone Cochrane 2018 (CD007161): año y conclusión (injerto de conectivo + colgajo de avance coronal como referencia) de memoria.
+- Seymour 2000 (fármacos y agrandamiento gingival): no cité porcentajes por fármaco a propósito; referencia de memoria.
+- Heasman 2015 sobre cepillado traumático y recesión: la revisión concluye que la evidencia es débil; el texto lo presenta como causa reconocida clínicamente.
+- EN: referencia a NICE NG12 (2015, actualizada) para la vía de sospecha de cáncer: no comprobé la fecha de la última actualización.

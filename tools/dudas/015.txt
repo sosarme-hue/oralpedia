@@ -1,0 +1,38 @@
+Lote 015 – Datos que no pude verificar con fuente primaria (síntomas 09-12)
+
+09 Bulto en la boca o en la encía / Lump in the mouth or on the gum
+- GLOBOCAN 2022 (389.846 casos de cáncer de labio y cavidad oral): cifra tomada de la ficha ya publicada «La mucosa oral» (Bray 2024); no reverificada en el GCO.
+- España: «unos 7.600 casos de cáncer de cavidad oral y faringe en 2024» (SEOM-REDECAN): confirmado solo a través de prensa (7.603); no localicé la cifra correspondiente del informe «Las cifras del cáncer en España 2025».
+- NICE NG12: la redacción de la recomendación (derivación urgente, en 2 semanas, a valoración por dentista ante un bulto en el labio o la cavidad oral) es de memoria; no comprobé si la actualización de 2025 la ha modificado.
+- Neville, Oral and Maxillofacial Pathology, 5.ª ed. (2023) y Burket's Oral Medicine, 13.ª ed. (2021): edición, año y editores de memoria.
+- Walsh 2021 (Cochrane CD010276): número de la revista y año de memoria.
+- No di prevalencia del torus (muy variable entre poblaciones) por no tener una cifra contrastada.
+- EN: menciono que en España médicos de familia y unidades de salud bucodental derivan por vías rápidas de sospecha de cáncer; la existencia y forma de estas vías varía por comunidad autónoma.
+
+10 Diente flojo o que se mueve / Loose or wobbly tooth
+- Escala de movilidad (grados 0-3, «hasta 1 mm», «más de 1 mm», vertical): versión habitual derivada de Miller (1950); umbrales de memoria y con variantes entre textos.
+- Clasificación 2017: movilidad de grado ≥ 2 por trauma oclusal secundario como factor de complejidad del estadio IV: de memoria (Tonetti 2018).
+- Encuesta de Salud Oral en España 2020 (bolsas en una cuarta a una tercera parte de los adultos; bolsas profundas ~12 % a los 65-74 años): tomado de fichas ya publicadas de la web, no del texto original.
+- EN: Adult Dental Health Survey 2009 (45 % bolsas ≥ 4 mm; 8 % ≥ 6 mm) y referencia White DA et al., Br Dent J 2012;213:567-72: de memoria.
+- Guía S3 de la EFP para el estadio IV (Herrera 2022): referencia verificada (J Clin Periodontol 49 Suppl 24:4-71, doi 10.1111/jcpe.13639); la redacción concreta y la fuerza de la recomendación sobre ferulización no se comprobaron.
+- Papapanou 2018 (S162-70), Tonetti 2018 (S149-61), Bourguignon 2020 (Dent Traumatol 36:309-13), Ruggiero 2022 (J Oral Maxillofac Surg 80:920-43): páginas de memoria.
+- Conservación del diente avulsionado o fragmento «en leche o suero»: recomendación IADT general; no cotejada literalmente.
+
+11 Dolor al masticar / Pain when chewing
+- Tibúrcio-Machado 2021: 52 % de individuos y 5 % de dientes verificados vía búsqueda; hay una carta al editor que cuestiona duplicidades de estudios.
+- OMS 2022: «unos 2.000 millones de personas con caries en dientes permanentes»: cifra conocida del informe, no reverificada en esta sesión.
+- AAE «Cracking the cracked tooth code» (Colleagues for Excellence, 2008): título y año de memoria; URL genérica de la AAE.
+- SDCEP «Management of acute dental problems» (2013): año de memoria; no comprobé si hay edición más reciente.
+- FGDP «Antimicrobial prescribing in dentistry», 3.ª ed. 2020 (Palmer, ed.): de memoria.
+- Cohen's Pathways of the Pulp, 12.ª ed. 2020 (Berman y Hargreaves, eds.): de memoria.
+- Guía BSR de arteritis de células gigantes (Mackie 2020, Rheumatology 59:e1-e23): referencia de memoria.
+- ESE 2006 (Int Endod J 39:921-30): referencia de memoria; existe actualización parcial (guías S3 de la ESE 2023 para pulpitis y periodontitis apical) que no cité por no haber comprobado sus datos.
+
+12 Dolor o chasquido en la mandíbula / Jaw pain or clicking
+- Valesan 2021: 31 % adultos, 11 % niños, desplazamiento del disco con reducción como más frecuente y ~19 % de desplazamientos de disco en adultos verificados vía búsqueda; autores secundarios (Da-Cas, Réus) de memoria.
+- Zieliński 2024: 34 % global y 29 % en Europa tomados de la ficha ya publicada; franja de edad 18-60 y mayor prevalencia en mujeres resumidas de memoria.
+- Busse 2023 (BMJ 383:e076227): la guía se resume de forma general («se inclina por medidas conservadoras y desaconseja las intervenciones irreversibles»); no comprobé la dirección ni la fuerza exacta de cada recomendación (p. ej., férulas, AINE, artrocentesis). Coautores de memoria.
+- Manfredini, Lombardo, Siciliani 2017 (J Oral Rehabil 44:908-23): referencia de memoria.
+- Apertura normal «más de 40 mm» en adultos: valor habitual en DC/TMD, citado de memoria.
+- Que las férulas blandas de venta libre puedan aumentar el apretamiento en algunas personas: afirmación prudente basada en literatura clínica, sin fuente concreta citada.
+- Okeson, 8.ª ed.: año 2020 (otra ficha de la web cita 2019); no verificado.
