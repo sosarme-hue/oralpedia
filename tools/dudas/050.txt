@@ -1,0 +1,42 @@
+Lote 050 – Datos que no pude verificar (boca-y-salud-general 01-04, ES y EN)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento; todas las cifras y referencias proceden de memoria y deben comprobarse con la fuente primaria (volumen, páginas y autores incluidos).
+
+01 Diabetes y salud oral / Diabetes and oral health
+- IDF Diabetes Atlas 11.ª ed. (2025): 589 millones de adultos de 20-79 años con diabetes en 2024 (≈1 de cada 9). Cifra de memoria.
+- Di@bet.es (Soriguer F y cols., Diabetologia 2012;55:88-93): 13,8 % y «casi la mitad no lo sabía» (≈6 % desconocida). Páginas de memoria.
+- OMS GOHSR 2022: periodontitis grave ≈1 de cada 5 adultos, >1.000 millones de casos. De memoria.
+- Riesgo de periodontitis 2-3 veces mayor con diabetes mal controlada (consenso EFP-IDF, Sanz M y cols., J Clin Periodontol 2018;45:138-49). Magnitud aproximada de memoria.
+- Cochrane 2022 (Simpson TC y cols., CD004714): 35 ensayos; −0,43 puntos de HbA1c a 3-4 meses y −0,30 a 6 meses, certeza moderada. Nº de ensayos y cifras de memoria.
+- D'Aiuto F y cols., Lancet Diabetes Endocrinol 2018;6:954-65: 264 participantes, diferencia de HbA1c 0,6 % a 12 meses. De memoria.
+- Herrera D y cols., consenso EFP-WONCA Europe, J Clin Periodontol 2023;50:819-41: título, coautores y páginas de memoria.
+- ADA Standards of Care in Diabetes 2026, Diabetes Care 2026;49(Suppl 1): número de volumen deducido; no verifiqué qué dice exactamente sobre salud oral (en el texto no se le atribuye ninguna recomendación concreta).
+- HbA1c ≥7 % como criterio de grado C en la clasificación AAP/EFP 2017: de memoria.
+- Retirada de iSGLT2 «días antes» de cirugías con ayuno: se cita de forma general (ficha técnica), sin plazos.
+- EN: no se da cifra del Reino Unido (solo frase genérica); NICE NG28 citado como referencia general.
+
+02 Corazón, endocarditis y profilaxis antibiótica / The heart, endocarditis and antibiotic prophylaxis
+- Guía ESC 2023 (Delgado V y cols., Eur Heart J 2023;44:3948-4042): incidencia 3-10/100.000/año, mortalidad hospitalaria ≈15-20 %, S. aureus como primer microorganismo; lista de alto riesgo (incluida la asistencia ventricular y la TAVI) y postura «no sistemática / valoración individual» en riesgo intermedio; recomendación de eliminar focos dentales antes de cirugía valvular, revisiones dentales dos veces al año en alto riesgo y evitar tatuajes/piercings. Todo de memoria; comprobar la clase de recomendación exacta para el riesgo intermedio.
+- AHA 2021 (Wilson WR y cols., Circulation 2021;143:e963-78): ya no recomienda clindamicina; inclusión de trasplantados cardiacos con valvulopatía. De memoria.
+- NICE CG64 (2008, actualización 2016, «not recommended routinely») y documento SDCEP de aplicación (2018): fechas de memoria.
+- Lockhart PB y cols., Circulation 2008;117:3118-25; Dayer MJ y cols., Lancet 2015;385:1219-28; Thornhill MH y cols., J Am Coll Cardiol 2022;80:1029-41; Sollecito TP y cols., JADA 2015;146:11-6; Wilson W y cols., Circulation 2007;116:1736-54: páginas y autores de memoria. Resultados citados de forma cualitativa.
+- Tabla de procedimientos que requieren profilaxis: síntesis de AHA/ESC de memoria (p. ej., «endodoncia con instrumentación más allá del ápice» y «limpieza con sangrado» como ejemplos de manipulación periapical/gingival).
+- Umbral de tensión arterial 180/110 mmHg para posponer tratamiento programado: criterio práctico habitual, no verificado en una guía concreta.
+
+03 Anticoagulantes, antiagregantes y tratamiento dental / Anticoagulants, antiplatelets and dental treatment
+- SDCEP «Management of dental patients taking anticoagulants or antiplatelet drugs» (2015): no pude comprobar si hay edición posterior; INR en 24 h (72 h si estable), umbral INR <4, omitir/retrasar la toma de la mañana del ACOD según fármaco: de memoria.
+- Steffel J y cols., guía práctica EHRA 2021, Europace 2021;23:1612-76; Douketis JD y cols., guía ACCP, Chest 2022;162:e207-43; BRIDGE, N Engl J Med 2015;373:823-33; Valgimigli M y cols., Eur Heart J 2018;39:213-60: páginas de memoria.
+- Wahl MJ, Arch Intern Med 1998;158:1610-6: «≈1 % de embolias graves, varias mortales, al suspender la warfarina». Cifra de memoria.
+- OFRECE (Gómez-Doblas JJ y cols., Rev Esp Cardiol 2014;67:259-69): 4,4 % en ≥40 años. De memoria.
+- Cochrane Kumbargere Nagraj S y cols. 2018, CD011930 (Interventions for treating post-extraction bleeding): referencia de memoria.
+- Interacciones (metronidazol, miconazol contraindicado con warfarina, fluconazol, macrólidos, amoxicilina): de memoria, coherente con fichas técnicas no consultadas.
+- No se da el número de personas anticoaguladas en España ni en el Reino Unido por no poder verificarlo.
+
+04 Bifosfonatos, denosumab y odontología / Bisphosphonates, denosumab and dental care
+- AAOMS 2022 (Ruggiero SL y cols., J Oral Maxillofac Surg 2022;80:920-43): definición, estadios y riesgos aproximados (0,02-0,05 % con bifosfonatos orales en osteoporosis; ≈1-5 % en cáncer con zoledrónico; denosumab oncológico similar o algo mayor). Rangos de memoria y expresados de forma aproximada.
+- Extensión FREEDOM (Bone HG y cols., Lancet Diabetes Endocrinol 2017;5:513-23): ≈5,2 casos de ONM por 10.000 años-paciente. De memoria.
+- HORIZON (Black DM y cols., N Engl J Med 2007;356:1809-22) y FREEDOM (Cummings SR y cols., N Engl J Med 2009;361:756-65): reducción ≈70 % (70 % y 68 %) de fracturas vertebrales. De memoria.
+- MASCC/ISOO/ASCO 2019 (Yarom N y cols., J Clin Oncol 2019;37:2270-90): revisión dental previa y cicatrización de 2-3 semanas antes de empezar; de memoria.
+- SDCEP 2017 (MRONJ): criterios de bajo y alto riesgo (<5 años sin corticoides frente a cáncer, ≥5 años, corticoides o ONM previa): de memoria.
+- Tsourdi E y cols., J Clin Endocrinol Metab 2021;106:264-81 (rebote tras suspender denosumab) y Khan AA y cols., J Bone Miner Res 2015;30:3-23: páginas de memoria.
+- Tarjeta de información para el paciente en las fichas técnicas (EMA/AEMPS): se cita sin año ni lista exacta de medicamentos.
+- No se da prevalencia de osteoporosis en España ni en el Reino Unido por no poder verificarla.

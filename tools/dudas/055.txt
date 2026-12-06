@@ -1,0 +1,32 @@
+Lote 055 - Datos no verificados (la búsqueda web no estuvo disponible: cupo de búsquedas agotado; todo se redactó con conocimiento previo y cifras citadas con prudencia)
+
+21 ansiedad-y-fobia-dental / dental-anxiety-and-phobia
+- Silveira y cols., J Dent 2021;108:103632: prevalencia combinada de miedo dental en adultos «en torno al 15 %» (recuerdo 15,3 %); volumen y página sin comprobar.
+- Adult Dental Health Survey 2009: «alrededor del 12 %» con ansiedad extrema (MDAS >=19); editor (NHS Information Centre/HSCIC) y año de publicación (2011) sin comprobar.
+- Oosterink y cols., Eur J Oral Sci 2009;117:135-43: fobia dental «3-4 %» (recuerdo 3,7 %); sin comprobar.
+- Kvale 2004 (CDOE 32:250-64) y Wide Boman 2013 (EJOS 121:225-34): referencias bibliográficas y la afirmación de que la mayoría vuelve al dentista sin comprobar el texto.
+- Afirmación de que en España no hay encuesta nacional específica reciente sobre ansiedad dental: no comprobada.
+- Oferta pública de TCC para ansiedad dental en España «escasa»: valoración general, sin fuente.
+
+22 atencion-dental-en-residencias-y-a-domicilio / dental-care-in-care-homes-and-at-home
+- CQC «Smiling matters» 2019: descrito sin cifras (recuerdo ~73 % de planes de cuidados que no cubrían o cubrían en parte la salud oral y ~47 % sin formación); no se han puesto cifras por no poder verificarlas. Existe posiblemente un informe de seguimiento de 2023 no citado.
+- Revisión Cochrane CD012416: citada como Liu C y cols., 2018; no se comprobó si hay actualización posterior (otra ficha del proyecto la cita como Cao Y 2022: conviene unificar).
+- Guías de la British Society of Gerodontology sobre atención domiciliaria: citadas de forma genérica, sin año ni título exacto (no incluidas en Fuentes).
+- Que la ESO 2020 del Consejo General de Dentistas no incluya población institucionalizada: no comprobado.
+- Cobertura pública de la atención dental a domicilio en España según comunidades autónomas: formulación general, sin fuente concreta.
+
+23 la-boca-en-atencion-primaria / the-mouth-in-primary-care
+- USPSTF 2021 (JAMA 326:2172-8): recomendación de barniz de flúor en primaria desde la erupción del primer diente; referencia bibliográfica sin comprobar.
+- NICE NG12: criterios orales descritos de memoria (úlcera >3 semanas o bulto cervical persistente: derivación urgente por sospecha de cáncer; bulto en labio/boca o mancha roja o roja y blanca: valoración dental urgente); fecha de la última actualización sin comprobar.
+- WHO Global strategy and action plan on oral health 2023-2030: año de publicación citado como 2024; sin comprobar.
+- PrevInfad: citada sin año de la recomendación vigente.
+- Burket's Oral Medicine 13.ª ed. 2021: editores y año sin comprobar.
+
+24 deportistas-y-salud-oral / athletes-and-oral-health
+- Needleman y cols., BJSM 2013;47:1054-8: 278 atletas; caries 55 %, erosión 45 %, gingivitis 76 %, periodontitis 15 %, impacto en rendimiento 18 % (cifras de memoria, sin comprobar).
+- Gallagher y cols., CDOE 2018;46:563-8: descrito sin cifras («cifras parecidas»); deportes incluidos y paginación sin comprobar.
+- Ashley y cols., BJSM 2015;49:14-9 y Needleman y cols., BJSM 2015;49:3-6: referencias sin comprobar.
+- Knapik y cols., Sports Med 2007;37:117-44: magnitud del efecto protector no cuantificada en la ficha.
+- Lista AMA/WADA: afirmación de que los anestésicos locales con vasoconstrictor no están prohibidos y que ciertos glucocorticoides por algunas vías sí lo están en competición; comprobar la edición vigente (2026/2027).
+- Obligatoriedad del protector bucal en boxeo y «algunas competiciones» de otros deportes de contacto en España: formulación general.
+- Erosión en nadadores por pH de piscina mal regulado: basado en casos clásicos descritos, sin cita en Fuentes.

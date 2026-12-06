@@ -1,0 +1,43 @@
+Lote 056 – Datos que no pude verificar (urgencias 01-04, ES y EN)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria.
+
+Comunes a varias fichas
+- OMS, Global Oral Health Status Report 2022: «cerca de 3.500 millones de personas», «unos 2.000 millones con caries no tratada en dientes permanentes» y «más de 500 millones de niños con caries en dientes temporales». De memoria; URL who.int/publications/i/item/9789240061484 de memoria.
+- Lockhart PB y cols., guía ADA 2019 de antibióticos, JADA 2019;150(11):906-21: volumen y páginas de memoria (puede ser 906-921.e12).
+- Cope AL y cols., Cochrane 2018;9:CD010136, y Agnihotry A y cols., Cochrane 2019;5:CD004969: número de ejemplar de memoria; comprobar si existe actualización posterior.
+- Flynn TR y cols., J Oral Maxillofac Surg 2006;64(7):1093-103: páginas de memoria. La escala de gravedad por espacios (bajo/moderado/alto/extremo) se reproduce de memoria; comprobar la asignación exacta de cada espacio.
+- SDCEP: Drug Prescribing for Dentistry 3.ª ed. 2016 y Management of Acute Dental Problems 2013; no pude comprobar si hay ediciones posteriores.
+- NICE CKS Dental abscess: URL de memoria; fecha de la última revisión no comprobada.
+- Hupp, Ellis, Tucker, Contemporary Oral and Maxillofacial Surgery 7.ª ed. 2019: edición y año de memoria.
+- Bravo Pérez M y cols., Encuesta de Salud Oral en España 2020, RCOE 2020;25(4): referencia de memoria; en las fichas solo se usa de forma cualitativa (experiencia de caries casi universal en adultos, caries no tratada más frecuente en grupos desfavorecidos), sin cifras.
+- No se dan cifras de incidencia en España de infecciones odontógenas graves ni de angina de Ludwig porque no conozco registros nacionales.
+
+01 Dolor de muelas intenso: qué hacer
+- Adult Dental Health Survey 2009 (Reino Unido): 29 % de adultos con dolor oral en los 12 meses previos. Cifra de memoria.
+- Moore PA y cols., JADA 2018;149(4):256-65: conclusión (ibuprofeno + paracetamol superior a opioides) de memoria; páginas de memoria.
+- Duncan HF y cols., guía S3 de la ESE, Int Endod J 2023;56(Suppl 3): páginas no indicadas; la afirmación sobre la pulpotomía en dientes maduros con pulpitis es de memoria.
+- «La pulpotomía/pulpectomía alivia el dolor en la gran mayoría de los casos en pocas horas»: afirmación cualitativa sin cifra.
+- Cartera común del SNS (RD 1030/2006, anexo II): tratamiento de procesos agudos y extracciones; de memoria.
+- Dentífrico de 1.000-1.450 ppm de flúor en adultos: rango general de memoria.
+
+02 Flemón e hinchazón facial
+- «Los odontólogos prescriben una parte apreciable de los antibióticos extrahospitalarios» (a menudo se cita en torno al 10 %): se dejó sin cifra porque no pude verificarla.
+- URL del PRAN (resistenciaantibioticos.es): de memoria.
+- Primera elección en Europa (fenoximetilpenicilina o amoxicilina; metronidazol como alternativa o complemento), revisión del antibiótico a los 2-3 días y mayor riesgo de C. difficile con clindamicina: según SDCEP/NICE de memoria.
+- Mejoría en 24-72 h tras drenaje: afirmación clínica general sin fuente cuantitativa concreta.
+- Riesgo (muy raro) de trombosis del seno cavernoso desde dientes superiores: afirmación cualitativa.
+
+03 Infección dental con dificultad para tragar o respirar
+- «En muchas series hospitalarias de adultos el origen dental es la primera causa de infección profunda del cuello» y «en niños predomina el origen faríngeo/amigdalar»: afirmación cualitativa de memoria, sin serie concreta citada.
+- Mortalidad de la mediastinitis necrosante descendente: se dice «elevada» sin cifra (en la literatura suele citarse 10-40 %).
+- Estrera AS y cols., Surg Gynecol Obstet 1983;157(6):545-52: páginas de memoria.
+- Uso de corticoides (solo series de casos, sin ensayos sólidos) y preferencia por la intubación con fibroscopio con paciente despierto: afirmaciones cualitativas de memoria.
+
+04 Angina de Ludwig
+- Descripción por Wilhelm Friedrich von Ludwig en 1836, Stuttgart: de memoria. Cita original (Medicinisches Correspondenz-Blatt des Württembergischen Ärztlichen Vereins 1836;6:21-5): título, volumen y páginas de memoria.
+- Grodinsky M, Surgery 1939;5:678-96, y los cuatro criterios de Grodinsky: de memoria.
+- Mortalidad >50 % antes de los antibióticos y «por debajo del 10 %» en series recientes: cifras orientativas de memoria.
+- Origen dental en «la gran mayoría» de los casos de adultos, edad 20-60 años y ligero predominio masculino: de memoria, sin serie concreta.
+- «Ludwig murió de la enfermedad que describió»: se presenta como no bien documentado; no pude comprobarlo.
+- Participación de S. aureus y gramnegativos en diabéticos e inmunodeprimidos: de memoria.
+- Ejemplos de antibióticos empíricos intravenosos (penicilina con inhibidor de betalactamasas o con metronidazol): orientativo, sin pauta ni dosis; según protocolos locales.

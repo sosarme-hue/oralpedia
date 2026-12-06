@@ -1,0 +1,36 @@
+Lote 057 – Datos que no pude verificar (urgencias 05-08: avulsión, diente roto, luxación, golpes en dientes de leche)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que todas las referencias y cifras proceden de memoria y deben comprobarse con la fuente primaria. No pude comprobar si la IADT ha publicado una actualización posterior a sus guías de 2020; se citan las de 2020 como vigentes.
+
+Comunes a las cuatro fichas (ES y EN)
+- Petti S, Glendor U, Andersson L, Dent Traumatol 2018;34(2):71-86: prevalencia 15,2 % (permanentes) y 22,7 % (temporales), >1.000 millones de personas, incidencia ~2,8 por 100 personas-año. Cifras y páginas de memoria.
+- Guías IADT 2020 en Dent Traumatol 2020;36(4): Levin (309-13), Bourguignon (314-30), Fouad (331-42), Day (343-59). Páginas y listas de autores de memoria.
+- Glendor U, Dent Traumatol 2008;24(6):603-11 y Lam R, Aust Dent J 2016;61(Suppl 1):4-20: citados de forma cualitativa; referencias de memoria.
+- Andreasen JO, Andreasen FM, Andersson L, Textbook and Color Atlas of Traumatic Injuries to the Teeth, 5.ª ed., Wiley-Blackwell, 2019 (podría figurar como 2018): de memoria.
+- AAPD Reference Manual, «Management of acute dental trauma»: título del capítulo de memoria; citado como edición vigente.
+- España: se afirma que no hay cifra nacional reciente específica de traumatismos dentales; no pude comprobar si la Encuesta de Salud Oral en España 2020 incluye algún dato de traumatismo en incisivos. Reino Unido: no se da cifra (no pude verificar la de la Children's Dental Health Survey 2013).
+- URL de la IADT (https://www.iadt-dentaltrauma.org/) y existencia de la app ToothSOS: de memoria.
+
+05 Diente arrancado de un golpe (avulsión)
+- Avulsión = 0,5-16 % de los traumatismos en dientes permanentes; edad típica 7-10 años: de memoria.
+- >60 min en seco = células del ligamento no viables; férula flexible ~2 semanas; endodoncia en dientes maduros en las 2 primeras semanas; antibiótico sistémico «contemplado con evidencia limitada»; calendario de revisiones (2 sem, 4 sem, 3 m, 6 m, 1 a, anual ≥5 a): según Fouad 2020, de memoria.
+- Enjuague de la raíz «10 segundos como máximo» y orden de preferencia de medios (leche, HBSS, suero, saliva; agua desaconsejada): de memoria, coherente con la IADT.
+- Andreasen JO, Borum MK, Jacobsen HL, Andreasen FM, Endod Dent Traumatol 1995;11(2):76-89 (parte 4 de la serie de 400 incisivos): referencia de memoria.
+- Nguyen QV y cols., Eur J Orthod 1999;21(5):503-15: «resalte >3 mm ≈ doble de riesgo»; cifra aproximada de memoria.
+
+06 Diente roto por un golpe
+- Cvek M, J Endod 1978;4(8):232-7: éxito de ~96 % de la pulpotomía parcial; cifra y páginas de memoria.
+- Férula 4 semanas en fractura radicular (hasta ~4 meses si es cervical) y calendarios de revisión por tipo de fractura: según Bourguignon 2020, de memoria.
+- Conservar el fragmento en agua o suero: recomendación IADT, de memoria.
+
+07 Diente desplazado o hundido (luxación)
+- Andreasen FM, Pedersen BV, Endod Dent Traumatol 1985;1(6):207-20: necrosis pulpar 3 % (concusión), 6 % (subluxación), 26 % (extrusión), 58 % (luxación lateral), 85 % (intrusión) en «casi 400» dientes. Cifras, tamaño de la serie y páginas de memoria; comprobar.
+- Tabla de manejo de la intrusión (inmaduro: esperar, ortodoncia si no se mueve en ~4 semanas; maduro <3 mm esperar ~8 semanas; 3-7 mm quirúrgica u ortodóncica; >7 mm quirúrgica), férulas (extrusión 2 semanas, lateral e intrusión 4 semanas) y endodoncia en 2-3 semanas tras intrusión de diente maduro: según Bourguignon 2020, de memoria.
+- «La IADT no considera el cambio de color aislado motivo suficiente para endodoncia»: de memoria.
+
+08 Golpes en los dientes de leche
+- Pico de 1-3 años; luxaciones como lesión más frecuente: de memoria (Glendor 2008).
+- Manejo según Day 2020 (extrusión >3 mm → extracción; intrusión → reerupción espontánea en la mayoría; fractura radicular con fragmento desplazado → extraer solo el coronal; clorhexidina con bastoncillo una semana; revisiones 1 semana, 6-8 semanas, 1 año y hasta la erupción del permanente): de memoria.
+- Mayor riesgo de secuelas en el permanente si el golpe ocurre antes de los 3 años y tras intrusión o avulsión: cualitativo, de memoria.
+- «En general no se pierde espacio relevante tras perder un incisivo de leche»: afirmación cualitativa habitual en odontopediatría, no verificada con fuente concreta.
+- NICE CG89 (maltrato) y NICE NG232 (traumatismo craneal, 2023): códigos y año de memoria.
+- McDonald and Avery's Dentistry for the Child and Adolescent, 11.ª ed., Elsevier, 2022 (ed. Dean JA): de memoria.

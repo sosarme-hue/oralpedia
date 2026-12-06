@@ -1,0 +1,50 @@
+Lote 054 – Datos que no pude verificar (boca-y-salud-general 17-20)
+Búsquedas web: 0 efectivas. El cupo compartido de búsquedas estaba agotado desde el primer intento, así que las cifras y referencias proceden de memoria (o de fichas hermanas ya publicadas en Oralpedia) y deben comprobarse con la fuente primaria.
+
+17 Drogas y salud oral (ES y EN)
+- UNODC World Drug Report 2024: 292 millones de consumidores en 2022, +20 % en una década, 228 millones de cannabis. De memoria.
+- EDADES 2024: solo se usa de forma cualitativa (cannabis la ilegal más consumida, cocaína la segunda); no se dan porcentajes porque no pude comprobarlos.
+- Baghaie H y cols., Addiction 2017;112:765-79: volumen y páginas de memoria.
+- Shetty V y cols., JADA 2015;146:875-85: 571 consumidores, 96 % caries, 58 % caries sin tratar, 31 % con 6 o más dientes perdidos. Cifras y páginas de memoria.
+- Shariff JA y cols., J Periodontol 2017;88:273-80: de memoria.
+- FDA Drug Safety Communication sobre buprenorfina bucal/sublingual y problemas dentales: enero de 2022, de memoria.
+- Trimarchi M, Bertazzoni G, Bussi M, Rhinology 2014;52:104-11: referencia completa de memoria (comprobar autores, año y páginas).
+- Scully C, Medical Problems in Dentistry, 7.ª ed. 2014: edición y año de memoria.
+- Recomendación de posponer al menos 24 h el tratamiento con vasoconstrictor tras consumir cocaína/anfetaminas: consenso de textos, sin guía concreta verificada.
+- EN: Crime Survey for England and Wales (cannabis y cocaína en polvo como drogas ilegales más consumidas) citado de forma genérica, sin cifras.
+
+18 Infecciones de transmisión sexual en la boca (ES y EN)
+- OMS: >1 millón de ITS curables al día; ~8 millones de nuevos casos de sífilis en adultos en 2022 (informe de progreso 2024; título exacto del informe de memoria); VHS-1 en ~64 % (3.800 millones) de menores de 50 años. De memoria.
+- ECDC 2023: >41.000 casos de sífilis y casi 97.000 de gonorrea en UE/EEE; fecha de publicación de los informes (2025) de memoria.
+- España (RENAVE/ISCIII): solo aumento cualitativo, sin cifras; no pude comprobar el último informe anual.
+- UKHSA (EN): «niveles más altos en décadas» de gonorrea y sífilis, cualitativo.
+- Gillison ML y cols., JAMA 2012;307:693-703: 6,9 % VPH oral, VPH16 1 %. De memoria.
+- Chow EPF y cols. (OMEGA), Lancet Infect Dis 2021;21:647-56: páginas de memoria.
+- Leuci S y cols., Oral Dis 2013;19:738-46: referencia de memoria, comprobar.
+- Neville, Oral and Maxillofacial Pathology 5.ª ed. 2023: edición y año de memoria.
+- «>90 % de gonorrea faríngea asintomática en algunas series»: dato habitual en la literatura, sin referencia concreta.
+- Emergencias de salud pública de mpox (2022 y 2024): de memoria.
+- Tratamientos (penicilina benzatina, ceftriaxona, doxiciclina) según CDC 2021; no comprobé el documento de consenso español vigente ni la guía BASHH/IUSTI más reciente.
+- Vacuna VPH en España a niños y niñas a los 12 años; en el Reino Unido, a 12-13 años y HSH hasta 45 años: de memoria.
+
+19 Odontogeriatría (ES y EN)
+- OMS GOHSR 2022: edentulismo ~7 % adultos y ~23 % ≥60 años (coincide con la ficha de pérdida de dientes).
+- INE 2024: «una de cada cinco personas tiene 65 años o más», cifra aproximada de memoria.
+- Encuesta de Salud Oral en España 2020: solo cualitativa (sin porcentajes de edentulismo en 65-74 años porque no pude verificarlos).
+- Adult Dental Health Survey 2009: 6 % edéntulos en 2009 frente a 37 % en 1968. De memoria.
+- Japón, campaña 8020: más de la mitad de los de 80 años con 20 dientes en la encuesta de 2016 (51,2 %), de memoria.
+- Tonetti MS y cols., J Clin Periodontol 2017;44 Suppl 18:S135-44; Müller F y cols., Int Dent J 2017;67 Suppl 2:7-13; Peres MA y cols., Lancet 2019;394:249-60; Kossioni AE y cols., J Am Geriatr Soc 2018;66:609-13: páginas y autores de memoria.
+- OMS, Global strategy and action plan on oral health 2023-2030: año de publicación (2024) de memoria.
+- NICE NG48 (2016), oral health for adults in care homes (EN): de memoria.
+- Fragilidad oral: descrita de forma cualitativa, sin cifras.
+
+20 Discapacidad y atención dental adaptada (ES y EN)
+- OMS, Global report on health equity for persons with disabilities 2022: 1.300 millones, 16 %. De memoria.
+- INE EDAD 2020 (publicada en 2022): 4,38 millones en hogares, 94,9 por 1.000. De memoria.
+- Anders PL, Davis EL, Spec Care Dentist 2010;30:110-7: conclusiones y páginas de memoria.
+- Morgan JP y cols., JADA 2012;143:838-46: «alrededor del 80 % con enfermedad periodontal», cifra de memoria.
+- Dougall A, Fiske J, Br Dent J 2008;204:605-16: páginas de memoria.
+- Orden SND/606/2024 y SND/454/2025: tomadas de la ficha hermana de cartera de servicios (no reverificadas).
+- Ley 8/2021, de 2 de junio (BOE 3 de junio de 2021): de memoria.
+- SEOENE como sociedad española de pacientes con necesidades especiales: de memoria; no se enlaza.
+- Reino Unido: special care dentistry como especialidad reconocida, Family Resources Survey «alrededor de una cuarta parte con discapacidad», chequeo anual de discapacidad del aprendizaje: de memoria.
