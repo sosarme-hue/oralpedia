@@ -248,7 +248,7 @@ def home(lang, g, allsec):
             f'<button type="button" data-a11y="fs-" aria-label="{L("Reducir el texto", "Smaller text")}">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+" aria-label="{L("Aumentar el texto", "Larger text")}">A+</button>'
             f'<button type="button" data-a11y="hc" aria-pressed="false">{L("Alto contraste", "High contrast")}</button></div>'
             f'<p class="onote">{L("Información para comprender y decidir con tu profesional. No diagnostica ni sustituye una exploración dental.", "Information to support understanding and shared decisions. It does not diagnose and does not replace a dental examination.")}</p></div>'
-            f'{fig}</div><div class="ostats">{stats_h}</div></div></div>')
+            f'{fig}</div></div></div>')
 
     # ----- aviso: hay situaciones que no pueden esperar -----
     band = (f'<div class="oband" id="urgente"><div class="wrap"><b>{L("Hay situaciones que no pueden esperar.", "Some situations cannot wait.")}</b><div>'
@@ -540,7 +540,7 @@ def home(lang, g, allsec):
                  f'<p><a href="{P0}/">{L("Quién está detrás →", "About →")}</a> · <a href="{P2}/">{L("Fuentes →", "Sources →")}</a></p></div>'
                  f'<a class="obtn" href="{P1}/">{L("Ver el enfoque editorial", "Read the editorial approach")}</a></aside></div></section>')
 
-    body = ('<div class="och">' + hero + band + clinical + sintomas + higiene + mapa + mapa_js + aprender + bl + odonto + odonto_js + general + etapas + decisiones
+    body = ('<div class="och">' + hero + clinical + sintomas + higiene + mapa + mapa_js + aprender + bl + odonto + odonto_js + general + etapas + decisiones
             + estudiar + nov + faq + red + editorial + '</div>')
     title = L("Oralpedia · Conocer la boca. Cuidar la salud: odontología y salud oral", "Oralpedia · Understand the mouth. Care for your health: dentistry and oral health")
     desc = L("Conocer la boca. Cuidar la salud. Enciclopedia de odontología y salud oral en español y en inglés: higiene bucodental, síntomas, enfermedades de dientes, encías y mucosa, la boca y la salud general, urgencias dentales, pruebas, tratamientos y fármacos, con fuentes científicas actuales.",
