@@ -1,6 +1,6 @@
 ---
 title: Alineadores transparentes
-desc: Los alineadores son férulas de plástico transparente que mueven los dientes poco a poco. Para qué casos sirven, cómo es el tratamiento, qué dicen los estudios frente a los brackets, cuántas horas hay que llevarlos, riesgos, precio-mantenimiento y por qué no conviene la ortodoncia sin control presencial.
+desc: Los alineadores (como Invisalign y otras marcas) son férulas de plástico transparente que mueven los dientes poco a poco. Para qué casos sirven, cómo es el tratamiento, qué dicen los estudios frente a los brackets, cuántas horas hay que llevarlos, riesgos, precio-mantenimiento y por qué no conviene la ortodoncia sin control presencial.
 img: tratam-alineadores-transparentes
 img_alt: Mano sosteniendo un alineador dental transparente delante de una sonrisa
 img_pie: Los alineadores transparentes son discretos y removibles, pero solo funcionan si se llevan casi todo el día.
@@ -10,7 +10,7 @@ rel: tratamientos/ortodoncia-con-brackets, tratamientos/ortodoncia-por-internet-
 ---
 **En resumen**
 
-- **Qué es:** Un tratamiento de ortodoncia con una **serie de férulas de plástico transparente** hechas a medida, que se cambian cada una o dos semanas; cada una desplaza ligeramente los dientes hacia la posición planificada en el ordenador.
+- **Qué es:** Un tratamiento de ortodoncia con una **serie de férulas de plástico transparente** hechas a medida (popularmente conocidas por marcas como **Invisalign**), que se cambian cada una o dos semanas; cada una desplaza ligeramente los dientes hacia la posición planificada en el ordenador.
 - **Para qué se usa:** Sobre todo para **apiñamientos y espacios leves o moderados**, recidivas tras una ortodoncia previa y algunos problemas de mordida en adultos y adolescentes. En casos complejos se combinan con otros recursos o se prefieren los brackets.
 - **Beneficios y riesgos:** Son **discretos**, se quitan para comer y cepillarse, y en los estudios se asocian a **mejor salud de las encías** que los brackets durante el tratamiento. Pero dependen de la **colaboración**: hay que llevarlos **unas 20-22 horas al día**. Los movimientos complejos son menos predecibles, y es frecuente necesitar series adicionales de «refinamiento».
 - **Alternativas:** [Ortodoncia con brackets](../ortodoncia-con-brackets/), tratamientos restauradores para pequeñas alteraciones, o no tratar.

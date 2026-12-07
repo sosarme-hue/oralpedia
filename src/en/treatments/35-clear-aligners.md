@@ -1,6 +1,6 @@
 ---
 title: Clear aligners
-desc: Clear aligners are transparent plastic trays that move teeth step by step. Which cases they suit, what treatment involves, what studies show compared with braces, how many hours a day to wear them, risks, cost and upkeep, and why orthodontics without in-person supervision is unwise.
+desc: Clear aligners (such as Invisalign and other brands) are transparent plastic trays that move teeth step by step. Which cases they suit, what treatment involves, what studies show compared with braces, how many hours a day to wear them, risks, cost and upkeep, and why orthodontics without in-person supervision is unwise.
 img: tratam-alineadores-transparentes
 img_alt: Hand holding a clear dental aligner in front of a smile
 img_pie: Clear aligners are discreet and removable, but they only work if worn for most of the day.
@@ -10,7 +10,7 @@ rel: tratamientos/ortodoncia-con-brackets, tratamientos/ortodoncia-por-internet-
 ---
 **In brief**
 
-- **What it is:** Orthodontic treatment with a **series of custom-made clear plastic trays**, changed every one or two weeks; each one moves the teeth slightly towards the position planned on the computer.
+- **What it is:** Orthodontic treatment with a **series of custom-made clear plastic trays** (popularly known by brand names such as **Invisalign**), changed every one or two weeks; each one moves the teeth slightly towards the position planned on the computer.
 - **What it is used for:** Mainly **mild to moderate crowding and spacing**, relapse after previous orthodontics and some bite problems in adults and teenagers. In complex cases they are combined with other techniques, or braces are preferred.
 - **Benefits and risks:** They are **discreet**, come out for eating and brushing, and in studies are associated with **better gum health** than braces during treatment. But they depend on **cooperation**: they must be worn **about 20-22 hours a day**. Complex movements are less predictable, and additional "refinement" series are often needed.
 - **Alternatives:** [Fixed braces](../ortodoncia-con-brackets/), restorative treatment for small irregularities, or no treatment.
