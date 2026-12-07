@@ -74,7 +74,7 @@ Recuerda primero que **muchas situaciones no necesitan antibiótico**: el dolor 
 | Urticaria, angioedema o anafilaxia | **Azitromicina** o **claritromicina**; **clindamicina** como último recurso | ADA (2019); en el Reino Unido, SDCEP y FGDP prefieren macrólido o metronidazol |
 | Infección con predominio de anaerobios ([pericoronaritis](../../enfermedades/pericoronaritis/), enfermedad periodontal necrosante) | **Metronidazol** | No cubre bien los estreptococos: a veces se combina |
 | Reacción grave tardía (Stevens-Johnson, DRESS) | Evitar **todos** los betalactámicos y consultar con Alergología | Riesgo vital |
-| Profilaxis de endocarditis en alto riesgo | Azitromicina, claritromicina o doxiciclina; cefalexina si la reacción no fue grave | La AHA (2021) **retiró la clindamicina** por su riesgo; ver [profilaxis antibiótica](../profilaxis-antibiotica-en-odontologia/) |
+| Profilaxis de endocarditis en alto riesgo | Azitromicina, claritromicina o doxiciclina; cefalexina si la reacción no fue grave | La AHA (2021), la ESC (2023) y el SDCEP (2026) **ya no recomiendan la clindamicina**; el SDCEP británico admite solo claritromicina o azitromicina; ver [profilaxis antibiótica](../profilaxis-antibiotica-en-odontologia/) |
 
 La dosis y la duración las fija el profesional según la ficha técnica.
 
@@ -127,16 +127,17 @@ En España, la **Sociedad Española de Alergología e Inmunología Clínica (SEA
 
 ## Fuentes
 
-1. Shenoy ES, Macy E, Rowe T, Blumenthal KG. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199.
-2. Blumenthal KG, Lu N, Zhang Y, et al. Risk of meticillin resistant *Staphylococcus aureus* and *Clostridium difficile* in patients with a documented penicillin allergy: population based matched cohort study. *BMJ*. 2018;361:k2400.
-3. Trubiano JA, Vogrin S, Chua KYL, et al. Development and validation of a penicillin allergy clinical decision rule (PEN-FAST). *JAMA Intern Med*. 2020;180(5):745-752.
-4. Copaescu AM, Vogrin S, James F, et al. Efficacy of a clinical decision rule to enable direct oral challenge in patients with low-risk penicillin allergy: the PALACE randomized clinical trial. *JAMA Intern Med*. 2023;183(9):944-952.
-5. Khan DA, Banerji A, Blumenthal KG, et al. Drug allergy: a 2022 practice parameter update. *J Allergy Clin Immunol*. 2022;150(6):1333-1393.
-6. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.
-7. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978.
-8. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388.
-9. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961.
+1. Shenoy ES, Macy E, Rowe T, Blumenthal KG. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+and+management+of+penicillin+allergy%3A+a+review+Shenoy+2019)
+2. Blumenthal KG, Lu N, Zhang Y, et al. Risk of meticillin resistant *Staphylococcus aureus* and *Clostridium difficile* in patients with a documented penicillin allergy: population based matched cohort study. *BMJ*. 2018;361:k2400. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+of+meticillin+resistant+Staphylococcus+aureus+and+Clostridium+difficile+in+patients+with+a+documented+penicillin+allergy%3A+population+based+matched+cohort+study+Blumenthal+2018)
+3. Trubiano JA, Vogrin S, Chua KYL, et al. Development and validation of a penicillin allergy clinical decision rule (PEN-FAST). *JAMA Intern Med*. 2020;180(5):745-752. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Development+and+validation+of+a+penicillin+allergy+clinical+decision+rule+%28PEN-FAST%29+Trubiano+2020)
+4. Copaescu AM, Vogrin S, James F, et al. Efficacy of a clinical decision rule to enable direct oral challenge in patients with low-risk penicillin allergy: the PALACE randomized clinical trial. *JAMA Intern Med*. 2023;183(9):944-952. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+a+clinical+decision+rule+to+enable+direct+oral+challenge+in+patients+with+low-risk+penicillin+allergy%3A+the+PALACE+randomized+clinical+trial+Copaescu+2023)
+5. Khan DA, Banerji A, Blumenthal KG, et al. Drug allergy: a 2022 practice parameter update. *J Allergy Clin Immunol*. 2022;150(6):1333-1393. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Drug+allergy%3A+a+2022+practice+parameter+update+Khan+2022)
+6. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+7. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+8. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+and+nature+of+adverse+reactions+to+antibiotics+used+as+endocarditis+prophylaxis+Thornhill+2015)
+9. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Community-associated+Clostridium+difficile+infection+and+antibiotics%3A+a+meta-analysis+Deshpande+2013)
 10. NICE. [Drug allergy: diagnosis and management (CG183)](https://www.nice.org.uk/guidance/cg183).
 11. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/).
+12. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2.ª ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 de marzo de 2026 (herramientas de apoyo, junio de 2026; ajustes, agosto de 2026). Sustituye a la 1.ª edición de 2018.
 
 *Fuentes revisadas en diciembre de 2026.*

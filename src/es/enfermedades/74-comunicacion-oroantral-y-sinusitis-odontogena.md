@@ -175,14 +175,14 @@ La mayoría de las comunicaciones cerradas a tiempo **curan sin secuelas** en 2-
 
 ## Fuentes
 
-1. Craig JR, Poetker DM, Aksoy U, et al. Diagnosing odontogenic sinusitis: an international multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2021;11(8):1235-48.
+1. Craig JR, Poetker DM, Aksoy U, et al. Diagnosing odontogenic sinusitis: an international multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. 2021;11(8):1235-48. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosing+odontogenic+sinusitis%3A+an+international+multidisciplinary+consensus+statement+Craig+2021)
 2. Craig JR, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. (Consenso de tratamiento del mismo grupo internacional.)
-3. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464.
-4. Cochrane Oral Health. Interventions for treating oro-antral communications and fistulae due to dental procedures. *Cochrane Database Syst Rev*. 2018 (CD011784).
-5. Parvini P, Obreja K, Sader R, et al. Surgical options in oroantral fistula management: a narrative review. *Int J Implant Dent*. 2018;4:40.
-6. Visscher SH, van Minnen B, Bos RR. Closure of oroantral communications: a review of the literature. *J Oral Maxillofac Surg*. 2010;68:1384-91.
-7. Egyedi P. Utilization of the buccal fat pad for closure of oro-antral and/or oro-nasal communications. *J Maxillofac Surg*. 1977;5:241-4.
-8. Little RE, Long CM, Loehrl TA, Poetker DM. Odontogenic sinusitis: a review of the current literature. *Laryngoscope Investig Otolaryngol*. 2018;3:110-4.
+3. Fokkens WJ, Lund VJ, Hopkins C, et al. European Position Paper on Rhinosinusitis and Nasal Polyps 2020 (EPOS 2020). *Rhinology*. 2020;58(Suppl S29):1-464. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Position+Paper+on+Rhinosinusitis+and+Nasal+Polyps+2020+%28EPOS+2020%29+Fokkens+2020)
+4. Cochrane Oral Health. Interventions for treating oro-antral communications and fistulae due to dental procedures. *Cochrane Database Syst Rev*. 2018 (CD011784). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+oro-antral+communications+and+fistulae+due+to+dental+procedures+Cochrane+2018)
+5. Parvini P, Obreja K, Sader R, et al. Surgical options in oroantral fistula management: a narrative review. *Int J Implant Dent*. 2018;4:40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+options+in+oroantral+fistula+management%3A+a+narrative+review+Parvini+2018)
+6. Visscher SH, van Minnen B, Bos RR. Closure of oroantral communications: a review of the literature. *J Oral Maxillofac Surg*. 2010;68:1384-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Closure+of+oroantral+communications%3A+a+review+of+the+literature+Visscher+2010)
+7. Egyedi P. Utilization of the buccal fat pad for closure of oro-antral and/or oro-nasal communications. *J Maxillofac Surg*. 1977;5:241-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Utilization+of+the+buccal+fat+pad+for+closure+of+oro-antral+and%2For+oro-nasal+communications+Egyedi+1977)
+8. Little RE, Long CM, Loehrl TA, Poetker DM. Odontogenic sinusitis: a review of the current literature. *Laryngoscope Investig Otolaryngol*. 2018;3:110-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Odontogenic+sinusitis%3A+a+review+of+the+current+literature+Little+2018)
 9. Sociedad Española de Cirugía Bucal (SECIB). [Web oficial](https://www.secibonline.com/).
 10. NHS. [Sinusitis](https://www.nhs.uk/conditions/sinusitis-sinus-infection/).
 

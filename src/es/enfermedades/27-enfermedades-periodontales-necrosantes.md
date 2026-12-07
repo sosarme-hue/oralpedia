@@ -14,7 +14,7 @@ rel: enfermedades/gingivitis, enfermedades/periodontitis, enfermedades/manifesta
 - **Cuánto afecta:** Es **poco frecuente** en los países de ingresos altos (claramente por debajo del 1 % de la población en los estudios disponibles), más habitual en adultos jóvenes fumadores, en personas con VIH sin tratamiento y en niños desnutridos de países pobres. En su forma extrema, el **noma**, la OMS lo reconoció como **enfermedad tropical desatendida** en diciembre de 2023; se estiman unos 140.000 casos al año (cifra antigua, de 1998) con una mortalidad cercana al 90 % sin tratamiento.
 - **Síntomas o cómo se detecta:** **Dolor intenso** de encías de comienzo brusco, **papilas** entre los dientes **destruidas en forma de cráter** y cubiertas por una capa grisácea, **sangrado** al mínimo roce y **mal aliento** muy marcado; a veces fiebre, ganglios y malestar.
 - **Tratamiento y seguimiento:** Limpieza suave por el dentista, colutorios antisépticos, analgésicos y, si hay afectación general, un antibiótico como el **metronidazol**. Después, tratar la gingivitis o periodontitis de base, corregir los factores de riesgo y, si no hay causa clara, **descartar VIH y otras enfermedades**.
-- **Cuándo consultar o ir a urgencias:** Al dentista en 24 horas si las encías duelen mucho, sangran y huelen mal. A urgencias el mismo día si hay **fiebre alta** y mal estado general, la lesión se extiende a la mejilla, el labio o el paladar, o hay hinchazón en la cara o el cuello.
+- **Cuándo consultar o ir a urgencias:** Al dentista en 24 horas si las encías duelen mucho, sangran y huelen mal. A urgencias de inmediato si hay **fiebre alta** y mal estado general, la lesión se extiende a la mejilla, el labio o el paladar, o hay hinchazón en la cara o el cuello.
 
 ## Qué es
 
@@ -159,7 +159,7 @@ El **higienista dental** enseña una higiene suave y eficaz durante la recuperac
 
 ## Señales de alarma
 
-**Acude a urgencias**: el **mismo día** si las encías necrosadas se acompañan de **fiebre alta** y mal estado general, si la lesión **se extiende a la mejilla, el labio o el paladar**, si hay **hinchazón de la cara o el cuello**, **dificultad para tragar o abrir la boca**, o si aparecen **hematomas, puntos rojos en la piel o sangrados** en otras partes del cuerpo. Llama al **112** si hay dificultad para respirar o mucho decaimiento.
+**Acude a urgencias** de inmediato si las encías necrosadas se acompañan de **fiebre alta** y mal estado general, si la lesión **se extiende a la mejilla, el labio o el paladar**, si hay **hinchazón de la cara o el cuello**, **dificultad para tragar o abrir la boca**, o si aparecen **hematomas, puntos rojos en la piel o sangrados** en otras partes del cuerpo. Llama al **112** si hay dificultad para respirar o mucho decaimiento.
 
 ## Mitos y realidades
 
@@ -180,13 +180,13 @@ El **higienista dental** enseña una higiene suave y eficaz durante la recuperac
 
 ## Fuentes
 
-1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94.
-2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177.
-3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8.
+1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+Herrera+2014)
+3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+classification+scheme+for+periodontal+and+peri-implant+diseases+and+conditions%3A+introduction+and+key+changes+from+the+1999+classification+Caton+2018)
 5. World Health Organization. [WHO officially recognizes noma as a neglected tropical disease](https://www.who.int/news/item/15-12-2023-who-officially-recognizes-noma-as-a-neglected-tropical-disease). 15 de diciembre de 2023.
 6. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
+7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
 8. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Hoboken: Wiley Blackwell; 2021.
 9. Glick M, ed. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley Blackwell; 2021.
 10. Sociedad Española de Periodoncia (SEPA). [Información para pacientes](https://sepa.es/).

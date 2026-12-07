@@ -14,7 +14,7 @@ rel: enfermedades/calculos-salivales, sintomas/hinchazon-de-la-cara-o-del-cuello
 - **How common it is:** In Spain, surveillance by the National Centre for Epidemiology recorded **2,132 mumps cases in 2022** (4.5 per 100,000 people), far below the peak of **13,944 cases in 2013**; it mainly affects teenagers and young adults, including vaccinated ones. Acute bacterial parotitis is rarer and typical of **dehydrated older people** or those recovering from surgery.
 - **Symptoms or how it is found:** Painful swelling in front of the ear or under the jaw that blurs the angle of the jaw; pain on chewing; fever; in bacterial forms, **pus** from the duct opening. Diagnosis is by examination and, if needed, ultrasound, viral PCR or pus culture.
 - **Treatment and follow-up:** Fluids, pain relief, saliva stimulation and massage; **antibiotics only** for bacterial forms; drainage if there is an abscess. Treat the cause (stone, stricture, Sjögren disease). Mumps is prevented with **two doses of MMR vaccine**.
-- **When to get help:** See your GP or dentist if a gland stays swollen for more than 2-3 days or keeps recurring. Go to A&E the same day if there is **high fever with feeling very unwell**, **pus**, swelling spreading to the neck, **difficulty swallowing, breathing or opening the mouth**, severe testicular pain, headache with neck stiffness, or vomiting.
+- **When to get help:** See your GP or dentist if a gland stays swollen for more than 2-3 days or keeps recurring. Go to A&E immediately if there is **high fever with feeling very unwell**, **pus**, swelling spreading to the neck, **difficulty swallowing, breathing or opening the mouth**, severe testicular pain, headache with neck stiffness, or vomiting.
 
 ## What it is
 
@@ -176,13 +176,13 @@ Most mumps cases and many mild sialadenitis cases are diagnosed and managed in p
 
 1. National Centre for Epidemiology, ISCIII. [Epidemiological report on mumps in Spain, 2005-2023](https://cne.isciii.es/documents/d/cne/informe_parotiditis_espana_2005-2023). December 2024 (in Spanish).
 2. National Centre for Epidemiology, ISCIII. [Mumps: cases and incidence in Spain, 2005-2022](https://cne.isciii.es/documents/d/cne/tabla_parotiditis_2005_2022-pdf). September 2023 (in Spanish).
-3. Spanish Ministry of Health. Common vaccination and immunisation schedule throughout life. Interterritorial Council of the National Health System (current edition).
-4. Centers for Disease Control and Prevention. [Mumps: clinical overview and vaccine effectiveness](https://www.cdc.gov/mumps/). Accessed December 2026.
-5. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8.
-6. Brook I. Acute bacterial suppurative parotitis: microbiology and management. *J Craniofac Surg*. 2003;14(1):37-40.
-7. Garavello W, et al. Juvenile recurrent parotitis: a systematic review of treatment studies. *Int J Pediatr Otorhinolaryngol*. 2018;112:151-7.
-8. Wallace ZS, et al. The 2019 American College of Rheumatology/European League Against Rheumatism classification criteria for IgG4-related disease. *Ann Rheum Dis*. 2020;79(1):77-87.
-9. Hviid A, Rubin S, Mühlemann K. Mumps. *Lancet*. 2008;371(9616):932-44.
-10. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92.
+3. Spanish Ministry of Health. Common vaccination and immunisation schedule throughout life. Interterritorial Council of the National Health System (current edition). [Document](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/home.htm)
+4. Centers for Disease Control and Prevention. [Mumps: clinical overview and vaccine effectiveness](https://www.cdc.gov/mumps/hcp/clinical-overview/index.html). Accessed December 2026.
+5. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+disorders+Wilson+2014)
+6. Brook I. Acute bacterial suppurative parotitis: microbiology and management. *J Craniofac Surg*. 2003;14(1):37-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+bacterial+suppurative+parotitis%3A+microbiology+and+management+Brook+2003)
+7. Garavello W, et al. Juvenile recurrent parotitis: a systematic review of treatment studies. *Int J Pediatr Otorhinolaryngol*. 2018;112:151-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Juvenile+recurrent+parotitis%3A+a+systematic+review+of+treatment+studies+Garavello+2018)
+8. Wallace ZS, et al. The 2019 American College of Rheumatology/European League Against Rheumatism classification criteria for IgG4-related disease. *Ann Rheum Dis*. 2020;79(1):77-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+2019+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+IgG4-related+disease+Wallace+2020)
+9. Hviid A, Rubin S, Mühlemann K. Mumps. *Lancet*. 2008;371(9616):932-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mumps+Hviid+2008)
+10. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Algorithms+for+treatment+of+salivary+gland+obstructions+Koch+2009)
 
 *Sources reviewed in December 2026.*

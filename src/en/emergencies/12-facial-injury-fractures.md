@@ -198,15 +198,15 @@ Most facial fractures **heal in 6-8 weeks** and, with proper treatment, function
 
 ## Sources
 
-1. Boffano P, et al. European Maxillofacial Trauma (EURMAX) project: a multicentre and prospective study. *J Craniomaxillofac Surg*. 2015;43:62-70.
-2. Lalloo R, et al. Epidemiology of facial fractures: incidence, prevalence and years lived with disability estimates from the Global Burden of Disease 2017 study. *Inj Prev*. 2020;26(Suppl 1):i27-35.
-3. Eckelt U, et al. Open versus closed treatment of fractures of the mandibular condylar process: a prospective randomized multi-centre study. *J Craniomaxillofac Surg*. 2006;34:306-14.
-4. Andreasen JO, Jensen SS, Schwartz O, Hillerup Y. A systematic review of prophylactic antibiotics in the surgical treatment of maxillofacial fractures. *J Oral Maxillofac Surg*. 2006;64:1664-8.
+1. Boffano P, et al. European Maxillofacial Trauma (EURMAX) project: a multicentre and prospective study. *J Craniomaxillofac Surg*. 2015;43:62-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Maxillofacial+Trauma+%28EURMAX%29+project%3A+a+multicentre+and+prospective+study+Boffano+2015)
+2. Lalloo R, et al. Epidemiology of facial fractures: incidence, prevalence and years lived with disability estimates from the Global Burden of Disease 2017 study. *Inj Prev*. 2020;26(Suppl 1):i27-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+facial+fractures%3A+incidence%2C+prevalence+and+years+lived+with+disability+estimates+from+the+Global+Burden+of+Disease+2017+study+Lalloo+2020)
+3. Eckelt U, et al. Open versus closed treatment of fractures of the mandibular condylar process: a prospective randomized multi-centre study. *J Craniomaxillofac Surg*. 2006;34:306-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Open+versus+closed+treatment+of+fractures+of+the+mandibular+condylar+process%3A+a+prospective+randomized+multi-centre+study+Eckelt+2006)
+4. Andreasen JO, Jensen SS, Schwartz O, Hillerup Y. A systematic review of prophylactic antibiotics in the surgical treatment of maxillofacial fractures. *J Oral Maxillofac Surg*. 2006;64:1664-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+prophylactic+antibiotics+in+the+surgical+treatment+of+maxillofacial+fractures+Andreasen+2006)
 5. National Institute for Health and Care Excellence (NICE). [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.
 6. National Institute for Health and Care Excellence (NICE). [Spinal injury: assessment and initial management (NG41)](https://www.nice.org.uk/guidance/ng41). 2016.
 7. American College of Surgeons. *Advanced Trauma Life Support (ATLS) Student Course Manual*. 11th ed. Chicago: ACS; 2025.
 8. AO Foundation. [AO Surgery Reference: CMF trauma](https://surgeryreference.aofoundation.org/).
-9. Bourguignon C, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
+9. Bourguignon C, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
 10. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Elsevier; 2019.
 11. NHS. [Broken or dislocated jaw](https://www.nhs.uk/conditions/broken-or-dislocated-jaw/).
 

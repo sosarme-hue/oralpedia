@@ -14,7 +14,7 @@ rel: boca-y-salud-general/discapacidad-y-atencion-dental-adaptada, tratamientos/
 - **Cuánto afecta:** UNICEF (2021) estima que hay casi **240 millones de niños con discapacidad** en el mundo, aproximadamente **uno de cada diez**. Muchos tienen peor salud oral y más necesidades sin tratar que sus compañeros, sobre todo por las barreras de acceso.
 - **Síntomas o cómo se detecta:** Igual que en cualquier niño (manchas, agujeros, encías que sangran, mal aliento), pero a menudo **sin queja verbal**: el dolor puede manifestarse como irritabilidad, rechazo de la comida, autolesiones, alteraciones del sueño o cambios de conducta.
 - **Tratamiento y seguimiento:** Prevención intensiva (flúor, selladores, dieta, ayuda en el cepillado), visitas tempranas y frecuentes, consulta adaptada con técnicas de manejo de conducta y, cuando hace falta, sedación o anestesia general. Coordinación entre familia, pediatría, dentista y cuidadores.
-- **Cuándo consultar o ir a urgencias:** Primera visita al dentista con el primer diente o al año; consulta pronto ante cualquier cambio de conducta que pueda ser dolor; a urgencias **el mismo día** si hay hinchazón de la cara o del cuello, fiebre, dificultad para tragar o respirar, o un golpe con diente arrancado o desplazado.
+- **Cuándo consultar o ir a urgencias:** Primera visita al dentista con el primer diente o al año; consulta pronto ante cualquier cambio de conducta que pueda ser dolor; a urgencias **de inmediato** si hay hinchazón de la cara o del cuello, fiebre, dificultad para tragar o respirar, o un golpe con diente arrancado o desplazado.
 
 ## Qué es
 
@@ -151,7 +151,7 @@ El **pediatra**, la **enfermera de pediatría** y el **médico de familia** cono
 
 Con prevención temprana y una consulta adaptada, la mayoría de los niños con necesidades especiales pueden tener **una boca sana** y recibir los tratamientos en la consulta habitual. El riesgo cambia con la edad, con los fármacos y con la situación familiar, por lo que el plan se revisa periódicamente. El paso a la **atención de adultos** es un momento delicado: conviene planificarlo y que el informe de la boca acompañe al resto de la historia clínica.
 
-**Señales de alarma**: consulta pronto ante **cambios de conducta** que puedan ser dolor, **rechazo de la comida**, encías que sangran mucho o dientes que se mueven. Acude a **urgencias el mismo día** si hay **hinchazón de la cara que se extiende al ojo o al cuello**, **dificultad para tragar o respirar**, fiebre alta con mal estado general, **hemorragia que no cede** con presión (especialmente en niños con coagulopatías) o un golpe con un diente definitivo arrancado. En una emergencia, llama al **112**.
+**Señales de alarma**: consulta pronto ante **cambios de conducta** que puedan ser dolor, **rechazo de la comida**, encías que sangran mucho o dientes que se mueven. Acude a **urgencias de inmediato** si hay **hinchazón de la cara que se extiende al ojo o al cuello**, **dificultad para tragar o respirar**, fiebre alta con mal estado general, **hemorragia que no cede** con presión (especialmente en niños con coagulopatías) o un golpe con un diente definitivo arrancado. En una emergencia, llama al **112**.
 
 ## Mitos y realidades
 
@@ -180,7 +180,7 @@ Con prevención temprana y una consulta adaptada, la mayoría de los niños con 
 5. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE-A-2024-12290](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
 6. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE núm. 115, de 13 de mayo de 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
 7. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones).
-8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 9. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. St. Louis: Elsevier; 2022.
 10. Sociedad Española de Odontopediatría (SEOP). [Información para padres y profesionales](https://www.odontologiapediatrica.com/).
 

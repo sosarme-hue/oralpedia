@@ -170,7 +170,7 @@ Bruxism **fluctuates**: it worsens in stressful periods and improves at other ti
 
 ## Warning signs
 
-**Warning signs**: seek advice soon if you develop **jaw pain with fever or swelling**, a **sudden limitation of mouth opening**, **involuntary movements** of the face or tongue during the day, or **snoring with breathing pauses** and sleepiness that makes you nod off while driving. Go to **A&E the same day** if your jaw is stuck open and will not close, if swelling spreads to the neck or floor of the mouth, or if you have difficulty swallowing or breathing (call **112 in Europe, 999 in the UK, or your local emergency number** if severe).
+**Warning signs**: seek advice soon if you develop **jaw pain with fever or swelling**, a **sudden limitation of mouth opening**, **involuntary movements** of the face or tongue during the day, or **snoring with breathing pauses** and sleepiness that makes you nod off while driving. Go to **A&E immediately** if your jaw is stuck open and will not close, if swelling spreads to the neck or floor of the mouth, or if you have difficulty swallowing or breathing (call **112 in Europe, 999 in the UK, or your local emergency number** if severe).
 
 ## Myths and facts
 
@@ -191,14 +191,14 @@ Bruxism **fluctuates**: it worsens in stressful periods and improves at other ti
 
 ## Sources
 
-1. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45(11):837-44.
-2. Lobbezoo F, Ahlberg J, Glaros AG, et al. Bruxism defined and graded: an international consensus. *J Oral Rehabil*. 2013;40(1):2-4.
-3. Manfredini D, Ahlberg J, Aarab G, et al. Standardised Tool for the Assessment of Bruxism (STAB). *J Oral Rehabil*. 2024;51(1):29-58.
-4. Manfredini D, Winocur E, Guarda-Nardini L, Paesani D, Lobbezoo F. Epidemiology of bruxism in adults: a systematic review of the literature. *J Orofac Pain*. 2013;27(2):99-110.
-5. Ohayon MM, Li KK, Guilleminault C. Risk factors for sleep bruxism in the general population. *Chest*. 2001;119(1):53-61.
-6. Macedo CR, Silva AB, Machado MA, Saconato H, Prado GF. Occlusal splints for treating sleep bruxism (tooth grinding). *Cochrane Database Syst Rev*. 2007;(4):CD005514.
-7. Lavigne GJ, Khoury S, Abe S, Yamaguchi T, Raphael K. Bruxism physiology and pathology: an overview for clinicians. *J Oral Rehabil*. 2008;35(7):476-94.
-8. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27.
+1. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45(11):837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
+2. Lobbezoo F, Ahlberg J, Glaros AG, et al. Bruxism defined and graded: an international consensus. *J Oral Rehabil*. 2013;40(1):2-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bruxism+defined+and+graded%3A+an+international+consensus+Lobbezoo+2013)
+3. Manfredini D, Ahlberg J, Aarab G, et al. Standardised Tool for the Assessment of Bruxism (STAB). *J Oral Rehabil*. 2024;51(1):29-58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Standardised+Tool+for+the+Assessment+of+Bruxism+%28STAB%29+Manfredini+2024)
+4. Manfredini D, Winocur E, Guarda-Nardini L, Paesani D, Lobbezoo F. Epidemiology of bruxism in adults: a systematic review of the literature. *J Orofac Pain*. 2013;27(2):99-110. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+bruxism+in+adults%3A+a+systematic+review+of+the+literature+Manfredini+2013)
+5. Ohayon MM, Li KK, Guilleminault C. Risk factors for sleep bruxism in the general population. *Chest*. 2001;119(1):53-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+factors+for+sleep+bruxism+in+the+general+population+Ohayon+2001)
+6. Macedo CR, Silva AB, Machado MA, Saconato H, Prado GF. Occlusal splints for treating sleep bruxism (tooth grinding). *Cochrane Database Syst Rev*. 2007;(4):CD005514. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+splints+for+treating+sleep+bruxism+%28tooth+grinding%29+Macedo+2007)
+7. Lavigne GJ, Khoury S, Abe S, Yamaguchi T, Raphael K. Bruxism physiology and pathology: an overview for clinicians. *J Oral Rehabil*. 2008;35(7):476-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bruxism+physiology+and+pathology%3A+an+overview+for+clinicians+Lavigne+2008)
+8. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
 9. American Academy of Sleep Medicine. *International Classification of Sleep Disorders*, 3rd ed., text revision (ICSD-3-TR). 2023.
 10. NHS. [Teeth grinding (bruxism)](https://www.nhs.uk/conditions/teeth-grinding/).
 11. Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for botulinum toxin type A](https://cima.aemps.es/).

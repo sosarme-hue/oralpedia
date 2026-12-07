@@ -14,7 +14,7 @@ rel: boca-y-salud/calendario-de-erupcion-dental, boca-y-salud/desarrollo-y-erupc
 - **Cuánto afecta:** Todos los niños pasan por ella: 20 dientes de leche entre los 6 meses y los 2,5-3 años. Un metaanálisis (Massignan y colaboradores, *Pediatrics*, 2016) estimó que alrededor del **70 %** de los bebés presenta algún signo o síntoma, casi siempre leve: encía irritada, irritabilidad, babeo y ganas de morder.
 - **Síntomas o cómo se detecta:** Encía enrojecida o abultada, más saliva, morder objetos, sueño algo peor y, como mucho, una **ligera** subida de temperatura. La **fiebre alta (38 °C o más)**, la diarrea abundante, los vómitos, la tos o el decaimiento **no** se deben a los dientes y hay que buscar otra causa.
 - **Tratamiento y seguimiento:** Mordedores fríos (no congelados), masaje suave de la encía con un dedo limpio, paciencia y, si el malestar es claro, el analgésico infantil que indique el pediatra. **Evita** geles con benzocaína o lidocaína, productos homeopáticos y collares de ámbar.
-- **Cuándo consultar o ir a urgencias:** Consulta al pediatra si el bebé tiene fiebre de 38 °C o más, rechaza la comida o la bebida, está muy decaído o el malestar dura más de unos días. Ve a urgencias **el mismo día** o llama al **112** si respira con dificultad, tiene fiebre en menores de 3 meses, convulsiones, manchas en la piel que no desaparecen al presionar o signos de deshidratación.
+- **Cuándo consultar o ir a urgencias:** Consulta al pediatra si el bebé tiene fiebre de 38 °C o más, rechaza la comida o la bebida, está muy decaído o el malestar dura más de unos días. Ve a urgencias **de inmediato** o llama al **112** si respira con dificultad, tiene fiebre en menores de 3 meses, convulsiones, manchas en la piel que no desaparecen al presionar o signos de deshidratación.
 
 ## Qué es
 
@@ -170,11 +170,11 @@ Las molestias de cada diente duran **unos pocos días** y ceden solas. Hacia los
 
 ## Fuentes
 
-1. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501.
-2. Macknin ML, Piedmonte M, Jacobs J, Skibinski C. Symptoms associated with infant teething: a prospective study. *Pediatrics*. 2000;105(4):747-52.
-3. Wake M, Hesketh K, Lucas J. Teething and tooth eruption in infants: a cohort study. *Pediatrics*. 2000;106(6):1374-9.
+1. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Signs+and+symptoms+of+primary+tooth+eruption%3A+a+meta-analysis+Massignan+2016)
+2. Macknin ML, Piedmonte M, Jacobs J, Skibinski C. Symptoms associated with infant teething: a prospective study. *Pediatrics*. 2000;105(4):747-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Symptoms+associated+with+infant+teething%3A+a+prospective+study+Macknin+2000)
+3. Wake M, Hesketh K, Lucas J. Teething and tooth eruption in infants: a cohort study. *Pediatrics*. 2000;106(6):1374-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Teething+and+tooth+eruption+in+infants%3A+a+cohort+study+Wake+2000)
 4. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente.
-5. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. Drug Safety Communication. 2018.
+5. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. Drug Safety Communication. 2018. [Documento](https://www.fda.gov/drugs/drugsafety/ucm608265.htm)
 6. U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain or providing sensory stimulation. Diciembre de 2018.
 7. U.S. Food and Drug Administration. FDA recommends not using lidocaine to treat teething pain and requires new boxed warning. 2014.
 8. NHS. [Baby teething symptoms](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/).

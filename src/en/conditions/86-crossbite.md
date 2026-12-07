@@ -166,11 +166,11 @@ Posterior crossbite treated in the mixed dentition generally has a **good outloo
 
 ## Sources
 
-1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-2. Ugolini A, Agostino P, Silvestrini-Biavati A, Harrison JE, Batista KBSL. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2021;12(12):CD000979. Updates: Agostino P et al., 2014;(8):CD000979.
-3. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934.
+1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
+2. Ugolini A, Agostino P, Silvestrini-Biavati A, Harrison JE, Batista KBSL. Orthodontic treatment for posterior crossbites. *Cochrane Database Syst Rev*. 2021;12(12):CD000979. Updates: Agostino P et al., 2014;(8):CD000979. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+posterior+crossbites+Ugolini+2021)
+3. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Establishing+the+association+between+nonnutritive+sucking+behavior+and+malocclusions%3A+a+systematic+review+and+meta-analysis+Do%C4%9Framac%C4%B1+2016)
 4. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
-5. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451.
+5. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+lower+front+teeth+%28Class+III+malocclusion%29+in+children+Watkinson+2013)
 6. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2022.
 7. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).
 8. American Association of Orthodontists. [Orthodontic check-up by age 7](https://aaoinfo.org/).

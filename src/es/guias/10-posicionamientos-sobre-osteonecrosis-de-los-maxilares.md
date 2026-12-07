@@ -97,7 +97,7 @@ Las diferencias son sobre todo de **terminología y de público**. La AAOMS incl
 
 El **médico de familia** que inicia un bisfosfonato o un denosumab para la osteoporosis informa del riesgo con cifras realistas, recomienda una revisión dental y explora la boca en las visitas de seguimiento. **Enfermería** (consultas de osteoporosis, hospitales de día oncológicos) refuerza la higiene y la alerta ante síntomas. El **higienista dental** mantiene la salud periodontal, la medida preventiva más eficaz. En el paciente con cáncer, ver [cáncer, quimioterapia y radioterapia: cuidar la boca](../../boca-y-salud-general/cancer-quimioterapia-y-radioterapia-cuidar-la-boca/).
 
-**Señales de alarma:** hueso blanco o amarillento visible en la encía, dolor o hinchazón persistente, supuración, dientes que se aflojan sin causa o adormecimiento del labio o la barbilla en una persona que recibe o ha recibido antirresortivos. Consulta con el dentista en pocos días; si hay fiebre o la hinchazón se extiende al cuello, acude a urgencias el mismo día.
+**Señales de alarma:** hueso blanco o amarillento visible en la encía, dolor o hinchazón persistente, supuración, dientes que se aflojan sin causa o adormecimiento del labio o la barbilla en una persona que recibe o ha recibido antirresortivos. Consulta con el dentista en pocos días; si hay fiebre o la hinchazón se extiende al cuello, acude a urgencias de inmediato.
 
 ## Errores frecuentes
 
@@ -109,13 +109,13 @@ El **médico de familia** que inicia un bisfosfonato o un denosumab para la oste
 
 ## Fuentes
 
-1. Ruggiero SL, Dodson TB, Aghaloo T, Carlson ER, Ward BB, Kademani D. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-2. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23.
-3. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90.
-4. Scottish Dental Clinical Effectiveness Programme. Oral health management of patients at risk of medication-related osteonecrosis of the jaw. Dental clinical guidance. 2017.
-5. Yoneda T, Hagino H, Sugimoto T, et al. Antiresorptive agent-related osteonecrosis of the jaw: position paper 2017 of the Japanese Allied Committee on Osteonecrosis of the Jaw. *J Bone Miner Metab*. 2017;35:6-19.
-6. Beth-Tasdogan NH, Mayer B, Hussein H, Zolk O, Peter JU. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432.
-7. Marx RE. Pamidronate (Aredia) and zoledronate (Zometa) induced avascular necrosis of the jaws: a growing epidemic. *J Oral Maxillofac Surg*. 2003;61:1115-7.
+1. Ruggiero SL, Dodson TB, Aghaloo T, Carlson ER, Ward BB, Kademani D. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%3A+2022+update+Ruggiero+2022)
+2. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+management+of+osteonecrosis+of+the+jaw%3A+a+systematic+review+and+international+consensus+Khan+2015)
+3. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medication-related+osteonecrosis+of+the+jaw%3A+MASCC%2FISOO%2FASCO+clinical+practice+guideline+Yarom+2019)
+4. Scottish Dental Clinical Effectiveness Programme. Oral health management of patients at risk of medication-related osteonecrosis of the jaw. Dental clinical guidance. 2017. [Documento](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/)
+5. Yoneda T, Hagino H, Sugimoto T, et al. Antiresorptive agent-related osteonecrosis of the jaw: position paper 2017 of the Japanese Allied Committee on Osteonecrosis of the Jaw. *J Bone Miner Metab*. 2017;35:6-19. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antiresorptive+agent-related+osteonecrosis+of+the+jaw%3A+position+paper+2017+of+the+Japanese+Allied+Committee+on+Osteonecrosis+of+the+Jaw+Yoneda+2017)
+6. Beth-Tasdogan NH, Mayer B, Hussein H, Zolk O, Peter JU. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+medication-related+osteonecrosis+of+the+jaw+Beth-Tasdogan+2022)
+7. Marx RE. Pamidronate (Aredia) and zoledronate (Zometa) induced avascular necrosis of the jaws: a growing epidemic. *J Oral Maxillofac Surg*. 2003;61:1115-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pamidronate+%28Aredia%29+and+zoledronate+%28Zometa%29+induced+avascular+necrosis+of+the+jaws%3A+a+growing+epidemic+Marx+2003)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de bisfosfonatos y denosumab](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

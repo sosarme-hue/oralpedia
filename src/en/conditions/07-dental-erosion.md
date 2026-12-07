@@ -14,7 +14,7 @@ rel: enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion, boca-y-salud-g
 - **How common it is:** A meta-analysis of 22 population studies (Salas and colleagues, *Journal of Dentistry*, 2015) estimated that **30.4%** of children and teenagers aged 8 to 19 have erosion of their permanent teeth. In a study across seven European countries (Bartlett and colleagues, 2013), **29%** of adults aged 18 to 35 had moderate or severe wear on at least one surface, with the highest levels in the UK.
 - **Symptoms or how it is found:** At first it does not hurt. Teeth look **smooth, shiny, shorter or more yellow**, with translucent edges, "cups" on the cusps and fillings that stand proud. There may be **sensitivity**. A dentist makes the diagnosis; the **BEWE** index helps measure and monitor it.
 - **Treatment and follow-up:** The first step is to **identify and reduce the source of acid** and protect the teeth (fluoride toothpastes, ideally with stannous fluoride). It is monitored with photos, models or scans. Restorations are only placed if there is pain, a functional or aesthetic problem, or the wear is progressing.
-- **When to get help:** See a dentist if you notice shorter teeth, translucent edges, sensitivity or colour changes. See your GP too if you have heartburn, regurgitation, frequent vomiting or are worried about your relationship with food. Go to A&E the same day if swelling spreads or you have a high fever with toothache.
+- **When to get help:** See a dentist if you notice shorter teeth, translucent edges, sensitivity or colour changes. See your GP too if you have heartburn, regurgitation, frequent vomiting or are worried about your relationship with food. Go to A&E immediately if swelling spreads or you have a high fever with toothache.
 
 ## What it is
 
@@ -174,7 +174,7 @@ GPs and practice nurses have an important role because many causes are **medical
 | Persistent pain, extensive exposed dentine, suspected pulpal involvement | Dentist, **soon** |
 | Suspected reflux with alarm features | GP assessment and **gastroenterology** |
 | Suspected eating disorder | **Mental health services** and dentist, working together |
-| Spreading swelling, high fever, difficulty swallowing or breathing | **A&E** the same day |
+| Spreading swelling, high fever, difficulty swallowing or breathing | **A&E** immediately |
 
 **The dental hygienist or therapist** records BEWE, analyses the diet diary, teaches atraumatic brushing and applies fluoride. **Nurses** reinforce dietary advice for teenagers, athletes, pregnant women with vomiting and cancer patients. See [athletes and oral health](../../boca-y-salud-general/deportistas-y-salud-oral/).
 
@@ -193,7 +193,7 @@ Erosion **cannot be reversed**: lost tissue does not grow back. But it can be **
 
 ## Warning signs
 
-**Warning signs**: weight loss, frequent vomiting, difficulty swallowing or blood in vomit need prompt medical assessment. **Act immediately** and go to A&E the same day if **facial swelling** spreads to the eye, neck or floor of the mouth, if you have **difficulty swallowing, breathing or opening your mouth**, or a **high fever**; call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
+**Warning signs**: weight loss, frequent vomiting, difficulty swallowing or blood in vomit need prompt medical assessment. **Act immediately** and go to A&E if **facial swelling** spreads to the eye, neck or floor of the mouth, if you have **difficulty swallowing, breathing or opening your mouth**, or a **high fever**; call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -214,15 +214,15 @@ Erosion **cannot be reversed**: lost tissue does not grow back. But it can be **
 
 ## Sources
 
-1. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54(1):2-6. doi:10.1159/000503308.
-2. Salas MMS, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43(1):42-50.
-3. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13.
-4. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8.
-5. Carvalho TS, Colon P, Ganss C, et al. Consensus report of the European Federation of Conservative Dentistry: erosive tooth wear, diagnosis and management. *Clin Oral Investig*. 2015;19:1557-61.
-6. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9.
-7. Lussi A, Carvalho TS. Erosive tooth wear: a multifactorial condition of growing concern and increasing knowledge. *Monogr Oral Sci*. 2014;25:1-15.
+1. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54(1):2-6. doi:10.1159/000503308. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+erosive+tooth+wear%3A+consensus+report+of+a+workshop+organized+by+the+ORCA+and+the+Cariology+Research+Group+of+the+IADR+Schlueter+2020)
+2. Salas MMS, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43(1):42-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+erosive+tooth+wear+in+permanent+teeth+of+children+and+adolescents%3A+an+epidemiological+systematic+review+and+meta-regression+analysis+Salas+2015)
+3. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+tooth+wear+on+buccal+and+lingual+surfaces+and+possible+risk+factors+in+young+European+adults+Bartlett+2013)
+4. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Basic+Erosive+Wear+Examination+%28BEWE%29%3A+a+new+scoring+system+for+scientific+and+clinical+needs+Bartlett+2008)
+5. Carvalho TS, Colon P, Ganss C, et al. Consensus report of the European Federation of Conservative Dentistry: erosive tooth wear, diagnosis and management. *Clin Oral Investig*. 2015;19:1557-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus+report+of+the+European+Federation+of+Conservative+Dentistry%3A+erosive+tooth+wear%2C+diagnosis+and+management+Carvalho+2015)
+6. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+tooth+wear%3A+European+consensus+statement+on+management+guidelines+Loomans+2017)
+7. Lussi A, Carvalho TS. Erosive tooth wear: a multifactorial condition of growing concern and increasing knowledge. *Monogr Oral Sci*. 2014;25:1-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Erosive+tooth+wear%3A+a+multifactorial+condition+of+growing+concern+and+increasing+knowledge+Lussi+2014)
 8. Office for Health Improvement and Disparities. [Delivering better oral health, chapter 7: tooth wear](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-7-tooth-wear). 4th ed. 2021 (with updates).
-9. Steele J, O'Sullivan I. Executive summary: Adult Dental Health Survey 2009. The Health and Social Care Information Centre; 2011.
-10. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+9. Steele J, O'Sullivan I. Executive summary: Adult Dental Health Survey 2009. The Health and Social Care Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+10. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 
 *Sources reviewed in December 2026.*

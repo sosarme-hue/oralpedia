@@ -60,7 +60,7 @@ Less common causes include lipomas, vascular lesions (haemangiomas; varicosities
 - Appears with a **hard lump in the neck**, persistent hoarseness or earache, or weight loss.
 - Occurs in someone who **smokes, drinks alcohol** regularly, chews betel or has had head and neck cancer or an [oral potentially malignant disorder](../../enfermedades/trastornos-orales-potencialmente-malignos/).
 
-**Act immediately**: go to A&E the same day if the swelling spreads towards the eye, the neck or the **floor of the mouth**, if you have **difficulty swallowing, breathing or opening your mouth**, high fever with feeling very unwell, or bleeding that does not stop with pressure. It may be a spreading infection (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/) and [swelling of the face or neck](../hinchazon-de-la-cara-o-del-cuello/)). If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately**: go to A&E if the swelling spreads towards the eye, the neck or the **floor of the mouth**, if you have **difficulty swallowing, breathing or opening your mouth**, high fever with feeling very unwell, or bleeding that does not stop with pressure. It may be a spreading infection (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/) and [swelling of the face or neck](../hinchazon-de-la-cara-o-del-cuello/)). If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## What the professional will ask and examine
 
@@ -86,7 +86,7 @@ Autofluorescence devices, brush cytology or dyes may help choose where to biopsy
 | Hard bony lump present for years (torus), unchanged | **Dentist** at your check-up | Routine |
 | Lump lasting over 3 weeks, hard, growing, bleeding or ulcerating | **Dentist** or **GP**, who refer to **oral and maxillofacial surgery** or oral medicine | **Urgent suspected cancer pathway** |
 | Lump with a hard neck node, numbness or an unexplained loose tooth | **Oral and maxillofacial surgery** or ENT, urgently | Urgent pathway |
-| Spreading swelling, high fever, difficulty swallowing, breathing or opening the mouth | **A&E** | Same day |
+| Spreading swelling, high fever, difficulty swallowing, breathing or opening the mouth | **A&E** | Immediately |
 
 In the UK, **NICE guideline NG12** on suspected cancer advises GPs to consider an urgent referral (to be seen within 2 weeks) for assessment by a dentist for people with a lump on the lip or in the oral cavity; the WHO and oral medicine societies apply the same 3-week rule. In Spain, family doctors and dentists in public dental units refer through fast-track pathways for suspected cancer.
 
@@ -118,15 +118,15 @@ In the UK, **NICE guideline NG12** on suspected cancer advises GPs to consider a
 
 ## Sources
 
-1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
+1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 2. Sociedad Española de Oncología Médica (SEOM), REDECAN. [Las cifras del cáncer en España 2024](https://seom.org/images/Informe_Cifras_Cancer_2024.pdf). Madrid: SEOM; 2024.
 3. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, updated.
-4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 5. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 6. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds). *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
-8. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276.
-9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21.
+8. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+tests+for+oral+cancer+and+potentially+malignant+disorders+in+patients+presenting+with+clinically+evident+lesions+Walsh+2021)
+9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling%3A+a+report+from+the+American+Dental+Association+Lockhart+2019)
 10. National Institute of Dental and Craniofacial Research (NIDCR). [Oral cancer](https://www.nidcr.nih.gov/health-info/oral-cancer).
 
 *Sources reviewed in December 2026.*

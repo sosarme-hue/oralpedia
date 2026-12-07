@@ -102,14 +102,14 @@ In England, the 2024 national survey of 5-year-olds found visible decay in about
 ## Sources
 
 1. Office for Health Improvement and Disparities, Department of Health and Social Care, NHS England, NHS Improvement. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021.
-2. Public Health England. Delivering better oral health: an evidence-based toolkit for prevention. 3rd ed. London: PHE; 2014.
-3. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old children 2024. London: OHID; 2025.
-4. Scientific Advisory Committee on Nutrition. Carbohydrates and health. London: TSO; 2015.
+2. Public Health England. Delivering better oral health: an evidence-based toolkit for prevention. 3rd ed. London: PHE; 2014. [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+3. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old children 2024. London: OHID; 2025. [Document](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024)
+4. Scientific Advisory Committee on Nutrition. Carbohydrates and health. London: TSO; 2015. [Document](https://www.gov.uk/government/publications/sacn-carbohydrates-and-health-report)
 5. National Institute for Health and Care Excellence. [Oral health promotion: general dental practice (NG30)](https://www.nice.org.uk/guidance/ng30). 2015.
 6. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-7. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
-8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
-9. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
+7. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+9. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 
 *Sources reviewed in December 2026.*

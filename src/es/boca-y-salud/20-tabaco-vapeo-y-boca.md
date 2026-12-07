@@ -137,20 +137,20 @@ El **médico y la enfermera de familia** ofrecen el tratamiento combinado más e
 
 ## Fuentes
 
-1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54(6):831-41.
-2. Holliday R, Chaffee BW, Jakubovics NS, Kist R, Preshaw PM. Electronic cigarettes and oral health. *J Dent Res*. 2021;100(9):906-13.
-3. Holliday R, Hong B, McColl E, Livingstone-Banks J, Preshaw PM. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084.
+1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54(6):831-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+smoking+on+periodontitis%3A+a+systematic+review+and+meta-regression+Leite+2018)
+2. Holliday R, Chaffee BW, Jakubovics NS, Kist R, Preshaw PM. Electronic cigarettes and oral health. *J Dent Res*. 2021;100(9):906-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Electronic+cigarettes+and+oral+health+Holliday+2021)
+3. Holliday R, Hong B, McColl E, Livingstone-Banks J, Preshaw PM. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+tobacco+cessation+delivered+by+dental+professionals+Holliday+2021)
 4. Lindson N, et al. Electronic cigarettes for smoking cessation. *Cochrane Database Syst Rev*. Revisión viva, actualizaciones de 2024-2025. CD010216.
-5. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43(5):487-98.
-6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-7. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000-2030*. Ginebra: WHO; 2024.
-8. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
+5. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43(5):487-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking+and+dental+implants%3A+a+systematic+review+and+meta-analysis+Chrcanovic+2015)
+6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+7. World Health Organization. *WHO global report on trends in prevalence of tobacco use 2000-2030*. Ginebra: WHO; 2024. [Documento](https://www.who.int/publications/i/item/9789240088283)
+8. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 9. Instituto Nacional de Estadística. *Encuesta Europea de Salud en España 2020*. Madrid: INE; 2021.
 10. Observatorio Español de las Drogas y las Adicciones. *Encuesta sobre uso de drogas en enseñanzas secundarias en España (ESTUDES) 2023*. Madrid: Ministerio de Sanidad; 2024.
-11. Ministerio de Sanidad. *Plan Integral de Prevención y Control del Tabaquismo 2024-2027*. Madrid; 2024.
-12. National Institute for Health and Care Excellence. *Tobacco: preventing uptake, promoting quitting and treating dependence* (NG209). Londres: NICE; 2021 (actualizada).
-13. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71(5):743-51.
-14. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-80.
+11. Ministerio de Sanidad. *Plan Integral de Prevención y Control del Tabaquismo 2024-2027*. Madrid; 2024. [Documento](https://www.sanidad.gob.es/areas/promocionPrevencion/tabaco/legislacionAcuerdosDenuncia/planIntegralPrevencionyControlTabaquismo(PIT)2024_2027.htm)
+12. National Institute for Health and Care Excellence. *Tobacco: preventing uptake, promoting quitting and treating dependence* (NG209). Londres: NICE; 2021 (actualizada). [Documento](https://www.nice.org.uk/guidance/ng209)
+13. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71(5):743-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking-attributable+periodontitis+in+the+United+States%3A+findings+from+NHANES+III+Tomar+2000)
+14. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 15. International Agency for Research on Cancer. *Smokeless tobacco and some tobacco-specific N-nitrosamines; Betel-quid and areca-nut chewing*. IARC Monographs vol. 89 y 85. Lyon: IARC; 2007 y 2004.
 
 *Fuentes revisadas en diciembre de 2026.*

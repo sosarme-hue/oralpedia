@@ -105,7 +105,7 @@ El pediatra y la **enfermera de pediatría** ven al niño muchas veces en los pr
 | Manchas blancas o caries sin dolor | Dentista u odontopediatra, **normal**, con consejo y barniz si está disponible |
 | Caries extensas, dolor, niño que no come o no duerme | Dentista u odontopediatra, **preferente** |
 | Flemón localizado sin fiebre en un niño que come y bebe | Dentista **urgente** (24-48 h) |
-| Hinchazón que llega al ojo o al cuello, fiebre alta, decaimiento, el niño no bebe | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que llega al ojo o al cuello, fiebre alta, decaimiento, el niño no bebe | **Urgencias hospitalarias** de inmediato |
 | Caries graves sin tratar pese a citas, dolor no atendido | Valorar **negligencia dental** con trabajo social, siempre desde el apoyo a la familia |
 
 **La higienista dental** enseña a los padres a cepillar, aplica barniz y revisa la dieta. **Enfermería** integra la salud oral en las revisiones del niño sano, en las clases de preparación al parto y en las escuelas infantiles.
@@ -126,7 +126,7 @@ Un niño con caries de la primera infancia tiene **mucho más riesgo de caries e
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si el niño tiene **hinchazón de la cara** que se extiende hacia el ojo o el cuello, **fiebre alta**, está decaído, **no quiere beber** o le cuesta tragar o abrir la boca. Ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/). Llama al **112** si le cuesta respirar.
+**Acude a urgencias** de inmediato si el niño tiene **hinchazón de la cara** que se extiende hacia el ojo o el cuello, **fiebre alta**, está decaído, **no quiere beber** o le cuesta tragar o abrir la boca. Ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/). Llama al **112** si le cuesta respirar.
 
 ## Mitos y realidades
 
@@ -146,19 +146,19 @@ Un niño con caries de la primera infancia tiene **mucho más riesgo de caries e
 
 ## Fuentes
 
-1. Pitts NB, Baez RJ, Diaz-Guallory C, et al. Early Childhood Caries: IAPD Bangkok Declaration. *Int J Paediatr Dent*. 2019;29:384-6.
-2. American Academy of Pediatric Dentistry. Policy on early childhood caries (ECC): classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
+1. Pitts NB, Baez RJ, Diaz-Guallory C, et al. Early Childhood Caries: IAPD Bangkok Declaration. *Int J Paediatr Dent*. 2019;29:384-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+Childhood+Caries%3A+IAPD+Bangkok+Declaration+Pitts+2019)
+2. American Academy of Pediatric Dentistry. Policy on early childhood caries (ECC): classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente). [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/)
 3. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-4. Uribe SE, Innes N, Maldupa I. The global prevalence of early childhood caries: a systematic review with meta-analysis using the WHO diagnostic criteria. *Int J Paediatr Dent*. 2021;31:817-30.
-5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+4. Uribe SE, Innes N, Maldupa I. The global prevalence of early childhood caries: a systematic review with meta-analysis using the WHO diagnostic criteria. *Int J Paediatr Dent*. 2021;31:817-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+early+childhood+caries%3A+a+systematic+review+with+meta-analysis+using+the+WHO+diagnostic+criteria+Uribe+2021)
+5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 6. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5 year old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024).
-7. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84.
-8. Peres KG, Nascimento GG, Peres MA, et al. Impact of prolonged breastfeeding on dental caries: a population-based birth cohort study. *Pediatrics*. 2017;140:e20162943.
-9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
-10. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-11. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
-12. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90:1405-10.
-13. Innes NPT, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512.
+7. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Breastfeeding+and+the+risk+of+dental+caries%3A+a+systematic+review+and+meta-analysis+Tham+2015)
+8. Peres KG, Nascimento GG, Peres MA, et al. Impact of prolonged breastfeeding on dental caries: a population-based birth cohort study. *Pediatrics*. 2017;140:e20162943. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Impact+of+prolonged+breastfeeding+on+dental+caries%3A+a+population-based+birth+cohort+study+Peres+2017)
+9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+10. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+11. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
+12. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90:1405-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sealing+caries+in+primary+molars%3A+randomized+control+trial%2C+5-year+results+Innes+2011)
+13. Innes NPT, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Preformed+crowns+for+decayed+primary+molar+teeth+Innes+2015)
 14. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones).
 15. PrevInfad (AEPap). [Recomendaciones sobre prevención de la caries dental en la infancia](https://previnfad.aepap.org/).
 

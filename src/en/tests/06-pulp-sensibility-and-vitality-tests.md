@@ -122,15 +122,15 @@ These tests are **safe**. Cold and electric tests do not harm a healthy pulp. He
 
 ## Sources
 
-1. Chen E, Abbott PV. Dental pulp testing: a review. *Int J Dent*. 2009;2009:365785.
-2. Jafarzadeh H, Abbott PV. Review of pulp sensibility tests. Part I: general information and thermal tests. *Int Endod J*. 2010;43(9):738-762.
-3. Jafarzadeh H, Abbott PV. Review of pulp sensibility tests. Part II: electric pulp tests and test cavities. *Int Endod J*. 2010;43(11):945-958.
-4. Petersson K, Söderström C, Kiani-Anaraki M, Lévy G. Evaluation of the ability of thermal and electrical tests to register pulp vitality. *Endod Dent Traumatol*. 1999;15(3):127-131.
-5. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44(5):694-702.
-6. American Association of Endodontists. AAE Consensus Conference Recommended Diagnostic Terminology. *J Endod*. 2009;35(12):1634.
-7. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50(9):825-829.
-8. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52(7):923-934.
-9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-330.
-10. Agnihotry A, Thompson W, Fedorowicz Z, van Zuuren EJ, Sprakel J. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
+1. Chen E, Abbott PV. Dental pulp testing: a review. *Int J Dent*. 2009;2009:365785. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+pulp+testing%3A+a+review+Chen+2009)
+2. Jafarzadeh H, Abbott PV. Review of pulp sensibility tests. Part I: general information and thermal tests. *Int Endod J*. 2010;43(9):738-762. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Review+of+pulp+sensibility+tests.+Part+I%3A+general+information+and+thermal+tests+Jafarzadeh+2010)
+3. Jafarzadeh H, Abbott PV. Review of pulp sensibility tests. Part II: electric pulp tests and test cavities. *Int Endod J*. 2010;43(11):945-958. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Review+of+pulp+sensibility+tests.+Part+II%3A+electric+pulp+tests+and+test+cavities+Jafarzadeh+2010)
+4. Petersson K, Söderström C, Kiani-Anaraki M, Lévy G. Evaluation of the ability of thermal and electrical tests to register pulp vitality. *Endod Dent Traumatol*. 1999;15(3):127-131. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+of+the+ability+of+thermal+and+electrical+tests+to+register+pulp+vitality+Petersson+1999)
+5. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44(5):694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+6. American Association of Endodontists. AAE Consensus Conference Recommended Diagnostic Terminology. *J Endod*. 2009;35(12):1634. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+Recommended+Diagnostic+Terminology+American+2009)
+7. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50(9):825-829. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimally+invasive+endodontics%3A+a+new+diagnostic+system+for+assessing+pulpitis+and+subsequent+treatment+needs+Wolters+2017)
+8. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52(7):923-934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+management+of+deep+caries+and+the+exposed+pulp+Duncan+2019)
+9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-330. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+10. Agnihotry A, Thompson W, Fedorowicz Z, van Zuuren EJ, Sprakel J. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
 11. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. Elsevier (current edition).
 12. NHS. [Root canal treatment](https://www.nhs.uk/conditions/root-canal-treatment/).

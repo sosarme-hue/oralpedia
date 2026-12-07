@@ -134,15 +134,15 @@ El **paracetamol** y el **ibuprofeno** hasta 400 mg se dispensan sin receta; las
 
 ## Fuentes
 
-1. Moore PA, Ziegler KM, Lipman RD, Aminoshariae A, Carrasco-Labra A, Mariotti A. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65.
-2. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155(2):102-17.
-3. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in children. *J Am Dent Assoc*. 2023;154(9):814-25.
-4. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659.
-5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-6. Suda KJ, et al. Comparison of opioid prescribing by dentists in the United States and England. *JAMA Netw Open*. 2019;2(5):e194303.
+1. Moore PA, Ziegler KM, Lipman RD, Aminoshariae A, Carrasco-Labra A, Mariotti A. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+2. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155(2):102-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults%2C+and+older+adults+Carrasco-Labra+2024)
+3. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in children. *J Am Dent Assoc*. 2023;154(9):814-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+children+Carrasco-Labra+2023)
+4. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Single+dose+oral+analgesics+for+acute+postoperative+pain+in+adults%3A+an+overview+of+Cochrane+reviews+Moore+2015)
+5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+6. Suda KJ, et al. Comparison of opioid prescribing by dentists in the United States and England. *JAMA Netw Open*. 2019;2(5):e194303. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Comparison+of+opioid+prescribing+by+dentists+in+the+United+States+and+England+Suda+2019)
 7. Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis (nota informativa MUH (FV) 15/2018)](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2018/ni_muh_fv-15-2018-metamizol-agranulocitosis/) y [CIMA: fichas técnicas de paracetamol, ibuprofeno, metamizol, codeína y tramadol](https://cima.aemps.es/).
 8. European Medicines Agency. Restrictions on use of codeine for pain relief in children (2013) y revisión del riesgo de agranulocitosis por metamizol (PRAC, 2024).
-9. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. 2018.
-10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).
+9. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. 2018. [Documento](https://www.fda.gov/drugs/drugsafety/ucm608265.htm)
+10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).
 
 *Fuentes revisadas en diciembre de 2026.*

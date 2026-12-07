@@ -181,13 +181,13 @@ El **higienista dental** detecta muchas de estas lesiones en las revisiones y an
 
 ## Fuentes
 
-1. Gillison ML, Broutian T, Pickard RK, et al. Prevalence of oral HPV infection in the United States, 2009-2010. *JAMA*. 2012;307:693-703.
-2. Syrjänen S. Oral manifestations of human papillomavirus infections. *Eur J Oral Sci*. 2018;126 Suppl 1:49-66.
-3. Betz SJ. HPV-related papillary lesions of the oral mucosa: a review. *Head Neck Pathol*. 2019;13:80-90.
-4. Greenspan D, Canchola AJ, MacPhail LA, Cheikh B, Greenspan JS. Effect of highly active antiretroviral therapy on frequency of oral warts. *Lancet*. 2001;357:1411-2.
-5. Herrero R, Quint W, Hildesheim A, et al. Reduced prevalence of oral human papillomavirus (HPV) 4 years after bivalent HPV vaccination in a randomized clinical trial in Costa Rica. *PLoS One*. 2013;8:e68329.
-6. Chaturvedi AK, Graubard BI, Broutian T, et al. Effect of prophylactic human papillomavirus (HPV) vaccination on oral HPV infections among young adults in the United States. *J Clin Oncol*. 2018;36:262-7.
-7. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+1. Gillison ML, Broutian T, Pickard RK, et al. Prevalence of oral HPV infection in the United States, 2009-2010. *JAMA*. 2012;307:693-703. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oral+HPV+infection+in+the+United+States%2C+2009-2010+Gillison+2012)
+2. Syrjänen S. Oral manifestations of human papillomavirus infections. *Eur J Oral Sci*. 2018;126 Suppl 1:49-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+manifestations+of+human+papillomavirus+infections+Syrj%C3%A4nen+2018)
+3. Betz SJ. HPV-related papillary lesions of the oral mucosa: a review. *Head Neck Pathol*. 2019;13:80-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=HPV-related+papillary+lesions+of+the+oral+mucosa%3A+a+review+Betz+2019)
+4. Greenspan D, Canchola AJ, MacPhail LA, Cheikh B, Greenspan JS. Effect of highly active antiretroviral therapy on frequency of oral warts. *Lancet*. 2001;357:1411-2. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+highly+active+antiretroviral+therapy+on+frequency+of+oral+warts+Greenspan+2001)
+5. Herrero R, Quint W, Hildesheim A, et al. Reduced prevalence of oral human papillomavirus (HPV) 4 years after bivalent HPV vaccination in a randomized clinical trial in Costa Rica. *PLoS One*. 2013;8:e68329. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reduced+prevalence+of+oral+human+papillomavirus+%28HPV%29+4+years+after+bivalent+HPV+vaccination+in+a+randomized+clinical+trial+in+Costa+Rica+Herrero+2013)
+6. Chaturvedi AK, Graubard BI, Broutian T, et al. Effect of prophylactic human papillomavirus (HPV) vaccination on oral HPV infections among young adults in the United States. *J Clin Oncol*. 2018;36:262-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+prophylactic+human+papillomavirus+%28HPV%29+vaccination+on+oral+HPV+infections+among+young+adults+in+the+United+States+Chaturvedi+2018)
+7. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 9. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
 10. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del SNS; actualización vigente.

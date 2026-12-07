@@ -133,15 +133,15 @@ In primary care this X-ray is neither requested nor interpreted, but it is possi
 
 ## Sources
 
-1. Broadbent BH. A new X-ray technique and its application to orthodontia. *Angle Orthod*. 1931;1(2):45-66.
-2. European Commission. [Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines](https://op.europa.eu/). Luxembourg; 2012.
+1. Broadbent BH. A new X-ray technique and its application to orthodontia. *Angle Orthod*. 1931;1(2):45-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+X-ray+technique+and+its+application+to+orthodontia+Broadbent+1931)
+2. European Commission. [Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf). Luxembourg; 2012.
 3. Isaacson KG, Thom AR, Atack NE, Horner K, Whaites E. Orthodontic radiographs: guidelines for the use of radiographs in clinical orthodontics. 4th ed. London: British Orthodontic Society; 2015.
-4. Nijkamp PG, Habets LL, Aartman IH, Zentner A. The influence of cephalometrics on orthodontic treatment planning. *Eur J Orthod*. 2008;30(6):630-635.
-5. Devereux L, Moles D, Cunningham SJ, McKnight M. How important are lateral cephalometric radiographs in orthodontic treatment planning? *Am J Orthod Dentofacial Orthop*. 2011;139(2):e175-e181.
-6. Baccetti T, Franchi L, McNamara JA Jr. The cervical vertebral maturation (CVM) method for the assessment of optimal treatment timing in dentofacial orthopedics. *Semin Orthod*. 2005;11(3):119-129.
-7. Ludlow JB, Davies-Ludlow LE, White SC. Patient risk related to common dental radiographic examinations: the impact of 2007 International Commission on Radiological Protection recommendations regarding dose calculation. *J Am Dent Assoc*. 2008;139(9):1237-1243.
+4. Nijkamp PG, Habets LL, Aartman IH, Zentner A. The influence of cephalometrics on orthodontic treatment planning. *Eur J Orthod*. 2008;30(6):630-635. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+influence+of+cephalometrics+on+orthodontic+treatment+planning+Nijkamp+2008)
+5. Devereux L, Moles D, Cunningham SJ, McKnight M. How important are lateral cephalometric radiographs in orthodontic treatment planning? *Am J Orthod Dentofacial Orthop*. 2011;139(2):e175-e181. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+important+are+lateral+cephalometric+radiographs+in+orthodontic+treatment+planning+Devereux+2011)
+6. Baccetti T, Franchi L, McNamara JA Jr. The cervical vertebral maturation (CVM) method for the assessment of optimal treatment timing in dentofacial orthopedics. *Semin Orthod*. 2005;11(3):119-129. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+cervical+vertebral+maturation+%28CVM%29+method+for+the+assessment+of+optimal+treatment+timing+in+dentofacial+orthopedics+Baccetti+2005)
+7. Ludlow JB, Davies-Ludlow LE, White SC. Patient risk related to common dental radiographic examinations: the impact of 2007 International Commission on Radiological Protection recommendations regarding dose calculation. *J Am Dent Assoc*. 2008;139(9):1237-1243. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Patient+risk+related+to+common+dental+radiographic+examinations%3A+the+impact+of+2007+International+Commission+on+Radiological+Protection+recommendations+regarding+dose+calculation+Ludlow+2008)
 8. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
 9. The Ionising Radiation (Medical Exposure) Regulations 2017. [legislation.gov.uk](https://www.legislation.gov.uk/uksi/2017/1322/contents).
-10. Council of the European Union. Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation. *OJ L 13*, 17.1.2014.
-11. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. [BOE](https://www.boe.es/).
-12. UNSCEAR. *Sources and Effects of Ionizing Radiation*. Report to the General Assembly, 2008 (Annex B).
+10. Council of the European Union. Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation. *OJ L 13*, 17.1.2014. [Document](https://eur-lex.europa.eu/eli/dir/2013/59/oj)
+11. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. [BOE](https://www.boe.es/eli/es/rd/2019/10/18/601).
+12. UNSCEAR. *Sources and Effects of Ionizing Radiation*. Report to the General Assembly, 2008 (Annex B). [Document](https://digitallibrary.un.org/record/692851)

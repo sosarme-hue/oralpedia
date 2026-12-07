@@ -115,7 +115,7 @@ El cuidador puede limpiar la lengua con una **gasa humedecida** enrollada en el 
 
 Más detalles en [lengua blanca, negra o depapilada](../../sintomas/lengua-blanca-negra-o-depapilada/).
 
-**Señales de alarma**: consulta si una **mancha blanca o roja, una llaga o un bulto** en la lengua **no cura en tres semanas**, si sangra sin motivo, si está endurecida o si hay dolor al tragar o un ganglio en el cuello: hay que descartar un [cáncer oral](../../enfermedades/cancer-oral/). Acude a urgencias el mismo día si la lengua se hincha de forma brusca o cuesta respirar o tragar (llama al **112**).
+**Señales de alarma**: consulta si una **mancha blanca o roja, una llaga o un bulto** en la lengua **no cura en tres semanas**, si sangra sin motivo, si está endurecida o si hay dolor al tragar o un ganglio en el cuello: hay que descartar un [cáncer oral](../../enfermedades/cancer-oral/). Acude a urgencias de inmediato si la lengua se hincha de forma brusca o cuesta respirar o tragar (llama al **112**).
 
 ## El papel de cada profesional
 
@@ -138,13 +138,13 @@ Más detalles en [lengua blanca, negra o depapilada](../../sintomas/lengua-blanc
 
 ## Fuentes
 
-1. Quirynen M, Dadamio J, Van den Velde S, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36:970-5.
-2. Outhouse TL, Al-Alawi R, Fedorowicz Z, Keenan JV. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;2:CD005519.
-3. Van der Sleen MI, Slot DE, Van Trijffel E, Winkel EG, Van der Weijden GA. Effectiveness of mechanical tongue cleaning on breath odour and tongue coating: a systematic review. *Int J Dent Hyg*. 2010;8:258-68.
-4. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213.
-5. Silva MF, Leite FRM, Ferreira LB, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22:47-55.
-6. Quirynen M, Avontroodt P, Soers C, et al. Impact of tongue cleansers on microbial load and taste. *J Clin Periodontol*. 2004;31:506-10.
-7. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3.
-8. Organización Mundial de la Salud. Global oral health status report. Ginebra: OMS; 2022.
+1. Quirynen M, Dadamio J, Van den Velde S, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36:970-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Characteristics+of+2000+patients+who+visited+a+halitosis+clinic+Quirynen+2009)
+2. Outhouse TL, Al-Alawi R, Fedorowicz Z, Keenan JV. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;2:CD005519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tongue+scraping+for+treating+halitosis+Outhouse+2006)
+3. Van der Sleen MI, Slot DE, Van Trijffel E, Winkel EG, Van der Weijden GA. Effectiveness of mechanical tongue cleaning on breath odour and tongue coating: a systematic review. *Int J Dent Hyg*. 2010;8:258-68. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+mechanical+tongue+cleaning+on+breath+odour+and+tongue+coating%3A+a+systematic+review+Van+2010)
+4. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+halitosis+Kumbargere+2019)
+5. Silva MF, Leite FRM, Ferreira LB, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22:47-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+halitosis%3A+a+systematic+review+and+meta-regression+analysis+Silva+2018)
+6. Quirynen M, Avontroodt P, Soers C, et al. Impact of tongue cleansers on microbial load and taste. *J Clin Periodontol*. 2004;31:506-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Impact+of+tongue+cleansers+on+microbial+load+and+taste+Quirynen+2004)
+7. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+care+reduces+pneumonia+in+older+patients+in+nursing+homes+Yoneyama+2002)
+8. Organización Mundial de la Salud. Global oral health status report. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 
 *Fuentes revisadas en diciembre de 2026.*

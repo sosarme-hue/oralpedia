@@ -72,7 +72,7 @@ Abulcasis demuestra que la [cirugía oral](../../tratamientos/extraccion-de-las-
 ## Fuentes
 
 1. Spink MS, Lewis GL. *Albucasis on Surgery and Instruments: A Definitive Edition of the Arabic Text with English Translation and Commentary*. Londres: Wellcome Institute of the History of Medicine; 1973.
-2. Amr SS, Tbakhi A. Abu Al Qasim Al Zahrawi (Albucasis): pioneer of modern surgery. *Ann Saudi Med*. 2007;27(3):220-221.
+2. Amr SS, Tbakhi A. Abu Al Qasim Al Zahrawi (Albucasis): pioneer of modern surgery. *Ann Saudi Med*. 2007;27(3):220-221. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Abu+Al+Qasim+Al+Zahrawi+%28Albucasis%29%3A+pioneer+of+modern+surgery+Amr+2007)
 3. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 4. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
-5. Encyclopaedia Britannica. Abū al-Qāsim al-Zahrāwī (entrada biográfica).
+5. Encyclopaedia Britannica. Abū al-Qāsim al-Zahrāwī (entrada biográfica). [Documento](https://www.britannica.com/biography/Abu-al-Qasim)

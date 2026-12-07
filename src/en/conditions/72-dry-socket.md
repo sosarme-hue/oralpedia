@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-dental, tratamientos/extraccion-de-las-muelas-del-j
 - **How common it is:** According to reviews (Blum, 2002; Cochrane, 2012 and 2022), it follows a **small minority of routine extractions** (around 1-5%) and is considerably more common after **surgical removal of lower wisdom teeth**, with figures varying widely between studies. There are no population data for Spain or the UK.
 - **Symptoms or how it is found:** Pain that **gets worse instead of better** from the second to the fourth day after the extraction, severe and throbbing, spreading to the ear or temple; an empty socket with greyish bone, a bad smell and a bad taste. No fever or significant swelling.
 - **Treatment and follow-up:** The dentist gently cleans and irrigates the socket, places a **soothing dressing** and advises painkillers. **Antibiotics are not indicated** unless there is an added infection. The pain eases within hours or days of the dressing.
-- **When to get help:** Go back to your dentist if the pain increases 2-4 days after the extraction. Go to **A&E the same day** if you develop a high fever, swelling spreading to the face or neck, difficulty swallowing, breathing or opening your mouth, or bleeding that does not stop with pressure.
+- **When to get help:** Go back to your dentist if the pain increases 2-4 days after the extraction. Go to **A&E immediately** if you develop a high fever, swelling spreading to the face or neck, difficulty swallowing, breathing or opening your mouth, or bleeding that does not stop with pressure.
 
 ## What it is
 
@@ -121,7 +121,7 @@ GPs and practice nurses often see people with pain after an extraction, at weeke
 
 | Situation | Referral |
 |---|---|
-| High fever, swelling spreading to the face, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth | **A&E the same day** |
+| High fever, swelling spreading to the face, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth | **A&E immediately** |
 | Bleeding that does not stop after 20 minutes of firm pressure on gauze | **A&E the same day** (see [bleeding after an extraction](../../urgencias/hemorragia-tras-una-extraccion/)) |
 | Severe pain at 2-4 days with an empty socket, no danger signs | **Dentist, urgent** (24-48 hours) for cleaning and dressing |
 | Bone exposed for more than 8 weeks in someone on antiresorptives, or after radiotherapy | **Oral and maxillofacial surgery** |
@@ -150,7 +150,7 @@ Dry socket **always heals**, although it can be very unpleasant. With local trea
 
 ## Warning signs
 
-**Warning signs**: go to **A&E the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if after an extraction you have a **high fever** and feel very unwell, **swelling spreading** to the cheek, eye, neck or under the tongue, **difficulty swallowing, breathing or opening your mouth**, or **bleeding that will not stop** after 20 minutes of firm pressure. See your dentist if the pain **increases instead of easing** from the second or third day, or if your **lip or tongue remains numb** several days later.
+**Warning signs**: go to **A&E immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if after an extraction you have a **high fever** and feel very unwell, **swelling spreading** to the cheek, eye, neck or under the tongue, **difficulty swallowing, breathing or opening your mouth**, or **bleeding that will not stop** after 20 minutes of firm pressure. See your dentist if the pain **increases instead of easing** from the second or third day, or if your **lip or tongue remains numb** several days later.
 
 ## Myths and facts
 
@@ -171,14 +171,14 @@ Dry socket **always heals**, although it can be very unpleasant. With local trea
 
 ## Sources
 
-1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
-2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63.
-3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
-4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (earlier version, including the chlorhexidine prevention studies).
-5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
-7. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13.
+1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Contemporary+views+on+dry+socket+%28alveolar+osteitis%29%3A+a+clinical+appraisal+of+standardization%2C+aetiopathogenesis+and+management%3A+a+critical+review+Blum+2002)
+2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Etiology+and+pathogenesis+of+fibrinolytic+alveolitis+%28%22dry+socket%22%29+Birn+1973)
+3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2022)
+4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (earlier version, including the chlorhexidine prevention studies). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2012)
+5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
+7. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alveolar+osteitis+and+osteomyelitis+of+the+jaws+Krakowiak+2011)
 8. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Philadelphia: Elsevier; 2019 (chapter on postoperative complications).
-9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Sources reviewed in December 2026.*

@@ -106,7 +106,7 @@ The GP and practice nurse are often the ones who start or renew antiresorptives 
 | About to start cancer doses | Dentist, **urgent** and before the first dose if possible |
 | Exposed bone, sinus tract or a socket that does not heal | Dentist or **oral and maxillofacial surgery**, urgent |
 | Tingling or numbness of the lip or chin | Oral and maxillofacial surgery, urgent |
-| Spreading swelling, high fever, difficulty swallowing or opening the mouth | **A&E the same day** |
+| Spreading swelling, high fever, difficulty swallowing or opening the mouth | **A&E immediately** |
 
 **The dental hygienist or therapist** reinforces oral hygiene, spots inflamed gums or denture sores early and provides maintenance care. **Nurses** teach [denture care](../../higiene-bucodental/cuidado-y-limpieza-de-las-protesis-removibles/) and keep an eye on the mouths of dependent people and patients with cancer.
 
@@ -136,17 +136,17 @@ All these drugs are authorised by the EMA and the Spanish AEMPS; their product i
 
 ## Sources
 
-1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90.
-3. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23.
-4. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/). Dental Clinical Guidance, 2017, and 2024 supplement.
-5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22.
-6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65.
-7. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23.
-8. Saag KG, Petersen J, Brandi ML, et al. Romosozumab or alendronate for fracture prevention in women with osteoporosis (ARCH). *N Engl J Med*. 2017;377:1417-27.
-9. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81.
-10. Beth-Tasdogan NH, Mayer B, Hussein H, Zolk O. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432.
-11. Riancho JA, Peris P, González-Macías J, Pérez-Castrillón JL; SEIOMM. Guía de práctica clínica en la osteoporosis postmenopáusica, glucocorticoidea y del varón (actualización 2022). *Rev Clin Esp*. 2022;222:432-9.
+1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%E2%80%942022+update+Ruggiero+2022)
+2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medication-related+osteonecrosis+of+the+jaw%3A+MASCC%2FISOO%2FASCO+clinical+practice+guideline+Yarom+2019)
+3. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+management+of+osteonecrosis+of+the+jaw%3A+a+systematic+review+and+international+consensus+Khan+2015)
+4. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/). Dental Clinical Guidance, 2017, and 2024 supplement.
+5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Once-yearly+zoledronic+acid+for+treatment+of+postmenopausal+osteoporosis+%28HORIZON%29+Black+2007)
+6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denosumab+for+prevention+of+fractures+in+postmenopausal+women+with+osteoporosis+%28FREEDOM%29+Cummings+2009)
+7. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=10+years+of+denosumab+treatment+in+postmenopausal+women+with+osteoporosis%3A+results+from+the+FREEDOM+trial+and+open-label+extension+Bone+2017)
+8. Saag KG, Petersen J, Brandi ML, et al. Romosozumab or alendronate for fracture prevention in women with osteoporosis (ARCH). *N Engl J Med*. 2017;377:1417-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Romosozumab+or+alendronate+for+fracture+prevention+in+women+with+osteoporosis+%28ARCH%29+Saag+2017)
+9. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fracture+risk+and+management+of+discontinuation+of+denosumab+therapy%3A+a+systematic+review+and+position+statement+by+ECTS+Tsourdi+2021)
+10. Beth-Tasdogan NH, Mayer B, Hussein H, Zolk O. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+medication-related+osteonecrosis+of+the+jaw+Beth-Tasdogan+2022)
+11. Riancho JA, Peris P, González-Macías J, Pérez-Castrillón JL; SEIOMM. Guía de práctica clínica en la osteoporosis postmenopáusica, glucocorticoidea y del varón (actualización 2022). *Rev Clin Esp*. 2022;222:432-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Gu%C3%ADa+de+pr%C3%A1ctica+cl%C3%ADnica+en+la+osteoporosis+postmenop%C3%A1usica%2C+glucocorticoidea+y+del+var%C3%B3n+%28actualizaci%C3%B3n+2022%29+Riancho+2022)
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for alendronate, risedronate, zoledronic acid, denosumab and romosozumab](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

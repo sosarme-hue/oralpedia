@@ -131,7 +131,7 @@ Primary care mainly sees older people with overdentures or bridges on implants, 
 | Sharp edge causing an ulcer | Dentist, **soon**; recheck the ulcer in 2-3 weeks |
 | Ulcer that has not healed in **3 weeks** despite removing the cause | **Oral and maxillofacial surgery** or oral medicine (consider biopsy) |
 | Swallowed part with abdominal pain, vomiting, or a sharp part | **A&E** |
-| Inhaled part: persistent cough, choking, wheeze or difficulty breathing | **112 / 999 / A&E** the same day |
+| Inhaled part: persistent cough, choking, wheeze or difficulty breathing | **112 / 999 / A&E** immediately |
 
 **The dental hygienist's role**: checking the prosthesis at each maintenance visit, detecting gaps and wear, and teaching how to clean the attachments and hard-to-reach areas (see [caring for implants at home](../../higiene-bucodental/cuidado-de-implantes-en-casa/)). **Nurses**: in care homes and for dependent people, checking and cleaning overdentures and reporting if they come loose or break (see also [problems with dentures](../problemas-con-la-dentadura-postiza/)).
 
@@ -152,7 +152,7 @@ Primary care mainly sees older people with overdentures or bridges on implants, 
 
 Most mechanical complications have a **good outlook**: they are repaired without losing the implant. What matters is **detecting them early** and **correcting the cause**; otherwise they tend to recur. Implant prostheses require **long-term maintenance** which, over the years, includes replacing worn components or remaking crowns, something worth knowing and budgeting for from the start.
 
-**Warning signs**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to **A&E**, if after swallowing or inhaling part of the prosthesis you have a **persistent cough, choking, wheeze or difficulty breathing**, or if **severe abdominal pain or vomiting** follows swallowing it. Seek same-day care if there is **swelling** spreading to the **eye, neck or floor of the mouth** or **high fever** and you feel very unwell.
+**Warning signs**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to **A&E**, if after swallowing or inhaling part of the prosthesis you have a **persistent cough, choking, wheeze or difficulty breathing**, or if **severe abdominal pain or vomiting** follows swallowing it. Go to A&E immediately if there is **swelling** spreading to the **eye, neck or floor of the mouth** or **high fever** and you feel very unwell.
 
 ## Myths and facts
 
@@ -172,14 +172,14 @@ Most mechanical complications have a **good outlook**: they are repaired without
 
 ## Sources
 
-1. Jung RE, Pjetursson BE, Glauser R, et al. A systematic review of the 5-year survival and complication rates of implant-supported single crowns. *Clin Oral Implants Res*. 2008;19:119-130.
-2. Jung RE, Zembic A, Pjetursson BE, Zwahlen M, Thoma DS. Systematic review of the survival rate and the incidence of biological, technical, and aesthetic complications of single crowns on implants reported in longitudinal studies with a mean follow-up of 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):2-21.
-3. Pjetursson BE, Thoma D, Jung R, Zwahlen M, Zembic A. A systematic review of the survival and complication rates of implant-supported fixed dental prostheses (FDPs) after a mean observation period of at least 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):22-38.
-4. Pjetursson BE, Asgeirsson AG, Zwahlen M, Sailer I. Improvements in implant dentistry over the last decade: comparison of survival and complication rates in older and newer publications. *Int J Oral Maxillofac Implants*. 2014;29(Suppl):308-324.
-5. Sailer I, Strasding M, Valente NA, et al. A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic multiple-unit fixed dental prostheses. *Clin Oral Implants Res*. 2018;29(Suppl 16):184-198.
-6. Pjetursson BE, Valente NA, Strasding M, et al. A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns. *Clin Oral Implants Res*. 2018;29(Suppl 16):199-214.
-7. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-844.
-8. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-1392.
+1. Jung RE, Pjetursson BE, Glauser R, et al. A systematic review of the 5-year survival and complication rates of implant-supported single crowns. *Clin Oral Implants Res*. 2008;19:119-130. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+5-year+survival+and+complication+rates+of+implant-supported+single+crowns+Jung+2008)
+2. Jung RE, Zembic A, Pjetursson BE, Zwahlen M, Thoma DS. Systematic review of the survival rate and the incidence of biological, technical, and aesthetic complications of single crowns on implants reported in longitudinal studies with a mean follow-up of 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):2-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review+of+the+survival+rate+and+the+incidence+of+biological%2C+technical%2C+and+aesthetic+complications+of+single+crowns+on+implants+reported+in+longitudinal+studies+with+a+mean+follow-up+of+5+years+Jung+2012)
+3. Pjetursson BE, Thoma D, Jung R, Zwahlen M, Zembic A. A systematic review of the survival and complication rates of implant-supported fixed dental prostheses (FDPs) after a mean observation period of at least 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):22-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+implant-supported+fixed+dental+prostheses+%28FDPs%29+after+a+mean+observation+period+of+at+least+5+years+Pjetursson+2012)
+4. Pjetursson BE, Asgeirsson AG, Zwahlen M, Sailer I. Improvements in implant dentistry over the last decade: comparison of survival and complication rates in older and newer publications. *Int J Oral Maxillofac Implants*. 2014;29(Suppl):308-324. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Improvements+in+implant+dentistry+over+the+last+decade%3A+comparison+of+survival+and+complication+rates+in+older+and+newer+publications+Pjetursson+2014)
+5. Sailer I, Strasding M, Valente NA, et al. A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic multiple-unit fixed dental prostheses. *Clin Oral Implants Res*. 2018;29(Suppl 16):184-198. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+zirconia-ceramic+and+metal-ceramic+multiple-unit+fixed+dental+prostheses+Sailer+2018)
+6. Pjetursson BE, Valente NA, Strasding M, et al. A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns. *Clin Oral Implants Res*. 2018;29(Suppl 16):199-214. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+zirconia-ceramic+and+metal-ceramic+single+crowns+Pjetursson+2018)
+7. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-844. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
+8. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-1392. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+positive+relationship+between+excess+cement+and+peri-implant+disease%3A+a+prospective+clinical+endoscopic+study+Wilson+2009)
 9. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley-Blackwell; 2021.
 10. Spanish Society of Prosthodontics and Aesthetics (SEPES). [Patient information](https://www.sepes.org/).
 11. European Federation of Periodontology (EFP). [Patient information on implants](https://www.efp.org/).

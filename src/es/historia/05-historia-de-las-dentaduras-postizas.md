@@ -107,8 +107,8 @@ La prótesis completa moderna conserva los principios descubiertos en estos sigl
 3. Woodforde J. *The Strange Story of False Teeth*. Londres: Routledge & Kegan Paul; 1968.
 4. George Washington's Mount Vernon. *George Washington's teeth*. Digital Encyclopedia of George Washington.
 5. British Dental Association Museum. Colecciones sobre dentaduras postizas y «dientes de Waterloo».
-6. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. *Gerodontology*. 2002;19(1):3-4.
-7. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients: the York Consensus Statement. *Br Dent J*. 2009;207(4):185-186.
-8. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: WHO; 2022.
-9. The NHS Information Centre. *Adult Dental Health Survey 2009: summary report and thematic series*. Londres; 2011.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+6. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. *Gerodontology*. 2002;19(1):3-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+McGill+consensus+statement+on+overdentures+Feine+2002)
+7. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients: the York Consensus Statement. *Br Dent J*. 2009;207(4):185-186. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mandibular+two+implant-supported+overdentures+as+the+first+choice+standard+of+care+for+edentulous+patients%3A+the+York+Consensus+Statement+Thomason+2009)
+8. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: WHO; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
+9. The NHS Information Centre. *Adult Dental Health Survey 2009: summary report and thematic series*. Londres; 2011. [Documento](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)

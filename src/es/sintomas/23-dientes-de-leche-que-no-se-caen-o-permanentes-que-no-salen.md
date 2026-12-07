@@ -64,7 +64,7 @@ La salida del primer diente de leche se produce normalmente hacia los 6 meses, c
 
 **Señales de alarma**: pide cita con el dentista si el retraso supera **en más de un año** lo esperado, si un diente salió en un lado y su pareja del otro **no ha salido 6 meses después**, si tras caerse el diente de leche el permanente **no aparece en unos 6 meses**, si un **incisivo central superior** no ha salido a los **8 años**, si a los **10-11 años no se nota el abultamiento del canino** superior en la encía, si un molar de leche se ha **hundido** o si en un adulto persiste un **diente de leche** que se mueve o duele. Coméntalo también con el pediatra si faltan muchos dientes y hay **talla baja**, problemas de crecimiento, **pelo escaso, uñas frágiles o poco sudor**.
 
-**Acude a urgencias** el mismo día si hay **hinchazón de la cara que aumenta**, fiebre o dificultad para tragar o abrir la boca (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)), o tras un **golpe** con un diente desplazado o hundido (ver [golpes en los dientes de leche](../../urgencias/golpes-en-los-dientes-de-leche/)).
+**Acude a urgencias** de inmediato si hay **hinchazón de la cara que aumenta**, fiebre o dificultad para tragar o abrir la boca (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)), o tras un **golpe** con un diente desplazado o hundido (ver [golpes en los dientes de leche](../../urgencias/golpes-en-los-dientes-de-leche/)).
 
 ## Qué preguntará y explorará el profesional
 
@@ -118,9 +118,9 @@ Depende de la causa: **vigilar** cuando es una variación normal; **extraer el d
 
 1. Khalaf K, Miskelly J, Voge E, Macfarlane TV. Prevalence of hypodontia and associated factors: a systematic review and meta-analysis. *J Orthod*. 2014;41:299-316. [PubMed 25404667](https://pubmed.ncbi.nlm.nih.gov/25404667/).
 2. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of the palatally ectopic maxillary canine](https://rcseng.ac.uk/-/media/Files/RCS/FDS/Guidelines/2Management-of-the-Palatally-Ectopic-Maxillary-Canine--revised-with-edits-25-Jan-2023.pdf). Revisión de 2022 (con correcciones de 2023).
-3. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126:432-45.
-4. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2.
-5. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95.
+3. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126:432-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Delayed+tooth+eruption%3A+pathogenesis%2C+diagnosis%2C+and+treatment.+A+literature+review+Suri+2004)
+4. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+promoting+the+eruption+of+palatally+displaced+permanent+canine+teeth%2C+without+the+need+for+surgical+exposure%2C+in+children+aged+9+to+14+years+Benson+2021)
+5. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+treatment+of+palatally+erupting+maxillary+canines+by+extraction+of+the+primary+canines+Ericson+1988)
 6. American Academy of Pediatric Dentistry. Management of the developing dentition and occlusion in pediatric dentistry. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente.
 7. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Filadelfia: Elsevier; 2019.
 8. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. St. Louis: Elsevier; 2022.

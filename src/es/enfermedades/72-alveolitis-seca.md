@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-dental, tratamientos/extraccion-de-las-muelas-del-j
 - **Cuánto afecta:** Según las revisiones (Blum, 2002; Cochrane, 2012 y 2022), aparece en una **pequeña minoría de las extracciones habituales** (en torno al 1-5 %) y es bastante más frecuente tras la **cirugía de las muelas del juicio inferiores**, con cifras muy variables entre estudios. No hay datos poblacionales españoles.
 - **Síntomas o cómo se detecta:** Dolor que **empeora en lugar de mejorar** a partir del segundo al cuarto día tras la extracción, intenso y pulsátil, que irradia al oído o la sien; alveolo vacío con hueso grisáceo, mal olor y mal sabor. Sin fiebre ni hinchazón importante.
 - **Tratamiento y seguimiento:** El dentista limpia e irriga el alveolo con suavidad, coloca un **apósito calmante** y pauta analgésicos. El **antibiótico no está indicado** salvo que haya una infección añadida. El dolor cede en horas o días tras la cura.
-- **Cuándo consultar o ir a urgencias:** Vuelve al dentista si el dolor aumenta a los 2-4 días de la extracción. Ve a **urgencias el mismo día** si aparecen fiebre alta, hinchazón que se extiende a la cara o al cuello, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede con presión.
+- **Cuándo consultar o ir a urgencias:** Vuelve al dentista si el dolor aumenta a los 2-4 días de la extracción. Ve a **urgencias de inmediato** si aparecen fiebre alta, hinchazón que se extiende a la cara o al cuello, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede con presión.
 
 ## Qué es
 
@@ -121,7 +121,7 @@ El médico de familia o la enfermera ven a menudo a pacientes con dolor tras una
 
 | Situación | Derivación |
 |---|---|
-| Fiebre alta, hinchazón que se extiende a la cara, el cuello o el suelo de la boca, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias el mismo día** |
+| Fiebre alta, hinchazón que se extiende a la cara, el cuello o el suelo de la boca, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias de inmediato** |
 | Hemorragia que no cede tras 20 minutos de presión firme con una gasa | **Urgencias el mismo día** (ver [hemorragia tras una extracción](../../urgencias/hemorragia-tras-una-extraccion/)) |
 | Dolor intenso a los 2-4 días con alveolo vacío, sin signos de gravedad | **Dentista, preferente** (24-48 horas) para limpieza y apósito |
 | Hueso expuesto más de 8 semanas en persona con antirresortivos, o tras radioterapia | **Cirugía oral y maxilofacial** |
@@ -150,7 +150,7 @@ La alveolitis seca **se cura siempre**, aunque puede ser muy molesta. Con la cur
 
 ## Señales de alarma
 
-**Señales de alarma**: acude a **urgencias el mismo día** o llama al **112** si después de una extracción tienes **fiebre alta** con mal estado general, **hinchazón que se extiende** a la mejilla, el ojo, el cuello o debajo de la lengua, **dificultad para tragar, respirar o abrir la boca**, o una **hemorragia que no se detiene** con 20 minutos de presión firme. Consulta al dentista si el dolor **aumenta en vez de disminuir** a partir del segundo o tercer día, o si notas el **labio o la lengua dormidos** varios días después.
+**Señales de alarma**: acude a **urgencias de inmediato** o llama al **112** si después de una extracción tienes **fiebre alta** con mal estado general, **hinchazón que se extiende** a la mejilla, el ojo, el cuello o debajo de la lengua, **dificultad para tragar, respirar o abrir la boca**, o una **hemorragia que no se detiene** con 20 minutos de presión firme. Consulta al dentista si el dolor **aumenta en vez de disminuir** a partir del segundo o tercer día, o si notas el **labio o la lengua dormidos** varios días después.
 
 ## Mitos y realidades
 
@@ -171,14 +171,14 @@ La alveolitis seca **se cura siempre**, aunque puede ser muy molesta. Con la cur
 
 ## Fuentes
 
-1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
-2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63.
-3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
-4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (versión anterior, con los estudios de prevención con clorhexidina).
-5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
-7. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13.
+1. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management: a critical review. *Int J Oral Maxillofac Surg*. 2002;31:309-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Contemporary+views+on+dry+socket+%28alveolar+osteitis%29%3A+a+clinical+appraisal+of+standardization%2C+aetiopathogenesis+and+management%3A+a+critical+review+Blum+2002)
+2. Birn H. Etiology and pathogenesis of fibrinolytic alveolitis ("dry socket"). *Int J Oral Surg*. 1973;2:211-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Etiology+and+pathogenesis+of+fibrinolytic+alveolitis+%28%22dry+socket%22%29+Birn+1973)
+3. Daly BJ, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2022)
+4. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (versión anterior, con los estudios de prevención con clorhexidina). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2012)
+5. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+6. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
+7. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alveolar+osteitis+and+osteomyelitis+of+the+jaws+Krakowiak+2011)
 8. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Filadelfia: Elsevier; 2019 (capítulo de complicaciones postoperatorias).
-9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Fuentes revisadas en diciembre de 2026.*

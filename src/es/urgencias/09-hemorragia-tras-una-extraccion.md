@@ -178,11 +178,11 @@ El pronóstico es **excelente**: casi todas las hemorragias se controlan con med
 ## Fuentes
 
 1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs. Dental Clinical Guidance](https://www.sdcep.org.uk/media/ypnl2cpz/sdcep-management-of-dental-patients-taking-anticoagulants-or-antiplatelet-drugs-2nd-edition.pdf). 2.ª ed. Dundee: SDCEP; 2022.
-2. Kumbargere Nagraj S, et al. Interventions for treating post-extraction bleeding. *Cochrane Database Syst Rev*. 2018;3:CD011930.
-3. Engelen ET, et al. Antifibrinolytic therapy for preventing oral bleeding in people on anticoagulants undergoing minor oral surgery or dental extractions. *Cochrane Database Syst Rev*. 2018;7:CD012293.
-4. Wahl MJ, Pinto A, Kilham J, Lalla RV. Dental surgery in anticoagulated patients: stop the interruption. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2015;119:136-57.
-5. Steffel J, et al. 2021 European Heart Rhythm Association practical guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation. *Europace*. 2021;23:1612-76.
-6. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: Anticoagulation – oral](https://cks.nice.org.uk/).
+2. Kumbargere Nagraj S, et al. Interventions for treating post-extraction bleeding. *Cochrane Database Syst Rev*. 2018;3:CD011930. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+post-extraction+bleeding+Kumbargere+2018)
+3. Engelen ET, et al. Antifibrinolytic therapy for preventing oral bleeding in people on anticoagulants undergoing minor oral surgery or dental extractions. *Cochrane Database Syst Rev*. 2018;7:CD012293. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antifibrinolytic+therapy+for+preventing+oral+bleeding+in+people+on+anticoagulants+undergoing+minor+oral+surgery+or+dental+extractions+Engelen+2018)
+4. Wahl MJ, Pinto A, Kilham J, Lalla RV. Dental surgery in anticoagulated patients: stop the interruption. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2015;119:136-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+surgery+in+anticoagulated+patients%3A+stop+the+interruption+Wahl+2015)
+5. Steffel J, et al. 2021 European Heart Rhythm Association practical guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation. *Europace*. 2021;23:1612-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2021+European+Heart+Rhythm+Association+practical+guide+on+the+use+of+non-vitamin+K+antagonist+oral+anticoagulants+in+patients+with+atrial+fibrillation+Steffel+2021)
+6. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: Anticoagulation – oral](https://cks.nice.org.uk/topics/anticoagulation-oral/).
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de anticoagulantes orales y ácido tranexámico](https://cima.aemps.es/).
 8. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Elsevier; 2019.
 9. Consejo General de Dentistas de España. [Recomendaciones para pacientes tras una extracción dental](https://www.consejodentistas.es/).

@@ -67,7 +67,7 @@ En **1986** la odontología pasó a ser una **licenciatura universitaria propia*
 
 1. Sanz Serrulla J. *Historia general de la odontología española*. Barcelona: Masson; 1998.
 2. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
-3. Real Academia de la Historia. *Diccionario Biográfico Español*, voz «Florestán Aguilar Rodríguez». [dbe.rah.es](https://dbe.rah.es/).
+3. Real Academia de la Historia. *Diccionario Biográfico Español*, voz «Florestán Aguilar Rodríguez». [dbe.rah.es](https://dbe.rah.es/biografias/5362/florestan-aguilar-y-rodriguez).
 4. Consejo General de Dentistas de España. Historia de la profesión y Museo de la Odontología. [consejodentistas.es](https://www.consejodentistas.es/).
 5. Bravo M, Almerich JM, Canorea E, et al. *Encuesta de Salud Oral en España 2020*. RCOE. 2020;25(4):12-69.
 6. FDI World Dental Federation. History of FDI. [fdiworlddental.org](https://www.fdiworlddental.org/).

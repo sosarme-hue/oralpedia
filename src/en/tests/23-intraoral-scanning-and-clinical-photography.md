@@ -121,13 +121,13 @@ The **dentist** prescribes and validates scans and photos; the **dental hygienis
 
 ## Sources
 
-1. Mangano F, Gandolfi A, Luongo G, Logozzo S. Intraoral scanners in dentistry: a review of the current literature. *BMC Oral Health*. 2017;17(1):149.
-2. Ahlholm P, Sipilä K, Vallittu P, Jakonen M, Kotiranta U. Digital versus conventional impressions in fixed prosthodontics: a review. *J Prosthodont*. 2018;27(1):35-41.
-3. Ender A, Mehl A. In-vitro evaluation of the accuracy of conventional and digital methods of obtaining full-arch dental impressions. *Quintessence Int*. 2015;46(1):9-17.
-4. Yuzbasioglu E, Kurt H, Turunc R, Bilir H. Comparison of digital and conventional impression techniques: evaluation of patients' perception, treatment comfort, effectiveness and clinical outcomes. *BMC Oral Health*. 2014;14:10.
-5. Joda T, Zarone F, Ferrari M. The complete digital workflow in fixed prosthodontics: a systematic review. *BMC Oral Health*. 2017;17(1):124.
+1. Mangano F, Gandolfi A, Luongo G, Logozzo S. Intraoral scanners in dentistry: a review of the current literature. *BMC Oral Health*. 2017;17(1):149. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Intraoral+scanners+in+dentistry%3A+a+review+of+the+current+literature+Mangano+2017)
+2. Ahlholm P, Sipilä K, Vallittu P, Jakonen M, Kotiranta U. Digital versus conventional impressions in fixed prosthodontics: a review. *J Prosthodont*. 2018;27(1):35-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Digital+versus+conventional+impressions+in+fixed+prosthodontics%3A+a+review+Ahlholm+2018)
+3. Ender A, Mehl A. In-vitro evaluation of the accuracy of conventional and digital methods of obtaining full-arch dental impressions. *Quintessence Int*. 2015;46(1):9-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=In-vitro+evaluation+of+the+accuracy+of+conventional+and+digital+methods+of+obtaining+full-arch+dental+impressions+Ender+2015)
+4. Yuzbasioglu E, Kurt H, Turunc R, Bilir H. Comparison of digital and conventional impression techniques: evaluation of patients' perception, treatment comfort, effectiveness and clinical outcomes. *BMC Oral Health*. 2014;14:10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Comparison+of+digital+and+conventional+impression+techniques%3A+evaluation+of+patients%27+perception%2C+treatment+comfort%2C+effectiveness+and+clinical+outcomes+Yuzbasioglu+2014)
+5. Joda T, Zarone F, Ferrari M. The complete digital workflow in fixed prosthodontics: a systematic review. *BMC Oral Health*. 2017;17(1):124. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+complete+digital+workflow+in+fixed+prosthodontics%3A+a+systematic+review+Joda+2017)
 6. International Organization for Standardization. ISO 20896-1:2019. Dentistry — Digital impression devices — Part 1: Methods for assessing accuracy.
-7. Ahmad I. Digital dental photography. Part 2: purposes and uses. *Br Dent J*. 2009;206(9):459-464.
-8. Estai M, Kanagasingam Y, Tennant M, Bunt S. A systematic review of the research evidence for the benefits of teledentistry. *J Telemed Telecare*. 2018;24(3):147-156.
-9. Regulation (EU) 2016/679 (General Data Protection Regulation); UK Data Protection Act 2018.
-10. Spain. Organic Law 3/2018 on the Protection of Personal Data and Guarantee of Digital Rights; Law 41/2002 on patient autonomy and clinical documentation.
+7. Ahmad I. Digital dental photography. Part 2: purposes and uses. *Br Dent J*. 2009;206(9):459-464. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Digital+dental+photography.+Part+2%3A+purposes+and+uses+Ahmad+2009)
+8. Estai M, Kanagasingam Y, Tennant M, Bunt S. A systematic review of the research evidence for the benefits of teledentistry. *J Telemed Telecare*. 2018;24(3):147-156. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+research+evidence+for+the+benefits+of+teledentistry+Estai+2018)
+9. Regulation (EU) 2016/679 (General Data Protection Regulation); UK Data Protection Act 2018. [Document](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+10. Spain. Organic Law 3/2018 on the Protection of Personal Data and Guarantee of Digital Rights; Law 41/2002 on patient autonomy and clinical documentation. [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673)

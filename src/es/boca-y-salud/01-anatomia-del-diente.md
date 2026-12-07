@@ -13,7 +13,7 @@ rel: boca-y-salud/esmalte-dentina-y-cemento, boca-y-salud/la-pulpa-dental, boca-
 - **Qué es:** El diente es un órgano vivo formado por tres tejidos duros (**esmalte, dentina y cemento**) y un tejido blando interior, la **pulpa**, con vasos y nervios. Se divide en **corona** (la parte visible), **cuello** y **raíz**, que queda sujeta al hueso por el **ligamento periodontal**.
 - **Por qué importa:** Casi todas las enfermedades de la boca se entienden mejor sabiendo qué capa afectan: la caries empieza en el esmalte, la sensibilidad nace en la dentina expuesta, el dolor intenso viene de la pulpa y la periodontitis destruye el soporte de la raíz. Según la OMS (Global Oral Health Status Report, 2022), las enfermedades orales afectan a cerca de **3.500 millones de personas**.
 - **Qué recomiendan las guías:** Proteger los tejidos duros con **dentífrico fluorado** dos veces al día, reducir los **azúcares libres**, limpiar entre los dientes y acudir a **revisiones** con la frecuencia que indique el dentista según el riesgo de cada persona.
-- **Cuándo consultar:** Ante dolor dental, sensibilidad persistente, un diente roto o que se mueve, encías que sangran o una mancha o cavidad nueva. Ve a urgencias **el mismo día** si hay hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar o respirar, o un diente permanente arrancado por un golpe.
+- **Cuándo consultar:** Ante dolor dental, sensibilidad persistente, un diente roto o que se mueve, encías que sangran o una mancha o cavidad nueva. Ve a urgencias **de inmediato** si hay hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar o respirar, o un diente permanente arrancado por un golpe.
 
 ## Qué es un diente
 
@@ -131,12 +131,12 @@ Por encima, la **encía** sella el cuello del diente. Si la placa se acumula, la
 2. Nelson SJ. *Wheeler's Dental Anatomy, Physiology and Occlusion*. 11.ª ed. St. Louis: Elsevier; 2020.
 3. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. 9.ª ed. St. Louis: Elsevier; 2018.
 4. Berkovitz BKB, Holland GR, Moxham BJ. *Oral Anatomy, Histology and Embryology*. 5.ª ed. Edimburgo: Elsevier; 2018.
-5. Vertucci FJ. Root canal anatomy of the human permanent teeth. *Oral Surg Oral Med Oral Pathol*. 1984;58:589-99.
-6. International Organization for Standardization. ISO 3950:2016 Dentistry: designation system for teeth and areas of the oral cavity.
-7. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030.
+5. Vertucci FJ. Root canal anatomy of the human permanent teeth. *Oral Surg Oral Med Oral Pathol*. 1984;58:589-99. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+canal+anatomy+of+the+human+permanent+teeth+Vertucci+1984)
+6. International Organization for Standardization. ISO 3950:2016 Dentistry: designation system for teeth and areas of the oral cavity. [Documento](https://www.iso.org/standard/68292.html)
+7. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+Pitts+2017)
 8. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2020.
-9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Londres; 2011.
+9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Londres; 2011. [Documento](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 11. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021 (con actualizaciones).
 
 *Fuentes revisadas en diciembre de 2026.*

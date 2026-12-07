@@ -572,7 +572,7 @@ q: A 71-year-old man with a pacemaker and a coronary stent is due to have root s
 - He needs prophylaxis only if he also takes antiplatelet drugs
 x: Pacemakers, stents, functional murmurs or taking antiplatelet drugs are not, on their own, a reason for prophylaxis; it is reserved for high-risk cardiac conditions. Many people carry forward outdated recommendations that should be reviewed.
 
-@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-odontologia/|Ambas retiraron la clindamicina
+@pruebas-tratamientos-farmacos|est|farmacos/profilaxis-antibiotica-en-odontologia/|retiraron la clindamicina
 Q: En una persona de alto riesgo de endocarditis con alergia a la penicilina, ¿qué antibiótico han dejado de recomendar tanto la ESC 2023 como la AHA 2021 para la profilaxis?
 = La clindamicina, por su riesgo de diarrea por C. difficile y reacciones graves
 - La cefalexina, por su riesgo de reacción cruzada en cualquier alergia

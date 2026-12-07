@@ -178,12 +178,12 @@ La mayoría de las heridas de la boca **curan en 1-2 semanas** y sin secuelas. E
 
 ## Fuentes
 
-1. Levin L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: General introduction. *Dent Traumatol*. 2020;36:309-13.
-2. Bourguignon C, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86.
+1. Levin L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: General introduction. *Dent Traumatol*. 2020;36:309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+General+introduction+Levin+2020)
+2. Bourguignon C, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
 4. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5.ª ed. Wiley-Blackwell; 2018.
 5. National Institute for Health and Care Excellence (NICE). [Human and animal bites: antimicrobial prescribing (NG184)](https://www.nice.org.uk/guidance/ng184). 2020.
-6. Maguire S, et al. Diagnosing abuse: a systematic review of torn frenum and other intra-oral injuries. *Arch Dis Child*. 2007;92:1113-7.
+6. Maguire S, et al. Diagnosing abuse: a systematic review of torn frenum and other intra-oral injuries. *Arch Dis Child*. 2007;92:1113-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosing+abuse%3A+a+systematic+review+of+torn+frenum+and+other+intra-oral+injuries+Maguire+2007)
 7. Ministerio de Sanidad. [Vacunación en población adulta: recomendaciones de vacunación frente a tétanos y difteria](https://www.sanidad.gob.es/).
 8. International Association of Dental Traumatology. [Dental Trauma Guide y recomendaciones para pacientes](https://www.iadt-dentaltrauma.org/).
 9. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Elsevier; 2019.

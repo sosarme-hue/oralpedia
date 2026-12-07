@@ -12,7 +12,7 @@ rel: guias/guias-de-antibioticos-en-odontologia, boca-y-salud-general/anticoagul
 
 - **Quién las publica:** El **Scottish Dental Clinical Effectiveness Programme (SDCEP)**, creado en **2004** y dependiente de **NHS Education for Scotland (NES)**, con sede en Dundee.
 - **Qué son:** Guías **prácticas, gratuitas y muy concretas** para el equipo de atención dental primaria, elaboradas por grupos multiprofesionales a partir de la mejor evidencia disponible y, cuando falta, del consenso.
-- **Las más usadas:** prescripción en odontología (con su aplicación móvil), problemas dentales agudos, pacientes con **anticoagulantes o antiagregantes** (2.ª ed., 2022), riesgo de **osteonecrosis** por medicamentos, **caries en niños** (2018), enfermedad periodontal, endocarditis y sedación consciente.
+- **Las más usadas:** prescripción en odontología (con su aplicación móvil), problemas dentales agudos, pacientes con **anticoagulantes o antiagregantes** (2.ª ed., 2022), riesgo de **osteonecrosis** por medicamentos, **caries en niños** (2018), enfermedad periodontal, profilaxis de **endocarditis** (2.ª ed., 2026) y sedación consciente.
 - **Por qué interesan en España:** Responden a dudas diarias (¿suspendo el anticoagulante?, ¿doy antibiótico?, ¿qué hago con un bifosfonato?) con algoritmos sencillos y coherentes con las guías europeas.
 
 *Resumen divulgativo de guías clínicas británicas. No sustituye la valoración individual por tu dentista ni la indicación de quien te receta los fármacos.*
@@ -34,7 +34,7 @@ Su método es riguroso: un **grupo de desarrollo** con dentistas generales, espe
 | *Prevention and Management of Dental Caries in Children* | 2.ª ed., 2018 | Prevención y tratamiento de la caries infantil según el riesgo |
 | *Prevention and Treatment of Periodontal Diseases in Primary Care* | 2014 | Diagnóstico y tratamiento no quirúrgico de la enfermedad periodontal |
 | *Oral Health Assessment and Review* | 2011 | Exploración completa, valoración del riesgo e intervalo de revisión |
-| *Antibiotic Prophylaxis Against Infective Endocarditis* | Consejo de aplicación, 2018 | Cómo aplicar la guía NICE CG64 en la consulta |
+| *Antibiotic Prophylaxis Against Infective Endocarditis* | Documento de aplicación, 2.ª ed., 24 de marzo de 2026 (herramientas de apoyo en junio y ajustes en agosto de 2026); sustituye a la 1.ª ed. de 2018 | Quién debe recibir profilaxis antes del tratamiento dental, con qué antibiótico y cómo decidirlo con el paciente; NICE CG64 remite a él desde 2024 |
 | *Conscious Sedation in Dentistry* | 3.ª ed., 2017 | Requisitos y técnicas de la sedación consciente |
 | Descontaminación y *Practice Support Manual* | Varias ediciones | Limpieza del instrumental y organización de la clínica |
 
@@ -50,7 +50,7 @@ Su método es riguroso: un **grupo de desarrollo** con dentistas generales, espe
 
 Más en [antibióticos en odontología](../../farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no/), [guías de antibióticos](../guias-de-antibioticos-en-odontologia/) y [un antibiótico quita el dolor de muelas](../../preguntas-frecuentes/un-antibiotico-quita-el-dolor-de-muelas/).
 
-**Acude a urgencias** el mismo día si una infección dental se acompaña de hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
+**Acude a urgencias** de inmediato si una infección dental se acompaña de hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ### Anticoagulantes y antiagregantes
 
@@ -83,7 +83,13 @@ El SDCEP clasifica a las personas que toman antirresortivos en **bajo riesgo** (
 
 ### Endocarditis
 
-El SDCEP adapta la guía NICE CG64: la profilaxis antibiótica **no se recomienda de forma rutinaria**; en las personas de **alto riesgo** cardiaco, el dentista debe comentarlo con el cardiólogo y con el paciente, que conoce su situación. Ver [profilaxis de endocarditis](../profilaxis-de-endocarditis-aha-esc-y-nice/).
+La 1.ª edición (2018) adaptaba la guía NICE CG64 («no rutinaria») y dejaba la decisión en el alto riesgo a un acuerdo caso a caso. La **2.ª edición (marzo de 2026)**, avalada por las facultades dentales de los Royal Colleges, la British Cardiovascular Society, la Society for Cardiothoracic Surgery, la British Heart Valve Society y la British Congenital Cardiac Association, cambia el enfoque:
+
+- **Alto riesgo** (endocarditis previa, válvulas protésicas, algunas cardiopatías congénitas): **ofrecer** profilaxis antes de extracciones y cirugía oral, y **valorarla** en otros procedimientos que manipulan la encía o el periápice, con una decisión **informada y compartida** con el paciente.
+- **Riesgo moderado:** no es necesaria, salvo que la indique el equipo de cardiología.
+- **Fármacos:** amoxicilina de elección, con una dosis de adulto menor que el sobre británico tradicional (que sigue siendo aceptable); en la alergia a la penicilina, claritromicina o azitromicina; la **clindamicina ya no se recomienda**, y la claritromicina intravenosa no es adecuada en menores de 12 años.
+
+NICE aclaró en 2024 su recomendación sobre odontología con un enlace a este documento. Ver [profilaxis de endocarditis](../profilaxis-de-endocarditis-aha-esc-y-nice/).
 
 ## Cómo usarlas
 
@@ -100,16 +106,16 @@ El SDCEP adapta la guía NICE CG64: la profilaxis antibiótica **no se recomiend
 ## Fuentes
 
 1. Scottish Dental Clinical Effectiveness Programme. [Guidance](https://www.sdcep.org.uk/). Dundee: SDCEP (ediciones vigentes).
-2. Scottish Dental Clinical Effectiveness Programme. Drug Prescribing for Dentistry. 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).
-3. Scottish Dental Clinical Effectiveness Programme. Management of Acute Dental Problems. Dundee: SDCEP; 2013.
-4. Scottish Dental Clinical Effectiveness Programme. Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs. 2.ª ed. Dundee: SDCEP; 2022.
-5. Scottish Dental Clinical Effectiveness Programme. Oral Health Management of Patients at Risk of Medication-related Osteonecrosis of the Jaw. Dundee: SDCEP; 2017.
-6. Scottish Dental Clinical Effectiveness Programme. Prevention and Management of Dental Caries in Children. 2.ª ed. Dundee: SDCEP; 2018.
-7. Scottish Dental Clinical Effectiveness Programme. Prevention and Treatment of Periodontal Diseases in Primary Care. Dundee: SDCEP; 2014.
-8. Scottish Dental Clinical Effectiveness Programme. Antibiotic Prophylaxis Against Infective Endocarditis: Implementation Advice. Dundee: SDCEP; 2018.
-9. Scottish Dental Clinical Effectiveness Programme. Conscious Sedation in Dentistry. 3.ª ed. Dundee: SDCEP; 2017.
-10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-11. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-12. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008, actualizada en 2016.
+2. Scottish Dental Clinical Effectiveness Programme. Drug Prescribing for Dentistry. 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores). [Documento](https://www.sdcep.org.uk/published-guidance/drug-prescribing/)
+3. Scottish Dental Clinical Effectiveness Programme. Management of Acute Dental Problems. Dundee: SDCEP; 2013. [Documento](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/)
+4. Scottish Dental Clinical Effectiveness Programme. Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs. 2.ª ed. Dundee: SDCEP; 2022. [Documento](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/)
+5. Scottish Dental Clinical Effectiveness Programme. Oral Health Management of Patients at Risk of Medication-related Osteonecrosis of the Jaw. Dundee: SDCEP; 2017. [Documento](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/)
+6. Scottish Dental Clinical Effectiveness Programme. Prevention and Management of Dental Caries in Children. 2.ª ed. Dundee: SDCEP; 2018. [Documento](https://www.sdcep.org.uk/published-guidance/caries-in-children/)
+7. Scottish Dental Clinical Effectiveness Programme. Prevention and Treatment of Periodontal Diseases in Primary Care. Dundee: SDCEP; 2014. [Documento](https://www.sdcep.org.uk/published-guidance/periodontal-care/)
+8. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2.ª ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 de marzo de 2026 (herramientas de apoyo, junio de 2026; ajustes, agosto de 2026). Sustituye a la 1.ª edición de 2018.
+9. Scottish Dental Clinical Effectiveness Programme. Conscious Sedation in Dentistry. 3.ª ed. Dundee: SDCEP; 2017. [Documento](https://www.sdcep.org.uk/published-guidance/sedation/)
+10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+11. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%E2%80%942022+update+Ruggiero+2022)
+12. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008; redacción cambiada en 2016 y recomendación sobre odontología aclarada en 2024 tras una [revisión de vigilancia](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
 
 *Fuentes revisadas en diciembre de 2026.*

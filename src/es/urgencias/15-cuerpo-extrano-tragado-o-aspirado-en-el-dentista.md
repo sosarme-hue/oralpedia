@@ -164,13 +164,13 @@ El pronóstico es **muy bueno** en la gran mayoría de los casos: los objetos ro
 
 ## Fuentes
 
-1. Birk M, et al. Removal of foreign bodies in the upper gastrointestinal tract in adults: European Society of Gastrointestinal Endoscopy (ESGE) clinical guideline. *Endoscopy*. 2016;48:489-96.
-2. ASGE Standards of Practice Committee; Ikenberry SO, et al. Management of ingested foreign bodies and food impactions. *Gastrointest Endosc*. 2011;73:1085-91.
-3. Tiwana KK, Morton T, Tiwana PS. Aspiration and ingestion in dental practice: a 10-year institutional review. *J Am Dent Assoc*. 2004;135:1287-91.
-4. Susini G, Pommel L, Camps J. Accidental ingestion and aspiration of root canal instruments and other dental foreign bodies in a French population. *Int Endod J*. 2007;40:585-9.
-5. Zitzmann NU, et al. Foreign body ingestion and aspiration. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1999;88:657-60.
-6. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30.
-7. European Resuscitation Council. [Guidelines 2025](https://www.erc.edu/): primeros auxilios y obstrucción de la vía aérea por cuerpo extraño.
-8. Perkins GD, et al. European Resuscitation Council Guidelines 2021: executive summary. *Resuscitation*. 2021;161:1-60.
+1. Birk M, et al. Removal of foreign bodies in the upper gastrointestinal tract in adults: European Society of Gastrointestinal Endoscopy (ESGE) clinical guideline. *Endoscopy*. 2016;48:489-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Removal+of+foreign+bodies+in+the+upper+gastrointestinal+tract+in+adults%3A+European+Society+of+Gastrointestinal+Endoscopy+%28ESGE%29+clinical+guideline+Birk+2016)
+2. ASGE Standards of Practice Committee; Ikenberry SO, et al. Management of ingested foreign bodies and food impactions. *Gastrointest Endosc*. 2011;73:1085-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+ingested+foreign+bodies+and+food+impactions+ASGE+2011)
+3. Tiwana KK, Morton T, Tiwana PS. Aspiration and ingestion in dental practice: a 10-year institutional review. *J Am Dent Assoc*. 2004;135:1287-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Aspiration+and+ingestion+in+dental+practice%3A+a+10-year+institutional+review+Tiwana+2004)
+4. Susini G, Pommel L, Camps J. Accidental ingestion and aspiration of root canal instruments and other dental foreign bodies in a French population. *Int Endod J*. 2007;40:585-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Accidental+ingestion+and+aspiration+of+root+canal+instruments+and+other+dental+foreign+bodies+in+a+French+population+Susini+2007)
+5. Zitzmann NU, et al. Foreign body ingestion and aspiration. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1999;88:657-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Foreign+body+ingestion+and+aspiration+Zitzmann+1999)
+6. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+of+the+European+Society+of+Endodontology+European+2006)
+7. European Resuscitation Council. [Guidelines 2025](https://doi.org/10.1016/j.resuscitation.2025.110770): primeros auxilios y obstrucción de la vía aérea por cuerpo extraño.
+8. Perkins GD, et al. European Resuscitation Council Guidelines 2021: executive summary. *Resuscitation*. 2021;161:1-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Resuscitation+Council+Guidelines+2021%3A+executive+summary+Perkins+2021)
 
 *Fuentes revisadas en diciembre de 2026.*

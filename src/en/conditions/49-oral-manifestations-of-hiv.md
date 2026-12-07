@@ -14,7 +14,7 @@ rel: enfermedades/candidiasis-oral, enfermedades/enfermedades-periodontales-necr
 - **How common it is:** According to UNAIDS, about **40.8 million people were living with HIV in 2024**. Spain recorded **3,340 new diagnoses in 2024**, half of them late (Ministry of Health surveillance report, 2025). With effective antiretroviral treatment, oral lesions are far less common than in the 1990s.
 - **Symptoms or how it is found:** White patches that wipe off or red areas on the palate, vertical white streaks on the sides of the tongue that do not wipe off, purple patches, bleeding and dying gum tissue with severe pain, large ulcers that do not heal, warts or dry mouth. Many are diagnosed by looking; others need a biopsy.
 - **Treatment and follow-up:** The underlying treatment is **antiretroviral therapy**, which restores immunity and clears or reduces most lesions. Each lesion also has its own local or systemic treatment, and the person needs dental check-ups like anyone else.
-- **When to get help:** See a professional if you develop thrush with no obvious cause, a white or red patch that does not go away, ulcers that have not healed in **3 weeks** or purple patches. Go to A&E the same day if you have severe gum pain with fever and feel generally unwell, difficulty swallowing or breathing, or swelling spreading across the face or neck.
+- **When to get help:** See a professional if you develop thrush with no obvious cause, a white or red patch that does not go away, ulcers that have not healed in **3 weeks** or purple patches. Go to A&E immediately if you have severe gum pain with fever and feel generally unwell, difficulty swallowing or breathing, or swelling spreading across the face or neck.
 
 ## What it is
 
@@ -175,7 +175,7 @@ GPs, practice nurses and dentists are often the first to see these lesions. In t
 
 With antiretroviral therapy, **life expectancy** for a person diagnosed in time approaches that of the general population, and most of the classic oral lesions become rare. Their return should be taken as a warning: it may indicate **resistance, poor adherence or interactions**. Some lesions, such as HPV warts, may persist despite good control. People ageing with HIV also accumulate the oral problems of later life, such as [root caries](../caries-radicular/) and periodontitis, and should have the same check-ups as everyone else.
 
-**Warning signs**: go to A&E the same day if you have **severe gum pain with necrosis and fever**, **difficulty swallowing or breathing**, **swelling** spreading towards the eye, neck or floor of the mouth, or **bleeding that does not stop** with pressure. Ask for an urgent appointment if you have a **purple patch**, a **growing lump** or an **ulcer lasting more than 3 weeks**.
+**Warning signs**: go to A&E immediately if you have **severe gum pain with necrosis and fever**, **difficulty swallowing or breathing**, **swelling** spreading towards the eye, neck or floor of the mouth, or **bleeding that does not stop** with pressure. Ask for an urgent appointment if you have a **purple patch**, a **growing lump** or an **ulcer lasting more than 3 weeks**.
 
 ## Myths and facts
 
@@ -196,16 +196,16 @@ With antiretroviral therapy, **life expectancy** for a person diagnosed in time 
 
 ## Sources
 
-1. EC-Clearinghouse on Oral Problems Related to HIV Infection and WHO Collaborating Centre on Oral Manifestations of the Immunodeficiency Virus. Classification and diagnostic criteria for oral lesions in HIV infection. *J Oral Pathol Med*. 1993;22:289-91.
+1. EC-Clearinghouse on Oral Problems Related to HIV Infection and WHO Collaborating Centre on Oral Manifestations of the Immunodeficiency Virus. Classification and diagnostic criteria for oral lesions in HIV infection. *J Oral Pathol Med*. 1993;22:289-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+and+diagnostic+criteria+for+oral+lesions+in+HIV+infection+EC-Clearinghouse+1993)
 2. UNAIDS. [Global HIV & AIDS statistics — Fact sheet 2025](https://www.unaids.org/sites/default/files/2025-07/2025_Global_HIV_Factsheet_en.pdf).
 3. Ministerio de Sanidad, Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica del VIH y sida en España 2024](https://www.sanidad.gob.es/eu/ciudadanos/enfLesiones/enfTransmisibles/sida/vigilancia/docs/Informe_VIH_SIDA_2024_Nov_2025.pdf). Madrid; November 2025.
 4. Systematic review and meta-analysis of the prevalence of oral lesions in adults with HIV with and without highly active antiretroviral therapy. 2017. [PubMed 28684301](https://pubmed.ncbi.nlm.nih.gov/28684301/).
-5. Tappuni AR. The global changing pattern of the oral manifestations of HIV. *Oral Dis*. 2020;26 Suppl 1:22-7.
-6. World Health Organization. *Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring*. Geneva: WHO; 2021 (and updates).
+5. Tappuni AR. The global changing pattern of the oral manifestations of HIV. *Oral Dis*. 2020;26 Suppl 1:22-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+changing+pattern+of+the+oral+manifestations+of+HIV+Tappuni+2020)
+6. World Health Organization. *Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring*. Geneva: WHO; 2021 (and updates). [Document](https://www.who.int/publications/i/item/9789240031593)
 7. GeSIDA. Consensus document on antiretroviral therapy in adults with HIV infection (current update).
-8. Ministerio de Sanidad. Guía de recomendaciones para el diagnóstico precoz del VIH en el ámbito sanitario. Madrid; 2014.
-9. British HIV Association, British Association for Sexual Health and HIV, British Infection Association. Adult HIV testing guidelines 2020.
-10. Herrera D, et al. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94.
+8. Ministerio de Sanidad. Guía de recomendaciones para el diagnóstico precoz del VIH en el ámbito sanitario. Madrid; 2014. [Document](https://www.sanidad.gob.es/ciudadanos/enfLesiones/enfTransmisibles/sida/docs/GUIA_DX_VIH.pdf)
+9. British HIV Association, British Association for Sexual Health and HIV, British Infection Association. Adult HIV testing guidelines 2020. [Document](https://www.bhiva.org/HIV-testing-guidelines)
+10. Herrera D, et al. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
 11. Glick M, ed. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 12. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 

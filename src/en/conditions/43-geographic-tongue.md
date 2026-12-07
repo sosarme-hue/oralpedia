@@ -172,11 +172,11 @@ It cannot be prevented. **Discomfort can be reduced** by identifying the foods a
 
 ## Sources
 
-1. Assimakopoulos D, Patrikakos G, Fotika C, Elisaf M. Benign migratory glossitis or geographic tongue: an enigmatic oral lesion. *Am J Med*. 2002;113:751-5.
-2. González-Álvarez L, García-Pola MJ, García-Martín JM. Geographic tongue: predisposing factors, diagnosis and treatment. A systematic review. *Rev Clin Esp*. 2018;218:481-8.
-3. González-Álvarez L, García-Martín JM, García-Pola MJ. Association between geographic tongue and psoriasis: a systematic review and meta-analyses. *J Oral Pathol Med*. 2019. doi:10.1111/jop.12840.
-4. Rodríguez-Archilla A, El-Ouastani S. Meta-analysis of the association between psoriasis, geographic tongue and fissured tongue (24 studies). *Dentistry and Medical Research*. 2021.
-5. Picciani BLS, Domingos TA, Teixeira-Souza T, et al. Geographic tongue and psoriasis: clinical, histopathological, immunohistochemical and genetic correlation – a literature review. *An Bras Dermatol*. 2016;91:410-21.
+1. Assimakopoulos D, Patrikakos G, Fotika C, Elisaf M. Benign migratory glossitis or geographic tongue: an enigmatic oral lesion. *Am J Med*. 2002;113:751-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benign+migratory+glossitis+or+geographic+tongue%3A+an+enigmatic+oral+lesion+Assimakopoulos+2002)
+2. González-Álvarez L, García-Pola MJ, García-Martín JM. Geographic tongue: predisposing factors, diagnosis and treatment. A systematic review. *Rev Clin Esp*. 2018;218:481-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Geographic+tongue%3A+predisposing+factors%2C+diagnosis+and+treatment.+A+systematic+review+Gonz%C3%A1lez-%C3%81lvarez+2018)
+3. González-Álvarez L, García-Martín JM, García-Pola MJ. Association between geographic tongue and psoriasis: a systematic review and meta-analyses. *J Oral Pathol Med*. 2019. doi:10.1111/jop.12840. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+between+geographic+tongue+and+psoriasis%3A+a+systematic+review+and+meta-analyses+Gonz%C3%A1lez-%C3%81lvarez+2019)
+4. Rodríguez-Archilla A, El-Ouastani S. Meta-analysis of the association between psoriasis, geographic tongue and fissured tongue (24 studies). *Dentistry and Medical Research*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Meta-analysis+of+the+association+between+psoriasis%2C+geographic+tongue+and+fissured+tongue+%2824+studies%29+Rodr%C3%ADguez-Archilla+2021)
+5. Picciani BLS, Domingos TA, Teixeira-Souza T, et al. Geographic tongue and psoriasis: clinical, histopathological, immunohistochemical and genetic correlation – a literature review. *An Bras Dermatol*. 2016;91:410-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Geographic+tongue+and+psoriasis%3A+clinical%2C+histopathological%2C+immunohistochemical+and+genetic+correlation+%E2%80%93+a+literature+review+Picciani+2016)
 6. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 8. National Health Service. [Geographic tongue](https://www.nhs.uk/conditions/geographic-tongue/). NHS.uk.

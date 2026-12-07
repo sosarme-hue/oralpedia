@@ -65,10 +65,10 @@ Con la retirada progresiva de la amalgama en la Unión Europea desde **2025** (R
 
 ## Fuentes
 
-1. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853.
-2. Buonocore MG, Wileman W, Brudevold F. A report on a resin composition capable of bonding to human dentin surfaces. *J Dent Res*. 1956;35(6):846-851.
-3. Buonocore M, Matsui A, Gwinnett AJ. Penetration of resin dental materials into enamel surfaces with reference to bonding. *Arch Oral Biol*. 1968;13(1):61-70.
-4. Buonocore MG. Caries prevention in pits and fissures sealed with an adhesive resin polymerized by ultraviolet light: a two-year study of a single adhesive application. *J Am Dent Assoc*. 1971;82(5):1090-1093.
+1. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+simple+method+of+increasing+the+adhesion+of+acrylic+filling+materials+to+enamel+surfaces+Buonocore+1955)
+2. Buonocore MG, Wileman W, Brudevold F. A report on a resin composition capable of bonding to human dentin surfaces. *J Dent Res*. 1956;35(6):846-851. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+report+on+a+resin+composition+capable+of+bonding+to+human+dentin+surfaces+Buonocore+1956)
+3. Buonocore M, Matsui A, Gwinnett AJ. Penetration of resin dental materials into enamel surfaces with reference to bonding. *Arch Oral Biol*. 1968;13(1):61-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Penetration+of+resin+dental+materials+into+enamel+surfaces+with+reference+to+bonding+Buonocore+1968)
+4. Buonocore MG. Caries prevention in pits and fissures sealed with an adhesive resin polymerized by ultraviolet light: a two-year study of a single adhesive application. *J Am Dent Assoc*. 1971;82(5):1090-1093. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Caries+prevention+in+pits+and+fissures+sealed+with+an+adhesive+resin+polymerized+by+ultraviolet+light%3A+a+two-year+study+of+a+single+adhesive+application+Buonocore+1971)
 5. Buonocore MG. *The Use of Adhesives in Dentistry*. Springfield (IL): Charles C Thomas; 1975.
-6. Ahovuo-Saloranta A, Forss H, Walsh T, Nordblad A, Mäkelä M, Worthington HV. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830.
-7. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, sobre el mercurio. *Diario Oficial de la Unión Europea*; 2024.
+6. Ahovuo-Saloranta A, Forss H, Walsh T, Nordblad A, Mäkelä M, Worthington HV. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+7. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, sobre el mercurio. *Diario Oficial de la Unión Europea*; 2024. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)

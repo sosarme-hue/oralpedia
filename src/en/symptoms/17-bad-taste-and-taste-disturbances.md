@@ -65,7 +65,7 @@ Some useful clues:
 **Warning signs**
 
 - A taste change with **facial weakness or droop, difficulty speaking, double vision, loss of strength or sensation**: call **112 in Europe, 999 in the UK, or your local emergency number**.
-- A pus taste with **swelling of the face or neck, fever, or difficulty swallowing or opening the mouth**: **same-day** assessment ([swelling of the face or neck](../hinchazon-de-la-cara-o-del-cuello/)).
+- A pus taste with **swelling of the face or neck, fever, or difficulty swallowing or opening the mouth**: A&E **immediately** ([swelling of the face or neck](../hinchazon-de-la-cara-o-del-cuello/)).
 - An **ulcer, white or red patch or lump** that has not healed within **3 weeks**, especially on the tongue or floor of the mouth: referral for possible biopsy.
 - **Weight loss**, marked tiredness or significant loss of appetite.
 - A taste change **on one side only** that is not explained by recent dental treatment.
@@ -153,9 +153,9 @@ There is no general medicine "for taste": the cause is treated.
 ## Sources
 
 1. Liu G, Zong G, Doty RL, Sun Q. Prevalence and risk factors of taste and smell impairment in a nationwide representative sample of the US population: a cross-sectional study. *BMJ Open*. 2016;6:e013246. [Full text](https://bmjopen.bmj.com/content/6/11/e013246)
-2. Kumbargere Nagraj S, George RP, Shetty N, et al. Interventions for managing taste disturbances. *Cochrane Database Syst Rev*. 2017;12:CD010470.
-3. Doty RL. Treatments for smell and taste disorders: a critical review. *Handb Clin Neurol*. 2019;164:455-79.
-4. Whitcroft KL, Altundag A, Balungwe P, et al. Position paper on olfactory dysfunction: 2023. *Rhinology*. 2023;61(Suppl 33):1-108.
+2. Kumbargere Nagraj S, George RP, Shetty N, et al. Interventions for managing taste disturbances. *Cochrane Database Syst Rev*. 2017;12:CD010470. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+taste+disturbances+Kumbargere+2017)
+3. Doty RL. Treatments for smell and taste disorders: a critical review. *Handb Clin Neurol*. 2019;164:455-79. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatments+for+smell+and+taste+disorders%3A+a+critical+review+Doty+2019)
+4. Whitcroft KL, Altundag A, Balungwe P, et al. Position paper on olfactory dysfunction: 2023. *Rhinology*. 2023;61(Suppl 33):1-108. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Position+paper+on+olfactory+dysfunction%3A+2023+Whitcroft+2023)
 5. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 6. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 7. National Institute on Deafness and Other Communication Disorders (NIDCD). [Taste disorders](https://www.nidcd.nih.gov/health/taste-disorders).

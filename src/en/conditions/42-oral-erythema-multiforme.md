@@ -14,7 +14,7 @@ rel: enfermedades/herpes-labial-y-gingivoestomatitis-herpetica, farmacos/antivir
 - **How common it is:** Uncommon: it is estimated to affect fewer than 1% of people at some point, mainly young adults aged 20-40 (Trayes and colleagues, *American Family Physician*, 2019). The mouth is involved in a large share of cases: in a British series of recurrent erythema multiforme, in **69%** (Schofield and colleagues, 1993).
 - **Symptoms or how it is found:** Sudden onset over hours or a few days, often 1-3 weeks after a cold sore; blisters that burst and leave widespread erosions on the lips, cheeks and tongue; severe pain when eating and drinking; sometimes mild fever and target lesions on the hands and feet. Diagnosis is clinical; a biopsy helps in doubtful cases.
 - **Treatment and follow-up:** It settles on its own in **2-4 weeks**; treatment covers pain, fluids and topical and, in severe cases, systemic corticosteroids. If it keeps coming back, **continuous antiviral treatment** prevents many relapses.
-- **When to get help:** See a clinician within 24-48 hours for sudden, widespread mouth ulcers. **Go to A&E the same day** if you cannot drink, if the eyes or genitals are affected, if blisters are spreading over the skin, if you have a high fever or feel very unwell, or if it began after a new medicine.
+- **When to get help:** See a clinician within 24-48 hours for sudden, widespread mouth ulcers. **Go to A&E immediately** if you cannot drink, if the eyes or genitals are affected, if blisters are spreading over the skin, if you have a high fever or feel very unwell, or if it began after a new medicine.
 
 ## What it is
 
@@ -198,13 +198,13 @@ The **dental hygienist** helps maintain gentle hygiene during the episode and, b
 
 ## Sources
 
-1. Trayes KP, Love G, Studdiford JS. Erythema multiforme: recognition and management. *Am Fam Physician*. 2019;100:82-8.
-2. Samim F, Auluck A, Zed C, Williams PM. Erythema multiforme: a review of epidemiology, pathogenesis, clinical features, and treatment. *Dent Clin North Am*. 2013;57:583-96.
-3. Farthing P, Bagan JV, Scully C. Mucosal disease series. Number IV. Erythema multiforme. *Oral Dis*. 2005;11:261-7.
-4. Schofield JK, Tatnall FM, Leigh IM. Recurrent erythema multiforme: clinical features and treatment in a large series of patients. *Br J Dermatol*. 1993;128:542-5.
-5. Wetter DA, Davis MDP. Recurrent erythema multiforme: clinical characteristics, etiologic associations, and treatment in a series of 48 patients at Mayo Clinic, 2000 to 2007. *J Am Acad Dermatol*. 2010;62:45-53.
-6. Bastuji-Garin S, Rzany B, Stern RS, et al. Clinical classification of cases of toxic epidermal necrolysis, Stevens-Johnson syndrome, and erythema multiforme. *Arch Dermatol*. 1993;129:92-6.
-7. Canavan TN, Mathes EF, Frieden I, Shinkai K. Mycoplasma pneumoniae-induced rash and mucositis as a syndrome distinct from Stevens-Johnson syndrome and erythema multiforme: a systematic review. *J Am Acad Dermatol*. 2015;72:239-45.
+1. Trayes KP, Love G, Studdiford JS. Erythema multiforme: recognition and management. *Am Fam Physician*. 2019;100:82-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Erythema+multiforme%3A+recognition+and+management+Trayes+2019)
+2. Samim F, Auluck A, Zed C, Williams PM. Erythema multiforme: a review of epidemiology, pathogenesis, clinical features, and treatment. *Dent Clin North Am*. 2013;57:583-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Erythema+multiforme%3A+a+review+of+epidemiology%2C+pathogenesis%2C+clinical+features%2C+and+treatment+Samim+2013)
+3. Farthing P, Bagan JV, Scully C. Mucosal disease series. Number IV. Erythema multiforme. *Oral Dis*. 2005;11:261-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mucosal+disease+series.+Number+IV.+Erythema+multiforme+Farthing+2005)
+4. Schofield JK, Tatnall FM, Leigh IM. Recurrent erythema multiforme: clinical features and treatment in a large series of patients. *Br J Dermatol*. 1993;128:542-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recurrent+erythema+multiforme%3A+clinical+features+and+treatment+in+a+large+series+of+patients+Schofield+1993)
+5. Wetter DA, Davis MDP. Recurrent erythema multiforme: clinical characteristics, etiologic associations, and treatment in a series of 48 patients at Mayo Clinic, 2000 to 2007. *J Am Acad Dermatol*. 2010;62:45-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recurrent+erythema+multiforme%3A+clinical+characteristics%2C+etiologic+associations%2C+and+treatment+in+a+series+of+48+patients+at+Mayo+Clinic%2C+2000+to+2007+Wetter+2010)
+6. Bastuji-Garin S, Rzany B, Stern RS, et al. Clinical classification of cases of toxic epidermal necrolysis, Stevens-Johnson syndrome, and erythema multiforme. *Arch Dermatol*. 1993;129:92-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+classification+of+cases+of+toxic+epidermal+necrolysis%2C+Stevens-Johnson+syndrome%2C+and+erythema+multiforme+Bastuji-Garin+1993)
+7. Canavan TN, Mathes EF, Frieden I, Shinkai K. Mycoplasma pneumoniae-induced rash and mucositis as a syndrome distinct from Stevens-Johnson syndrome and erythema multiforme: a systematic review. *J Am Acad Dermatol*. 2015;72:239-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mycoplasma+pneumoniae-induced+rash+and+mucositis+as+a+syndrome+distinct+from+Stevens-Johnson+syndrome+and+erythema+multiforme%3A+a+systematic+review+Canavan+2015)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 

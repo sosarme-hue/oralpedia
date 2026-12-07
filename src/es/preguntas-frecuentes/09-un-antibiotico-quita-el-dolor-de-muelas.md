@@ -13,7 +13,7 @@ rel: farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no, sintomas/dolor-
 - **Respuesta corta:** no. Un antibiótico **no quita el dolor de muelas** ni cura su causa. El dolor se resuelve tratando el diente (empaste, endodoncia, drenaje o extracción) y, mientras tanto, con analgésicos.
 - **Cuándo sí:** cuando la infección se extiende (hinchazón que progresa, fiebre, mal estado general, trismo) o en personas con defensas bajas, y siempre **junto** al tratamiento del foco.
 - **Por qué importa:** los antibióticos innecesarios causan efectos adversos y favorecen las **resistencias bacterianas**.
-- **Cuándo consultar:** pide cita con el dentista en cuanto aparezca el dolor; ve a urgencias **el mismo día** si la cara o el cuello se hinchan, hay fiebre alta o cuesta tragar, respirar o abrir la boca.
+- **Cuándo consultar:** pide cita con el dentista en cuanto aparezca el dolor; ve a urgencias **de inmediato** si la cara o el cuello se hinchan, hay fiebre alta o cuesta tragar, respirar o abrir la boca.
 
 ## La respuesta corta
 
@@ -67,14 +67,14 @@ La elección del fármaco y su duración corresponden al dentista o al médico; 
 
 Los antibióticos producen efectos adversos (diarrea, alergias, colitis por *Clostridioides difficile*, sobre todo con la [clindamicina](../../farmacos/clindamicina-y-sus-riesgos/)) y cada tanda innecesaria favorece las **bacterias resistentes**, que la OMS considera una de las grandes amenazas para la salud pública. La odontología genera una parte apreciable de las recetas de antibióticos en atención primaria, y una proporción importante de ellas no está justificada.
 
-**Acude a urgencias** el mismo día si la hinchazón se extiende hacia el ojo, el cuello o el suelo de la boca, si tienes fiebre alta con mal estado general o si te cuesta tragar, respirar o abrir la boca ([infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). Si respiras con dificultad, llama al **112**.
+**Acude a urgencias** de inmediato si la hinchazón se extiende hacia el ojo, el cuello o el suelo de la boca, si tienes fiebre alta con mal estado general o si te cuesta tragar, respirar o abrir la boca ([infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). Si respiras con dificultad, llama al **112**.
 
 ## Fuentes
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
-2. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019.
-3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018.
-4. American Dental Association. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults and older adults. *J Am Dent Assoc*. 2024.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Drug Prescribing for Dentistry. Edición vigente.
-6. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). Guía de terapéutica antimicrobiana en odontología. AEMPS.
-7. Organización Mundial de la Salud. Global Oral Health Status Report. Ginebra: OMS; 2022.
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+4. American Dental Association. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults and older adults. *J Am Dent Assoc*. 2024. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults+and+older+adults+American+2024)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Drug Prescribing for Dentistry. Edición vigente. [Documento](https://www.sdcep.org.uk/published-guidance/drug-prescribing/)
+6. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). Guía de terapéutica antimicrobiana en odontología. AEMPS. [Documento](https://resistenciaantibioticos.es/sites/default/files/Capitulos%20de%20Odontolog%C3%ADa%20de%20la%20Guia%20Terapeutica%20Antimicrobiana%20del%20SNS%20Actualizaci%C3%B3n%202024.pdf)
+7. Organización Mundial de la Salud. Global Oral Health Status Report. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)

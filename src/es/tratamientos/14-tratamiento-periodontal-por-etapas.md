@@ -109,7 +109,7 @@ La EFP describe cuatro situaciones típicas del estadio IV (dientes desplazados 
 - Movilidad que puede aumentar al principio y luego estabilizarse.
 - Coste y tiempo: el tratamiento completo dura varios meses y el mantenimiento es indefinido.
 
-En personas con **riesgo alto de endocarditis**, la AHA (2021) y la ESC (2023) recomiendan profilaxis antibiótica antes de los procedimientos que manipulan la encía; NICE no la recomienda de forma rutinaria (ver profilaxis de endocarditis). Los [anticoagulantes](../../boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/) por lo general no se suspenden.
+En personas con **riesgo alto de endocarditis**, la AHA (2021) y la ESC (2023) recomiendan profilaxis antibiótica antes de los procedimientos que manipulan la encía; en el Reino Unido, NICE remite al SDCEP, que desde 2026 aconseja ofrecerla antes de extracciones y cirugía oral y valorarla en otros procedimientos de riesgo (ver profilaxis de endocarditis). Los [anticoagulantes](../../boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/) por lo general no se suspenden.
 
 ## Cronología típica
 
@@ -152,16 +152,16 @@ El tratamiento periodontal de adultos **no está incluido** en la cartera común
 
 ## Fuentes
 
-1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
-3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70.
-4. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis: a systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-75.
-5. Hirschfeld L, Wasserman B. A long-term survey of tooth loss in 600 treated periodontal patients. *J Periodontol*. 1978;49:225-37.
-6. Lindhe J, Nyman S. Long-term maintenance of patients treated for advanced periodontal disease. *J Clin Periodontol*. 1984;11:504-14.
-7. Axelsson P, Nyström B, Lindhe J. The long-term effect of a plaque control program on tooth mortality, caries and periodontal disease in adults: results after 30 years of maintenance. *J Clin Periodontol*. 2004;31:749-57.
-8. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;(4):CD004714.
-9. West N, Chapple I, Claydon N, et al. BSP implementation of European S3-level evidence-based treatment guidelines for stage I-III periodontitis in UK clinical practice. *J Dent*. 2021.
-10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
+1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
+3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+4. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis: a systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Subgingival+instrumentation+for+treatment+of+periodontitis%3A+a+systematic+review+Suvan+2020)
+5. Hirschfeld L, Wasserman B. A long-term survey of tooth loss in 600 treated periodontal patients. *J Periodontol*. 1978;49:225-37. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+long-term+survey+of+tooth+loss+in+600+treated+periodontal+patients+Hirschfeld+1978)
+6. Lindhe J, Nyman S. Long-term maintenance of patients treated for advanced periodontal disease. *J Clin Periodontol*. 1984;11:504-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long-term+maintenance+of+patients+treated+for+advanced+periodontal+disease+Lindhe+1984)
+7. Axelsson P, Nyström B, Lindhe J. The long-term effect of a plaque control program on tooth mortality, caries and periodontal disease in adults: results after 30 years of maintenance. *J Clin Periodontol*. 2004;31:749-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+effect+of+a+plaque+control+program+on+tooth+mortality%2C+caries+and+periodontal+disease+in+adults%3A+results+after+30+years+of+maintenance+Axelsson+2004)
+8. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;(4):CD004714. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontitis+for+glycaemic+control+in+people+with+diabetes+mellitus+Simpson+2022)
+9. West N, Chapple I, Claydon N, et al. BSP implementation of European S3-level evidence-based treatment guidelines for stage I-III periodontitis in UK clinical practice. *J Dent*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=BSP+implementation+of+European+S3-level+evidence-based+treatment+guidelines+for+stage+I-III+periodontitis+in+UK+clinical+practice+West+2021)
+10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
 11. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley-Blackwell; 2021.
 12. Sociedad Española de Periodoncia (SEPA). [Información para pacientes](https://sepa.es/).
 13. European Federation of Periodontology. [Clinical practice guidelines](https://www.efp.org/).

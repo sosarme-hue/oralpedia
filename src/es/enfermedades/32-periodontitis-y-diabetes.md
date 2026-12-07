@@ -14,7 +14,7 @@ rel: boca-y-salud-general/diabetes-y-salud-oral, enfermedades/periodontitis, enf
 - **Cuánto afecta:** Según el Atlas de la Federación Internacional de Diabetes (FID, 11.ª edición, 2025), en España hay unos **4,7 millones** de adultos de 20 a 79 años con diabetes (prevalencia ajustada por edad del 9,7 % en 2024), y alrededor de un tercio no lo sabe. La periodontitis grave afecta a cerca de uno de cada cinco adultos en el mundo.
 - **Síntomas o cómo se detecta:** Encías que sangran, mal aliento, encías retraídas, dientes que se mueven o se separan, abscesos de repetición. Se diagnostica con el **sondaje periodontal** y radiografías; la diabetes con HbA1c y glucemia.
 - **Tratamiento y seguimiento:** Tratamiento periodontal por etapas (higiene, raspado subgingival, a veces cirugía) y mantenimiento de por vida, junto con el control de la diabetes. Una revisión Cochrane (2022) mostró que tratar la periodontitis **reduce la HbA1c en 0,43 puntos porcentuales** a los 3-4 meses.
-- **Cuándo consultar o ir a urgencias:** Toda persona con diabetes debería tener una revisión periodontal al diagnóstico y al menos una vez al año. Urgencias el mismo día si hay hinchazón de la cara o el cuello que se extiende, fiebre alta o descompensación de la glucosa con malestar general.
+- **Cuándo consultar o ir a urgencias:** Toda persona con diabetes debería tener una revisión periodontal al diagnóstico y al menos una vez al año. Urgencias de inmediato si hay hinchazón de la cara o el cuello que se extiende, fiebre alta o descompensación de la glucosa con malestar general.
 
 ## Qué es
 
@@ -150,7 +150,7 @@ El médico y la enfermera de familia siguen a la mayoría de las personas con di
 | Sangrado de encías, mal aliento, encías retraídas | Dentista o periodoncista, **normal-preferente** |
 | Dientes que se mueven, abscesos de repetición | Dentista, **preferente** |
 | Absceso con dolor e hinchazón localizada | Dentista, **urgente** (24-48 h); vigilar la glucemia |
-| Hinchazón que se extiende, fiebre alta, disfagia, disnea, cetosis o hiperglucemia grave | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende, fiebre alta, disfagia, disnea, cetosis o hiperglucemia grave | **Urgencias hospitalarias** de inmediato |
 | Periodontitis grave en persona sin diabetes conocida | Del dentista al **médico de familia** para valorar glucemia y HbA1c |
 
 **La higienista dental** realiza la educación en higiene, la limpieza y el mantenimiento. **Enfermería** puede incluir preguntas sobre las encías y la higiene oral en la educación diabetológica y en las revisiones del pie y de la retina.
@@ -169,7 +169,7 @@ Con tratamiento y buen control glucémico, la periodontitis en personas con diab
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si aparece **hinchazón de la cara o del cuello** que se extiende, **fiebre alta**, **dificultad para tragar, respirar o abrir la boca**, o si una infección dental se acompaña de **glucemias muy altas, cetonas, vómitos o confusión**. Llama al **112** si cuesta respirar o hay disminución del nivel de conciencia.
+**Acude a urgencias** de inmediato si aparece **hinchazón de la cara o del cuello** que se extiende, **fiebre alta**, **dificultad para tragar, respirar o abrir la boca**, o si una infección dental se acompaña de **glucemias muy altas, cetonas, vómitos o confusión**. Llama al **112** si cuesta respirar o hay disminución del nivel de conciencia.
 
 ## Mitos y realidades
 
@@ -189,17 +189,17 @@ Con tratamiento y buen control glucémico, la periodontitis en personas con diab
 
 ## Fuentes
 
-1. Sanz M, Ceriello A, Buysschaert M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the International Diabetes Federation and the European Federation of Periodontology. *J Clin Periodontol*. 2018;45:138-49.
-2. Herrera D, Sanz M, Shapira L, et al. Association between periodontal diseases and cardiovascular diseases, diabetes and respiratory diseases: consensus report of the Joint Workshop by the European Federation of Periodontology (EFP) and the European arm of the World Organization of Family Doctors (WONCA Europe). *J Clin Periodontol*. 2023;50:819-41.
-3. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;4:CD004714.
-4. D'Aiuto F, Gkranias N, Bhowruth D, et al. Systemic effects of periodontitis treatment in patients with type 2 diabetes: a 12 month, single-centre, investigator-masked, randomised trial. *Lancet Diabetes Endocrinol*. 2018;6:954-65.
+1. Sanz M, Ceriello A, Buysschaert M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the International Diabetes Federation and the European Federation of Periodontology. *J Clin Periodontol*. 2018;45:138-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Scientific+evidence+on+the+links+between+periodontal+diseases+and+diabetes%3A+consensus+report+and+guidelines+of+the+joint+workshop+on+periodontal+diseases+and+diabetes+by+the+International+Diabetes+Federation+and+the+European+Federation+of+Periodontology+Sanz+2018)
+2. Herrera D, Sanz M, Shapira L, et al. Association between periodontal diseases and cardiovascular diseases, diabetes and respiratory diseases: consensus report of the Joint Workshop by the European Federation of Periodontology (EFP) and the European arm of the World Organization of Family Doctors (WONCA Europe). *J Clin Periodontol*. 2023;50:819-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+between+periodontal+diseases+and+cardiovascular+diseases%2C+diabetes+and+respiratory+diseases%3A+consensus+report+of+the+Joint+Workshop+by+the+European+Federation+of+Periodontology+%28EFP%29+and+the+European+arm+of+the+World+Organization+of+Family+Doctors+%28WONCA+Europe%29+Herrera+2023)
+3. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;4:CD004714. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontitis+for+glycaemic+control+in+people+with+diabetes+mellitus+Simpson+2022)
+4. D'Aiuto F, Gkranias N, Bhowruth D, et al. Systemic effects of periodontitis treatment in patients with type 2 diabetes: a 12 month, single-centre, investigator-masked, randomised trial. *Lancet Diabetes Endocrinol*. 2018;6:954-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+effects+of+periodontitis+treatment+in+patients+with+type+2+diabetes%3A+a+12+month%2C+single-centre%2C+investigator-masked%2C+randomised+trial+D%27Aiuto+2018)
 5. Federación Internacional de Diabetes. [Atlas de la Diabetes de la FID, 11.ª edición](https://diabetesatlas.org/). 2025.
-6. Soriguer F, Goday A, Bosch-Comas A, et al. Prevalence of diabetes mellitus and impaired glucose regulation in Spain: the Di@bet.es Study. *Diabetologia*. 2012;55:88-93.
+6. Soriguer F, Goday A, Bosch-Comas A, et al. Prevalence of diabetes mellitus and impaired glucose regulation in Spain: the Di@bet.es Study. *Diabetologia*. 2012;55:88-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+diabetes+mellitus+and+impaired+glucose+regulation+in+Spain%3A+the+Di%40bet.es+Study+Soriguer+2012)
 7. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). 2022.
-8. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45 Suppl 20:S149-61.
-9. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-10. Saremi A, Nelson RG, Tulloch-Reid M, et al. Periodontal disease and mortality in type 2 diabetes. *Diabetes Care*. 2005;28:27-32.
-11. Löe H. Periodontal disease: the sixth complication of diabetes mellitus. *Diabetes Care*. 1993;16:329-34.
+8. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45 Suppl 20:S149-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+9. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+10. Saremi A, Nelson RG, Tulloch-Reid M, et al. Periodontal disease and mortality in type 2 diabetes. *Diabetes Care*. 2005;28:27-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+and+mortality+in+type+2+diabetes+Saremi+2005)
+11. Löe H. Periodontal disease: the sixth complication of diabetes mellitus. *Diabetes Care*. 1993;16:329-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease%3A+the+sixth+complication+of+diabetes+mellitus+L%C3%B6e+1993)
 12. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Diabetes y enfermedades periodontales: información para pacientes y profesionales](https://sepa.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

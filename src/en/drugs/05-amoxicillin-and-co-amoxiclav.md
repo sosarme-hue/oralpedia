@@ -96,7 +96,7 @@ More in [drug interactions in the dental surgery](../interacciones-de-farmacos-e
 - If you are not better after **48-72 hours**, go back; do not switch antibiotics yourself.
 - **Do not keep leftovers** or give them to anyone else; return them to a pharmacy.
 
-**Act immediately** and go to A&E the same day if the swelling spreads towards the eye, neck or floor of the mouth, if you find it hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell, even if you are already on an antibiotic ([dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). If swollen lips or tongue, hives or breathlessness follow a dose, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and go to A&E if the swelling spreads towards the eye, neck or floor of the mouth, if you find it hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell, even if you are already on an antibiotic ([dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). If swollen lips or tongue, hives or breathlessness follow a dose, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Common mistakes
 
@@ -113,7 +113,7 @@ GPs and practice nurses often see toothache in out-of-hours services. They exami
 |---|---|
 | Toothache without swelling or fever | Pain relief and **dentist** |
 | Localised abscess, well in themselves | **Urgent dental appointment** (24-48 h) |
-| Spreading cellulitis, fever, trismus | Antibiotic and **dentist or oral and maxillofacial surgery** the same day |
+| Spreading cellulitis, fever, trismus | **Hospital emergency department immediately** (oral and maxillofacial surgery); call 112 in Europe or 999 in the UK if swallowing or breathing is difficult |
 | Swelling towards the eye, neck or floor of mouth; difficulty swallowing or breathing | **Hospital A&E** |
 
 ## Alternatives
@@ -129,17 +129,17 @@ Both drugs are authorised by the **AEMPS** in Spain and funded on public prescri
 
 ## Sources
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 2. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. and updates.
-3. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3rd ed. 2020.
-4. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-6. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-7. Esposito M, Grusovin MG, Worthington HV. Antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;7:CD004152.
-8. Sanz M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-9. Andrade RJ, et al. Drug-induced liver injury: an analysis of 461 incidences submitted to the Spanish registry over a 10-year period. *Gastroenterology*. 2005;129:512-521.
-10. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199.
-11. Llewelyn MJ, et al. The antibiotic course has had its day. *BMJ*. 2017;358:j3418.
+3. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3rd ed. 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
+4. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+6. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+7. Esposito M, Grusovin MG, Worthington HV. Antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;7:CD004152. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+at+dental+implant+placement+to+prevent+complications+Esposito+2013)
+8. Sanz M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I%E2%80%93III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+9. Andrade RJ, et al. Drug-induced liver injury: an analysis of 461 incidences submitted to the Spanish registry over a 10-year period. *Gastroenterology*. 2005;129:512-521. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Drug-induced+liver+injury%3A+an+analysis+of+461+incidences+submitted+to+the+Spanish+registry+over+a+10-year+period+Andrade+2005)
+10. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+and+management+of+penicillin+allergy%3A+a+review+Shenoy+2019)
+11. Llewelyn MJ, et al. The antibiotic course has had its day. *BMJ*. 2017;358:j3418. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+antibiotic+course+has+had+its+day+Llewelyn+2017)
 12. Plan Nacional frente a la Resistencia a los Antibióticos (Spain). [resistenciaantibioticos.es](https://www.resistenciaantibioticos.es/).
 13. AEMPS. [CIMA: summaries of product characteristics for amoxicillin and amoxicillin/clavulanic acid](https://cima.aemps.es/).
 

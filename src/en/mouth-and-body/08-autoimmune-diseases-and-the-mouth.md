@@ -13,7 +13,7 @@ rel: enfermedades/enfermedad-de-sjogren, enfermedades/liquen-plano-oral, enferme
 - **How they are linked:** In autoimmune diseases the immune system attacks the body's own tissues. The mouth may be a direct target (salivary glands in Sjögren's, mucosa in pemphigus or lupus, the temporomandibular joint in arthritis) or may suffer the effects of the medicines used to treat them.
 - **What the risks are:** Dry mouth with rapid decay and thrush, recurrent ulcers, inflamed or peeling gums, more severe periodontitis, jaw pain and stiffness, limited opening, and the effects of steroids, immunosuppressants, biologics and antiresorptives.
 - **What to do before dental treatment:** Tell the dental team about the diagnosis and all medicines (steroids, methotrexate, biologics, JAK inhibitors, bisphosphonates, anticoagulants); coordinate with rheumatology, gastroenterology or dermatology if surgery is planned; adapt appointments to joint pain or limited mouth opening.
-- **When to get help:** For ulcers that keep coming back or have not healed in 3 weeks, persistent dryness, peeling gums, blisters, jaw pain or swollen glands. Fever with extensive ulcers while taking immunosuppressants, or facial swelling with difficulty swallowing, needs same-day urgent care.
+- **When to get help:** For ulcers that keep coming back or have not healed in 3 weeks, persistent dryness, peeling gums, blisters, jaw pain or swollen glands. Fever with extensive ulcers while taking immunosuppressants, or facial swelling with difficulty swallowing, needs emergency care immediately.
 
 ## How they are linked
 
@@ -91,11 +91,11 @@ GPs and practice nurses ask about ulcers, dry mouth and eyes, joint pain, gut sy
 | Peeling gums, blisters or persistent erosions | Oral medicine, dermatology or oral and maxillofacial surgery for biopsy: soon |
 | Ulcer, white or red patch or lump that has not healed in 3 weeks | Dentist or oral and maxillofacial surgery to consider biopsy |
 | Periodontitis in a person with rheumatoid arthritis or diabetes | Dentist or periodontist |
-| Extensive ulcers with fever on immunosuppressive treatment, dental abscess, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) the same day |
+| Extensive ulcers with fever on immunosuppressive treatment, dental abscess, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) immediately |
 
 The **dental hygienist** adapts oral hygiene to arthritic hands or small mouths, applies fluoride and reinforces prevention; **nurses** teach care of the dry mouth and correct use of medicines such as methotrexate.
 
-**Act immediately** and seek same-day emergency care if you have fever with extensive ulcers while taking immunosuppressants, blisters spreading to the skin and eyes, swelling of the face or neck, or difficulty swallowing or breathing. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and seek emergency care if you have fever with extensive ulcers while taking immunosuppressants, blisters spreading to the skin and eyes, swelling of the face or neck, or difficulty swallowing or breathing. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Home care
 
@@ -131,13 +131,13 @@ Oral lesions in these diseases usually follow the activity of the underlying con
 
 ## Sources
 
-1. Conrad N, et al. Incidence, prevalence, and co-occurrence of autoimmune disorders over time and by age, sex, and socioeconomic status: a population-based cohort study of 22 million individuals in the UK. *Lancet*. 2023;401:1878-90.
-2. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16.
-3. Aringer M, et al. 2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus. *Ann Rheum Dis*. 2019;78:1151-9.
-4. International Study Group for Behçet's Disease. Criteria for diagnosis of Behçet's disease. *Lancet*. 1990;335:1078-80.
-5. de Pablo P, Chapple IL, Buckley CD, Dietrich T. Periodontitis in systemic rheumatic diseases. *Nat Rev Rheumatol*. 2009;5:218-24.
+1. Conrad N, et al. Incidence, prevalence, and co-occurrence of autoimmune disorders over time and by age, sex, and socioeconomic status: a population-based cohort study of 22 million individuals in the UK. *Lancet*. 2023;401:1878-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence%2C+prevalence%2C+and+co-occurrence+of+autoimmune+disorders+over+time+and+by+age%2C+sex%2C+and+socioeconomic+status%3A+a+population-based+cohort+study+of+22+million+individuals+in+the+UK+Conrad+2023)
+2. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
+3. Aringer M, et al. 2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus. *Ann Rheum Dis*. 2019;78:1151-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2019+European+League+Against+Rheumatism%2FAmerican+College+of+Rheumatology+classification+criteria+for+systemic+lupus+erythematosus+Aringer+2019)
+4. International Study Group for Behçet's Disease. Criteria for diagnosis of Behçet's disease. *Lancet*. 1990;335:1078-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Criteria+for+diagnosis+of+Beh%C3%A7et%27s+disease+International+1990)
+5. de Pablo P, Chapple IL, Buckley CD, Dietrich T. Periodontitis in systemic rheumatic diseases. *Nat Rev Rheumatol*. 2009;5:218-24. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+in+systemic+rheumatic+diseases+de+2009)
 6. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021 (chapters on immune, gastrointestinal and blistering diseases).
-7. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613.
+7. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+for+the+Study+of+Coeliac+Disease+%28ESsCD%29+guideline+for+coeliac+disease+and+other+gluten-related+disorders+Al-Toma+2019)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.
 9. Sociedad Española de Reumatología. [Patient information](https://www.ser.es/).
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for methotrexate, hydroxychloroquine and others](https://cima.aemps.es/).

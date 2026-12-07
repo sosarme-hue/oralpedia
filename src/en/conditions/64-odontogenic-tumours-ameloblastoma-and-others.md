@@ -162,7 +162,7 @@ After reconstruction with fibula and implants, most people regain satisfactory c
 
 ## Warning signs
 
-**Warning signs**: seek advice soon if you notice a **hard lump that is growing** in the lower or upper jaw, **teeth that loosen or drift apart** without gum disease, a **denture that no longer fits**, or **numbness of the lip or chin**. Go to **A&E the same day** if you have **swelling spreading** to the eye, neck or floor of the mouth with **fever**, **difficulty swallowing, breathing or opening your mouth**, **heavy bleeding** after an extraction, or **severe pain with deformity** of the jaw after a minor knock.
+**Warning signs**: seek advice soon if you notice a **hard lump that is growing** in the lower or upper jaw, **teeth that loosen or drift apart** without gum disease, a **denture that no longer fits**, or **numbness of the lip or chin**. Go to **A&E immediately** if you have **swelling spreading** to the eye, neck or floor of the mouth with **fever**, **difficulty swallowing, breathing or opening your mouth**, **heavy bleeding** after an extraction, or **severe pain with deformity** of the jaw after a minor knock.
 
 ## Myths and facts
 
@@ -184,13 +184,13 @@ After reconstruction with fibula and implants, most people regain satisfactory c
 ## Sources
 
 1. World Health Organization. *WHO Classification of Tumours: Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024.
-2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75.
-3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84.
-4. Hendra FN, Van Cann EM, Helder MN, et al. Global incidence and profile of ameloblastoma: a systematic review and meta-analysis. *Oral Dis*. 2020;26:12-21.
-5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14.
-6. Sweeney RT, McClary AC, Myers BR, et al. Identification of recurrent SMO and BRAF mutations in ameloblastomas. *Nat Genet*. 2014;46:722-5.
-7. Kurppa KJ, Catón J, Morgan PR, et al. High frequency of BRAF V600E mutations in ameloblastoma. *J Pathol*. 2014;232:492-8.
-8. Effiom OA, Ogundana OM, Akinshipo AO, Akintoye SO. Ameloblastoma: current etiopathological concepts and management. *Oral Dis*. 2018;24:307-16.
+2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Update+from+the+5th+edition+of+the+World+Health+Organization+classification+of+head+and+neck+tumors%3A+odontogenic+and+maxillofacial+bone+tumours+Vered+2022)
+3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+World+Health+Organization+classification+of+odontogenic+lesions%3A+a+summary+of+the+changes+of+the+2022+%285th%29+edition+Soluk-Tekkesin+2022)
+4. Hendra FN, Van Cann EM, Helder MN, et al. Global incidence and profile of ameloblastoma: a systematic review and meta-analysis. *Oral Dis*. 2020;26:12-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+incidence+and+profile+of+ameloblastoma%3A+a+systematic+review+and+meta-analysis+Hendra+2020)
+5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+odontogenic+cysts+and+tumors%3A+a+systematic+review+Johnson+2014)
+6. Sweeney RT, McClary AC, Myers BR, et al. Identification of recurrent SMO and BRAF mutations in ameloblastomas. *Nat Genet*. 2014;46:722-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Identification+of+recurrent+SMO+and+BRAF+mutations+in+ameloblastomas+Sweeney+2014)
+7. Kurppa KJ, Catón J, Morgan PR, et al. High frequency of BRAF V600E mutations in ameloblastoma. *J Pathol*. 2014;232:492-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=High+frequency+of+BRAF+V600E+mutations+in+ameloblastoma+Kurppa+2014)
+8. Effiom OA, Ogundana OM, Akinshipo AO, Akintoye SO. Ameloblastoma: current etiopathological concepts and management. *Oral Dis*. 2018;24:307-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ameloblastoma%3A+current+etiopathological+concepts+and+management+Effiom+2018)
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 
 *Sources reviewed in December 2026.*

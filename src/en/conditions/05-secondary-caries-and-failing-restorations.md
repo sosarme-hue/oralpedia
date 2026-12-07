@@ -14,7 +14,7 @@ rel: enfermedades/caries-dental, tratamientos/empastes-de-composite, tratamiento
 - **How common it is:** Posterior composite fillings fail, on average, at **1% to 3% a year** (review by Demarco and colleagues, *Dental Materials*, 2012), and **secondary caries and fracture** are the two main reasons. Replacing fillings takes up a large share of the work of dental practices.
 - **Symptoms or how it is found:** Often there are no symptoms. You may notice a rough edge that catches floss, food getting trapped, sensitivity to sweet or cold things, or a change in colour. A dentist diagnoses it by careful examination and [bitewing radiographs](../../pruebas/radiografia-de-aleta-de-mordida/).
 - **Treatment and follow-up:** Not every stained margin is decay. Depending on the case, the restoration is **monitored**, **polished or sealed**, **repaired** (only the damaged part is fixed) or **replaced**. Repair preserves more tooth. Recall intervals depend on caries risk.
-- **When to get help:** See a dentist if a filling feels loose, falls out, catches floss or hurts when you bite or drink something cold. Go to A&E the same day if swelling spreads to the face, eye or neck, if you have difficulty swallowing, breathing or opening your mouth, or a high fever and feel generally unwell.
+- **When to get help:** See a dentist if a filling feels loose, falls out, catches floss or hurts when you bite or drink something cold. Go to A&E immediately if swelling spreads to the face, eye or neck, if you have difficulty swallowing, breathing or opening your mouth, or a high fever and feel generally unwell.
 
 ## What it is
 
@@ -162,7 +162,7 @@ GPs and practice nurses do not diagnose secondary caries, but they often see peo
 | Lost or broken filling, sensitivity, pain on chewing | Dentist, **soon** (days) |
 | Severe spontaneous or night-time pain | Dentist, **urgent** (24-48 h) |
 | High-risk person (radiotherapy, severe dry mouth, dependence) with failing fillings | Dentist, with a list of medicines and diagnoses |
-| Spreading swelling, difficulty swallowing or breathing, trismus or high fever | **A&E** the same day |
+| Spreading swelling, difficulty swallowing or breathing, trismus or high fever | **A&E** immediately |
 
 **The dental hygienist or therapist** assesses risk, teaches cleaning between teeth around fillings, applies professional fluoride and polishes margins as prescribed by the dentist. **Nurses** help with diet advice and mouth care for dependent people or care home residents. See [the mouth in primary care](../../boca-y-salud-general/la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia/).
 
@@ -181,7 +181,7 @@ A filling is not for ever, but it can last many years. How long it lasts depends
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day if you develop **facial swelling** spreading to the eye, neck or floor of the mouth, **difficulty swallowing, breathing or opening your mouth**, or a **high fever** and feel generally unwell. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
+**Act immediately** and go to A&E if you develop **facial swelling** spreading to the eye, neck or floor of the mouth, **difficulty swallowing, breathing or opening your mouth**, or a **high fever** and feel generally unwell. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -200,20 +200,20 @@ A filling is not for ever, but it can last many years. How long it lasts depends
 
 ## Sources
 
-1. Hickel R, Mesinger S, Opdam N, et al. Revised FDI criteria for evaluating direct and indirect dental restorations: recommendations for its clinical use, interpretation, and reporting. *Clin Oral Investig*. 2023;27(6):2573-92. doi:10.1007/s00784-022-04814-1.
-2. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJ. Longevity of posterior composite restorations: not only a matter of materials. *Dent Mater*. 2012;28:87-101.
-3. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93:943-9.
-4. Sharif MO, Catleugh M, Merry A, et al. Replacement versus repair of defective restorations in adults: resin composite. *Cochrane Database Syst Rev*. 2014;(2):CD005971. doi:10.1002/14651858.CD005971.pub3.
-5. Sharif MO, Merry A, Catleugh M, et al. Replacement versus repair of defective restorations in adults: amalgam. *Cochrane Database Syst Rev*. 2014;(2):CD005970. doi:10.1002/14651858.CD005970.pub3.
-6. Rasines Alcaraz MG, Veitz-Keenan A, Sahrmann P, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620.
-7. Askar H, Krois J, Göstemeyer G, et al. Secondary caries: what is it, and how it can be controlled, detected, and managed? *Clin Oral Investig*. 2020;24:1869-76.
-8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67.
-9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+1. Hickel R, Mesinger S, Opdam N, et al. Revised FDI criteria for evaluating direct and indirect dental restorations: recommendations for its clinical use, interpretation, and reporting. *Clin Oral Investig*. 2023;27(6):2573-92. doi:10.1007/s00784-022-04814-1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Revised+FDI+criteria+for+evaluating+direct+and+indirect+dental+restorations%3A+recommendations+for+its+clinical+use%2C+interpretation%2C+and+reporting+Hickel+2023)
+2. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJ. Longevity of posterior composite restorations: not only a matter of materials. *Dent Mater*. 2012;28:87-101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+not+only+a+matter+of+materials+Demarco+2012)
+3. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93:943-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+a+systematic+review+and+meta-analysis+Opdam+2014)
+4. Sharif MO, Catleugh M, Merry A, et al. Replacement versus repair of defective restorations in adults: resin composite. *Cochrane Database Syst Rev*. 2014;(2):CD005971. doi:10.1002/14651858.CD005971.pub3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Replacement+versus+repair+of+defective+restorations+in+adults%3A+resin+composite+Sharif+2014)
+5. Sharif MO, Merry A, Catleugh M, et al. Replacement versus repair of defective restorations in adults: amalgam. *Cochrane Database Syst Rev*. 2014;(2):CD005970. doi:10.1002/14651858.CD005970.pub3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Replacement+versus+repair+of+defective+restorations+in+adults%3A+amalgam+Sharif+2014)
+6. Rasines Alcaraz MG, Veitz-Keenan A, Sahrmann P, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+composite+resin+fillings+versus+amalgam+fillings+for+permanent+or+adult+posterior+teeth+Rasines+2014)
+7. Askar H, Krois J, Göstemeyer G, et al. Secondary caries: what is it, and how it can be controlled, detected, and managed? *Clin Oral Investig*. 2020;24:1869-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Secondary+caries%3A+what+is+it%2C+and+how+it+can+be+controlled%2C+detected%2C+and+managed+Askar+2020)
+8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 10. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 12. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-13. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 on mercury (amending Regulation (EU) 2017/852).
+13. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 on mercury (amending Regulation (EU) 2017/852). [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 14. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3rd ed. Oxford: Wiley Blackwell; 2015.
-15. Ástvaldsdóttir Á, Dagerhamn J, van Dijken JWV, et al. Longevity of posterior resin composite restorations in adults: a systematic review. *J Dent*. 2015;43:934-54.
+15. Ástvaldsdóttir Á, Dagerhamn J, van Dijken JWV, et al. Longevity of posterior resin composite restorations in adults: a systematic review. *J Dent*. 2015;43:934-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+resin+composite+restorations+in+adults%3A+a+systematic+review+%C3%81stvaldsd%C3%B3ttir+2015)
 
 *Sources reviewed in December 2026.*

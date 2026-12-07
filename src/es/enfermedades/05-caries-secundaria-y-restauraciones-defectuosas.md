@@ -14,7 +14,7 @@ rel: enfermedades/caries-dental, tratamientos/empastes-de-composite, tratamiento
 - **Cuánto afecta:** Las restauraciones de composite en dientes posteriores fallan, de media, entre un **1 % y un 3 % al año** (revisión de Demarco y colaboradores, *Dental Materials*, 2012), y la **caries secundaria y la fractura** son las dos causas principales de fracaso. Sustituir empastes ocupa una parte muy importante del trabajo de las consultas dentales.
 - **Síntomas o cómo se detecta:** Con frecuencia no da síntomas. Puede notarse un borde áspero que engancha el hilo, comida que se queda retenida, sensibilidad al dulce o al frío o un cambio de color. La diagnostica el dentista con exploración visual y [radiografías de aleta de mordida](../../pruebas/radiografia-de-aleta-de-mordida/).
 - **Tratamiento y seguimiento:** No todo margen manchado es caries. Según el caso, se **vigila**, se **pule o sella**, se **repara** (se arregla solo la parte dañada) o se **sustituye** la restauración. La reparación conserva más diente. Revisiones con la periodicidad que marque el riesgo de caries.
-- **Cuándo consultar o ir a urgencias:** Consulta al dentista si un empaste se mueve, se cae, engancha el hilo o duele al masticar o con el frío. Ve a urgencias el mismo día si aparece hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Consulta al dentista si un empaste se mueve, se cae, engancha el hilo o duele al masticar o con el frío. Ve a urgencias de inmediato si aparece hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -162,7 +162,7 @@ El médico y la enfermera de familia no diagnostican caries secundaria, pero ven
 | Empaste caído o roto, sensibilidad, dolor al masticar | Dentista, **preferente** (días) |
 | Dolor intenso espontáneo o nocturno | Dentista, **urgente** (24-48 h) |
 | Persona de alto riesgo (radioterapia, boca seca grave, dependencia) con empastes que fallan | Dentista con informe de fármacos y diagnósticos |
-| Hinchazón que se extiende, disfagia, disnea, trismo o fiebre alta | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende, disfagia, disnea, trismo o fiebre alta | **Urgencias hospitalarias** de inmediato |
 
 **El higienista dental** valora el riesgo, enseña la limpieza interdental en las zonas con empastes, aplica flúor profesional y pule márgenes bajo indicación del dentista. **Enfermería** ayuda en la educación sobre dieta y en el cuidado de la boca de personas dependientes o en residencias. Ver [la boca en atención primaria](../../boca-y-salud-general/la-boca-en-atencion-primaria-que-ve-el-medico-y-la-enfermera-de-familia/).
 
@@ -181,7 +181,7 @@ Un empaste no es para siempre, pero puede durar muchos años. Su duración depen
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si aparece **hinchazón de la cara** que se extiende al ojo, al cuello o al suelo de la boca, **dificultad para tragar, respirar o abrir la boca**, o **fiebre alta** con mal estado general. Llama al **112** si te cuesta respirar.
+**Acude a urgencias** de inmediato si aparece **hinchazón de la cara** que se extiende al ojo, al cuello o al suelo de la boca, **dificultad para tragar, respirar o abrir la boca**, o **fiebre alta** con mal estado general. Llama al **112** si te cuesta respirar.
 
 ## Mitos y realidades
 
@@ -200,20 +200,20 @@ Un empaste no es para siempre, pero puede durar muchos años. Su duración depen
 
 ## Fuentes
 
-1. Hickel R, Mesinger S, Opdam N, et al. Revised FDI criteria for evaluating direct and indirect dental restorations: recommendations for its clinical use, interpretation, and reporting. *Clin Oral Investig*. 2023;27(6):2573-92. doi:10.1007/s00784-022-04814-1.
-2. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJ. Longevity of posterior composite restorations: not only a matter of materials. *Dent Mater*. 2012;28:87-101.
-3. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93:943-9.
-4. Sharif MO, Catleugh M, Merry A, et al. Replacement versus repair of defective restorations in adults: resin composite. *Cochrane Database Syst Rev*. 2014;(2):CD005971. doi:10.1002/14651858.CD005971.pub3.
-5. Sharif MO, Merry A, Catleugh M, et al. Replacement versus repair of defective restorations in adults: amalgam. *Cochrane Database Syst Rev*. 2014;(2):CD005970. doi:10.1002/14651858.CD005970.pub3.
-6. Rasines Alcaraz MG, Veitz-Keenan A, Sahrmann P, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620.
-7. Askar H, Krois J, Göstemeyer G, et al. Secondary caries: what is it, and how it can be controlled, detected, and managed? *Clin Oral Investig*. 2020;24:1869-76.
-8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67.
-9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+1. Hickel R, Mesinger S, Opdam N, et al. Revised FDI criteria for evaluating direct and indirect dental restorations: recommendations for its clinical use, interpretation, and reporting. *Clin Oral Investig*. 2023;27(6):2573-92. doi:10.1007/s00784-022-04814-1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Revised+FDI+criteria+for+evaluating+direct+and+indirect+dental+restorations%3A+recommendations+for+its+clinical+use%2C+interpretation%2C+and+reporting+Hickel+2023)
+2. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJ. Longevity of posterior composite restorations: not only a matter of materials. *Dent Mater*. 2012;28:87-101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+not+only+a+matter+of+materials+Demarco+2012)
+3. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93:943-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+a+systematic+review+and+meta-analysis+Opdam+2014)
+4. Sharif MO, Catleugh M, Merry A, et al. Replacement versus repair of defective restorations in adults: resin composite. *Cochrane Database Syst Rev*. 2014;(2):CD005971. doi:10.1002/14651858.CD005971.pub3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Replacement+versus+repair+of+defective+restorations+in+adults%3A+resin+composite+Sharif+2014)
+5. Sharif MO, Merry A, Catleugh M, et al. Replacement versus repair of defective restorations in adults: amalgam. *Cochrane Database Syst Rev*. 2014;(2):CD005970. doi:10.1002/14651858.CD005970.pub3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Replacement+versus+repair+of+defective+restorations+in+adults%3A+amalgam+Sharif+2014)
+6. Rasines Alcaraz MG, Veitz-Keenan A, Sahrmann P, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+composite+resin+fillings+versus+amalgam+fillings+for+permanent+or+adult+posterior+teeth+Rasines+2014)
+7. Askar H, Krois J, Göstemeyer G, et al. Secondary caries: what is it, and how it can be controlled, detected, and managed? *Clin Oral Investig*. 2020;24:1869-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Secondary+caries%3A+what+is+it%2C+and+how+it+can+be+controlled%2C+detected%2C+and+managed+Askar+2020)
+8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 10. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 12. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-13. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, sobre el mercurio (modificación del Reglamento (UE) 2017/852).
+13. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, sobre el mercurio (modificación del Reglamento (UE) 2017/852). [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 14. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
-15. Ástvaldsdóttir Á, Dagerhamn J, van Dijken JWV, et al. Longevity of posterior resin composite restorations in adults: a systematic review. *J Dent*. 2015;43:934-54.
+15. Ástvaldsdóttir Á, Dagerhamn J, van Dijken JWV, et al. Longevity of posterior resin composite restorations in adults: a systematic review. *J Dent*. 2015;43:934-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+resin+composite+restorations+in+adults%3A+a+systematic+review+%C3%81stvaldsd%C3%B3ttir+2015)
 
 *Fuentes revisadas en diciembre de 2026.*

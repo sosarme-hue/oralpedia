@@ -120,20 +120,21 @@ El médico y la enfermera de familia tienen un doble papel: **evitar** la clinda
 
 ## Situación en España y en el Reino Unido
 
-En España la clindamicina oral está autorizada por la **AEMPS** y financiada con receta pública. El **PRAN** promueve reducir los antibióticos de amplio espectro en odontología y revisar las alergias a betalactámicos. En el Reino Unido, el *Dental Practitioners' Formulary* incluye la clindamicina, pero SDCEP, FGDP y NICE (CG64) desaconsejan su uso en profilaxis y lo limitan en tratamiento. Ver [guías de antibióticos en odontología](../../guias/guias-de-antibioticos-en-odontologia/) y [antibióticos en odontología: cuándo sí y cuándo no](../antibioticos-en-odontologia-cuando-si-y-cuando-no/).
+En España la clindamicina oral está autorizada por la **AEMPS** y financiada con receta pública. El **PRAN** promueve reducir los antibióticos de amplio espectro en odontología y revisar las alergias a betalactámicos. En el Reino Unido, el *Dental Practitioners' Formulary* incluye la clindamicina, pero la 2.ª edición del SDCEP sobre profilaxis de endocarditis (2026), a la que remite NICE CG64, ya no la recomienda: en la alergia a la penicilina propone claritromicina o azitromicina. Las guías británicas desaconsejan, por tanto, su uso en profilaxis y lo limitan en tratamiento. Ver [guías de antibióticos en odontología](../../guias/guias-de-antibioticos-en-odontologia/) y [antibióticos en odontología: cuándo sí y cuándo no](../antibioticos-en-odontologia-cuando-si-y-cuando-no/).
 
 ## Fuentes
 
-1. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961.
-2. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388.
-3. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978.
-4. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042.
-5. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.
-6. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3.ª ed. 2020.
+1. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Community-associated+Clostridium+difficile+infection+and+antibiotics%3A+a+meta-analysis+Deshpande+2013)
+2. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+and+nature+of+adverse+reactions+to+antibiotics+used+as+endocarditis+prophylaxis+Thornhill+2015)
+3. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+4. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+5. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+6. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3.ª ed. 2020. [Documento](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
 7. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/).
-8. NICE. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64).
-9. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199.
+8. NICE. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008; redacción cambiada en 2016 y recomendación sobre odontología aclarada en 2024 tras una [revisión de vigilancia](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
+9. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+and+management+of+penicillin+allergy%3A+a+review+Shenoy+2019)
 10. Food and Drug Administration. [Clindamycin: prescribing information with boxed warning](https://www.accessdata.fda.gov/scripts/cder/daf/).
 11. AEMPS. [CIMA: ficha técnica de clindamicina](https://cima.aemps.es/).
+12. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2.ª ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 de marzo de 2026 (herramientas de apoyo, junio de 2026; ajustes, agosto de 2026). Sustituye a la 1.ª edición de 2018.
 
 *Fuentes revisadas en diciembre de 2026.*

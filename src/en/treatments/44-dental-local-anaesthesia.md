@@ -130,13 +130,13 @@ Dental anaesthetics are **medicines authorised by the Spanish Medicines Agency (
 ## Sources
 
 1. Malamed SF. *Handbook of Local Anesthesia*. 7th ed. Elsevier; 2019.
-2. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database of Systematic Reviews*. 2018;(7):CD006487.
-3. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *Journal of the Canadian Dental Association*. 1995;61:319-30.
-4. Garisto GA, Gaffen AS, Lawrence HP, Tenenbaum HC, Haas DA. Occurrence of paresthesia after dental local anesthetic administration in the United States. *JADA*. 2010;141:836-44.
-5. U.S. Food and Drug Administration. [FDA acts to remove ineffective and potentially harmful OTC benzocaine teething products](https://www.fda.gov/). 2018.
+2. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database of Systematic Reviews*. 2018;(7):CD006487. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Injectable+local+anaesthetic+agents+for+dental+anaesthesia+St+2018)
+3. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *Journal of the Canadian Dental Association*. 1995;61:319-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+21+year+retrospective+study+of+reports+of+paresthesia+following+local+anesthetic+administration+Haas+1995)
+4. Garisto GA, Gaffen AS, Lawrence HP, Tenenbaum HC, Haas DA. Occurrence of paresthesia after dental local anesthetic administration in the United States. *JADA*. 2010;141:836-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occurrence+of+paresthesia+after+dental+local+anesthetic+administration+in+the+United+States+Garisto+2010)
+5. U.S. Food and Drug Administration. [FDA acts to remove ineffective and potentially harmful OTC benzocaine teething products](https://www.fda.gov/news-events/press-announcements/fda-takes-action-against-use-otc-benzocaine-teething-products-due-serious-safety-risk-lack-benefit). 2018.
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for articaine, lidocaine, mepivacaine and prilocaine](https://cima.aemps.es/).
-7. General Dental Council. [Scope of Practice](https://www.gdc-uk.org/). 2013 (current).
-8. Real Decreto 1594/1994, de 15 de julio (Spanish regulations for dentists, dental technicians and dental hygienists). *BOE*. 1994.
+7. General Dental Council. [Scope of Practice](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/scope-of-practice). 2013 (current).
+8. Real Decreto 1594/1994, de 15 de julio (Spanish regulations for dentists, dental technicians and dental hygienists). *BOE*. 1994. [Document](https://www.boe.es/eli/es/rd/1994/07/15/1594)
 9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2nd ed., 2022.
 
 *Sources reviewed in December 2026.*

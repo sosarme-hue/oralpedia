@@ -158,7 +158,7 @@ El médico y la enfermera de familia no tratan la recesión, pero pueden **detec
 | Sensibilidad que limita la vida diaria, recesión que avanza, caries en la raíz | Dentista, **normal-preferente** (valorar periodoncista) |
 | Recesión con bolsas, sangrado o movilidad (sospecha de periodontitis) | Dentista, **preferente** |
 | Recesión rápida y atípica, úlceras o lesiones blancas o rojas en la encía que no curan en **3 semanas** | Dentista o **cirugía oral y maxilofacial**, preferente, para valorar biopsia |
-| Hinchazón que se extiende, fiebre, dificultad para tragar | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende, fiebre, dificultad para tragar | **Urgencias hospitalarias** de inmediato |
 
 **La higienista dental** enseña la técnica de cepillado y de limpieza interdental adaptada a raíces expuestas, aplica barnices desensibilizantes y flúor, y vigila la evolución. **Enfermería** puede reforzar estos consejos en las consultas de crónicos y deshabituación tabáquica.
 
@@ -177,7 +177,7 @@ La mayoría de las recesiones pequeñas son **estables** si se corrige la causa.
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta pronto si la encía se retrae **muy deprisa**, si aparecen **bolsas con pus**, **movilidad** dental, o una **úlcera, mancha blanca o roja o bulto** en la encía que no cura en tres semanas. **Acude a urgencias** el mismo día si hay hinchazón que se extiende a la cara o el cuello, fiebre alta con mal estado general o dificultad para tragar o respirar.
+**Señales de alarma**: consulta pronto si la encía se retrae **muy deprisa**, si aparecen **bolsas con pus**, **movilidad** dental, o una **úlcera, mancha blanca o roja o bulto** en la encía que no cura en tres semanas. **Acude a urgencias** de inmediato si hay hinchazón que se extiende a la cara o el cuello, fiebre alta con mal estado general o dificultad para tragar o respirar.
 
 ## Mitos y realidades
 
@@ -197,16 +197,16 @@ La mayoría de las recesiones pequeñas son **estables** si se corrige la causa.
 
 ## Fuentes
 
-1. Romandini M, Soldini MC, Montero E, Sanz M. Epidemiology of mid-buccal gingival recessions in NHANES according to the 2018 World Workshop Classification System. *J Clin Periodontol*. 2020;47(10):1180-90. doi:10.1111/jcpe.13353.
-2. Albandar JM, Kingman A. Gingival recession, gingival bleeding, and dental calculus in adults 30 years of age and older in the United States, 1988-1994. *J Periodontol*. 1999;70:30-43.
-3. Cairo F, Nieri M, Cincinelli S, Mervelt J, Pagliaro U. The interproximal clinical attachment level to classify gingival recessions and predict root coverage outcomes: an explorative and reliability study. *J Clin Periodontol*. 2011;38:661-6.
-4. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: consensus report of workgroup 3 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S219-29.
-5. Cortellini P, Bissada NF. Mucogingival conditions in the natural dentition: narrative review, case definitions, and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S190-8.
-6. Cairo F, Nieri M, Pagliaro U. Efficacy of periodontal plastic surgery procedures in the treatment of localized facial gingival recessions: a systematic review. *J Clin Periodontol*. 2014;41 Suppl 15:S44-62.
-7. Chambrone L, Salinas Ortega MA, Sukekava F, et al. Root coverage procedures for treating localised and multiple recession-type defects. *Cochrane Database Syst Rev*. 2018;10:CD007161.
-8. Chambrone L, Tatakis DN. Long-term outcomes of untreated buccal gingival recessions: a systematic review and meta-analysis. *J Periodontol*. 2016;87:796-808.
-9. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
+1. Romandini M, Soldini MC, Montero E, Sanz M. Epidemiology of mid-buccal gingival recessions in NHANES according to the 2018 World Workshop Classification System. *J Clin Periodontol*. 2020;47(10):1180-90. doi:10.1111/jcpe.13353. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+mid-buccal+gingival+recessions+in+NHANES+according+to+the+2018+World+Workshop+Classification+System+Romandini+2020)
+2. Albandar JM, Kingman A. Gingival recession, gingival bleeding, and dental calculus in adults 30 years of age and older in the United States, 1988-1994. *J Periodontol*. 1999;70:30-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Gingival+recession%2C+gingival+bleeding%2C+and+dental+calculus+in+adults+30+years+of+age+and+older+in+the+United+States%2C+1988-1994+Albandar+1999)
+3. Cairo F, Nieri M, Cincinelli S, Mervelt J, Pagliaro U. The interproximal clinical attachment level to classify gingival recessions and predict root coverage outcomes: an explorative and reliability study. *J Clin Periodontol*. 2011;38:661-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+interproximal+clinical+attachment+level+to+classify+gingival+recessions+and+predict+root+coverage+outcomes%3A+an+explorative+and+reliability+study+Cairo+2011)
+4. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: consensus report of workgroup 3 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S219-29. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+manifestations+of+systemic+diseases+and+developmental+and+acquired+conditions%3A+consensus+report+of+workgroup+3+of+the+2017+World+Workshop+Jepsen+2018)
+5. Cortellini P, Bissada NF. Mucogingival conditions in the natural dentition: narrative review, case definitions, and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S190-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mucogingival+conditions+in+the+natural+dentition%3A+narrative+review%2C+case+definitions%2C+and+diagnostic+considerations+Cortellini+2018)
+6. Cairo F, Nieri M, Pagliaro U. Efficacy of periodontal plastic surgery procedures in the treatment of localized facial gingival recessions: a systematic review. *J Clin Periodontol*. 2014;41 Suppl 15:S44-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+periodontal+plastic+surgery+procedures+in+the+treatment+of+localized+facial+gingival+recessions%3A+a+systematic+review+Cairo+2014)
+7. Chambrone L, Salinas Ortega MA, Sukekava F, et al. Root coverage procedures for treating localised and multiple recession-type defects. *Cochrane Database Syst Rev*. 2018;10:CD007161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+coverage+procedures+for+treating+localised+and+multiple+recession-type+defects+Chambrone+2018)
+8. Chambrone L, Tatakis DN. Long-term outcomes of untreated buccal gingival recessions: a systematic review and meta-analysis. *J Periodontol*. 2016;87:796-808. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long-term+outcomes+of+untreated+buccal+gingival+recessions%3A+a+systematic+review+and+meta-analysis+Chambrone+2016)
+9. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
 11. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Información para pacientes](https://sepa.es/).
 12. Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley Blackwell; 2021.
 

@@ -90,7 +90,7 @@ Toda **úlcera, mancha blanca o roja o bulto** en la encía o en cualquier parte
 
 **Acude a urgencias**
 
-Ve a urgencias **el mismo día**, o llama al **112**, si la hinchazón se extiende a la cara, el ojo, el cuello o el suelo de la boca, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
+Ve a urgencias **de inmediato**, o llama al **112**, si la hinchazón se extiende a la cara, el ojo, el cuello o el suelo de la boca, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
 
 ## Qué preguntará y explorará el profesional
 
@@ -159,16 +159,16 @@ Ve a urgencias **el mismo día**, o llama al **112**, si la hinchazón se extien
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Cairo F, Nieri M, Cincinelli S, et al. The interproximal clinical attachment level to classify gingival recessions and predict root coverage outcomes: an explorative and reliability study. *J Clin Periodontol*. 2011;38:661-6.
-4. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: consensus report of workgroup 3 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S219-29.
-5. Kassab MM, Cohen RE. The etiology and prevalence of gingival recession. *J Am Dent Assoc*. 2003;134:220-5.
-6. Chambrone L, Salinas Ortega MA, Sukekava F, et al. Root coverage procedures for treating localised and multiple recession-type defects. *Cochrane Database Syst Rev*. 2018;(10):CD007161.
-7. Seymour RA, Ellis JS, Thomason JM. Risk factors for drug-induced gingival overgrowth. *J Clin Periodontol*. 2000;27:217-23.
-8. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94.
-9. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S162-70.
-10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-11. Heasman PA, Holliday R, Bryant A, Preshaw PM. Evidence for the occurrence of gingival recession and non-carious cervical lesions as a consequence of traumatic toothbrushing. *J Clin Periodontol*. 2015;42 Suppl 16:S237-55.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Cairo F, Nieri M, Cincinelli S, et al. The interproximal clinical attachment level to classify gingival recessions and predict root coverage outcomes: an explorative and reliability study. *J Clin Periodontol*. 2011;38:661-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+interproximal+clinical+attachment+level+to+classify+gingival+recessions+and+predict+root+coverage+outcomes%3A+an+explorative+and+reliability+study+Cairo+2011)
+4. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: consensus report of workgroup 3 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S219-29. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+manifestations+of+systemic+diseases+and+developmental+and+acquired+conditions%3A+consensus+report+of+workgroup+3+of+the+2017+World+Workshop+Jepsen+2018)
+5. Kassab MM, Cohen RE. The etiology and prevalence of gingival recession. *J Am Dent Assoc*. 2003;134:220-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+etiology+and+prevalence+of+gingival+recession+Kassab+2003)
+6. Chambrone L, Salinas Ortega MA, Sukekava F, et al. Root coverage procedures for treating localised and multiple recession-type defects. *Cochrane Database Syst Rev*. 2018;(10):CD007161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+coverage+procedures+for+treating+localised+and+multiple+recession-type+defects+Chambrone+2018)
+7. Seymour RA, Ellis JS, Thomason JM. Risk factors for drug-induced gingival overgrowth. *J Clin Periodontol*. 2000;27:217-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+factors+for+drug-induced+gingival+overgrowth+Seymour+2000)
+8. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+9. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S162-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+Papapanou+2018)
+10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+11. Heasman PA, Holliday R, Bryant A, Preshaw PM. Evidence for the occurrence of gingival recession and non-carious cervical lesions as a consequence of traumatic toothbrushing. *J Clin Periodontol*. 2015;42 Suppl 16:S237-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+for+the+occurrence+of+gingival+recession+and+non-carious+cervical+lesions+as+a+consequence+of+traumatic+toothbrushing+Heasman+2015)
 12. NHS. [Gum disease](https://www.nhs.uk/conditions/gum-disease/). Revisado periódicamente.
 
 *Fuentes revisadas en diciembre de 2026.*

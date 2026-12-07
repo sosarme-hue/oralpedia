@@ -120,20 +120,21 @@ GPs and practice nurses have a double role: **avoiding** clindamycin when there 
 
 ## Situation in Spain and the UK
 
-In Spain, oral clindamycin is authorised by the **AEMPS** and funded on public prescription, and the national antibiotic resistance plan (**PRAN**) promotes reducing broad-spectrum antibiotics in dentistry and reviewing beta-lactam allergy labels. In the UK, clindamycin is in the *Dental Practitioners' Formulary*, but SDCEP, FGDP(UK) and NICE (CG64) advise against it for prophylaxis and limit its use in treatment. See [antibiotic guidelines in dentistry](../../guias/guias-de-antibioticos-en-odontologia/) and [antibiotics in dentistry: when and when not](../antibioticos-en-odontologia-cuando-si-y-cuando-no/).
+In Spain, oral clindamycin is authorised by the **AEMPS** and funded on public prescription, and the national antibiotic resistance plan (**PRAN**) promotes reducing broad-spectrum antibiotics in dentistry and reviewing beta-lactam allergy labels. In the UK, clindamycin is in the *Dental Practitioners' Formulary*, but the second edition of the SDCEP endocarditis prophylaxis advice (2026), to which NICE CG64 points, no longer recommends it: for penicillin allergy it proposes clarithromycin or azithromycin. UK guidance therefore advises against it for prophylaxis and limit its use in treatment. See [antibiotic guidelines in dentistry](../../guias/guias-de-antibioticos-en-odontologia/) and [antibiotics in dentistry: when and when not](../antibioticos-en-odontologia-cuando-si-y-cuando-no/).
 
 ## Sources
 
-1. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961.
-2. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388.
-3. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978.
-4. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042.
-5. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.
-6. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3rd ed. 2020.
+1. Deshpande A, Pasupuleti V, Thota P, et al. Community-associated *Clostridium difficile* infection and antibiotics: a meta-analysis. *J Antimicrob Chemother*. 2013;68(9):1951-1961. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Community-associated+Clostridium+difficile+infection+and+antibiotics%3A+a+meta-analysis+Deshpande+2013)
+2. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70(8):2382-2388. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+and+nature+of+adverse+reactions+to+antibiotics+used+as+endocarditis+prophylaxis+Thornhill+2015)
+3. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+4. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+5. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+6. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3rd ed. 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
 7. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/).
-8. NICE. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64).
-9. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199.
+8. NICE. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008; wording changed in 2016 and dental recommendation clarified in 2024 after a [surveillance review](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
+9. Shenoy ES, et al. Evaluation and management of penicillin allergy: a review. *JAMA*. 2019;321(2):188-199. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+and+management+of+penicillin+allergy%3A+a+review+Shenoy+2019)
 10. Food and Drug Administration. [Clindamycin: prescribing information with boxed warning](https://www.accessdata.fda.gov/scripts/cder/daf/).
 11. NHS. [Clindamycin](https://www.nhs.uk/medicines/clindamycin/).
+12. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2nd ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 March 2026 (support tools, June 2026; adjustments, August 2026). Replaces the first edition of 2018.
 
 *Sources reviewed in December 2026.*

@@ -60,7 +60,7 @@ La idea de Miller sigue en el centro de la cariología: sin biofilm y sin azúca
 ## Fuentes
 
 1. Miller WD. *The Micro-organisms of the Human Mouth: The Local and General Diseases Which Are Caused by Them*. Filadelfia: S. S. White; 1890.
-2. Miller WD. The human mouth as a focus of infection. *Dental Cosmos*. 1891;33.
+2. Miller WD. The human mouth as a focus of infection. *Dental Cosmos*. 1891;33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+human+mouth+as+a+focus+of+infection+Miller+1891)
 3. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley-Blackwell; 2015.
-4. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8(2):263-271.
+4. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8(2):263-271. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+ecology+of+dental+plaque+and+its+significance+in+health+and+disease+Marsh+1994)
 5. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.

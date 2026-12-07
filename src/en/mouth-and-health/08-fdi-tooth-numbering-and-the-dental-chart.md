@@ -158,15 +158,15 @@ GPs, paediatricians and nurses do not complete dental charts, but **using FDI nu
 
 ## Sources
 
-1. International Organization for Standardization. ISO 3950:2016. *Dentistry: Designation system for teeth and areas of the oral cavity*. Geneva: ISO; 2016.
-2. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023.
+1. International Organization for Standardization. ISO 3950:2016. *Dentistry: Designation system for teeth and areas of the oral cavity*. Geneva: ISO; 2016. [Document](https://www.iso.org/standard/68292.html)
+2. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023. [Document](https://www.iso.org/standard/83669.html)
 3. FDI World Dental Federation. Two-digit system of designating teeth (FDI notation).
-4. World Health Organization. *Oral Health Surveys: Basic Methods*. 5th ed. Geneva: WHO; 2013.
-5. Ismail AI, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8.
+4. World Health Organization. *Oral Health Surveys: Basic Methods*. 5th ed. Geneva: WHO; 2013. [Document](https://www.who.int/publications/i/item/9789241548649)
+5. Ismail AI, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Caries+Detection+and+Assessment+System+%28ICDAS%29%3A+an+integrated+system+for+measuring+dental+caries+Ismail+2007)
 6. Nelson SJ. *Wheeler's Dental Anatomy, Physiology and Occlusion*. 11th ed. Elsevier; 2020.
-7. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. *Boletín Oficial del Estado*. 2002;274.
-8. NHS England. Never Events policy and framework and Never Events list (current edition).
-9. Interpol. Disaster Victim Identification Guide and DVI forms (current edition).
-10. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+7. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. *Boletín Oficial del Estado*. 2002;274. [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188)
+8. NHS England. Never Events policy and framework and Never Events list (current edition). [Document](https://www.england.nhs.uk/patient-safety/patient-safety-insight/revised-never-events-policy-and-framework/)
+9. Interpol. Disaster Victim Identification Guide and DVI forms (current edition). [Document](https://www.interpol.int/en/content/download/589/file/18Y1344)
+10. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 
 *Sources reviewed in December 2026.*

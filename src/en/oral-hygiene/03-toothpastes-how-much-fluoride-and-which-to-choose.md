@@ -116,17 +116,17 @@ See your dentist if you keep getting **new decay**, have **sensitivity** that do
 
 ## Sources
 
-1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278.
-2. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
-3. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693.
-4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2003)
+2. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+3. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+fluoride+as+a+cause+of+dental+fluorosis+in+children+Wong+2010)
+4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 5. Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019.
 6. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
 7. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-8. Riley P, Lamont T. Triclosan/copolymer containing toothpastes for oral health. *Cochrane Database Syst Rev*. 2013;(12):CD010514.
-9. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70.
-10. Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Annex III). Directive 2011/84/EU on hydrogen peroxide in oral hygiene products.
-11. Wright JT, Hanson N, Ristic H, et al. Fluoride toothpaste efficacy and safety in children younger than 6 years: a systematic review. *J Am Dent Assoc*. 2014;145:182-9.
+8. Riley P, Lamont T. Triclosan/copolymer containing toothpastes for oral health. *Cochrane Database Syst Rev*. 2013;(12):CD010514. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Triclosan%2Fcopolymer+containing+toothpastes+for+oral+health+Riley+2013)
+9. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
+10. Regulation (EC) No 1223/2009 of the European Parliament and of the Council on cosmetic products (Annex III). Directive 2011/84/EU on hydrogen peroxide in oral hygiene products. [Document](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)
+11. Wright JT, Hanson N, Ristic H, et al. Fluoride toothpaste efficacy and safety in children younger than 6 years: a systematic review. *J Am Dent Assoc*. 2014;145:182-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpaste+efficacy+and+safety+in+children+younger+than+6+years%3A+a+systematic+review+Wright+2014)
 12. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/). Current recommendations.
 
 *Sources reviewed in December 2026.*

@@ -90,10 +90,10 @@ In advertising, "teeth in a day" usually refers to **immediate loading**: placin
 
 ## Sources
 
-1. Mörmann WH. The evolution of the CEREC system. *J Am Dent Assoc*. 2006;137(Suppl):7S-13S.
-2. Otto T, Schneider D. Long-term clinical results of chairside Cerec CAD/CAM inlays and onlays: a case series. *Int J Prosthodont*. 2008;21:53-59.
-3. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31:603-623.
-4. Ender A, Mehl A. Accuracy of complete-arch dental impressions: a new method of measuring trueness and precision. *J Prosthet Dent*. 2013;109:121-128.
-5. Esposito M, Grusovin MG, Maghaireh H, Worthington HV. Interventions for replacing missing teeth: different times for loading dental implants. *Cochrane Database Syst Rev*. 2013;(3):CD003878.
-6. Tahmaseb A, Wu V, Wismeijer D, Coucke W, Evans C. The accuracy of static computer-aided implant surgery: a systematic review and meta-analysis. *Clin Oral Implants Res*. 2018;29(Suppl 16):416-435.
-7. Regulation (EU) 2017/745 on medical devices; Spanish Royal Decree 192/2023 of 21 March regulating medical devices.
+1. Mörmann WH. The evolution of the CEREC system. *J Am Dent Assoc*. 2006;137(Suppl):7S-13S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+evolution+of+the+CEREC+system+M%C3%B6rmann+2006)
+2. Otto T, Schneider D. Long-term clinical results of chairside Cerec CAD/CAM inlays and onlays: a case series. *Int J Prosthodont*. 2008;21:53-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long-term+clinical+results+of+chairside+Cerec+CAD%2FCAM+inlays+and+onlays%3A+a+case+series+Otto+2008)
+3. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31:603-623. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+I%3A+Single+crowns+%28SCs%29+Sailer+2015)
+4. Ender A, Mehl A. Accuracy of complete-arch dental impressions: a new method of measuring trueness and precision. *J Prosthet Dent*. 2013;109:121-128. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Accuracy+of+complete-arch+dental+impressions%3A+a+new+method+of+measuring+trueness+and+precision+Ender+2013)
+5. Esposito M, Grusovin MG, Maghaireh H, Worthington HV. Interventions for replacing missing teeth: different times for loading dental implants. *Cochrane Database Syst Rev*. 2013;(3):CD003878. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+different+times+for+loading+dental+implants+Esposito+2013)
+6. Tahmaseb A, Wu V, Wismeijer D, Coucke W, Evans C. The accuracy of static computer-aided implant surgery: a systematic review and meta-analysis. *Clin Oral Implants Res*. 2018;29(Suppl 16):416-435. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+accuracy+of+static+computer-aided+implant+surgery%3A+a+systematic+review+and+meta-analysis+Tahmaseb+2018)
+7. Regulation (EU) 2017/745 on medical devices; Spanish Royal Decree 192/2023 of 21 March regulating medical devices. [Document](https://eur-lex.europa.eu/eli/reg/2017/745/oj)

@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/prognatismo-y-clase-iii, pru
 - **Cuánto afecta:** Se estima que alrededor del **5 %** de la población del Reino Unido y de Estados Unidos tiene una deformidad dentofacial que no es tratable solo con ortodoncia (Borzabadi-Farahani y colaboradores, revisiones sobre el índice IOFTN, 2014-2019); no hay cifras poblacionales españolas recientes.
 - **Síntomas o cómo se detecta:** Mordida que no encaja (la mandíbula adelantada o retrasada, los dientes de delante que no se tocan, la cara asimétrica), dificultad para cortar o masticar, labios que no cierran sin esfuerzo, a veces ronquido o apnea del sueño; se diagnostica con la exploración, fotografías, modelos o escáner y radiografía lateral de cráneo con cefalometría.
 - **Tratamiento y seguimiento:** En la infancia, ortopedia y ortodoncia interceptiva cuando hay crecimiento que guiar; en el adulto o al terminar el crecimiento, **ortodoncia más cirugía ortognática** (planificada por el ortodoncista y el cirujano oral y maxilofacial), con revisiones durante al menos uno o dos años.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista o el ortodoncista si la mordida no encaja o la cara cambia de forma; tras una cirugía de los maxilares, acude a urgencias el mismo día si hay sangrado que no cede, dificultad para respirar o tragar, fiebre alta o hinchazón que aumenta en lugar de disminuir.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista o el ortodoncista si la mordida no encaja o la cara cambia de forma; tras una cirugía de los maxilares, acude a urgencias de inmediato si hay sangrado que no cede, dificultad para respirar o tragar, fiebre alta o hinchazón que aumenta en lugar de disminuir.
 
 ## Qué es
 
@@ -140,7 +140,7 @@ El médico, la pediatra o la enfermera de familia no diagnostican la deformidad,
 | Adulto con mordida que no encaja y dificultad funcional o deseo de corrección | **Dentista/ortodoncista** y, a través de él, **cirugía oral y maxilofacial** |
 | Asimetría facial o mordida que cambia en un adulto, o prognatismo de aparición tardía | **Médico de familia** para descartar causa general (acromegalia) y **maxilofacial preferente** |
 | Ronquido con pausas, somnolencia diurna y mandíbula pequeña | **Médico de familia** y unidad del sueño |
-| Tras cirugía ortognática: sangrado que no cede, dificultad para respirar o tragar, fiebre alta, hinchazón creciente | **Urgencias hospitalarias** el mismo día |
+| Tras cirugía ortognática: sangrado que no cede, dificultad para respirar o tragar, fiebre alta, hinchazón creciente | **Urgencias hospitalarias** de inmediato |
 | Tras cirugía: adormecimiento del labio sin mejoría a los 3-6 meses, dolor articular persistente | **Revisión con el cirujano** (preferente) |
 
 ### Papel del higienista dental y de enfermería
@@ -168,7 +168,7 @@ Las formas genéticas no se pueden prevenir, pero sí se puede **reducir su grav
 
 Con una buena indicación, la mayoría de las personas operadas refieren mejoría en la masticación, en la estética y en la calidad de vida relacionada con la salud oral. El hueso consolida en unas seis semanas y la hinchazón residual tarda meses en desaparecer. Se recomiendan revisiones con el cirujano y el ortodoncista durante al menos uno o dos años, y el uso indefinido de retenedores. El pronóstico depende de la estabilidad de la corrección, de la salud de la encía y de que se mantengan los controles.
 
-**Señales de alarma**: tras una cirugía de los maxilares, acude a **urgencias el mismo día** o llama al **112** si hay **dificultad para respirar o tragar**, **sangrado que no cede** con presión, **hinchazón que aumenta** a partir del tercer o cuarto día, **fiebre alta** con mal estado general o **pus** en la herida. En cualquier persona, una **asimetría o un bulto de aparición reciente** en la mandíbula, con o sin adormecimiento del labio, debe valorarse pronto.
+**Señales de alarma**: tras una cirugía de los maxilares, acude a **urgencias de inmediato** o llama al **112** si hay **dificultad para respirar o tragar**, **sangrado que no cede** con presión, **hinchazón que aumenta** a partir del tercer o cuarto día, **fiebre alta** con mal estado general o **pus** en la herida. En cualquier persona, una **asimetría o un bulto de aparición reciente** en la mandíbula, con o sin adormecimiento del labio, debe valorarse pronto.
 
 ## Mitos y realidades
 
@@ -191,14 +191,14 @@ Con una buena indicación, la mayoría de las personas operadas refieren mejorí
 ## Fuentes
 
 1. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Filadelfia: Elsevier; 2019.
-2. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83.
-3. Borzabadi-Farahani A, Eslamipour F, Shahmoradi M. Functional needs of subjects with dentofacial deformities: a study using the IOFTN. *J Plast Reconstr Aesthet Surg*. 2016;69:796-801.
-4. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;3:CD003452.
-5. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97.
-6. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34:331-55.
+2. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+Index+of+Orthognathic+Functional+Treatment+Need+%28IOFTN%29+Ireland+2014)
+3. Borzabadi-Farahani A, Eslamipour F, Shahmoradi M. Functional needs of subjects with dentofacial deformities: a study using the IOFTN. *J Plast Reconstr Aesthet Surg*. 2016;69:796-801. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Functional+needs+of+subjects+with+dentofacial+deformities%3A+a+study+using+the+IOFTN+Borzabadi-Farahani+2016)
+4. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;3:CD003452. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+upper+front+teeth+%28Class+II+malocclusion%29+in+children+and+adolescents+Batista+2018)
+5. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Maxillomandibular+advancement+for+the+treatment+of+obstructive+sleep+apnea%3A+a+systematic+review+and+meta-analysis+Holty+2010)
+6. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34:331-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthognathic+surgery+and+a+tale+of+how+three+procedures+came+to+be%3A+a+letter+to+the+next+generations+of+surgeons+Obwegeser+2007)
 7. Consejo General de Dentistas de España. [Encuesta de Salud Oral en España 2020](https://www.consejodentistas.es/).
 8. Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Información para pacientes](https://www.secomcyc.org/).
 9. NHS. [Jaw surgery (orthognathic surgery)](https://www.nhs.uk/).
-10. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: atención a la salud bucodental (Real Decreto 1030/2006 y actualizaciones).
+10. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: atención a la salud bucodental (Real Decreto 1030/2006 y actualizaciones). [Documento](https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212)
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-de-las-muelas-del-juicio, enfermedades/pericoronari
 - **How common it is:** A meta-analysis in the *Journal of Dental Research* (Carter and Worthington, 2016) estimated that around **one person in four** (about 24%) has at least one impacted third molar; the commonest angulation is **mesioangular** (tilted forwards). Another review by the same authors (2015) found that almost one person in four is **missing** at least one wisdom tooth altogether.
 - **Symptoms or how it is found:** Many cause no symptoms and are found on a [panoramic radiograph](../../pruebas/ortopantomografia/). When they do cause trouble: pain and swelling of the gum at the back of the mouth ([pericoronitis](../pericoronaritis/)), decay in the second molar, a bad taste, difficulty opening the mouth or, rarely, a cyst.
 - **Treatment and follow-up:** If they cause no problems, **monitor** them with check-ups and careful cleaning. They are removed when there is disease (repeated or severe infection, unrestorable decay, decay or resorption of the second molar, a cyst or tumour) or in specific situations. If the roots touch the nerve, **coronectomy** is an alternative.
-- **When to get help:** Book a dental appointment if the gum at the back hurts or swells, if it is hard to open your mouth or you notice a bad taste. Go to **A&E the same day** if swelling spreads to the face, neck or floor of the mouth, if it is hard to swallow or breathe, or if you have a high fever.
+- **When to get help:** Book a dental appointment if the gum at the back hurts or swells, if it is hard to open your mouth or you notice a bad taste. Go to **A&E immediately** if swelling spreads to the face, neck or floor of the mouth, if it is hard to swallow or breathe, or if you have a high fever.
 
 ## What it is
 
@@ -146,7 +146,7 @@ In primary care the typical patient is a young adult with **pain at the back of 
 
 | Situation | Referral |
 |---|---|
-| Swelling spreading to the neck or floor of the mouth, difficulty swallowing or breathing, severe trismus, high fever | **A&E the same day** |
+| Swelling spreading to the neck or floor of the mouth, difficulty swallowing or breathing, severe trismus, high fever | **A&E immediately** |
 | Pericoronitis with severe pain or moderate trismus without danger signs | **Dentist, urgent** (within 24-48 hours) |
 | Impacted wisdom tooth found incidentally, with no symptoms | **Dentist, routine appointment**, for assessment |
 | Cyst, resorption or lesion around the tooth on imaging | **Oral and maxillofacial surgery, urgent** |
@@ -191,14 +191,14 @@ Impacted teeth without disease can stay that way for life. Some develop problems
 
 ## Sources
 
-1. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
-2. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94:886-94.
+1. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
+2. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94:886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
 3. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). London: NICE; 2000.
-4. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
-5. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. London: RCS England; 2020.
-6. McArdle LW, Renton T. The effects of NICE guidelines on the management of third molar teeth. *Br Dent J*. 2012;213:E8.
-7. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12.
+4. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
+5. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. London: RCS England; 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/3rd-molar-guidelines--April-2021-v3.pdf)
+6. McArdle LW, Renton T. The effects of NICE guidelines on the management of third molar teeth. *Br Dent J*. 2012;213:E8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effects+of+NICE+guidelines+on+the+management+of+third+molar+teeth+McArdle+2012)
+7. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomised+controlled+clinical+trial+to+compare+the+incidence+of+injury+to+the+inferior+alveolar+nerve+as+a+result+of+coronectomy+and+removal+of+mandibular+third+molars+Renton+2005)
 8. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Philadelphia: Elsevier; 2019 (chapter on impacted teeth).
-9. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
+9. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
 
 *Sources reviewed in December 2026.*

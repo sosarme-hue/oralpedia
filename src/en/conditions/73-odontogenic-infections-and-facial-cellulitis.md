@@ -176,13 +176,13 @@ With drainage and treatment of the source, the great majority of odontogenic inf
 ## Sources
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. Robertson DP, Smith AJ. Significant increase in hospital admissions for the management of severe dental infection in England 2000-2020. *J Infect*. 2021;83(4). doi:10.1016/j.jinf.2021.07.009.
-3. Fraser D, Robertson DP, Smith AJ. Follow-up study of admissions for severe dental infection to NHS hospitals in England during and after the COVID-19 pandemic. *Br Dent J*. 2025.
-4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136).
+2. Robertson DP, Smith AJ. Significant increase in hospital admissions for the management of severe dental infection in England 2000-2020. *J Infect*. 2021;83(4). doi:10.1016/j.jinf.2021.07.009. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Significant+increase+in+hospital+admissions+for+the+management+of+severe+dental+infection+in+England+2000-2020+Robertson+2021)
+3. Fraser D, Robertson DP, Smith AJ. Follow-up study of admissions for severe dental infection to NHS hospitals in England during and after the COVID-19 pandemic. *Br Dent J*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Follow-up+study+of+admissions+for+severe+dental+infection+to+NHS+hospitals+in+England+during+and+after+the+COVID-19+pandemic+Fraser+2025)
+4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2024)
 6. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). Current edition and updates.
-7. Faculty of General Dental Practice (UK). *Antimicrobial Prescribing in Dentistry: Good Practice Guidelines*. 3rd ed. 2020.
-8. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52.
+7. Faculty of General Dental Practice (UK). *Antimicrobial Prescribing in Dentistry: Good Practice Guidelines*. 3rd ed. 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
+8. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Odontogenic+infections+Ogle+2017)
 9. Consejo General de Dentistas de España. *Encuesta de Salud Oral en España 2020*. RCOE. 2020;25(4).
 10. NHS. [Dental abscess](https://www.nhs.uk/conditions/dental-abscess/).
 

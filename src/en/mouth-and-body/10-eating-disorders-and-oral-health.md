@@ -143,12 +143,12 @@ Treatment is **multidisciplinary**: psychological therapy (eating-disorder-focus
 1. American Psychiatric Association. *Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)*. Washington: APA; 2022.
 2. National Institute for Health and Care Excellence. [Eating disorders: recognition and treatment (NG69)](https://www.nice.org.uk/guidance/ng69). 2017, updated 2020.
 3. Working group of the Clinical Practice Guideline on Eating Disorders. *Guía de Práctica Clínica sobre Trastornos de la Conducta Alimentaria*. Spanish Ministry of Health and Consumer Affairs; Catalan Agency for Health Technology Assessment and Research; 2009.
-4. Galmiche M, et al. Prevalence of eating disorders over the 2000-2018 period: a systematic literature review. *Am J Clin Nutr*. 2019;109:1402-13.
-5. Kisely S, et al. Association between poor oral health and eating disorders: systematic review and meta-analysis. *Br J Psychiatry*. 2015;207:299-305.
-6. Hermont AP, et al. Tooth erosion and eating disorders: a systematic review and meta-analysis. *PLoS One*. 2014;9:e111123.
-7. Morgan JF, Reid F, Lacey JH. The SCOFF questionnaire: assessment of a new screening tool for eating disorders. *BMJ*. 1999;319:1467-8.
-8. Treasure J, Duarte TA, Schmidt U. Eating disorders. *Lancet*. 2020;395:899-911.
-9. Carvalho TS, et al. Consensus report of the European Federation of Conservative Dentistry: erosive tooth wear—diagnosis and management. *Clin Oral Investig*. 2015;19:1557-61.
+4. Galmiche M, et al. Prevalence of eating disorders over the 2000-2018 period: a systematic literature review. *Am J Clin Nutr*. 2019;109:1402-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+eating+disorders+over+the+2000-2018+period%3A+a+systematic+literature+review+Galmiche+2019)
+5. Kisely S, et al. Association between poor oral health and eating disorders: systematic review and meta-analysis. *Br J Psychiatry*. 2015;207:299-305. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+between+poor+oral+health+and+eating+disorders%3A+systematic+review+and+meta-analysis+Kisely+2015)
+6. Hermont AP, et al. Tooth erosion and eating disorders: a systematic review and meta-analysis. *PLoS One*. 2014;9:e111123. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+erosion+and+eating+disorders%3A+a+systematic+review+and+meta-analysis+Hermont+2014)
+7. Morgan JF, Reid F, Lacey JH. The SCOFF questionnaire: assessment of a new screening tool for eating disorders. *BMJ*. 1999;319:1467-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+SCOFF+questionnaire%3A+assessment+of+a+new+screening+tool+for+eating+disorders+Morgan+1999)
+8. Treasure J, Duarte TA, Schmidt U. Eating disorders. *Lancet*. 2020;395:899-911. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Eating+disorders+Treasure+2020)
+9. Carvalho TS, et al. Consensus report of the European Federation of Conservative Dentistry: erosive tooth wear—diagnosis and management. *Clin Oral Investig*. 2015;19:1557-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus+report+of+the+European+Federation+of+Conservative+Dentistry%3A+erosive+tooth+wear%E2%80%94diagnosis+and+management+Carvalho+2015)
 10. Office for Health Improvement and Disparities. [Delivering Better Oral Health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed., 2021 (with updates).
 
 *Sources reviewed in December 2026.*

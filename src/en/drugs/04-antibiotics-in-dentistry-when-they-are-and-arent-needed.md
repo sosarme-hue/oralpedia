@@ -55,7 +55,7 @@ The **2019 ADA guideline** (Lockhart and colleagues) on antibiotics for dental p
 
 ### Prophylaxis: less often than people think
 
-- **Endocarditis**: the **ESC (2023)** and **AHA (2021)** guidelines recommend prophylaxis only for **high-risk** patients (prosthetic valves, previous endocarditis, certain congenital heart conditions) before procedures that involve the gum or periapical region. **NICE** (UK) does not recommend it routinely. See [heart, endocarditis and antibiotic prophylaxis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/) and [endocarditis prophylaxis: AHA, ESC and NICE](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/).
+- **Endocarditis**: the **ESC (2023)** and **AHA (2021)** guidelines recommend prophylaxis only for **high-risk** patients (prosthetic valves, previous endocarditis, certain congenital heart conditions) before procedures that involve the gum or periapical region. In the UK, **NICE** points to **SDCEP**, whose second edition (2026) advises **offering** it to high-risk people before extractions and oral surgery. See [heart, endocarditis and antibiotic prophylaxis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/) and [endocarditis prophylaxis: AHA, ESC and NICE](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/).
 - **Wisdom teeth**: the Cochrane review by **Lodi and colleagues (2021)** concluded that antibiotics modestly reduce infections after third molar extraction (about 19 people would need treating to prevent one infection), at the cost of more adverse effects and resistance; routine use in healthy people is debated ([wisdom tooth removal](../../tratamientos/extraccion-de-las-muelas-del-juicio/)).
 - **Implants**: the Cochrane review by **Esposito and colleagues (2013)** found that a single dose of amoxicillin before surgery reduces early implant failures (about one failure prevented for every 25 patients treated), with no evidence of benefit from continuing it afterwards ([dental implants](../../tratamientos/implantes-dentales/)).
 
@@ -122,18 +122,18 @@ In Spain antibiotics are available **only on prescription**. The **National Plan
 
 ## Sources
 
-1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
-2. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-3. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-4. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-5. Esposito M, Grusovin MG, Worthington HV. Interventions for replacing missing teeth: antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;(7):CD004152.
-6. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042.
-7. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-78.
-8. Thornhill MH, et al. Risk of adverse reactions to oral antibiotics prescribed by dentists. *J Dent Res*. 2019;98(10):1081-7.
-9. Antimicrobial Resistance Collaborators (Murray CJL, et al). Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. *Lancet*. 2022;399(10325):629-55.
-10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
+1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+3. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+4. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+5. Esposito M, Grusovin MG, Worthington HV. Interventions for replacing missing teeth: antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;(7):CD004152. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+antibiotics+at+dental+implant+placement+to+prevent+complications+Esposito+2013)
+6. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44(39):3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+7. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143(20):e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+8. Thornhill MH, et al. Risk of adverse reactions to oral antibiotics prescribed by dentists. *J Dent Res*. 2019;98(10):1081-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+of+adverse+reactions+to+oral+antibiotics+prescribed+by+dentists+Thornhill+2019)
+9. Antimicrobial Resistance Collaborators (Murray CJL, et al). Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. *Lancet*. 2022;399(10325):629-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+bacterial+antimicrobial+resistance+in+2019%3A+a+systematic+analysis+Antimicrobial+2022)
+10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
 11. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
-12. World Health Organization. The WHO AWaRe (Access, Watch, Reserve) antibiotic book. Geneva: WHO; 2022.
+12. World Health Organization. The WHO AWaRe (Access, Watch, Reserve) antibiotic book. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240062382)
 13. Agencia Española de Medicamentos y Productos Sanitarios. [National Plan against Antibiotic Resistance (PRAN)](https://www.resistenciaantibioticos.es/) and [CIMA](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

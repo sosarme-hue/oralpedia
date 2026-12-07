@@ -156,7 +156,7 @@ It is a **chronic** condition in which the realistic goal is to **reduce** pain 
 
 ## Warning signs
 
-**Warning signs**: seek an urgent appointment if you develop progressive **numbness** of the lip, chin or cheek, a **lump**, an **ulcer that does not heal in 3 weeks** or weight loss. Go to **A&E the same day** if there is facial **swelling** spreading to the eye, neck or floor of the mouth, **fever** with feeling unwell, or **difficulty swallowing, breathing or opening the mouth**, or if jaw pain comes on with exertion together with chest tightness (call **112 in Europe, 999 in the UK, or your local emergency number**).
+**Warning signs**: seek an urgent appointment if you develop progressive **numbness** of the lip, chin or cheek, a **lump**, an **ulcer that does not heal in 3 weeks** or weight loss. Go to **A&E immediately** if there is facial **swelling** spreading to the eye, neck or floor of the mouth, **fever** with feeling unwell, or **difficulty swallowing, breathing or opening the mouth**, or if jaw pain comes on with exertion together with chest tightness (call **112 in Europe, 999 in the UK, or your local emergency number**).
 
 ## Myths and facts
 
@@ -176,12 +176,12 @@ It is a **chronic** condition in which the realistic goal is to **reduce** pain 
 
 ## Sources
 
-1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221.
-2. Nixdorf DR, Moana-Filho EJ, Law AS, McGuire LA, Hodges JS, John MT. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(2):224-30.
-3. Nixdorf DR, Moana-Filho EJ, Law AS, McGuire LA, Hodges JS, John MT. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(9):1494-8.
-4. Nixdorf DR, Drangsholt MT, Ettlin DA, et al. Classifying orofacial pains: a new proposal of taxonomy based on ontology. *J Oral Rehabil*. 2012;39(3):161-9.
-5. Malacarne A, Spierings ELH, Lu C, Maloney GE. Persistent dentoalveolar pain disorder: a comprehensive review. *J Endod*. 2018;44(2):206-11.
-6. Benoliel R, Zadik Y, Eliav E, Sharav Y. Peripheral painful traumatic trigeminal neuropathy: clinical features in 91 cases and proposal of novel diagnostic criteria. *J Orofac Pain*. 2012;26(1):49-58.
+1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221. [doi](https://doi.org/10.1177/0333102419893823)
+2. Nixdorf DR, Moana-Filho EJ, Law AS, McGuire LA, Hodges JS, John MT. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(2):224-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+persistent+tooth+pain+after+root+canal+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+3. Nixdorf DR, Moana-Filho EJ, Law AS, McGuire LA, Hodges JS, John MT. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(9):1494-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+nonodontogenic+pain+after+endodontic+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+4. Nixdorf DR, Drangsholt MT, Ettlin DA, et al. Classifying orofacial pains: a new proposal of taxonomy based on ontology. *J Oral Rehabil*. 2012;39(3):161-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classifying+orofacial+pains%3A+a+new+proposal+of+taxonomy+based+on+ontology+Nixdorf+2012)
+5. Malacarne A, Spierings ELH, Lu C, Maloney GE. Persistent dentoalveolar pain disorder: a comprehensive review. *J Endod*. 2018;44(2):206-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Persistent+dentoalveolar+pain+disorder%3A+a+comprehensive+review+Malacarne+2018)
+6. Benoliel R, Zadik Y, Eliav E, Sharav Y. Peripheral painful traumatic trigeminal neuropathy: clinical features in 91 cases and proposal of novel diagnostic criteria. *J Orofac Pain*. 2012;26(1):49-58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peripheral+painful+traumatic+trigeminal+neuropathy%3A+clinical+features+in+91+cases+and+proposal+of+novel+diagnostic+criteria+Benoliel+2012)
 7. Sharav Y, Benoliel R, eds. *Orofacial Pain and Headache*. 2nd ed. Quintessence; 2015.
 8. NICE. [Neuropathic pain in adults: pharmacological management in non-specialist settings (CG173)](https://www.nice.org.uk/guidance/cg173).
 9. Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for amitriptyline, gabapentin, pregabalin and duloxetine](https://cima.aemps.es/).

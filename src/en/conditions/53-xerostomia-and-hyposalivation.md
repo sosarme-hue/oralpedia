@@ -14,7 +14,7 @@ rel: sintomas/boca-seca, pruebas/sialometria-y-estudio-de-la-saliva, farmacos/su
 - **How common it is:** A systematic review with meta-regression (Agostini and colleagues, *Brazilian Dental Journal*, 2018; 29 population studies) estimated the prevalence of dry mouth at **22%** in the general population, higher in older people. After head and neck radiotherapy it is almost the rule.
 - **Symptoms or how it is found:** A sticky or pasty mouth, needing a drink to swallow or talk, burning, a smooth red tongue, bad breath, altered taste, dentures that no longer stay in place and **decay appearing suddenly** at the necks of the teeth. Flow is measured with **sialometry**.
 - **Treatment and follow-up:** Reviewing and, where possible, changing the medicines responsible; treating the cause; stimulating saliva (sugar-free gum, sialagogues in selected cases); saliva substitutes; and above all **intensive caries prevention** with high-concentration fluoride and more frequent check-ups.
-- **When to get help:** See your dentist or GP if the dryness lasts more than a few weeks, or comes with dry eyes, swollen glands or new decay. Seek same-day care if a gland swells with severe pain, fever or pus, or if you cannot swallow or drink.
+- **When to get help:** See your dentist or GP if the dryness lasts more than a few weeks, or comes with dry eyes, swollen glands or new decay. Seek same-day care if a gland swells with severe pain, fever or pus, and go to A&E immediately if you cannot swallow or drink or the swelling spreads to the neck.
 
 ## What it is
 
@@ -128,7 +128,7 @@ The [GP or practice nurse](../../boca-y-salud-general/la-boca-en-atencion-primar
 | Recurrent gland swelling at mealtimes | Dentist or **oral and maxillofacial surgery / ENT** |
 | Hard persistent lump in a gland, facial weakness | **Maxillofacial surgery or ENT**, urgent suspected cancer pathway |
 | Before head and neck radiotherapy | **Dentist** before starting (assessment and treatment of infection sources) |
-| Swollen gland with fever, pus or difficulty swallowing | **A&E** the same day |
+| Swollen gland with fever, pus or difficulty swallowing | **A&E** immediately |
 
 **Role of the dental hygienist:** teaches adapted oral hygiene, applies fluoride varnish, monitors plaque at more frequent visits and detects early caries. **Role of nursing:** education on hydration, mouth care for dependent people, in care homes and in cancer patients, and denture care. See [oral hygiene for dependent people](../../higiene-bucodental/higiene-oral-en-personas-dependientes/).
 
@@ -143,7 +143,7 @@ The [GP or practice nurse](../../boca-y-salud-general/la-boca-en-atencion-primar
 
 This depends on the cause. Dry mouth due to medicines or dehydration usually **improves within days or weeks** once corrected. Hyposalivation after radiotherapy may partly recover over 1-2 years if the glands were spared, but it is often **permanent**. In Sjögren disease it is usually chronic. In every case, good prevention can **avoid most decay** and infections. Dental follow-up should be closer than for the general population.
 
-**Warning signs**: seek same-day emergency care if a salivary gland suddenly swells with **severe pain, fever or pus** in the mouth, if the swelling spreads to the neck or floor of the mouth, or if you cannot **swallow, breathe or drink** (112 in Europe, 999 in the UK, or your local emergency number). See someone soon if you notice a **hard lump** in a gland that does not go away, weakness on one side of the face or an ulcer that has not healed in three weeks.
+**Warning signs**: seek emergency care immediately if a salivary gland suddenly swells with **severe pain, fever or pus** in the mouth, if the swelling spreads to the neck or floor of the mouth, or if you cannot **swallow, breathe or drink** (112 in Europe, 999 in the UK, or your local emergency number). See someone soon if you notice a **hard lump** in a gland that does not go away, weakness on one side of the face or an ulcer that has not healed in three weeks.
 
 ## Myths and facts
 
@@ -162,15 +162,15 @@ This depends on the cause. Dry mouth due to medicines or dehydration usually **i
 
 ## Sources
 
-1. Agostini BA, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29(6):606-18.
-2. Wolff A, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17(1):1-28.
-3. Mercadante V, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39(25):2825-43.
-4. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT): a phase 3 multicentre randomised controlled trial. *Lancet Oncol*. 2011;12(2):127-36.
-5. Furness S, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934.
-6. Furness S, et al. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(8):CD009603.
-7. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782.
-8. Thomson WM, et al. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16(1):12-7.
-9. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z.
+1. Agostini BA, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29(6):606-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+common+is+dry+mouth%3F+Systematic+review+and+meta-regression+analysis+of+prevalence+estimates+Agostini+2018)
+2. Wolff A, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17(1):1-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+guide+to+medications+inducing+salivary+gland+dysfunction%2C+xerostomia%2C+and+subjective+sialorrhea%3A+a+systematic+review+sponsored+by+the+World+Workshop+on+Oral+Medicine+VI+Wolff+2017)
+3. Mercadante V, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39(25):2825-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+hypofunction+and%2For+xerostomia+induced+by+nonsurgical+cancer+therapies%3A+ISOO%2FMASCC%2FASCO+guideline+Mercadante+2021)
+4. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT): a phase 3 multicentre randomised controlled trial. *Lancet Oncol*. 2011;12(2):127-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parotid-sparing+intensity+modulated+versus+conventional+radiotherapy+in+head+and+neck+cancer+%28PARSPORT%29%3A+a+phase+3+multicentre+randomised+controlled+trial+Nutting+2011)
+5. Furness S, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+topical+therapies+Furness+2011)
+6. Furness S, et al. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(8):CD009603. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+non-pharmacological+interventions+Furness+2013)
+7. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parasympathomimetic+drugs+for+the+treatment+of+salivary+gland+dysfunction+due+to+radiotherapy+Davies+2015)
+8. Thomson WM, et al. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16(1):12-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Xerostomia+Inventory%3A+a+multi-item+approach+to+measuring+dry+mouth+Thomson+1999)
+9. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+Sj%C3%B6gren%27s+syndrome+in+the+general+adult+population+in+Spain%3A+estimating+the+proportion+of+undiagnosed+cases+Narv%C3%A1ez+2020)
 10. Office for Health Improvement and Disparities. [Delivering Better Oral Health: an evidence-based toolkit for prevention, 4th edition](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 2021 (with updates).
 11. AEMPS. [CIMA: Spanish medicines information centre](https://cima.aemps.es/) (product information for pilocarpine and fluorides).
 12. Glick M, et al. *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021.

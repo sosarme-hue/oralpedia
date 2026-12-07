@@ -1,0 +1,8 @@
+ENCARGO C (bibliografía de Oralpedia): cada referencia debe llevar al documento concreto citado, no a la portada de un organismo ni a un índice general.
+Te doy un archivo JSON (refs-N.json) con referencias únicas: {"id", "ref"}. Para cada una decide la URL directa del documento citado:
+- Guías y documentos oficiales: la página concreta del documento (p. ej. https://www.nice.org.uk/guidance/ng133, la página de la publicación en www.who.int/publications/i/item/..., el BOE con su URL https://www.boe.es/eli/... o https://www.boe.es/buscar/doc.php?id=BOE-A-..., la página concreta del SDCEP, la entrada de la AAPD Reference Manual, la ficha concreta de la EMA o la AEMPS, el registro concreto de ClinicalTrials.gov o jRCT, la nota de prensa concreta de una empresa).
+- Artículos de revista que no tengan enlace: la URL de su DOI (https://doi.org/...) solo si conoces el DOI con seguridad; si no, null (otro proceso les añade un enlace de búsqueda en PubMed).
+- Libros: null.
+- Si la referencia ya tiene un enlace genérico (portada del organismo), sustitúyelo por el específico si lo sabes con seguridad.
+REGLA DE ORO: no inventes URL ni DOI. Usa solo URLs que sepas con certeza que existen o que confirmes con WebSearch (máximo 30 búsquedas en total; úsalas para los documentos más citados o dudosos). Si no estás seguro, pon null. Es mejor null que una URL inventada.
+Escribe el resultado en tools/encargos2/refs-N-out.json como lista [{"id": .., "url": ".." o null, "nota": "breve si hace falta"}] con TODAS las ids del archivo de entrada. No toques ninguna ficha. Responde en 3 líneas: cuántas URLs, cuántas null y cuántas confirmaste con búsqueda.

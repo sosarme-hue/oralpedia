@@ -68,7 +68,7 @@ See a dentist **within a few days** (or within 24-48 hours if severe) if:
 
 **Act immediately**
 
-If swelling is spreading towards the eye, the neck or the floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, or a high fever with feeling very unwell, go to A&E **the same day** or call **112 in Europe, 999 in the UK, or your local emergency number**.
+If swelling is spreading towards the eye, the neck or the floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, or a high fever with feeling very unwell, go to A&E **immediately** or call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## What the clinician will ask and examine
 
@@ -92,7 +92,7 @@ The GP or practice nurse does not diagnose the dental cause, but can:
 | Brief sensitivity, several teeth, no other symptoms | Routine dentist; meanwhile, a desensitising toothpaste |
 | One tooth, prolonged pain or pain with heat | Urgent dentist (24-48 h if severe) |
 | Marked erosion with reflux, vomiting or suspected eating disorder | Dentist and GP working together |
-| Swelling, fever, difficulty swallowing or opening the mouth | A&E the same day |
+| Swelling, fever, difficulty swallowing or opening the mouth | A&E immediately |
 
 ## Who assesses it
 
@@ -135,14 +135,14 @@ The GP or practice nurse does not diagnose the dental cause, but can:
 
 ## Sources
 
-1. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6.
-2. West NX, Sanz M, Lussi A, et al. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51.
-3. Splieth CH, Tachou A. Epidemiology of dentin hypersensitivity. *Clin Oral Investig*. 2013;17 Suppl 1:S3-8.
-4. West NX, Seong J, Davies M. Management of dentine hypersensitivity: efficacy of professionally and self-administered agents. *J Clin Periodontol*. 2015;42 Suppl 16:S256-302.
-5. Bae JH, Kim YK, Myung SK. Desensitizing toothpaste versus placebo for dentin hypersensitivity: a systematic review and meta-analysis. *J Clin Periodontol*. 2015;42:131-41.
-6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7.
-7. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12 Suppl 1:S65-8.
-8. American Association of Endodontists. AAE Consensus Conference recommended diagnostic terminology. *J Endod*. 2009;35:1634.
+1. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus-based+recommendations+for+the+diagnosis+and+management+of+dentin+hypersensitivity+Canadian+2003)
+2. West NX, Sanz M, Lussi A, et al. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dentine+hypersensitivity+and+study+of+associated+factors%3A+a+European+population-based+cross-sectional+study+West+2013)
+3. Splieth CH, Tachou A. Epidemiology of dentin hypersensitivity. *Clin Oral Investig*. 2013;17 Suppl 1:S3-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+dentin+hypersensitivity+Splieth+2013)
+4. West NX, Seong J, Davies M. Management of dentine hypersensitivity: efficacy of professionally and self-administered agents. *J Clin Periodontol*. 2015;42 Suppl 16:S256-302. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+dentine+hypersensitivity%3A+efficacy+of+professionally+and+self-administered+agents+West+2015)
+5. Bae JH, Kim YK, Myung SK. Desensitizing toothpaste versus placebo for dentin hypersensitivity: a systematic review and meta-analysis. *J Clin Periodontol*. 2015;42:131-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Desensitizing+toothpaste+versus+placebo+for+dentin+hypersensitivity%3A+a+systematic+review+and+meta-analysis+Bae+2015)
+6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+hydrodynamic+theory+of+dentinal+pain%3A+sensation+in+preparations%2C+caries%2C+and+the+dentinal+crack+syndrome+Br%C3%A4nnstr%C3%B6m+1986)
+7. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12 Suppl 1:S65-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Basic+Erosive+Wear+Examination+%28BEWE%29%3A+a+new+scoring+system+for+scientific+and+clinical+needs+Bartlett+2008)
+8. American Association of Endodontists. AAE Consensus Conference recommended diagnostic terminology. *J Endod*. 2009;35:1634. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+recommended+diagnostic+terminology+American+2009)
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
 10. NHS. [Sensitive teeth](https://www.nhs.uk/conditions/sensitive-teeth/). Reviewed periodically.
 

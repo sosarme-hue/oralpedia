@@ -145,7 +145,7 @@ Many people with AI need orthodontics for crowding, spacing or open bite. Bracke
 | Abnormal-looking teeth in every quadrant | Paediatric dentist or dentist, **routine**; ideally a team experienced in dental anomalies |
 | Sensitivity that stops eating or brushing, chipping or decay | Dentist, **urgent (soon)** |
 | Suspected syndromic form | **Paediatrics and clinical genetics**; renal ultrasound if enamel-renal syndrome is suspected (see [kidney disease and oral health](../../boca-y-salud-general/enfermedad-renal-cronica-y-dialisis-salud-oral/)) |
-| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** the same day |
+| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** immediately |
 
 **Dental hygienists and therapists** teach low-sensitivity brushing techniques, remove calculus and apply fluoride. **Nurses** support the family and reinforce hygiene. A **psychologist** can help with anxiety or self-esteem.
 
@@ -165,7 +165,7 @@ It is a **lifelong** condition, but with a well-made plan most people keep a fun
 
 ## Warning signs
 
-**Warning signs**: spontaneous or night-time pain, a gumboil or swelling on the gum, or a child who stops eating because of sensitivity: see the dentist within a few days. **Act immediately** and go to A&E the same day if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
+**Warning signs**: spontaneous or night-time pain, a gumboil or swelling on the gum, or a child who stops eating because of sensitivity: see the dentist within a few days. **Act immediately** and go to A&E if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
 
 ## Myths and facts
 
@@ -184,15 +184,15 @@ It is a **lifelong** condition, but with a well-made plan most people keep a fun
 
 ## Sources
 
-1. Crawford PJM, Aldred M, Bloch-Zupan A. Amelogenesis imperfecta. *Orphanet J Rare Dis*. 2007;2:17.
-2. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53.
-3. Aldred MJ, Savarirayan R, Crawford PJM. Amelogenesis imperfecta: a classification and catalogue for the 21st century. *Oral Dis*. 2003;9:19-23.
-4. Smith CEL, Poulter JA, Antanaviciute A, et al. Amelogenesis imperfecta; genes, proteins, and pathways. *Front Physiol*. 2017;8:435.
-5. Dashash M, Yeung CA, Jamous I, Blinkhorn A. Interventions for the restorative care of amelogenesis imperfecta in children and adolescents. *Cochrane Database Syst Rev*. 2013;(6):CD007157.
-6. Pousette Lundgren G, Dahllöf G. Outcome of restorative treatment in young patients with amelogenesis imperfecta: a cross-sectional, retrospective study. *J Dent*. 2014;42:1382-9.
-7. Coffield KD, Phillips C, Brady M, Roberts MW, Strauss RP, Wright JT. The psychosocial impact of developmental dental defects in people with hereditary amelogenesis imperfecta. *J Am Dent Assoc*. 2005;136:620-30.
-8. Wright JT, Carrion IA, Morris C. The molecular basis of hereditary enamel defects in humans. *J Dent Res*. 2015;94:52-61.
-9. Orphanet. [Amelogenesis imperfecta](https://www.orpha.net/).
+1. Crawford PJM, Aldred M, Bloch-Zupan A. Amelogenesis imperfecta. *Orphanet J Rare Dis*. 2007;2:17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta+Crawford+2007)
+2. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%2C+dentinogenesis+imperfecta+and+dentin+dysplasia+revisited%3A+problems+in+classification+Witkop+1988)
+3. Aldred MJ, Savarirayan R, Crawford PJM. Amelogenesis imperfecta: a classification and catalogue for the 21st century. *Oral Dis*. 2003;9:19-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%3A+a+classification+and+catalogue+for+the+21st+century+Aldred+2003)
+4. Smith CEL, Poulter JA, Antanaviciute A, et al. Amelogenesis imperfecta; genes, proteins, and pathways. *Front Physiol*. 2017;8:435. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%3B+genes%2C+proteins%2C+and+pathways+Smith+2017)
+5. Dashash M, Yeung CA, Jamous I, Blinkhorn A. Interventions for the restorative care of amelogenesis imperfecta in children and adolescents. *Cochrane Database Syst Rev*. 2013;(6):CD007157. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+restorative+care+of+amelogenesis+imperfecta+in+children+and+adolescents+Dashash+2013)
+6. Pousette Lundgren G, Dahllöf G. Outcome of restorative treatment in young patients with amelogenesis imperfecta: a cross-sectional, retrospective study. *J Dent*. 2014;42:1382-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+restorative+treatment+in+young+patients+with+amelogenesis+imperfecta%3A+a+cross-sectional%2C+retrospective+study+Pousette+2014)
+7. Coffield KD, Phillips C, Brady M, Roberts MW, Strauss RP, Wright JT. The psychosocial impact of developmental dental defects in people with hereditary amelogenesis imperfecta. *J Am Dent Assoc*. 2005;136:620-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+psychosocial+impact+of+developmental+dental+defects+in+people+with+hereditary+amelogenesis+imperfecta+Coffield+2005)
+8. Wright JT, Carrion IA, Morris C. The molecular basis of hereditary enamel defects in humans. *J Dent Res*. 2015;94:52-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+molecular+basis+of+hereditary+enamel+defects+in+humans+Wright+2015)
+9. Orphanet. [Amelogenesis imperfecta](https://www.orpha.net/en/disease/detail/88661).
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 
 *Sources reviewed in December 2026.*

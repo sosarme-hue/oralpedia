@@ -62,9 +62,9 @@ There is no fixed interval for everyone. It is decided after an examination and 
 ## Sources
 
 1. European Commission. Radiation Protection 136: European guidelines on radiation protection in dental radiology. Luxembourg; 2004.
-2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012.
-3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3rd ed. London: FGDP; 2018.
-4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
-5. Council of the European Union. Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation.
-6. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK legislation.
+2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3rd ed. London: FGDP; 2018. [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Optimizing+radiation+safety+in+dentistry%3A+Clinical+recommendations+and+regulatory+considerations+Benavides+2024)
+5. Council of the European Union. Directive 2013/59/Euratom laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation. [Document](https://eur-lex.europa.eu/eli/dir/2013/59/oj)
+6. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK legislation. [Document](https://www.legislation.gov.uk/uksi/2017/1322/contents/made)
 7. UK Health Security Agency (formerly Public Health England). Guidance notes for dental practitioners on the safe use of X-ray equipment. 2nd ed. 2020.

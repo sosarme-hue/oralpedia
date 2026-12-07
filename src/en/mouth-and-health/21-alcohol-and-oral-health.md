@@ -94,10 +94,10 @@ GPs and practice nurses ask about alcohol and tobacco without judgement, and can
 | Persistent neck lump, difficulty swallowing, hoarseness > 3 weeks | Urgent referral for investigation |
 | Erosion, decay, bleeding gums | Dentist (routine) and hygienist |
 | Hazardous drinking or alcohol use disorder | GP; specialist alcohol service if needed |
-| Facial or neck swelling with fever, difficulty swallowing or breathing | Emergency department the same day |
+| Facial or neck swelling with fever, difficulty swallowing or breathing | Emergency department immediately |
 | Facial injury with a bite that does not fit or loss of consciousness | Hospital A&E |
 
-**Warning signs**: do not wait for your check-up if you have an **ulcer, white or red patch or lump in the mouth that has not healed in 3 weeks**, persistent **pain or difficulty swallowing**, a feeling of something stuck in the throat, **hoarseness** for more than 3 weeks, unexplained **bleeding** or a **lump in the neck**. Go to A&E the same day if after a blow your **bite does not fit**, you lost consciousness, or you have **swelling** spreading to the eye, the neck or the floor of the mouth with fever or difficulty swallowing or breathing (see [facial injuries and fractures](../../urgencias/traumatismo-facial-fracturas/)). In an emergency call 112 in Europe, 999 in the UK, or your local emergency number.
+**Warning signs**: do not wait for your check-up if you have an **ulcer, white or red patch or lump in the mouth that has not healed in 3 weeks**, persistent **pain or difficulty swallowing**, a feeling of something stuck in the throat, **hoarseness** for more than 3 weeks, unexplained **bleeding** or a **lump in the neck**. Go to A&E immediately if after a blow your **bite does not fit**, you lost consciousness, or you have **swelling** spreading to the eye, the neck or the floor of the mouth with fever or difficulty swallowing or breathing (see [facial injuries and fractures](../../urgencias/traumatismo-facial-fracturas/)). In an emergency call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## How to protect your mouth if you drink
 
@@ -124,18 +124,18 @@ GPs and practice nurses ask about alcohol and tobacco without judgement, and can
 
 ## Sources
 
-1. International Agency for Research on Cancer. *IARC Monographs Volume 100E: Personal habits and indoor combustions* (consumption of alcoholic beverages and acetaldehyde associated with alcohol consumption). Lyon: IARC; 2012.
-2. Rumgay H, et al. Global burden of cancer in 2020 attributable to alcohol consumption: a population-based study. *Lancet Oncol*. 2021;22:1071-80.
-3. Bagnardi V, et al. Alcohol consumption and site-specific cancer risk: a comprehensive dose-response meta-analysis. *Br J Cancer*. 2015;112:580-93.
-4. Hashibe M, et al. Interaction between tobacco and alcohol use and the risk of head and neck cancer: pooled analysis in the INHANCE consortium. *Cancer Epidemiol Biomarkers Prev*. 2009;18:541-50.
-5. World Health Organization. *Global status report on alcohol and health and treatment of substance use disorders*. Geneva: WHO; 2024.
+1. International Agency for Research on Cancer. *IARC Monographs Volume 100E: Personal habits and indoor combustions* (consumption of alcoholic beverages and acetaldehyde associated with alcohol consumption). Lyon: IARC; 2012. [Document](https://publications.iarc.who.int/122)
+2. Rumgay H, et al. Global burden of cancer in 2020 attributable to alcohol consumption: a population-based study. *Lancet Oncol*. 2021;22:1071-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+cancer+in+2020+attributable+to+alcohol+consumption%3A+a+population-based+study+Rumgay+2021)
+3. Bagnardi V, et al. Alcohol consumption and site-specific cancer risk: a comprehensive dose-response meta-analysis. *Br J Cancer*. 2015;112:580-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alcohol+consumption+and+site-specific+cancer+risk%3A+a+comprehensive+dose-response+meta-analysis+Bagnardi+2015)
+4. Hashibe M, et al. Interaction between tobacco and alcohol use and the risk of head and neck cancer: pooled analysis in the INHANCE consortium. *Cancer Epidemiol Biomarkers Prev*. 2009;18:541-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interaction+between+tobacco+and+alcohol+use+and+the+risk+of+head+and+neck+cancer%3A+pooled+analysis+in+the+INHANCE+consortium+Hashibe+2009)
+5. World Health Organization. *Global status report on alcohol and health and treatment of substance use disorders*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240096745)
 6. Delegación del Gobierno para el Plan Nacional sobre Drogas. [Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2024: informe ejecutivo](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_Ejecutivo_EDADES_es.pdf). Ministerio de Sanidad; 2024.
-7. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol. Actualización del riesgo relacionado con los niveles de consumo de alcohol, el patrón de consumo y el tipo de bebida*. Madrid; 2020.
-8. Anderson BO, et al. Health and cancer risks associated with low levels of alcohol consumption. *Lancet Public Health*. 2023;8:e6-7.
-9. Wang J, et al. Alcohol consumption and risk of periodontitis: a meta-analysis. *J Clin Periodontol*. 2016;43:572-83.
-10. Gandini S, et al. Mouthwash and oral cancer risk: quantitative meta-analysis of epidemiologic studies. *Ann Agric Environ Med*. 2012;19:173-80.
-11. Kaner EFS, et al. Effectiveness of brief alcohol interventions in primary care populations. *Cochrane Database Syst Rev*. 2018;(2):CD004148.
-12. UK Chief Medical Officers. *UK Chief Medical Officers' Low Risk Drinking Guidelines*. Department of Health; 2016.
-13. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
+7. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol. Actualización del riesgo relacionado con los niveles de consumo de alcohol, el patrón de consumo y el tipo de bebida*. Madrid; 2020. [Document](https://www.sanidad.gob.es/areas/promocionPrevencion/alcohol/jornadas/webinarLimitesConsumo.htm)
+8. Anderson BO, et al. Health and cancer risks associated with low levels of alcohol consumption. *Lancet Public Health*. 2023;8:e6-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Health+and+cancer+risks+associated+with+low+levels+of+alcohol+consumption+Anderson+2023)
+9. Wang J, et al. Alcohol consumption and risk of periodontitis: a meta-analysis. *J Clin Periodontol*. 2016;43:572-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alcohol+consumption+and+risk+of+periodontitis%3A+a+meta-analysis+Wang+2016)
+10. Gandini S, et al. Mouthwash and oral cancer risk: quantitative meta-analysis of epidemiologic studies. *Ann Agric Environ Med*. 2012;19:173-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mouthwash+and+oral+cancer+risk%3A+quantitative+meta-analysis+of+epidemiologic+studies+Gandini+2012)
+11. Kaner EFS, et al. Effectiveness of brief alcohol interventions in primary care populations. *Cochrane Database Syst Rev*. 2018;(2):CD004148. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+brief+alcohol+interventions+in+primary+care+populations+Kaner+2018)
+12. UK Chief Medical Officers. *UK Chief Medical Officers' Low Risk Drinking Guidelines*. Department of Health; 2016. [Document](https://www.gov.uk/government/publications/alcohol-consumption-advice-on-low-risk-drinking)
+13. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 
 *Sources reviewed in December 2026.*

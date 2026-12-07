@@ -141,19 +141,19 @@ Las pastas de hasta **1.500 ppm** son **productos cosméticos** regulados por el
 
 ## Fuentes
 
-1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278.
-2. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
-3. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-4. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280.
-5. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284.
-6. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693.
-7. Ekstrand KR, Poulsen JE, Hede B, et al. A randomized clinical trial of the anti-caries efficacy of 5,000 compared to 1,450 ppm fluoridated toothpaste on root caries lesions in elderly disabled nursing home residents. *Caries Res*. 2013;47:391-8.
-8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2003)
+2. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+3. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+4. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+gels+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2015)
+5. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+6. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+fluoride+as+a+cause+of+dental+fluorosis+in+children+Wong+2010)
+7. Ekstrand KR, Poulsen JE, Hede B, et al. A randomized clinical trial of the anti-caries efficacy of 5,000 compared to 1,450 ppm fluoridated toothpaste on root caries lesions in elderly disabled nursing home residents. *Caries Res*. 2013;47:391-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomized+clinical+trial+of+the+anti-caries+efficacy+of+5%2C000+compared+to+1%2C450+ppm+fluoridated+toothpaste+on+root+caries+lesions+in+elderly+disabled+nursing+home+residents+Ekstrand+2013)
+8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years: recommendation statement. *JAMA*. 2021;326:2172-8.
+10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years: recommendation statement. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years%3A+recommendation+statement+US+2021)
 11. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 12. Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019.
-13. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/). Recomendaciones vigentes.
+13. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/monografia/bucodental). Recomendaciones vigentes.
 14. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de pastas y geles de fluoruro sódico de alta concentración](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -107,21 +107,21 @@ At child health reviews, the doctor, health visitor or nurse records the age of 
 | Upper canine not palpable at 10-11 years | Dentist or orthodontist |
 | White, yellow or brown patches on newly erupted teeth | Dentist (MIH, hypoplasia, fluorosis) |
 | Very mobile natal tooth or one preventing breastfeeding | Paediatric dentist or paediatrician, soon |
-| High fever or a baby who seems unwell while teething | **GP or paediatrician the same day; A&E if there are signs of serious illness** |
+| High fever or a baby who seems unwell while teething | **A&E immediately** |
 
 ## Sources
 
 1. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. 9th ed. Elsevier; 2018.
-2. Thesleff I. Epithelial-mesenchymal signalling regulating tooth morphogenesis. *J Cell Sci*. 2003;116(9):1647-8.
-3. Wise GE, King GJ. Mechanisms of tooth eruption and orthodontic tooth movement. *J Dent Res*. 2008;87(5):414-34.
-4. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126(4):432-45.
-5. Massignan C, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501.
-6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90.
-7. Demirjian A, Goldstein H, Tanner JM. A new system of dental age assessment. *Hum Biol*. 1973;45(2):211-27.
-8. Decker E, et al. PTHR1 loss-of-function mutations in familial, nonsyndromic primary failure of tooth eruption. *Am J Hum Genet*. 2008;83(6):781-6.
-9. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10(4):283-95.
-10. Risinger RK, Proffit WR. Continuous overnight observation of human premolar eruption. *Arch Oral Biol*. 1996;41(8-9).
-11. U.S. Food and Drug Administration. Safety communications on benzocaine teething products and on teething jewelry. 2018.
+2. Thesleff I. Epithelial-mesenchymal signalling regulating tooth morphogenesis. *J Cell Sci*. 2003;116(9):1647-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epithelial-mesenchymal+signalling+regulating+tooth+morphogenesis+Thesleff+2003)
+3. Wise GE, King GJ. Mechanisms of tooth eruption and orthodontic tooth movement. *J Dent Res*. 2008;87(5):414-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mechanisms+of+tooth+eruption+and+orthodontic+tooth+movement+Wise+2008)
+4. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126(4):432-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Delayed+tooth+eruption%3A+pathogenesis%2C+diagnosis%2C+and+treatment.+A+literature+review+Suri+2004)
+5. Massignan C, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Signs+and+symptoms+of+primary+tooth+eruption%3A+a+meta-analysis+Massignan+2016)
+6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+London+atlas+of+human+tooth+development+and+eruption+AlQahtani+2010)
+7. Demirjian A, Goldstein H, Tanner JM. A new system of dental age assessment. *Hum Biol*. 1973;45(2):211-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+system+of+dental+age+assessment+Demirjian+1973)
+8. Decker E, et al. PTHR1 loss-of-function mutations in familial, nonsyndromic primary failure of tooth eruption. *Am J Hum Genet*. 2008;83(6):781-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=PTHR1+loss-of-function+mutations+in+familial%2C+nonsyndromic+primary+failure+of+tooth+eruption+Decker+2008)
+9. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10(4):283-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+treatment+of+palatally+erupting+maxillary+canines+by+extraction+of+the+primary+canines+Ericson+1988)
+10. Risinger RK, Proffit WR. Continuous overnight observation of human premolar eruption. *Arch Oral Biol*. 1996;41(8-9). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Continuous+overnight+observation+of+human+premolar+eruption+Risinger+1996)
+11. U.S. Food and Drug Administration. Safety communications on benzocaine teething products and on teething jewelry. 2018. [Document](https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children)
 12. Dean JA, editor. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2021.
 
 *Sources reviewed in December 2026.*

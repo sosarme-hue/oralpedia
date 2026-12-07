@@ -77,11 +77,11 @@ If the tooth has not come out but is **broken, loose or pushed in**, see a denti
 
 ## Sources
 
-1. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-42.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59.
-4. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
-5. International Association of Dental Traumatology. [Guidelines and the ToothSOS app](https://www.iadt-dentaltrauma.org/).
+1. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+4. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+5. International Association of Dental Traumatology. [Guidelines and the ToothSOS app](https://doi.org/10.1111/edt.12574).
 6. Andreasen JO, Andreasen FM, Andersson L (eds.). *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5th ed. Wiley-Blackwell; 2018.
 7. NHS. [Knocked-out tooth](https://www.nhs.uk/conditions/knocked-out-tooth/).
 

@@ -167,7 +167,7 @@ In babies, drooling resolves by itself. In children with cerebral palsy, it can 
 
 ## Warning signs
 
-**Act immediately**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to A&E **the same day**, if someone **suddenly starts drooling** with **fever**, a muffled voice, **difficulty swallowing, breathing or opening the mouth**, or swelling of the neck or floor of the mouth (possible serious infection such as epiglottitis, an abscess or a [dental infection affecting swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)); if drooling appears with a **drooping face, arm weakness or slurred speech** (possible stroke); or after contact with or swallowing an **insecticide** (in Spain also call the Toxicology Information Service, 91 562 04 20; in the UK, NHS 111). Seek advice soon for choking, repeated chest infections or weight loss.
+**Act immediately**: call **112 in Europe, 999 in the UK, or your local emergency number**, or go to A&E **immediately**, if someone **suddenly starts drooling** with **fever**, a muffled voice, **difficulty swallowing, breathing or opening the mouth**, or swelling of the neck or floor of the mouth (possible serious infection such as epiglottitis, an abscess or a [dental infection affecting swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)); if drooling appears with a **drooping face, arm weakness or slurred speech** (possible stroke); or after contact with or swallowing an **insecticide** (in Spain also call the Toxicology Information Service, 91 562 04 20; in the UK, NHS 111). Seek advice soon for choking, repeated chest infections or weight loss.
 
 ## Myths and facts
 
@@ -188,13 +188,13 @@ In babies, drooling resolves by itself. In children with cerebral palsy, it can 
 1. National Institute for Health and Care Excellence. [Cerebral palsy in under 25s: assessment and management (NG62)](https://www.nice.org.uk/guidance/ng62). 2017.
 2. National Institute for Health and Care Excellence. [Parkinson's disease in adults (NG71)](https://www.nice.org.uk/guidance/ng71). 2017.
 3. National Institute for Health and Care Excellence. [Motor neurone disease: assessment and management (NG42)](https://www.nice.org.uk/guidance/ng42).
-4. Speyer R, Cordier R, Kim JH, et al. Prevalence of drooling, swallowing, and feeding problems in cerebral palsy across the lifespan: a systematic review and meta-analyses. *Dev Med Child Neurol*. 2019;61:1249-58.
-5. Kalf JG, de Swart BJM, Borm GF, Bloem BR, Munneke M. Prevalence and definition of drooling in Parkinson's disease: a systematic review. *J Neurol*. 2009;256:1391-6.
-6. Walshe M, Smith M, Pennington L. Interventions for drooling in children with cerebral palsy. *Cochrane Database Syst Rev*. 2012;11:CD008624.
-7. Jost WH, Friedman A, Michel O, et al. SIAXI: placebo-controlled, randomized, double-blind study of incobotulinumtoxinA for sialorrhea. *Neurology*. 2019;92:e1982-91.
-8. Berweck S, Bonikowski M, Kim H, et al. Placebo-controlled clinical trial of incobotulinumtoxinA for sialorrhea in children: SIPEXI. *Neurology*. 2021.
+4. Speyer R, Cordier R, Kim JH, et al. Prevalence of drooling, swallowing, and feeding problems in cerebral palsy across the lifespan: a systematic review and meta-analyses. *Dev Med Child Neurol*. 2019;61:1249-58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+drooling%2C+swallowing%2C+and+feeding+problems+in+cerebral+palsy+across+the+lifespan%3A+a+systematic+review+and+meta-analyses+Speyer+2019)
+5. Kalf JG, de Swart BJM, Borm GF, Bloem BR, Munneke M. Prevalence and definition of drooling in Parkinson's disease: a systematic review. *J Neurol*. 2009;256:1391-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+definition+of+drooling+in+Parkinson%27s+disease%3A+a+systematic+review+Kalf+2009)
+6. Walshe M, Smith M, Pennington L. Interventions for drooling in children with cerebral palsy. *Cochrane Database Syst Rev*. 2012;11:CD008624. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+drooling+in+children+with+cerebral+palsy+Walshe+2012)
+7. Jost WH, Friedman A, Michel O, et al. SIAXI: placebo-controlled, randomized, double-blind study of incobotulinumtoxinA for sialorrhea. *Neurology*. 2019;92:e1982-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=SIAXI%3A+placebo-controlled%2C+randomized%2C+double-blind+study+of+incobotulinumtoxinA+for+sialorrhea+Jost+2019)
+8. Berweck S, Bonikowski M, Kim H, et al. Placebo-controlled clinical trial of incobotulinumtoxinA for sialorrhea in children: SIPEXI. *Neurology*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Placebo-controlled+clinical+trial+of+incobotulinumtoxinA+for+sialorrhea+in+children%3A+SIPEXI+Berweck+2021)
 9. European Medicines Agency. [Sialanar (glycopyrronium): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/sialanar).
-10. Thomas-Stonell N, Greenberg J. Three treatment approaches and clinical factors in the reduction of drooling. *Dysphagia*. 1988;3:73-8.
+10. Thomas-Stonell N, Greenberg J. Three treatment approaches and clinical factors in the reduction of drooling. *Dysphagia*. 1988;3:73-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Three+treatment+approaches+and+clinical+factors+in+the+reduction+of+drooling+Thomas-Stonell+1988)
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

@@ -184,15 +184,15 @@ La mayoría de los TTM son **leves, fluctuantes y mejoran** con el tiempo y con 
 
 ## Fuentes
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-3. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. doi:10.1007/s00784-020-03710-w.
-4. Zieliński G, Pająk-Zielińska B, Ginszt M. A meta-analysis of the global prevalence of temporomandibular disorders. *J Clin Med*. 2024;13:1365.
-5. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92.
-6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
-7. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion: a systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44:908-23.
-8. Riley P, Glenny AM, Worthington HV, et al. Oral splints for temporomandibular disorder or bruxism: a systematic review. *Br Dent J*. 2020;228:191-7.
-9. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+3. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. doi:10.1007/s00784-020-03710-w. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
+4. Zieliński G, Pająk-Zielińska B, Ginszt M. A meta-analysis of the global prevalence of temporomandibular disorders. *J Clin Med*. 2024;13:1365. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+global+prevalence+of+temporomandibular+disorders+Zieli%C5%84ski+2024)
+5. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Painful+temporomandibular+disorder%3A+decade+of+discovery+from+OPPERA+studies+Slade+2016)
+6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
+7. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion: a systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44:908-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+and+dental+occlusion%3A+a+systematic+review+of+association+studies%3A+end+of+an+era+Manfredini+2017)
+8. Riley P, Glenny AM, Worthington HV, et al. Oral splints for temporomandibular disorder or bruxism: a systematic review. *Br Dent J*. 2020;228:191-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+splints+for+temporomandibular+disorder+or+bruxism%3A+a+systematic+review+Riley+2020)
+9. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+adjustment+for+treating+and+preventing+temporomandibular+joint+disorders+Koh+2003)
 10. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: temporomandibular disorders (TMDs)](https://cks.nice.org.uk/topics/temporomandibular-disorders-tmds/).
 11. National Institute of Dental and Craniofacial Research. [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
 12. Sociedad Española de Disfunción Craneomandibular y Dolor Orofacial (SEDCYDO). Información para pacientes y profesionales.

@@ -24,7 +24,7 @@ rel: sintomas/dolor-de-muelas, enfermedades/pulpitis-reversible-e-irreversible, 
 5. **Duerme con la cabeza algo elevada**: el dolor pulpar empeora tumbado.
 6. **Pide cita con el dentista** el mismo día o el siguiente. Explica si el dolor es espontáneo, si dura después del frío, si hay hinchazón o fiebre. En España, la cartera común del Sistema Nacional de Salud incluye el tratamiento de los procesos agudos odontológicos (incluida la extracción) en los centros de salud con unidad de salud bucodental.
 
-**Acude a urgencias** el mismo día si aparece **hinchazón** que aumenta o se extiende hacia el **ojo**, el **cuello** o el **suelo de la boca**; **dificultad para tragar, respirar, hablar o abrir la boca**; **fiebre alta** con escalofríos o mal estado general; o si el dolor de mandíbula llega con **dolor u opresión en el pecho, falta de aire, sudor frío o náuseas** (puede ser un problema del corazón: llama al **112**).
+**Acude a urgencias** de inmediato si aparece **hinchazón** que aumenta o se extiende hacia el **ojo**, el **cuello** o el **suelo de la boca**; **dificultad para tragar, respirar, hablar o abrir la boca**; **fiebre alta** con escalofríos o mal estado general; o si el dolor de mandíbula llega con **dolor u opresión en el pecho, falta de aire, sudor frío o náuseas** (puede ser un problema del corazón: llama al **112**).
 
 ## Qué es
 
@@ -159,15 +159,15 @@ Con el tratamiento dental adecuado, el dolor de origen pulpar suele desaparecer 
 ## Fuentes
 
 1. Organización Mundial de la Salud. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). Consejo General de Dentistas de España.
-3. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
-4. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65.
-5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-6. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-7. Duncan HF, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3).
-8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
+2. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). Consejo General de Dentistas de España. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+4. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+5. Agnihotry A, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+6. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+7. Duncan HF, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
 9. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
-10. Ministerio de Sanidad. Real Decreto 1030/2006, cartera de servicios comunes del Sistema Nacional de Salud: atención a la salud bucodental (anexo II).
-11. Office for National Statistics / NHS Information Centre. Adult Dental Health Survey 2009. Leeds: Health and Social Care Information Centre; 2011.
+10. Ministerio de Sanidad. Real Decreto 1030/2006, cartera de servicios comunes del Sistema Nacional de Salud: atención a la salud bucodental (anexo II). [Documento](https://www.boe.es/eli/es/rd/2006/09/15/1030/con)
+11. Office for National Statistics / NHS Information Centre. Adult Dental Health Survey 2009. Leeds: Health and Social Care Information Centre; 2011. [Documento](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 
 *Fuentes revisadas en diciembre de 2026.*

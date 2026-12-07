@@ -115,7 +115,7 @@ El médico y la enfermera de familia suelen ser los primeros en oír «tengo la 
 | Paciente que va a recibir radioterapia de cabeza y cuello | Dentista antes de empezar |
 | Fiebre, dolor e hinchazón de una glándula con pus por el conducto | Atención urgente el mismo día |
 
-**Señales de alarma:** hinchazón dolorosa de la cara con fiebre, dificultad para tragar o respirar, o un bulto que crece en la glándula requieren valoración el mismo día. Si hay dificultad para respirar, llama al **112**.
+**Señales de alarma:** una hinchazón dolorosa de la cara con fiebre o un bulto que crece en la glándula requieren valoración el mismo día. Si además cuesta tragar o respirar, acude a urgencias de inmediato o llama al **112**.
 
 ## Situación en España
 
@@ -131,14 +131,14 @@ La **pilocarpina** oral está autorizada por la AEMPS y requiere receta médica;
 
 ## Fuentes
 
-1. Furness S, Worthington HV, Bryan G, Birchenough S, McMillan R. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934.
-2. Furness S, Bryan G, McMillan R, Birchenough S, Worthington HV. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(9):CD009603.
-3. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782.
-4. Mercadante V, Jensen SB, Smith DK, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39:2825-43.
-5. Ramos-Casals M, Brito-Zerón P, Bombardieri S, et al. EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies. *Ann Rheum Dis*. 2020;79:3-18.
-6. Johnson JT, Ferretti GA, Nethery WJ, et al. Oral pilocarpine for post-irradiation xerostomia in patients with head and neck cancer. *N Engl J Med*. 1993;329:390-5.
-7. Vivino FB, Al-Hashimi I, Khan Z, et al. Pilocarpine tablets for the treatment of dry mouth and dry eye symptoms in patients with Sjögren syndrome. *Arch Intern Med*. 1999;159:174-81.
-8. Wolff A, Joshi RK, Ekström J, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17:1-28.
+1. Furness S, Worthington HV, Bryan G, Birchenough S, McMillan R. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+topical+therapies+Furness+2011)
+2. Furness S, Bryan G, McMillan R, Birchenough S, Worthington HV. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(9):CD009603. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+non-pharmacological+interventions+Furness+2013)
+3. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parasympathomimetic+drugs+for+the+treatment+of+salivary+gland+dysfunction+due+to+radiotherapy+Davies+2015)
+4. Mercadante V, Jensen SB, Smith DK, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39:2825-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+hypofunction+and%2For+xerostomia+induced+by+nonsurgical+cancer+therapies%3A+ISOO%2FMASCC%2FASCO+guideline+Mercadante+2021)
+5. Ramos-Casals M, Brito-Zerón P, Bombardieri S, et al. EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies. *Ann Rheum Dis*. 2020;79:3-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EULAR+recommendations+for+the+management+of+Sj%C3%B6gren%27s+syndrome+with+topical+and+systemic+therapies+Ramos-Casals+2020)
+6. Johnson JT, Ferretti GA, Nethery WJ, et al. Oral pilocarpine for post-irradiation xerostomia in patients with head and neck cancer. *N Engl J Med*. 1993;329:390-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+pilocarpine+for+post-irradiation+xerostomia+in+patients+with+head+and+neck+cancer+Johnson+1993)
+7. Vivino FB, Al-Hashimi I, Khan Z, et al. Pilocarpine tablets for the treatment of dry mouth and dry eye symptoms in patients with Sjögren syndrome. *Arch Intern Med*. 1999;159:174-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pilocarpine+tablets+for+the+treatment+of+dry+mouth+and+dry+eye+symptoms+in+patients+with+Sj%C3%B6gren+syndrome+Vivino+1999)
+8. Wolff A, Joshi RK, Ekström J, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17:1-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+guide+to+medications+inducing+salivary+gland+dysfunction%2C+xerostomia%2C+and+subjective+sialorrhea%3A+a+systematic+review+sponsored+by+the+World+Workshop+on+Oral+Medicine+VI+Wolff+2017)
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: ficha técnica de pilocarpina oral](https://cima.aemps.es/).
 10. National Institute of Dental and Craniofacial Research. [Dry mouth](https://www.nidcr.nih.gov/health-info/dry-mouth).
 

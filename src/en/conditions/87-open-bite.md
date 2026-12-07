@@ -165,12 +165,12 @@ The **paediatrician**, **health visitor**, **practice nurse** and **GP** have a 
 
 ## Sources
 
-1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-2. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934.
-3. Lentini-Oliveira DA, Carvalho FR, Rodrigues CG, Ye Q, Prado LBF, Prado GF, Hu R. Orthodontic and orthopaedic treatment for anterior open bite in children. *Cochrane Database Syst Rev*. 2014;(9):CD005515.
-4. Greenlee GM, Huang GJ, Chen SS, Chen J, Koepsell T, Hujoel P. Stability of treatment for anterior open-bite malocclusion: a meta-analysis. *Am J Orthod Dentofacial Orthop*. 2011;139(2):154-169.
+1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
+2. Doğramacı EJ, Rossi-Fedele G. Establishing the association between nonnutritive sucking behavior and malocclusions: a systematic review and meta-analysis. *J Am Dent Assoc*. 2016;147(12):926-934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Establishing+the+association+between+nonnutritive+sucking+behavior+and+malocclusions%3A+a+systematic+review+and+meta-analysis+Do%C4%9Framac%C4%B1+2016)
+3. Lentini-Oliveira DA, Carvalho FR, Rodrigues CG, Ye Q, Prado LBF, Prado GF, Hu R. Orthodontic and orthopaedic treatment for anterior open bite in children. *Cochrane Database Syst Rev*. 2014;(9):CD005515. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+and+orthopaedic+treatment+for+anterior+open+bite+in+children+Lentini-Oliveira+2014)
+4. Greenlee GM, Huang GJ, Chen SS, Chen J, Koepsell T, Hujoel P. Stability of treatment for anterior open-bite malocclusion: a meta-analysis. *Am J Orthod Dentofacial Orthop*. 2011;139(2):154-169. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Stability+of+treatment+for+anterior+open-bite+malocclusion%3A+a+meta-analysis+Greenlee+2011)
 5. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
-6. Proffit WR, Fields HW Jr, Moray LJ. Prevalence of malocclusion and orthodontic treatment need in the United States: estimates from the NHANES III survey. *Int J Adult Orthodon Orthognath Surg*. 1998;13(2):97-106.
+6. Proffit WR, Fields HW Jr, Moray LJ. Prevalence of malocclusion and orthodontic treatment need in the United States: estimates from the NHANES III survey. *Int J Adult Orthodon Orthognath Surg*. 1998;13(2):97-106. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+malocclusion+and+orthodontic+treatment+need+in+the+United+States%3A+estimates+from+the+NHANES+III+survey+Proffit+1998)
 7. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).
 8. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).
 

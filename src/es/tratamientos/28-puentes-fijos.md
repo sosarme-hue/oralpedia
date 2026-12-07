@@ -98,7 +98,7 @@ Tras perder un diente, el hueso se **reabsorbe** ([reabsorción del hueso maxila
 - **Revisiones** periódicas con el dentista y el **higienista dental**, que comprueban la retención, la encía y la caries en los márgenes.
 - Si notas **movilidad**, mal olor o sabor persistente bajo el puente, consulta: puede haberse despegado un pilar.
 
-**Importante:** el dolor intenso o la hinchazón alrededor de un pilar pueden indicar una infección; si la hinchazón se extiende a la cara, al ojo o al cuello, o cuesta tragar o respirar, acude a **urgencias** el mismo día (112) ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
+**Importante:** el dolor intenso o la hinchazón alrededor de un pilar pueden indicar una infección; si la hinchazón se extiende a la cara, al ojo o al cuello, o cuesta tragar o respirar, acude a **urgencias** de inmediato (112) ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ## Errores frecuentes
 
@@ -126,13 +126,13 @@ Los puentes fijos **no están incluidos** en la [cartera común de salud bucoden
 
 ## Fuentes
 
-1. Tan K, Pjetursson BE, Lang NP, Chan ES. A systematic review of the survival and complication rates of fixed partial dentures (FPDs) after an observation period of at least 5 years. III. Conventional FPDs. *Clin Oral Implants Res*. 2004;15:654-66.
-2. Pjetursson BE, Sailer I, Makarov NA, Zwahlen M, Thoma DS. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part II: Multiple-unit FDPs. *Dent Mater*. 2015;31:624-39.
-3. Pjetursson BE, Tan K, Lang NP, Brägger U, Egger M, Zwahlen M. A systematic review of the survival and complication rates of fixed partial dentures (FPDs) after an observation period of at least 5 years. *Clin Oral Implants Res*. 2004;15:625-42.
-4. Thoma DS, Sailer I, Ioannidis A, Zwahlen M, Makarov N, Pjetursson BE. A systematic review of the survival and complication rates of resin-bonded fixed dental prostheses after a mean observation period of at least 5 years. *Clin Oral Implants Res*. 2017;28:1421-32.
-5. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-5.
-6. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62.
+1. Tan K, Pjetursson BE, Lang NP, Chan ES. A systematic review of the survival and complication rates of fixed partial dentures (FPDs) after an observation period of at least 5 years. III. Conventional FPDs. *Clin Oral Implants Res*. 2004;15:654-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+fixed+partial+dentures+%28FPDs%29+after+an+observation+period+of+at+least+5+years.+III.+Conventional+FPDs+Tan+2004)
+2. Pjetursson BE, Sailer I, Makarov NA, Zwahlen M, Thoma DS. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part II: Multiple-unit FDPs. *Dent Mater*. 2015;31:624-39. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+II%3A+Multiple-unit+FDPs+Pjetursson+2015)
+3. Pjetursson BE, Tan K, Lang NP, Brägger U, Egger M, Zwahlen M. A systematic review of the survival and complication rates of fixed partial dentures (FPDs) after an observation period of at least 5 years. *Clin Oral Implants Res*. 2004;15:625-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+fixed+partial+dentures+%28FPDs%29+after+an+observation+period+of+at+least+5+years+Pjetursson+2004)
+4. Thoma DS, Sailer I, Ioannidis A, Zwahlen M, Makarov N, Pjetursson BE. A systematic review of the survival and complication rates of resin-bonded fixed dental prostheses after a mean observation period of at least 5 years. *Clin Oral Implants Res*. 2017;28:1421-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+survival+and+complication+rates+of+resin-bonded+fixed+dental+prostheses+after+a+mean+observation+period+of+at+least+5+years+Thoma+2017)
+5. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten-year+outcome+of+zirconia+ceramic+cantilever+resin-bonded+fixed+dental+prostheses+and+the+influence+of+the+reasons+for+missing+incisors+Kern+2017)
+6. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Shortened+dental+arches+and+oral+function+K%C3%A4yser+1981)
 7. Shillingburg HT, et al. *Fundamentals of Fixed Prosthodontics*. 4.ª ed. Quintessence; 2012.
-8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Fuentes revisadas en diciembre de 2026.*

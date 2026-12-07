@@ -88,13 +88,13 @@ El flúor sigue siendo la herramienta preventiva con más pruebas frente a la ca
 
 ## Fuentes
 
-1. Black GV, McKay FS. Mottled teeth: an endemic developmental imperfection of the enamel of the teeth heretofore unknown in the literature of dentistry. *Dental Cosmos*. 1916;58:129-156.
-2. Dean HT, Arnold FA, Elvove E. Domestic water and dental caries. V. Additional studies of the relation of fluoride domestic waters to dental caries experience. *Public Health Rep*. 1942;57(32):1155-1179.
-3. Centers for Disease Control and Prevention. Ten great public health achievements, United States, 1900-1999: fluoridation of drinking water to prevent dental caries. *MMWR*. 1999;48(41):933-940.
-4. National Institute of Dental and Craniofacial Research (NIDCR). *The story of fluoridation*.
-5. US Department of Health and Human Services Federal Panel on Community Water Fluoridation. US Public Health Service recommendation for fluoride concentration in drinking water for the prevention of dental caries. *Public Health Rep*. 2015;130(4):318-331.
-6. Iheozor-Ejiofor Z, Worthington HV, Walsh T, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2015;(6):CD010856.
-7. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856.
-8. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition*. Research Triangle Park (NC): NTP; agosto de 2024.
+1. Black GV, McKay FS. Mottled teeth: an endemic developmental imperfection of the enamel of the teeth heretofore unknown in the literature of dentistry. *Dental Cosmos*. 1916;58:129-156. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mottled+teeth%3A+an+endemic+developmental+imperfection+of+the+enamel+of+the+teeth+heretofore+unknown+in+the+literature+of+dentistry+Black+1916)
+2. Dean HT, Arnold FA, Elvove E. Domestic water and dental caries. V. Additional studies of the relation of fluoride domestic waters to dental caries experience. *Public Health Rep*. 1942;57(32):1155-1179. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Domestic+water+and+dental+caries.+V.+Additional+studies+of+the+relation+of+fluoride+domestic+waters+to+dental+caries+experience+Dean+1942)
+3. Centers for Disease Control and Prevention. Ten great public health achievements, United States, 1900-1999: fluoridation of drinking water to prevent dental caries. *MMWR*. 1999;48(41):933-940. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten+great+public+health+achievements%2C+United+States%2C+1900-1999%3A+fluoridation+of+drinking+water+to+prevent+dental+caries+Centers+1999)
+4. National Institute of Dental and Craniofacial Research (NIDCR). *The story of fluoridation*. [Documento](https://www.nidcr.nih.gov/health-info/fluoride/the-story-of-fluoridation)
+5. US Department of Health and Human Services Federal Panel on Community Water Fluoridation. US Public Health Service recommendation for fluoride concentration in drinking water for the prevention of dental caries. *Public Health Rep*. 2015;130(4):318-331. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=US+Public+Health+Service+recommendation+for+fluoride+concentration+in+drinking+water+for+the+prevention+of+dental+caries+US+2015)
+6. Iheozor-Ejiofor Z, Worthington HV, Walsh T, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2015;(6):CD010856. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2015)
+7. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2024)
+8. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition*. Research Triangle Park (NC): NTP; agosto de 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
 9. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
-10. World Health Organization. *Global oral health status report*. Ginebra: WHO; 2022.
+10. World Health Organization. *Global oral health status report*. Ginebra: WHO; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)

@@ -163,7 +163,7 @@ Muchas leucoplasias homogéneas sin displasia permanecen estables durante años 
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta en pocos días si una leucoplasia **cambia de color** (aparecen zonas rojas), se vuelve **rugosa o nodular**, se **endurece**, **sangra**, forma una **úlcera** que no cura en 3 semanas, crece rápidamente, o si notas un **bulto en el cuello**, dolor persistente, dificultad para mover la lengua o adormecimiento. Acude a urgencias **el mismo día** si hay hemorragia que no cede con presión, hinchazón que se extiende al cuello o al suelo de la boca, o dificultad para tragar o respirar (112).
+**Señales de alarma**: consulta en pocos días si una leucoplasia **cambia de color** (aparecen zonas rojas), se vuelve **rugosa o nodular**, se **endurece**, **sangra**, forma una **úlcera** que no cura en 3 semanas, crece rápidamente, o si notas un **bulto en el cuello**, dolor persistente, dificultad para mover la lengua o adormecimiento. Acude a urgencias **de inmediato** si hay hemorragia que no cede con presión, hinchazón que se extiende al cuello o al suelo de la boca, o dificultad para tragar o respirar (112).
 
 ## Mitos y realidades
 
@@ -184,15 +184,15 @@ Muchas leucoplasias homogéneas sin displasia permanecen estables durante años 
 
 ## Fuentes
 
-1. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-2. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40.
-3. Aguirre-Urizar JM, Lafuente-Ibáñez de Mendoza I, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and meta-analysis of the last 5 years. *Oral Dis*. 2021;27:1881-95.
-4. Pimenta-Barros LA, Ramos-García P, González-Moles MÁ, Aguirre-Urizar JM, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and comprehensive meta-analysis. *Oral Dis*. 2025 (publicado en línea en 2024).
-5. Ramos-García P, González-Moles MÁ, Mello FW, Bagan JV, Warnakulasuriya S. Malignant transformation of oral proliferative verrucous leukoplakia: a systematic review and meta-analysis. *Oral Dis*. 2021;27(8).
-6. Lodi G, Franchini R, Warnakulasuriya S, et al. Interventions for treating oral leukoplakia to prevent oral cancer. *Cochrane Database Syst Rev*. 2016;7:CD001829.
-7. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276.
-8. van der Waal I. Oral leukoplakia, the ongoing discussion on definition and terminology. *Med Oral Patol Oral Cir Bucal*. 2015;20:e685-92.
-9. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
+1. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+2. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oral+potentially+malignant+disorders%3A+a+systematic+review+and+meta-analysis+Mello+2018)
+3. Aguirre-Urizar JM, Lafuente-Ibáñez de Mendoza I, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and meta-analysis of the last 5 years. *Oral Dis*. 2021;27:1881-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Malignant+transformation+of+oral+leukoplakia%3A+systematic+review+and+meta-analysis+of+the+last+5+years+Aguirre-Urizar+2021)
+4. Pimenta-Barros LA, Ramos-García P, González-Moles MÁ, Aguirre-Urizar JM, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and comprehensive meta-analysis. *Oral Dis*. 2025 (publicado en línea en 2024). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Malignant+transformation+of+oral+leukoplakia%3A+systematic+review+and+comprehensive+meta-analysis+Pimenta-Barros+2025)
+5. Ramos-García P, González-Moles MÁ, Mello FW, Bagan JV, Warnakulasuriya S. Malignant transformation of oral proliferative verrucous leukoplakia: a systematic review and meta-analysis. *Oral Dis*. 2021;27(8). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Malignant+transformation+of+oral+proliferative+verrucous+leukoplakia%3A+a+systematic+review+and+meta-analysis+Ramos-Garc%C3%ADa+2021)
+6. Lodi G, Franchini R, Warnakulasuriya S, et al. Interventions for treating oral leukoplakia to prevent oral cancer. *Cochrane Database Syst Rev*. 2016;7:CD001829. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+oral+leukoplakia+to+prevent+oral+cancer+Lodi+2016)
+7. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+tests+for+oral+cancer+and+potentially+malignant+disorders+in+patients+presenting+with+clinically+evident+lesions+Walsh+2021)
+8. van der Waal I. Oral leukoplakia, the ongoing discussion on definition and terminology. *Med Oral Patol Oral Cir Bucal*. 2015;20:e685-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+leukoplakia%2C+the+ongoing+discussion+on+definition+and+terminology+van+2015)
+9. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 10. Organización Mundial de la Salud. *WHO Classification of Tumours: Head and Neck Tumours*. 5.ª ed. Lyon: IARC; 2024.
 11. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 

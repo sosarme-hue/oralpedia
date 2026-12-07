@@ -76,14 +76,14 @@ La higienista dental puede ayudarte a mantener el resultado con una buena [limpi
 
 ## Fuentes
 
-1. Directiva 2011/84/UE del Consejo, de 20 de septiembre de 2011, que modifica la Directiva 76/768/CEE relativa a los productos cosméticos (anexo III, peróxido de hidrógeno). *DOUE*. 2011;L283:36-8.
-2. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos.
-3. Hasson H, Ismail AI, Neiva G. Home-based chemically-induced whitening of teeth in adults. *Cochrane Database Syst Rev*. 2006;(4):CD006202.
-4. Joiner A. The bleaching of teeth: a review of the literature. *J Dent*. 2006;34:412-9.
-5. He LB, Shao MY, Tan K, Xu X, Li JY. The effects of light on bleaching and tooth sensitivity during in-office vital bleaching: a systematic review and meta-analysis. *J Dent*. 2012;40:644-53.
-6. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70.
+1. Directiva 2011/84/UE del Consejo, de 20 de septiembre de 2011, que modifica la Directiva 76/768/CEE relativa a los productos cosméticos (anexo III, peróxido de hidrógeno). *DOUE*. 2011;L283:36-8. [Documento](https://eur-lex.europa.eu/eli/dir/2011/84/oj)
+2. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos. [Documento](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)
+3. Hasson H, Ismail AI, Neiva G. Home-based chemically-induced whitening of teeth in adults. *Cochrane Database Syst Rev*. 2006;(4):CD006202. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Home-based+chemically-induced+whitening+of+teeth+in+adults+Hasson+2006)
+4. Joiner A. The bleaching of teeth: a review of the literature. *J Dent*. 2006;34:412-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+bleaching+of+teeth%3A+a+review+of+the+literature+Joiner+2006)
+5. He LB, Shao MY, Tan K, Xu X, Li JY. The effects of light on bleaching and tooth sensitivity during in-office vital bleaching: a systematic review and meta-analysis. *J Dent*. 2012;40:644-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effects+of+light+on+bleaching+and+tooth+sensitivity+during+in-office+vital+bleaching%3A+a+systematic+review+and+meta-analysis+He+2012)
+6. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
 7. Scientific Committee on Consumer Products (SCCP). Opinion on hydrogen peroxide, in its free form or when released, in oral hygiene products and tooth whitening products. Comisión Europea; 2007.
-8. American Dental Association. [Tooth whitening: Oral Health Topics](https://www.ada.org/).
+8. American Dental Association. [Tooth whitening: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/whitening).
 9. Consejo General de Dentistas de España. [Información para pacientes](https://www.consejodentistas.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

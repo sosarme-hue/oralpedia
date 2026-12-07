@@ -139,18 +139,18 @@ The **dental hygienist or therapist** spots wear, bruxism facets and loosening t
 
 ## Sources
 
-1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-64.
-2. Andrews LF. The six keys to normal occlusion. *Am J Orthod*. 1972;62:296-309.
-3. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-4. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-20.
+1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+of+malocclusion+Angle+1899)
+2. Andrews LF. The six keys to normal occlusion. *Am J Orthod*. 1972;62:296-309. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+six+keys+to+normal+occlusion+Andrews+1972)
+3. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
+4. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
 5. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St Louis: Elsevier; 2019.
 6. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
-7. van der Bilt A. Assessment of mastication with implications for oral rehabilitation: a review. *J Oral Rehabil*. 2011;38:754-80.
-8. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62.
-9. Gerritsen AE, Allen PF, Witter DJ, Bronkhorst EM, Creugers NHJ. Tooth loss and oral health-related quality of life: a systematic review and meta-analysis. *Health Qual Life Outcomes*. 2010;8:126.
-10. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812.
-11. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-12. Manfredini D, Castroflorio T, Perinetti G, Guarda-Nardini L. Dental occlusion, body posture and temporomandibular disorders: where we are now and where we are heading for. *J Oral Rehabil*. 2012;39:463-71.
-13. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44.
+7. van der Bilt A. Assessment of mastication with implications for oral rehabilitation: a review. *J Oral Rehabil*. 2011;38:754-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Assessment+of+mastication+with+implications+for+oral+rehabilitation%3A+a+review+van+2011)
+8. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Shortened+dental+arches+and+oral+function+K%C3%A4yser+1981)
+9. Gerritsen AE, Allen PF, Witter DJ, Bronkhorst EM, Creugers NHJ. Tooth loss and oral health-related quality of life: a systematic review and meta-analysis. *Health Qual Life Outcomes*. 2010;8:126. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+loss+and+oral+health-related+quality+of+life%3A+a+systematic+review+and+meta-analysis+Gerritsen+2010)
+10. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+adjustment+for+treating+and+preventing+temporomandibular+joint+disorders+Koh+2003)
+11. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+12. Manfredini D, Castroflorio T, Perinetti G, Guarda-Nardini L. Dental occlusion, body posture and temporomandibular disorders: where we are now and where we are heading for. *J Oral Rehabil*. 2012;39:463-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+occlusion%2C+body+posture+and+temporomandibular+disorders%3A+where+we+are+now+and+where+we+are+heading+for+Manfredini+2012)
+13. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
 
 *Sources reviewed in December 2026.*

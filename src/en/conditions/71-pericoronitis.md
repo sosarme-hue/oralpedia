@@ -14,7 +14,7 @@ rel: enfermedades/muelas-del-juicio-incluidas, tratamientos/extraccion-de-las-mu
 - **How common it is:** It is typical of **young adults**, especially between 20 and 30, and is one of the commonest reasons for removing wisdom teeth. There are no reliable population figures for Spain, the UK or Europe; frequency varies widely between studies.
 - **Symptoms or how it is found:** Pain at the back of the mouth that may spread to the ear or throat, red swollen gum behind the last molar, a bad taste or bad breath, pain on swallowing or biting and difficulty opening the mouth. The dentist diagnoses it on examination; a radiograph shows the position of the tooth.
 - **Treatment and follow-up:** Cleaning and irrigating under the flap, pain relief, mouth rinses and careful cleaning. **Antibiotics are only indicated** if there is fever, systemic upset, spreading swelling or marked trismus. If it keeps coming back or is severe, **removing the tooth** is considered.
-- **When to get help:** See a dentist within 24-48 hours if the gum at the back hurts and swells. Go to **A&E the same day** if swelling spreads to the face, the neck or under the tongue, if it is hard to swallow, breathe or open your mouth, or if you have a high fever.
+- **When to get help:** See a dentist within 24-48 hours if the gum at the back hurts and swells. Go to **A&E immediately** if swelling spreads to the face, the neck or under the tongue, if it is hard to swallow, breathe or open your mouth, or if you have a high fever.
 
 ## What it is
 
@@ -141,7 +141,7 @@ Pericoronitis often reaches the GP or primary care urgent services as a **"sore 
 
 | Situation | Referral |
 |---|---|
-| Swelling spreading to the neck, eye or floor of the mouth; difficulty swallowing or breathing; severe trismus; muffled voice; high fever with systemic upset | **A&E the same day** (see [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)) |
+| Swelling spreading to the neck, eye or floor of the mouth; difficulty swallowing or breathing; severe trismus; muffled voice; high fever with systemic upset | **A&E immediately** (see [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)) |
 | Severe pain, pus or moderate trismus without danger signs | **Dentist, urgent** (24-48 hours) |
 | Repeated episodes | **Dentist** to assess extraction; **oral and maxillofacial surgery** if the impaction is complex or close to the nerve |
 | Person who is immunosuppressed, has poorly controlled diabetes or is on chemotherapy | **Urgent dental appointment** and joint medical assessment |
@@ -161,7 +161,7 @@ With cleaning and local measures, most acute episodes improve within **2-3 days*
 
 ## Warning signs
 
-**Act immediately**: go to A&E **the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if swelling grows towards the cheek, eye, neck or under the tongue; if you find it hard to **swallow your saliva, breathe or speak**; if you **cannot open your mouth** more than one finger's width; or if you have a **high fever** and feel very unwell. These are signs that the infection is spreading into the spaces of the neck.
+**Act immediately**: go to A&E or call **112 in Europe, 999 in the UK, or your local emergency number** if swelling grows towards the cheek, eye, neck or under the tongue; if you find it hard to **swallow your saliva, breathe or speak**; if you **cannot open your mouth** more than one finger's width; or if you have a **high fever** and feel very unwell. These are signs that the infection is spreading into the spaces of the neck.
 
 ## Myths and facts
 
@@ -182,13 +182,13 @@ With cleaning and local measures, most acute episodes improve within **2-3 days*
 
 ## Sources
 
-1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
-2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
+1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
+2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
 3. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). London: NICE; 2000.
-4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
+4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
 6. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Philadelphia: Elsevier; 2019 (chapters on impacted teeth and odontogenic infections).
-7. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. London: RCS England; 2020.
-8. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
+7. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. London: RCS England; 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/3rd-molar-guidelines--April-2021-v3.pdf)
+8. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
 
 *Sources reviewed in December 2026.*

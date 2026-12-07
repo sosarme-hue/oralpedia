@@ -131,12 +131,12 @@ En España, la cirugía ortognática con **indicación funcional** se realiza en
 ## Fuentes
 
 1. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Filadelfia: Elsevier; 2019 (capítulos sobre tratamiento combinado ortodoncia-cirugía).
-2. Trauner R, Obwegeser H. The surgical correction of mandibular prognathism and retrognathia with consideration of genioplasty. *Oral Surg Oral Med Oral Pathol*. 1957;10:677-89.
-3. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83.
-4. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97.
-5. Agbaje JO, Salem AS, Lambrichts I, Jacobs R, Politis C. Systematic review of the incidence of inferior alveolar nerve injury in bilateral sagittal split osteotomy and the assessment of neurosensory disturbances. *Int J Oral Maxillofac Surg*. 2015;44:447-51.
+2. Trauner R, Obwegeser H. The surgical correction of mandibular prognathism and retrognathia with consideration of genioplasty. *Oral Surg Oral Med Oral Pathol*. 1957;10:677-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+surgical+correction+of+mandibular+prognathism+and+retrognathia+with+consideration+of+genioplasty+Trauner+1957)
+3. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+Index+of+Orthognathic+Functional+Treatment+Need+%28IOFTN%29+Ireland+2014)
+4. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Maxillomandibular+advancement+for+the+treatment+of+obstructive+sleep+apnea%3A+a+systematic+review+and+meta-analysis+Holty+2010)
+5. Agbaje JO, Salem AS, Lambrichts I, Jacobs R, Politis C. Systematic review of the incidence of inferior alveolar nerve injury in bilateral sagittal split osteotomy and the assessment of neurosensory disturbances. *Int J Oral Maxillofac Surg*. 2015;44:447-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review+of+the+incidence+of+inferior+alveolar+nerve+injury+in+bilateral+sagittal+split+osteotomy+and+the+assessment+of+neurosensory+disturbances+Agbaje+2015)
 6. Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Información para pacientes](https://secom.org/).
 7. NHS. Jaw surgery (orthognathic surgery): patient information. nhs.uk.
-8. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: atención especializada y salud bucodental (ampliación de 2022).
+8. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: atención especializada y salud bucodental (ampliación de 2022). [Documento](https://www.boe.es/eli/es/rd/2006/09/15/1030/con)
 
 *Fuentes revisadas en diciembre de 2026.*

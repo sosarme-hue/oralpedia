@@ -148,13 +148,13 @@ The **dental hygienist** can carry out most prevention and maintenance with no c
 ## Sources
 
 1. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2nd ed. Dundee: SDCEP; 2022 (1st ed. 2015).
-2. Steffel J, Collins R, Antz M, et al. 2021 European Heart Rhythm Association practical guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation. *Europace*. 2021;23:1612-76.
-3. Douketis JD, Spyropoulos AC, Murad MH, et al. Perioperative management of antithrombotic therapy: an American College of Chest Physicians clinical practice guideline. *Chest*. 2022;162:e207-43.
-4. Douketis JD, Spyropoulos AC, Kaatz S, et al. Perioperative bridging anticoagulation in patients with atrial fibrillation (BRIDGE). *N Engl J Med*. 2015;373:823-33.
-5. Wahl MJ. Dental surgery in anticoagulated patients. *Arch Intern Med*. 1998;158:1610-6.
-6. Gómez-Doblas JJ, Muñiz J, Alonso Martín JJ, et al. Prevalence of atrial fibrillation in Spain: OFRECE study results. *Rev Esp Cardiol*. 2014;67:259-69.
-7. Valgimigli M, Bueno H, Byrne RA, et al. 2017 ESC focused update on dual antiplatelet therapy in coronary artery disease. *Eur Heart J*. 2018;39:213-60.
+2. Steffel J, Collins R, Antz M, et al. 2021 European Heart Rhythm Association practical guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation. *Europace*. 2021;23:1612-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2021+European+Heart+Rhythm+Association+practical+guide+on+the+use+of+non-vitamin+K+antagonist+oral+anticoagulants+in+patients+with+atrial+fibrillation+Steffel+2021)
+3. Douketis JD, Spyropoulos AC, Murad MH, et al. Perioperative management of antithrombotic therapy: an American College of Chest Physicians clinical practice guideline. *Chest*. 2022;162:e207-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Perioperative+management+of+antithrombotic+therapy%3A+an+American+College+of+Chest+Physicians+clinical+practice+guideline+Douketis+2022)
+4. Douketis JD, Spyropoulos AC, Kaatz S, et al. Perioperative bridging anticoagulation in patients with atrial fibrillation (BRIDGE). *N Engl J Med*. 2015;373:823-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Perioperative+bridging+anticoagulation+in+patients+with+atrial+fibrillation+%28BRIDGE%29+Douketis+2015)
+5. Wahl MJ. Dental surgery in anticoagulated patients. *Arch Intern Med*. 1998;158:1610-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+surgery+in+anticoagulated+patients+Wahl+1998)
+6. Gómez-Doblas JJ, Muñiz J, Alonso Martín JJ, et al. Prevalence of atrial fibrillation in Spain: OFRECE study results. *Rev Esp Cardiol*. 2014;67:259-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+atrial+fibrillation+in+Spain%3A+OFRECE+study+results+G%C3%B3mez-Doblas+2014)
+7. Valgimigli M, Bueno H, Byrne RA, et al. 2017 ESC focused update on dual antiplatelet therapy in coronary artery disease. *Eur Heart J*. 2018;39:213-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2017+ESC+focused+update+on+dual+antiplatelet+therapy+in+coronary+artery+disease+Valgimigli+2018)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics](https://cima.aemps.es/).
-9. Kumbargere Nagraj S, Prashanti E, Aggarwal H, et al. Interventions for treating post-extraction bleeding. *Cochrane Database Syst Rev*. 2018;3:CD011930.
+9. Kumbargere Nagraj S, Prashanti E, Aggarwal H, et al. Interventions for treating post-extraction bleeding. *Cochrane Database Syst Rev*. 2018;3:CD011930. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+post-extraction+bleeding+Kumbargere+2018)
 
 *Sources reviewed in December 2026.*

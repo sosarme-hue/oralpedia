@@ -71,5 +71,5 @@ La faceta dental de Revere es anecdótica dentro de su biografía, pero ilustra 
 2. Forbes E. *Paul Revere and the World He Lived In*. Boston: Houghton Mifflin; 1942.
 3. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 4. Paul Revere Memorial Association. [Paul Revere House: biografía](https://www.paulreverehouse.org/).
-5. George Washington's Mount Vernon. [George Washington's false teeth](https://www.mountvernon.org/).
+5. George Washington's Mount Vernon. [George Washington's false teeth](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/false-teeth).
 6. Encyclopaedia Britannica. [Paul Revere](https://www.britannica.com/biography/Paul-Revere).

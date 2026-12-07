@@ -61,7 +61,7 @@ The review by **Wu and colleagues (2022)**, which pooled studies from several co
 - Blisters or raw areas in the mouth and on the skin or eyes.
 - Deep sadness, hopelessness or thoughts of harming yourself linked to chronic pain: talk to your GP without delay.
 
-Burning mouth itself **is not an emergency**. Go to A&E the same day only if it comes with swelling of the lips or tongue and difficulty breathing (allergic reaction: **999 in the UK, 112 in Europe, or your local emergency number**) or with high fever and feeling very unwell.
+Burning mouth itself **is not an emergency**. Go to A&E immediately only if it comes with swelling of the lips or tongue and difficulty breathing (allergic reaction: **999 in the UK, 112 in Europe, or your local emergency number**) or with high fever and feeling very unwell.
 
 ## What the clinician will ask and examine
 
@@ -115,12 +115,12 @@ If everything is normal and the burning meets the time criteria, the diagnosis i
 
 ## Sources
 
-1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-2. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28:1431-40.
-3. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779.
-4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211.
-5. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37:627-47.
-6. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34.
+1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+2. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28:1431-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Worldwide+prevalence+estimates+of+burning+mouth+syndrome%3A+a+systematic+review+and+meta-analysis+Wu+2022)
+3. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+burning+mouth+syndrome+McMillan+2016)
+4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
+5. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37:627-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Burning+mouth+syndrome+J%C3%A4%C3%A4skel%C3%A4inen+2017)
+6. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Common+tongue+conditions+in+primary+care+Reamy+2010)
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, with later updates.
 9. NHS. [Burning mouth syndrome](https://www.nhs.uk/conditions/burning-mouth-syndrome/).

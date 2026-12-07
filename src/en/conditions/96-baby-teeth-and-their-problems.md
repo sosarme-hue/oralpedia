@@ -139,7 +139,7 @@ The **dental hygienist or therapist** applies fluoride varnish and sealants, tea
 
 With prevention, most children reach the changeover **free of decay and pain**. Decay in baby teeth is the **best predictor** of decay in permanent teeth, so a child who has had it needs closer follow-up. Injuries need reviews for months or years to watch for pulp death and effects on the successor.
 
-**Warning signs**: see a dentist soon if your child has pain, spots or holes, or a pus-filled spot on the gum. Go to **A&E the same day** if the face swells towards the eye or neck, the child has a high fever and is floppy, has difficulty swallowing or breathing (call 999 in the UK, 112 in Europe or your local emergency number), or after a knock with a tooth displaced, broken or knocked out. If a child has eaten a lot of toothpaste, contact NHS 111 or a poisons service (in Spain, the **Servicio de Información Toxicológica, 91 562 04 20**).
+**Warning signs**: see a dentist soon if your child has pain, spots or holes, or a pus-filled spot on the gum. Go to **A&E immediately** if the face swells towards the eye or neck, the child has a high fever and is floppy, has difficulty swallowing or breathing (call 999 in the UK, 112 in Europe or your local emergency number), or after a knock with a tooth displaced, broken or knocked out. If a child has eaten a lot of toothpaste, contact NHS 111 or a poisons service (in Spain, the **Servicio de Información Toxicológica, 91 562 04 20**).
 
 ## Myths and facts
 
@@ -159,18 +159,18 @@ With prevention, most children reach the changeover **free of decay and pain**. 
 ## Sources
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86.
-4. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-359.
-5. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137:e20153501.
-6. Innes NP, Ricketts D, Chong LY, Keightley AJ, Lamont T, Santamaria RM. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512.
-7. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-516.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+4. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-359. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+5. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137:e20153501. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Signs+and+symptoms+of+primary+tooth+eruption%3A+a+meta-analysis+Massignan+2016)
+6. Innes NP, Ricketts D, Chong LY, Keightley AJ, Lamont T, Santamaria RM. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Preformed+crowns+for+decayed+primary+molar+teeth+Innes+2015)
+7. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-516. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021 (with updates).
-9. American Academy of Pediatric Dentistry. Policy on early childhood caries: classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
+9. American Academy of Pediatric Dentistry. Policy on early childhood caries: classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition. [Document](https://www.aapd.org/research/oral-health-policies--recommendations/early-childhood-caries-classifications-consequences-and-preventive-strategies/)
 10. Office for Health Improvement and Disparities. [Oral health survey of 5-year-old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024).
 11. U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain. Safety communication, December 2018.
 12. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022.
 13. NHS. [Children's teeth](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/).
-14. McCarra C, Olegário IC, O'Connell AC, Leith R. Prevalence of hypomineralised second primary molars (HSPM): a systematic review and meta-analysis. *Int J Paediatr Dent*. 2022;32(3):367-382.
+14. McCarra C, Olegário IC, O'Connell AC, Leith R. Prevalence of hypomineralised second primary molars (HSPM): a systematic review and meta-analysis. *Int J Paediatr Dent*. 2022;32(3):367-382. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+hypomineralised+second+primary+molars+%28HSPM%29%3A+a+systematic+review+and+meta-analysis+McCarra+2022)
 
 *Sources reviewed in December 2026.*

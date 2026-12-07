@@ -14,7 +14,7 @@ rel: enfermedades/trastornos-temporomandibulares, enfermedades/bruxismo, pruebas
 - **Cuánto afecta:** Es el **trastorno temporomandibular (TTM) más frecuente** en consulta: en la revisión de Manfredini y colaboradores (2011), los trastornos musculares aparecían en cerca del **45 %** de los pacientes atendidos por TTM. Predomina en **mujeres** de 20 a 50 años.
 - **Síntomas o cómo se detecta:** Dolor sordo en la mejilla, la sien o delante del oído, rigidez o cansancio al masticar, a veces apertura algo limitada. Se diagnostica con la **historia y la palpación** según los criterios **DC/TMD**; casi nunca hace falta imagen.
 - **Tratamiento y seguimiento:** **Información y autocuidado**, **ejercicio y fisioterapia**, abordaje del estrés y del sueño y, en casos seleccionados, **férula** y analgésicos de corta duración. La mayoría mejora en semanas o meses.
-- **Cuándo consultar o ir a urgencias:** Consulta si el dolor dura más de dos o tres semanas o te impide comer. Urgencias el mismo día si hay **fiebre con hinchazón de la cara**, **no puedes abrir ni cerrar la boca**, dificultad para tragar o respirar, o el dolor empezó tras un golpe.
+- **Cuándo consultar o ir a urgencias:** Consulta si el dolor dura más de dos o tres semanas o te impide comer. Urgencias de inmediato si hay **fiebre con hinchazón de la cara**, **no puedes abrir ni cerrar la boca**, dificultad para tragar o respirar, o el dolor empezó tras un golpe.
 
 ## Qué es
 
@@ -166,7 +166,7 @@ El pronóstico es **bueno**: la mayoría mejora en **semanas o pocos meses**, au
 
 ## Señales de alarma
 
-**Señales de alarma**: acude a urgencias el **mismo día** si tienes **fiebre** con hinchazón de la cara o el cuello, **no puedes abrir o cerrar la boca**, **dificultad para tragar o respirar**, el dolor empezó tras un **golpe** y la mordida no encaja, o tienes más de 50 años con **cefalea nueva, dolor al masticar** y alteraciones visuales. Llama al **112** si hay dificultad respiratoria o dolor en el pecho que se extiende a la mandíbula. Consulta de forma preferente si notas **adormecimiento**, un **bulto** o una apertura que se reduce poco a poco.
+**Señales de alarma**: acude a urgencias **de inmediato** si tienes **fiebre** con hinchazón de la cara o el cuello, **no puedes abrir o cerrar la boca**, **dificultad para tragar o respirar**, el dolor empezó tras un **golpe** y la mordida no encaja, o tienes más de 50 años con **cefalea nueva, dolor al masticar** y alteraciones visuales. Llama al **112** si hay dificultad respiratoria o dolor en el pecho que se extiende a la mandíbula. Consulta de forma preferente si notas **adormecimiento**, un **bulto** o una apertura que se reduce poco a poco.
 
 ## Mitos y realidades
 
@@ -185,16 +185,16 @@ El pronóstico es **bueno**: la mayoría mejora en **semanas o pocos meses**, au
 
 ## Fuentes
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications: recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-3. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53.
-4. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62.
-5. Slade GD, Bair E, Greenspan JD, et al. Signs and symptoms of first-onset TMD and sociodemographic predictors of its development: the OPPERA prospective cohort study. *J Pain*. 2013;14(12 Suppl):T20-32.
-6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
-7. Riley P, Glenny AM, Worthington HV, et al. Oral splints for patients with temporomandibular disorders or bruxism: a systematic review and economic evaluation. *Health Technol Assess*. 2020;24(7):1-224.
-8. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812.
-9. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154.
-10. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications: recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications%3A+recommendations+of+the+International+RDC%2FTMD+Consortium+Network+and+Orofacial+Pain+Special+Interest+Group+Schiffman+2014)
+2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+3. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
+4. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Research+diagnostic+criteria+for+temporomandibular+disorders%3A+a+systematic+review+of+axis+I+epidemiologic+findings+Manfredini+2011)
+5. Slade GD, Bair E, Greenspan JD, et al. Signs and symptoms of first-onset TMD and sociodemographic predictors of its development: the OPPERA prospective cohort study. *J Pain*. 2013;14(12 Suppl):T20-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Signs+and+symptoms+of+first-onset+TMD+and+sociodemographic+predictors+of+its+development%3A+the+OPPERA+prospective+cohort+study+Slade+2013)
+6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
+7. Riley P, Glenny AM, Worthington HV, et al. Oral splints for patients with temporomandibular disorders or bruxism: a systematic review and economic evaluation. *Health Technol Assess*. 2020;24(7):1-224. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+splints+for+patients+with+temporomandibular+disorders+or+bruxism%3A+a+systematic+review+and+economic+evaluation+Riley+2020)
+8. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+adjustment+for+treating+and+preventing+temporomandibular+joint+disorders+Koh+2003)
+9. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+Durham+2015)
+10. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
 11. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8.ª ed. St. Louis: Elsevier; 2019.
 12. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
 13. NICE Clinical Knowledge Summaries. [Temporomandibular disorders (TMDs)](https://cks.nice.org.uk/topics/temporomandibular-disorders-tmds/).

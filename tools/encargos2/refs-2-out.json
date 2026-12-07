@@ -1,0 +1,992 @@
+[
+ {
+  "id": 198,
+  "url": "https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/",
+  "nota": "confirmada con búsqueda; la página incluye el suplemento 2024"
+ },
+ {
+  "id": 199,
+  "url": "https://cima.aemps.es/",
+  "nota": "base de datos; la ref. abarca varios fármacos, no hay ficha única"
+ },
+ {
+  "id": 200,
+  "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 201,
+  "url": null,
+  "nota": "no se localizó la página oficial FSRH (edición 2022) con certeza"
+ },
+ {
+  "id": 202,
+  "url": "https://www.boe.es/eli/es/rd/2006/09/15/1030",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 203,
+  "url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 204,
+  "url": "https://resistenciaantibioticos.es/",
+  "nota": "web propia del PRAN"
+ },
+ {
+  "id": 205,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 206,
+  "url": null,
+  "nota": "no se confirmó página actual de la AAPD con ese título"
+ },
+ {
+  "id": 207,
+  "url": "https://doi.org/10.1111/edt.12574",
+  "nota": "DOI de la introducción general de las guías IADT 2020 (Dent Traumatol 2020;36:309-13)"
+ },
+ {
+  "id": 208,
+  "url": "https://www.nice.org.uk/guidance/cg89",
+  "nota": null
+ },
+ {
+  "id": 209,
+  "url": "https://www.nice.org.uk/guidance/ng232",
+  "nota": null
+ },
+ {
+  "id": 210,
+  "url": "https://cks.nice.org.uk/topics/anticoagulation-oral/",
+  "nota": null
+ },
+ {
+  "id": 211,
+  "url": null,
+  "nota": "no se conoce la página concreta; enlace actual genérico"
+ },
+ {
+  "id": 212,
+  "url": null,
+  "nota": "no existe/no se confirmó página nhs.uk con ese título"
+ },
+ {
+  "id": 213,
+  "url": "https://dentaltraumaguide.org/",
+  "nota": "web del Dental Trauma Guide"
+ },
+ {
+  "id": 214,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 215,
+  "url": "https://www.gov.uk/drug-safety-update/metoclopramide-risk-of-neurological-adverse-effects",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 216,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 217,
+  "url": null,
+  "nota": "no se confirmó la URL de la sección CMF trauma"
+ },
+ {
+  "id": 218,
+  "url": "https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 219,
+  "url": "https://www.guiagalaxia.com/",
+  "nota": "web propia de la guía"
+ },
+ {
+  "id": 220,
+  "url": "https://yellowcard.mhra.gov.uk/",
+  "nota": "web propia del Yellow Card (CIMA: https://cima.aemps.es/)"
+ },
+ {
+  "id": 221,
+  "url": "https://www.resus.org.uk/quality-standards/primary-dental-care-quality-standards-for-cpr/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 222,
+  "url": "https://doi.org/10.1016/j.resuscitation.2025.110770",
+  "nota": "confirmada con búsqueda; resumen ejecutivo ERC 2025"
+ },
+ {
+  "id": 223,
+  "url": "https://www.boe.es/eli/es/rd/2009/03/20/365",
+  "nota": "BOE confirmado (BOE-A-2009-5490)"
+ },
+ {
+  "id": 224,
+  "url": "https://ginasthma.org/reports/",
+  "nota": null
+ },
+ {
+  "id": 225,
+  "url": "https://www.gdc-uk.org/standards-guidance/standards-and-guidance/standards-for-the-dental-team",
+  "nota": null
+ },
+ {
+  "id": 226,
+  "url": "https://doi.org/10.1016/j.resuscitation.2025.110770",
+  "nota": "confirmada con búsqueda; resumen ejecutivo ERC 2025"
+ },
+ {
+  "id": 227,
+  "url": "https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 228,
+  "url": "https://www.boe.es/eli/es/rd/2023/01/10/3",
+  "nota": "BOE confirmado (BOE-A-2023-628)"
+ },
+ {
+  "id": 229,
+  "url": "https://eur-lex.europa.eu/eli/dir/2011/84/oj",
+  "nota": null
+ },
+ {
+  "id": 230,
+  "url": "https://eur-lex.europa.eu/eli/reg/2009/1223/oj",
+  "nota": null
+ },
+ {
+  "id": 231,
+  "url": null,
+  "nota": "no se confirmó la URL de la opinión SCCP 2007"
+ },
+ {
+  "id": 232,
+  "url": "https://www.ada.org/resources/ada-library/oral-health-topics/whitening",
+  "nota": null
+ },
+ {
+  "id": 233,
+  "url": null,
+  "nota": "no se localizó la declaración GDC"
+ },
+ {
+  "id": 234,
+  "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/teeth-whitening/",
+  "nota": null
+ },
+ {
+  "id": 235,
+  "url": "https://aaoms.org/wp-content/uploads/2022/06/management_third_molar_white_paper.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 236,
+  "url": "https://www.nhs.uk/conditions/wisdom-tooth-removal/",
+  "nota": null
+ },
+ {
+  "id": 237,
+  "url": "https://www.nhs.uk/nhs-services/dentists/understanding-nhs-dental-charges/",
+  "nota": null
+ },
+ {
+  "id": 238,
+  "url": "https://www.boe.es/eli/es/rd/2006/09/15/1030",
+  "nota": "RD 1030/2006 en BOE; ampliación 2022 sin URL confirmada"
+ },
+ {
+  "id": 239,
+  "url": null,
+  "nota": "no se confirmó la página EFP"
+ },
+ {
+  "id": 240,
+  "url": "https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/bleeding-gums/",
+  "nota": "confirmada con búsqueda; página NHS sobre encías y atención dental gratuita en el embarazo"
+ },
+ {
+  "id": 241,
+  "url": "https://www.sdcep.org.uk/published-guidance/drug-prescribing/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 242,
+  "url": null,
+  "nota": "no se localizó el documento PRAN de odontología"
+ },
+ {
+  "id": 243,
+  "url": "https://www.who.int/publications/i/item/9789240061484",
+  "nota": null
+ },
+ {
+  "id": 244,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 245,
+  "url": "https://www.nice.org.uk/guidance/cg19",
+  "nota": null
+ },
+ {
+  "id": 246,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 247,
+  "url": "https://www.aapd.org/research/oral-health-policies--recommendations/pulp-therapy-for-primary-and-immature-permanent-teeth/",
+  "nota": "confirmada con búsqueda (pulp therapy); restorative sin URL"
+ },
+ {
+  "id": 248,
+  "url": "https://www.sdcep.org.uk/published-guidance/caries-in-children/",
+  "nota": null
+ },
+ {
+  "id": 249,
+  "url": null,
+  "nota": "no se confirmó copia oficial de RP 136"
+ },
+ {
+  "id": 250,
+  "url": "https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 251,
+  "url": "https://cgdent.uk/selection-criteria-for-dental-radiography/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 252,
+  "url": "https://eur-lex.europa.eu/eli/dir/2013/59/oj",
+  "nota": null
+ },
+ {
+  "id": 253,
+  "url": "https://www.legislation.gov.uk/uksi/2017/1322/contents/made",
+  "nota": null
+ },
+ {
+  "id": 254,
+  "url": null,
+  "nota": "la página gov.uk es la 1.ª ed. retirada; 2.ª ed. alojada en FGDP/CGDent sin URL confirmada"
+ },
+ {
+  "id": 255,
+  "url": "https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_046.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 256,
+  "url": "https://minamataconvention.org/",
+  "nota": "web oficial del Convenio"
+ },
+ {
+  "id": 257,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 258,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 259,
+  "url": null,
+  "nota": "no se confirmó la página ADA"
+ },
+ {
+  "id": 260,
+  "url": "https://doi.org/10.1111/edt.12574",
+  "nota": "DOI introducción general guías IADT 2020"
+ },
+ {
+  "id": 261,
+  "url": null,
+  "nota": "no se confirmó página EFP de la clasificación"
+ },
+ {
+  "id": 262,
+  "url": "https://www.sdcep.org.uk/published-guidance/periodontal-care/",
+  "nota": null
+ },
+ {
+  "id": 263,
+  "url": null,
+  "nota": "cita genérica de sociedades; sin documento concreto"
+ },
+ {
+  "id": 264,
+  "url": "https://doi.org/10.1111/edt.12574",
+  "nota": "DOI introducción general guías IADT 2020"
+ },
+ {
+  "id": 265,
+  "url": "https://dentaltraumaguide.org/",
+  "nota": null
+ },
+ {
+  "id": 266,
+  "url": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+  "nota": null
+ },
+ {
+  "id": 267,
+  "url": null,
+  "nota": "no se confirmó la URL en CGDent"
+ },
+ {
+  "id": 268,
+  "url": "https://www.sdcep.org.uk/published-guidance/drug-prescribing/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 269,
+  "url": "https://resistenciaantibioticos.es/",
+  "nota": "web propia del PRAN"
+ },
+ {
+  "id": 270,
+  "url": "https://www.sdcep.org.uk/published-guidance/caries-in-children/",
+  "nota": null
+ },
+ {
+  "id": 271,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 272,
+  "url": "https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention",
+  "nota": null
+ },
+ {
+  "id": 273,
+  "url": "https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 274,
+  "url": "https://www.gov.uk/government/publications/sacn-carbohydrates-and-health-report",
+  "nota": null
+ },
+ {
+  "id": 275,
+  "url": "https://www.sdcep.org.uk/published-guidance/",
+  "nota": "cita genérica; índice de guías SDCEP"
+ },
+ {
+  "id": 276,
+  "url": "https://www.sdcep.org.uk/published-guidance/drug-prescribing/",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 277,
+  "url": "https://www.sdcep.org.uk/published-guidance/acute-dental-problems/",
+  "nota": null
+ },
+ {
+  "id": 278,
+  "url": "https://www.sdcep.org.uk/published-guidance/sedation/",
+  "nota": null
+ },
+ {
+  "id": 279,
+  "url": "https://www.nice.org.uk/guidance/qs139",
+  "nota": "QS151: https://www.nice.org.uk/guidance/qs151"
+ },
+ {
+  "id": 280,
+  "url": "https://www.nice.org.uk/guidance/ng209",
+  "nota": null
+ },
+ {
+  "id": 281,
+  "url": null,
+  "nota": "no se confirmó página concreta de INfORM"
+ },
+ {
+  "id": 282,
+  "url": "https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main",
+  "nota": "confirmada con búsqueda; portal de resoluciones OMS"
+ },
+ {
+  "id": 283,
+  "url": "https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2021.02",
+  "nota": null
+ },
+ {
+  "id": 284,
+  "url": "https://www.mercuryconvention.org/",
+  "nota": "web oficial del Convenio"
+ },
+ {
+  "id": 285,
+  "url": "https://www.boe.es/eli/es/rd/2006/09/15/1030",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 286,
+  "url": "https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 287,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 288,
+  "url": "https://www.consejodentistas.es/",
+  "nota": "web oficial (es el recurso citado)"
+ },
+ {
+  "id": 289,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 290,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 291,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 292,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 293,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 294,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 295,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 296,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 297,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 298,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 299,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 300,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 301,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 302,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 303,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 304,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 305,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 306,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 307,
+  "url": "https://www.fauchard.org/",
+  "nota": "web institucional citada"
+ },
+ {
+  "id": 308,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 309,
+  "url": null,
+  "nota": "no se localizó la entrada concreta de la enciclopedia"
+ },
+ {
+  "id": 310,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 311,
+  "url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 312,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 313,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 314,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 315,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 316,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 317,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 318,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 319,
+  "url": "https://eur-lex.europa.eu/eli/dir/2013/59/oj",
+  "nota": null
+ },
+ {
+  "id": 320,
+  "url": "https://www.boe.es/eli/es/rd/2019/10/18/601",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 321,
+  "url": "https://www.legislation.gov.uk/uksi/2017/1322/contents/made",
+  "nota": null
+ },
+ {
+  "id": 322,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 323,
+  "url": "https://www.nidcr.nih.gov/health-info/fluoride/the-story-of-fluoridation",
+  "nota": null
+ },
+ {
+  "id": 324,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 325,
+  "url": null,
+  "nota": "texto clásico"
+ },
+ {
+  "id": 326,
+  "url": "https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_046.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 327,
+  "url": "https://www.nhs.uk/conditions/orthodontics/",
+  "nota": null
+ },
+ {
+  "id": 328,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 329,
+  "url": "https://www.boe.es/eli/es/l/1986/03/17/10",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 330,
+  "url": "https://www.boe.es/eli/es/rd/1994/07/15/1594",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 331,
+  "url": "https://www.boe.es/eli/es/l/2003/11/21/44",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 332,
+  "url": "https://www.boe.es/eli/es/o/2008/07/03/cin2136",
+  "nota": "BOE confirmado (BOE-A-2008-12390)"
+ },
+ {
+  "id": 333,
+  "url": "https://www.boe.es/eli/es/rd/2006/09/15/1030",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 334,
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 335,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 336,
+  "url": "https://www.consejodentistas.es/",
+  "nota": "web oficial (es el recurso citado)"
+ },
+ {
+  "id": 337,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 338,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 339,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 340,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 341,
+  "url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/",
+  "nota": null
+ },
+ {
+  "id": 342,
+  "url": "https://diabetesatlas.org/",
+  "nota": "web propia del Atlas"
+ },
+ {
+  "id": 343,
+  "url": "https://diabetesjournals.org/care/issue/49/Supplement_1",
+  "nota": null
+ },
+ {
+  "id": 344,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 345,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 346,
+  "url": "https://rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/RCS-Oncology-Guideline-Update--V36.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 347,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 348,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 349,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 350,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 351,
+  "url": "https://www.odt.nhs.uk/statistics-and-reports/annual-activity-report/",
+  "nota": null
+ },
+ {
+  "id": 352,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 353,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 354,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 355,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 356,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 357,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 358,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 359,
+  "url": null,
+  "nota": "no se confirmó la URL del informe CQC"
+ },
+ {
+  "id": 360,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 361,
+  "url": "https://www.boe.es/eli/es/l/2021/06/02/8",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 362,
+  "url": "https://www.who.int/publications/i/item/9789240050983",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 363,
+  "url": "https://www.strokeguideline.org/",
+  "nota": "web propia de la guía"
+ },
+ {
+  "id": 364,
+  "url": "https://cima.aemps.es/",
+  "nota": "base de datos CIMA (recurso citado)"
+ },
+ {
+  "id": 365,
+  "url": "https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2024.html",
+  "nota": null
+ },
+ {
+  "id": 366,
+  "url": "https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_EDADES.pdf",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 367,
+  "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 368,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 369,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 370,
+  "url": "https://www.who.int/publications/i/item/9789240094925",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 371,
+  "url": "https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus",
+  "nota": null
+ },
+ {
+  "id": 372,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 373,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 374,
+  "url": "https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables",
+  "nota": null
+ },
+ {
+  "id": 375,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 376,
+  "url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 377,
+  "url": "https://www.nice.org.uk/guidance/ng48",
+  "nota": null
+ },
+ {
+  "id": 378,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 379,
+  "url": "https://www.who.int/publications/i/item/9789240063600",
+  "nota": null
+ },
+ {
+  "id": 380,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 381,
+  "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-12290",
+  "nota": "BOE confirmado; Orden SND/454/2025: https://www.boe.es/eli/es/o/2025/05/09/snd454"
+ },
+ {
+  "id": 382,
+  "url": "https://www.boe.es/eli/es/l/2021/06/02/8",
+  "nota": "BOE confirmado"
+ },
+ {
+  "id": 383,
+  "url": "https://www.legislation.gov.uk/ukpga/2005/9/contents",
+  "nota": null
+ },
+ {
+  "id": 384,
+  "url": "https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 385,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 386,
+  "url": null,
+  "nota": null
+ },
+ {
+  "id": 387,
+  "url": "https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 388,
+  "url": "https://www.wada-ama.org/en/prohibited-list",
+  "nota": null
+ },
+ {
+  "id": 389,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 390,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 391,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 392,
+  "url": "https://www.iso.org/standard/68292.html",
+  "nota": "confirmada con búsqueda"
+ },
+ {
+  "id": 393,
+  "url": null,
+  "nota": "libro"
+ },
+ {
+  "id": 394,
+  "url": null,
+  "nota": "no se confirmó la URL del PDF de la BPE"
+ },
+ {
+  "id": 395,
+  "url": null,
+  "nota": "libro"
+ }
+]

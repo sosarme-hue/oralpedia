@@ -100,9 +100,9 @@ GPs and practice nurses know the person and their circumstances, and are key to 
 | Cooperation impossible and treatment needed | Referral service for sedation or general anaesthesia |
 | Ulcer, patch or lump not healed in 3 weeks | Urgent referral to oral and maxillofacial surgery |
 | Dental injury in a seizure or fall | Dentist the same day; see [broken tooth after a blow](../../urgencias/diente-roto-por-un-golpe/) |
-| Facial or neck swelling with fever, difficulty swallowing or breathing | **Hospital A&E the same day** |
+| Facial or neck swelling with fever, difficulty swallowing or breathing | **Hospital A&E immediately** |
 
-**Warning signs**: go to A&E the same day for **swelling** spreading to the eye, the neck or the floor of the mouth, a **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, bleeding that does not stop with pressure, a **knocked-out permanent tooth** (see [knocked-out tooth](../../urgencias/diente-arrancado-de-un-golpe/)) or facial trauma with a bite that no longer fits or loss of consciousness.
+**Warning signs**: go to A&E immediately for **swelling** spreading to the eye, the neck or the floor of the mouth, a **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, bleeding that does not stop with pressure, a **knocked-out permanent tooth** (see [knocked-out tooth](../../urgencias/diente-arrancado-de-un-golpe/)) or facial trauma with a bite that no longer fits or loss of consciousness.
 
 ## Prevention and home care
 
@@ -137,15 +137,15 @@ GPs and practice nurses know the person and their circumstances, and are key to 
 
 ## Sources
 
-1. World Health Organization. *Global report on health equity for persons with disabilities*. Geneva: WHO; 2022.
-2. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
+1. World Health Organization. *Global report on health equity for persons with disabilities*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240063600)
+2. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 3. Instituto Nacional de Estadística. *Encuesta de Discapacidad, Autonomía personal y situaciones de Dependencia (EDAD) 2020*. Madrid: INE; 2022.
-4. Ministerio de Sanidad. Orden SND/606/2024, de 13 de junio (cartera común de servicios de salud bucodental). *BOE*; 18 June 2024. Orden SND/454/2025, de 9 de mayo.
-5. Anders PL, Davis EL. Oral health of patients with intellectual disabilities: a systematic review. *Spec Care Dentist*. 2010;30:110-7.
-6. Morgan JP, Minihan PM, Stark PC, et al. The oral health status of 4,732 adults with intellectual and developmental disabilities. *J Am Dent Assoc*. 2012;143:838-46.
-7. Dougall A, Fiske J. Access to special care dentistry, part 1. Access. *Br Dent J*. 2008;204:605-16.
-8. Jefatura del Estado. Ley 8/2021, de 2 de junio, de apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica. *BOE*; 3 June 2021.
-9. Mental Capacity Act 2005. London: The Stationery Office; 2005.
-10. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates).
+4. Ministerio de Sanidad. Orden SND/606/2024, de 13 de junio (cartera común de servicios de salud bucodental). *BOE*; 18 June 2024. Orden SND/454/2025, de 9 de mayo. [Document](https://www.boe.es/buscar/doc.php?id=BOE-A-2024-12290)
+5. Anders PL, Davis EL. Oral health of patients with intellectual disabilities: a systematic review. *Spec Care Dentist*. 2010;30:110-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+of+patients+with+intellectual+disabilities%3A+a+systematic+review+Anders+2010)
+6. Morgan JP, Minihan PM, Stark PC, et al. The oral health status of 4,732 adults with intellectual and developmental disabilities. *J Am Dent Assoc*. 2012;143:838-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+oral+health+status+of+4%2C732+adults+with+intellectual+and+developmental+disabilities+Morgan+2012)
+7. Dougall A, Fiske J. Access to special care dentistry, part 1. Access. *Br Dent J*. 2008;204:605-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Access+to+special+care+dentistry%2C+part+1.+Access+Dougall+2008)
+8. Jefatura del Estado. Ley 8/2021, de 2 de junio, de apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica. *BOE*; 3 June 2021. [Document](https://www.boe.es/eli/es/l/2021/06/02/8)
+9. Mental Capacity Act 2005. London: The Stationery Office; 2005. [Document](https://www.legislation.gov.uk/ukpga/2005/9/contents)
+10. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
 
 *Sources reviewed in December 2026.*

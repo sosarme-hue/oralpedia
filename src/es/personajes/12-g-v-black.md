@@ -68,6 +68,6 @@ En el Lincoln Park de Chicago se levanta un monumento a G. V. Black, inaugurado 
 
 1. Black GV. *A Work on Operative Dentistry*. 2 vols. Chicago: Medico-Dental Publishing Co.; 1908.
 2. Black GV. *Descriptive Anatomy of the Human Teeth*. 1890.
-3. McKay FS, Black GV. An investigation of mottled teeth. *Dental Cosmos*. 1916;58.
-4. Frencken JE, Peters MC, Manton DJ, et al. Minimal intervention dentistry for managing dental caries: a review. *Int Dent J*. 2012;62(5):223-243.
+3. McKay FS, Black GV. An investigation of mottled teeth. *Dental Cosmos*. 1916;58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+investigation+of+mottled+teeth+McKay+1916)
+4. Frencken JE, Peters MC, Manton DJ, et al. Minimal intervention dentistry for managing dental caries: a review. *Int Dent J*. 2012;62(5):223-243. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimal+intervention+dentistry+for+managing+dental+caries%3A+a+review+Frencken+2012)
 5. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.

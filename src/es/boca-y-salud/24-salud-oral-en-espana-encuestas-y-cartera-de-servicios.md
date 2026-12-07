@@ -95,7 +95,7 @@ Las comparaciones internacionales deben hacerse con cautela, porque cambian los 
 
 ## Papel de la atención primaria
 
-El **médico, el pediatra y la enfermera de familia** son a menudo el primer contacto: en las revisiones del niño sano, el control del embarazo, las consultas de crónicos o las visitas a domicilio pueden mirar la boca, aconsejar y **derivar a la unidad de salud bucodental**. Derivan con prioridad las lesiones que no curan en 3 semanas (sospecha de cáncer oral), y envían a **urgencias el mismo día** las hinchazones que se extienden al ojo, al cuello o al suelo de la boca, la dificultad para tragar, respirar o abrir la boca, la fiebre alta con mal estado general, las hemorragias que no ceden con presión y los dientes permanentes avulsionados. El **higienista dental** desarrolla los programas escolares y comunitarios, y la **enfermería** se ocupa del cuidado de la boca en personas dependientes y residencias.
+El **médico, el pediatra y la enfermera de familia** son a menudo el primer contacto: en las revisiones del niño sano, el control del embarazo, las consultas de crónicos o las visitas a domicilio pueden mirar la boca, aconsejar y **derivar a la unidad de salud bucodental**. Derivan con prioridad las lesiones que no curan en 3 semanas (sospecha de cáncer oral), y envían a **urgencias de inmediato** las hinchazones que se extienden al ojo, al cuello o al suelo de la boca, la dificultad para tragar, respirar o abrir la boca, la fiebre alta con mal estado general, las hemorragias que no ceden con presión y los dientes permanentes avulsionados. El **higienista dental** desarrolla los programas escolares y comunitarios, y la **enfermería** se ocupa del cuidado de la boca en personas dependientes y residencias.
 
 ## Mitos y realidades
 
@@ -105,14 +105,14 @@ El **médico, el pediatra y la enfermera de familia** son a menudo el primer con
 
 ## Fuentes
 
-1. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+1. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 2. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE núm. 147, de 18 de junio de 2024](https://www.boe.es/boe/dias/2024/06/18/pdfs/BOE-A-2024-12290.pdf).
 3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE núm. 115, de 13 de mayo de 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
-4. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE núm. 222; 2006.
-5. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022.
-6. World Health Organization. *Oral health surveys: basic methods*. 5.ª ed. Ginebra: OMS; 2013.
+4. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE núm. 222; 2006. [Documento](https://www.boe.es/eli/es/rd/2006/09/15/1030)
+5. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
+6. World Health Organization. *Oral health surveys: basic methods*. 5.ª ed. Ginebra: OMS; 2013. [Documento](https://www.who.int/publications/i/item/9789241548649)
 7. Instituto Nacional de Estadística. Encuesta Europea de Salud en España 2020. Madrid: INE; 2021.
-8. World Health Organization. *Global oral health status report*. Ginebra: OMS; 2022.
+8. World Health Organization. *Global oral health status report*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 9. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024). 2025.
 10. Consejo General de Dentistas de España. [Observatorio de la salud oral](https://consejodentistas.es/).
 

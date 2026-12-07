@@ -89,7 +89,7 @@ Las **alergias** a los materiales son raras (más a algunos metales como el níq
 - **Cuidado diario:** cepillado con dentífrico fluorado y **limpieza interdental** en el margen de la corona, donde se acumula la placa ([limpieza interdental](../../higiene-bucodental/limpieza-interdental-hilo-cepillos-y-otros/)). La corona no tiene caries, pero el diente que hay debajo sí.
 - **Revisiones** periódicas con el dentista y el **higienista dental**.
 
-**Importante:** el dolor intenso, la hinchazón de la encía o de la cara o la fiebre tras colocar una corona no son normales: consulta pronto con tu dentista. Si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, o cuesta tragar o respirar, acude a **urgencias** el mismo día ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
+**Importante:** el dolor intenso, la hinchazón de la encía o de la cara o la fiebre tras colocar una corona no son normales: consulta pronto con tu dentista. Si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, o cuesta tragar o respirar, acude a **urgencias** de inmediato ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ## Errores frecuentes
 
@@ -115,13 +115,13 @@ Las coronas **no están incluidas** en la [cartera común de salud bucodental](.
 
 ## Fuentes
 
-1. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31:603-23.
-2. Pjetursson BE, Brägger U, Lang NP, Zwahlen M. Comparison of survival and complication rates of tooth-supported fixed dental prostheses (FDPs) and implant-supported FDPs and single crowns (SCs). *Clin Oral Implants Res*. 2007;18 Suppl 3:97-113.
-3. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81.
-4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for posterior teeth. *Int J Periodontics Restorative Dent*. 2002;22:241-9.
-5. Innes NP, Evans DJ, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18.
-6. Innes NP, Ricketts D, Chong LY, Keightley AJ, Lamont T, Santamaria RM. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512.
+1. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31:603-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+I%3A+Single+crowns+%28SCs%29+Sailer+2015)
+2. Pjetursson BE, Brägger U, Lang NP, Zwahlen M. Comparison of survival and complication rates of tooth-supported fixed dental prostheses (FDPs) and implant-supported FDPs and single crowns (SCs). *Clin Oral Implants Res*. 2007;18 Suppl 3:97-113. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Comparison+of+survival+and+complication+rates+of+tooth-supported+fixed+dental+prostheses+%28FDPs%29+and+implant-supported+FDPs+and+single+crowns+%28SCs%29+Pjetursson+2007)
+3. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+the+restoration+of+root+filled+teeth+Mannocci+2021)
+4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for posterior teeth. *Int J Periodontics Restorative Dent*. 2002;22:241-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+structure+removal+associated+with+various+preparation+designs+for+posterior+teeth+Edelhoff+2002)
+5. Innes NP, Evans DJ, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Hall+Technique%3B+a+randomized+controlled+clinical+trial+of+a+novel+method+of+managing+carious+primary+molars+in+general+dental+practice+Innes+2007)
+6. Innes NP, Ricketts D, Chong LY, Keightley AJ, Lamont T, Santamaria RM. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Preformed+crowns+for+decayed+primary+molar+teeth+Innes+2015)
 7. Shillingburg HT, et al. *Fundamentals of Fixed Prosthodontics*. 4.ª ed. Quintessence; 2012.
-8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Fuentes revisadas en diciembre de 2026.*

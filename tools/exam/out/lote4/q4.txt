@@ -601,18 +601,18 @@ q: According to NICE technology appraisal TA1, when is extraction of an impacted
 x: NICE found no evidence to support prophylactic removal of disease-free wisdom teeth; it recommends removal when there is disease, such as unrestorable caries, cysts or after a second episode of pericoronitis (or a severe first one).
 
 @guias-historia|est|guias/guias-nice-en-salud-oral/|no se recomienda de forma rutinaria
-Q: ¿Qué establece la guía NICE CG64 sobre la profilaxis antibiótica de la endocarditis antes de procedimientos dentales?
-= No se recomienda de forma rutinaria, ni siquiera en personas de riesgo
+Q: ¿Qué establece hoy la guía NICE CG64 sobre la profilaxis antibiótica de la endocarditis antes de procedimientos dentales?
+= No se recomienda de forma rutinaria, pero remite al SDCEP, que aconseja ofrecerla en alto riesgo antes de extracciones y cirugía oral
 - Es obligatoria en todos los pacientes con soplo cardiaco
 - Debe sustituirse por un colutorio de clorhexidina previo
-- Coincide exactamente con las recomendaciones de la AHA y la ESC
-X: NICE CG64 es la guía más restrictiva: no recomienda la profilaxis de forma rutinaria ni el colutorio de clorhexidina con ese fin; desde 2016 deja margen para decisiones individuales en alto riesgo. La AHA y la ESC sí la recomiendan en pacientes de alto riesgo.
-q: What does NICE CG64 state about antibiotic prophylaxis against endocarditis before dental procedures?
-= It is not recommended routinely, even in people at risk
+- Está desaconsejada en todos los pacientes, incluidos los de alto riesgo
+X: NICE CG64 no recomienda la profilaxis de forma rutinaria ni el colutorio de clorhexidina con ese fin, pero en 2024 aclaró su recomendación remitiendo al SDCEP. La 2.ª edición del SDCEP (2026) aconseja ofrecerla a todas las personas de alto riesgo antes de extracciones y cirugía oral, en línea con la AHA y la ESC.
+q: What does NICE CG64 currently state about antibiotic prophylaxis against endocarditis before dental procedures?
+= It is not recommended routinely, but NICE points to SDCEP, which advises offering it to high-risk people before extractions and oral surgery
 - It is compulsory for all patients with a heart murmur
 - It should be replaced by a preoperative chlorhexidine mouthwash
-- It matches the AHA and ESC recommendations exactly
-x: NICE CG64 is the most restrictive guideline: it does not recommend routine prophylaxis nor chlorhexidine mouthwash for this purpose; since 2016 it allows individual decisions in high-risk cases. The AHA and ESC do recommend it in high-risk patients.
+- It is advised against in all patients, including those at high risk
+x: NICE CG64 does not recommend routine prophylaxis nor chlorhexidine mouthwash for this purpose, but in 2024 it clarified its recommendation by pointing to SDCEP. The second edition of the SDCEP advice (2026) recommends offering it to everyone at high risk before extractions and oral surgery, in line with the AHA and ESC.
 
 @guias-historia|est|novedades/odontologia-sostenible/|Casi dos tercios
 Q: Según el estudio de Public Health England sobre la huella de carbono de la atención dental del NHS, ¿qué fuente aportaba más emisiones?

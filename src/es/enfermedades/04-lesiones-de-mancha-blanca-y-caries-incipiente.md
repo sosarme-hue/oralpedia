@@ -120,7 +120,7 @@ El pediatra, la enfermera y el médico de familia pueden detectar manchas blanca
 | Manchas blancas en un niño pequeño o en un adolescente con brackets | Dentista u ortodoncista, **normal** (preferente si se extienden rápido) |
 | Manchas con agujeros, cambio a marrón o sensibilidad | Dentista, **preferente** |
 | Manchas simétricas desde la erupción o defectos en molares e incisivos | Dentista u odontopediatra, **normal**, para diagnóstico diferencial |
-| Dolor intenso, hinchazón facial, fiebre, dificultad para tragar o abrir la boca | **Urgencias** el mismo día |
+| Dolor intenso, hinchazón facial, fiebre, dificultad para tragar o abrir la boca | **Urgencias** de inmediato |
 
 **La higienista dental** tiene un papel central: enseña la técnica de cepillado con aparatos, aplica barniz, controla la placa con reveladores y fotografía la evolución. **Enfermería** refuerza estos mensajes en la consulta del niño sano y en la adolescencia. Ver [higiene oral durante la ortodoncia](../../higiene-bucodental/higiene-oral-durante-la-ortodoncia/).
 
@@ -138,7 +138,7 @@ Con buen control, la mayoría de las lesiones iniciales **no progresan**: se det
 
 ## Señales de alarma
 
-**Importante**: una mancha blanca no es una urgencia. Consulta **pronto** si se vuelve marrón, aparece un agujero o hay sensibilidad. **Acude a urgencias** el mismo día si hay dolor intenso con **hinchazón de la cara** que se extiende al ojo o al cuello, **fiebre alta** o **dificultad para tragar, respirar o abrir la boca**; llama al **112** si cuesta respirar.
+**Importante**: una mancha blanca no es una urgencia. Consulta **pronto** si se vuelve marrón, aparece un agujero o hay sensibilidad. **Acude a urgencias** de inmediato si hay dolor intenso con **hinchazón de la cara** que se extiende al ojo o al cuello, **fiebre alta** o **dificultad para tragar, respirar o abrir la boca**; llama al **112** si cuesta respirar.
 
 ## Mitos y realidades
 
@@ -158,17 +158,17 @@ Con buen control, la mayoría de las lesiones iniciales **no progresan**: se det
 
 ## Fuentes
 
-1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14.
-2. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS): methods for staging of the caries process and enabling dentists to manage caries. *Community Dent Oral Epidemiol*. 2013;41:e41-52.
+1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+dental+caries+and+dental+caries+management%3A+consensus+report+of+a+workshop+organized+by+ORCA+and+Cariology+Research+Group+of+IADR+Machiulskiene+2020)
+2. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS): methods for staging of the caries process and enabling dentists to manage caries. *Community Dent Oral Epidemiol*. 2013;41:e41-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Caries+Detection+and+Assessment+System+%28ICDAS%29+and+its+International+Caries+Classification+and+Management+System+%28ICCMS%29%3A+methods+for+staging+of+the+caries+process+and+enabling+dentists+to+manage+caries+Pitts+2013)
 3. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5 year old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024).
-4. Sundararaj D, Venkatachalapathy S, Tandon A, Pereira A. Critical evaluation of incidence and prevalence of white spot lesions during fixed orthodontic appliance treatment: a meta-analysis. *J Int Soc Prev Community Dent*. 2015;5:433-9.
-5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-6. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-8. Benson PE, Parkin N, Dyer F, et al. Fluorides for preventing early tooth decay (demineralised lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;11:CD003809.
-9. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431.
-10. Höchli D, Hersberger-Zurfluh M, Papageorgiou SN, Eliades T. Interventions for orthodontically induced white spot lesions: a systematic review and meta-analysis. *Eur J Orthod*. 2017;39:122-33.
-11. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
+4. Sundararaj D, Venkatachalapathy S, Tandon A, Pereira A. Critical evaluation of incidence and prevalence of white spot lesions during fixed orthodontic appliance treatment: a meta-analysis. *J Int Soc Prev Community Dent*. 2015;5:433-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Critical+evaluation+of+incidence+and+prevalence+of+white+spot+lesions+during+fixed+orthodontic+appliance+treatment%3A+a+meta-analysis+Sundararaj+2015)
+5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+6. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+8. Benson PE, Parkin N, Dyer F, et al. Fluorides for preventing early tooth decay (demineralised lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;11:CD003809. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluorides+for+preventing+early+tooth+decay+%28demineralised+lesions%29+during+fixed+brace+treatment+Benson+2019)
+9. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Micro-invasive+interventions+for+managing+proximal+dental+decay+in+primary+and+permanent+teeth+Dorri+2015)
+10. Höchli D, Hersberger-Zurfluh M, Papageorgiou SN, Eliades T. Interventions for orthodontically induced white spot lesions: a systematic review and meta-analysis. *Eur J Orthod*. 2017;39:122-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+orthodontically+induced+white+spot+lesions%3A+a+systematic+review+and+meta-analysis+H%C3%B6chli+2017)
+11. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
 12. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

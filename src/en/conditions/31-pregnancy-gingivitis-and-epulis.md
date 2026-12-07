@@ -149,7 +149,7 @@ The **midwife**, GP, practice nurse and obstetrician see pregnant women many tim
 | Epulis that bleeds or makes eating difficult | Dentist, **soon** |
 | Loose teeth, pockets, pus | Dentist, **soon** (periodontitis) |
 | Severe toothache | Dentist, **urgent** (pregnancy does not rule out treatment) |
-| Spreading facial swelling, fever, difficulty swallowing or breathing | **A&E** the same day |
+| Spreading facial swelling, fever, difficulty swallowing or breathing | **A&E** immediately |
 
 **The dental hygienist** teaches adapted hygiene, carries out cleaning and reinforces prevention for the baby (diet, fluoride). **Nurses and midwives** build oral health into antenatal education.
 
@@ -168,7 +168,7 @@ Pregnancy gingivitis **improves after the birth** if plaque is controlled; if it
 
 ## Warning signs
 
-**Warning signs**: seek advice soon if the lump grows a lot or ulcerates, if teeth become loose, or if there is pus or severe pain. **Act immediately** and go to A&E the same day if there is **facial swelling** spreading to the eye, neck or floor of the mouth, **high fever**, **difficulty swallowing or breathing**, or **gum bleeding** that does not stop after 15-20 minutes of pressure with gauze. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
+**Warning signs**: seek advice soon if the lump grows a lot or ulcerates, if teeth become loose, or if there is pus or severe pain. **Act immediately** and go to A&E if there is **facial swelling** spreading to the eye, neck or floor of the mouth, **high fever**, **difficulty swallowing or breathing**, or **gum bleeding** that does not stop after 15-20 minutes of pressure with gauze. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
 
 ## Myths and facts
 
@@ -188,14 +188,14 @@ Pregnancy gingivitis **improves after the birth** if plaque is controlled; if it
 
 ## Sources
 
-1. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-51.
-2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77.
-3. Michalowicz BS, Hodges JS, DiAngelis AJ, et al. Treatment of periodontal disease and the risk of preterm birth. *N Engl J Med*. 2006;355:1885-94.
-4. Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
-5. Sanz M, Kornman K; Working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report of the Joint EFP/AAP Workshop on Periodontitis and Systemic Diseases. *J Clin Periodontol*. 2013;40 Suppl 14:S164-9.
-6. American College of Obstetricians and Gynecologists. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. *Obstet Gynecol*. 2013;122:417-22.
-7. Jafarzadeh H, Sanatkhani M, Mohtasham N. Oral pyogenic granuloma: a review. *J Oral Sci*. 2006;48:167-75.
-8. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+1. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+in+pregnancy.+I.+Prevalence+and+severity+L%C3%B6e+1963)
+2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+3. Michalowicz BS, Hodges JS, DiAngelis AJ, et al. Treatment of periodontal disease and the risk of preterm birth. *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+Michalowicz+2006)
+4. Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
+5. Sanz M, Kornman K; Working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report of the Joint EFP/AAP Workshop on Periodontitis and Systemic Diseases. *J Clin Periodontol*. 2013;40 Suppl 14:S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+of+the+Joint+EFP%2FAAP+Workshop+on+Periodontitis+and+Systemic+Diseases+Sanz+2013)
+6. American College of Obstetricians and Gynecologists. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. *Obstet Gynecol*. 2013;122:417-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+care+during+pregnancy+and+through+the+lifespan.+Committee+Opinion+No.+569+American+2013)
+7. Jafarzadeh H, Sanatkhani M, Mohtasham N. Oral pyogenic granuloma: a review. *J Oral Sci*. 2006;48:167-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+pyogenic+granuloma%3A+a+review+Jafarzadeh+2006)
+8. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 9. NHS. [Pregnancy and dental care](https://www.nhs.uk/).
 10. European Federation of Periodontology. [Oral health and pregnancy: information for patients](https://www.efp.org/).
 11. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.

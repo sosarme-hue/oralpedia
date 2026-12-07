@@ -95,7 +95,7 @@ Some monomers (such as Bis-GMA) are derived from **bisphenol A (BPA)** and may r
 - Keep up [home care](../../higiene-bucodental/cepillado-dental-tecnica-y-frecuencia/) with **fluoride toothpaste** and clean between your teeth.
 - Attend check-ups at the interval set by your caries risk.
 
-**See your dentist soon** if the pain is spontaneous, wakes you at night or gets worse, if swelling appears or if the filling breaks or falls out. **Go to A&E the same day** if swelling spreads to the face, eye or neck, if you have difficulty swallowing, breathing or opening your mouth, or if you have a high fever and feel generally unwell (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)).
+**See your dentist soon** if the pain is spontaneous, wakes you at night or gets worse, if swelling appears or if the filling breaks or falls out. **Go to A&E immediately** if swelling spreads to the face, eye or neck, if you have difficulty swallowing, breathing or opening your mouth, or if you have a high fever and feel generally unwell (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ## Common mistakes
 
@@ -123,15 +123,15 @@ In the **United Kingdom**, the NHS covers fillings (Band 2, with a patient charg
 
 ## Sources
 
-1. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJM. Longevity of posterior composite restorations: not only a matter of materials. *Dental Materials*. 2012;28:87-101.
-2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93(10):943-9.
+1. Demarco FF, Corrêa MB, Cenci MS, Moraes RR, Opdam NJM. Longevity of posterior composite restorations: not only a matter of materials. *Dental Materials*. 2012;28:87-101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+not+only+a+matter+of+materials+Demarco+2012)
+2. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *Journal of Dental Research*. 2014;93(10):943-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+a+systematic+review+and+meta-analysis+Opdam+2014)
 3. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021;8(8):CD005620 (update of Rasines Alcaraz MG et al., 2014). [Cochrane Library](https://doi.org/10.1002/14651858.CD005620.pub3).
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. European Commission, 2015.
-5. European Food Safety Authority (EFSA). Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. *EFSA Journal*. 2023.
-6. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67.
-7. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/). 2016.
-8. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products.
-9. Ministerio de Sanidad (Spain). Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+5. European Food Safety Authority (EFSA). Re-evaluation of the risks to public health related to the presence of bisphenol A (BPA) in foodstuffs. *EFSA Journal*. 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Re-evaluation+of+the+risks+to+public+health+related+to+the+presence+of+bisphenol+A+%28BPA%29+in+foodstuffs+European+2023)
+6. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+7. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries). 2016.
+8. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
+9. Ministerio de Sanidad (Spain). Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Document](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th edition, 2021 (with updates).
 
 *Sources reviewed in December 2026.*

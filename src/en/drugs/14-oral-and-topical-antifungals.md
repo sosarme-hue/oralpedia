@@ -124,7 +124,7 @@ Most oral thrush is diagnosed and treated in **primary care** or at the dental p
 | Ill-fitting denture, recurrent denture stomatitis | **Dentist** (routine) |
 | White patch that does not wipe off, lesion not healing in 3 weeks | **Dentist or oral and maxillofacial surgery** (prompt referral, for biopsy) |
 | Recurrent thrush with no cause, suspected immunosuppression | **GP** for investigation |
-| Pain or difficulty swallowing, fever, immunosuppressed person who is unwell | **Same-day medical assessment** |
+| Pain or difficulty swallowing, fever, immunosuppressed person who is unwell | **Emergency care immediately** |
 | No response to two properly completed courses | Culture and specialist assessment |
 
 In care homes and for dependent people, **nurses** and carers play a key role in daily mouth and denture hygiene, and the **dental hygienist** in education and maintenance.
@@ -148,14 +148,14 @@ In Spain, **nystatin oral suspension**, **miconazole oral gel** and **fluconazol
 
 ## Sources
 
-1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50.
-2. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972.
-3. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807.
+1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+for+the+management+of+candidiasis%3A+2016+update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
+2. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
+3. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+preventing+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
 4. Medicines and Healthcare products Regulatory Agency (MHRA). [Topical miconazole, including oral gel: reminder of potential for serious interactions with warfarin](https://www.gov.uk/drug-safety-update/topical-miconazole-including-oral-gel-reminder-of-potential-for-serious-interactions-with-warfarin). Drug Safety Update, 2016.
-5. European Medicines Agency. Ketoconazole-containing medicines: suspension of marketing authorisations for oral use. 2013.
-6. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-7. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-8. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9.
+5. European Medicines Agency. Ketoconazole-containing medicines: suspension of marketing authorisations for oral use. 2013. [Document](https://www.ema.europa.eu/en/medicines/human/referrals/ketoconazole-containing-medicines)
+6. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+7. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures+Felton+2011)
+8. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+candidiasis+Akpan+2002)
 9. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Candida - oral](https://cks.nice.org.uk/topics/candida-oral/).
 10. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for nystatin, miconazole and fluconazole](https://cima.aemps.es/).

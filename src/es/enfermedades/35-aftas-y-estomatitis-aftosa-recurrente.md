@@ -153,7 +153,7 @@ El **higienista dental** aconseja cepillos suaves y dentífricos sin laurilsulfa
 
 La EAR simple es benigna y tiende a **mejorar con los años**; muchas personas dejan de tenerlas en la edad adulta. Las aftas mayores pueden dejar cicatrices. Si los brotes cambian de carácter (más frecuentes, más grandes, con síntomas nuevos), conviene reevaluar.
 
-**Señales de alarma**: consulta si una úlcera **dura más de 3 semanas**, es única, dura al tacto o sangra; si aparecen aftas por primera vez después de los 40 años; si se acompañan de fiebre, diarrea, pérdida de peso, úlceras genitales, ojo rojo o lesiones de la piel. Acude a **urgencias el mismo día** si no puedes beber, hay signos de deshidratación (sobre todo en niños y mayores) o fiebre alta con mal estado general.
+**Señales de alarma**: consulta si una úlcera **dura más de 3 semanas**, es única, dura al tacto o sangra; si aparecen aftas por primera vez después de los 40 años; si se acompañan de fiebre, diarrea, pérdida de peso, úlceras genitales, ojo rojo o lesiones de la piel. Acude a **urgencias de inmediato** si no puedes beber, hay signos de deshidratación (sobre todo en niños y mayores) o fiebre alta con mal estado general.
 
 ## Mitos y realidades
 
@@ -173,14 +173,14 @@ La EAR simple es benigna y tiende a **mejorar con los años**; muchas personas d
 
 ## Fuentes
 
-1. Jurge S, Kuffer R, Scully C, Porter SR. Mucosal disease series. Number VI. Recurrent aphthous stomatitis. *Oral Dis*. 2006;12:1-21.
-2. Scully C, Porter S. Oral mucosal disease: recurrent aphthous stomatitis. *Br J Oral Maxillofac Surg*. 2008;46:198-206.
-3. Edgar NR, Saleh D, Miller RA. Recurrent aphthous stomatitis: a review. *J Clin Aesthet Dermatol*. 2017;10:26-36.
-4. Brocklehurst P, Tickle M, Glenny AM, et al. Systemic interventions for recurrent aphthous stomatitis (mouth ulcers). *Cochrane Database Syst Rev*. 2012;(9):CD005411.
-5. International Team for the Revision of the International Criteria for Behçet's Disease (ITR-ICBD). The International Criteria for Behçet's Disease (ICBD): a collaborative study of 27 countries on the sensitivity and specificity of the new criteria. *J Eur Acad Dermatol Venereol*. 2014;28:338-47.
-6. Hatemi G, Christensen R, Bang D, et al. 2018 update of the EULAR recommendations for the management of Behçet's syndrome. *Ann Rheum Dis*. 2018;77:808-18.
-7. Hatemi G, Mahr A, Ishigatsubo Y, et al. Trial of apremilast for oral ulcers in Behçet's syndrome. *N Engl J Med*. 2019;381:1918-28.
-8. Taylor J, Glenny AM, Walsh T, et al. Interventions for the management of oral ulcers in Behçet's disease. *Cochrane Database Syst Rev*. 2014;(9):CD011018.
+1. Jurge S, Kuffer R, Scully C, Porter SR. Mucosal disease series. Number VI. Recurrent aphthous stomatitis. *Oral Dis*. 2006;12:1-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mucosal+disease+series.+Number+VI.+Recurrent+aphthous+stomatitis+Jurge+2006)
+2. Scully C, Porter S. Oral mucosal disease: recurrent aphthous stomatitis. *Br J Oral Maxillofac Surg*. 2008;46:198-206. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+mucosal+disease%3A+recurrent+aphthous+stomatitis+Scully+2008)
+3. Edgar NR, Saleh D, Miller RA. Recurrent aphthous stomatitis: a review. *J Clin Aesthet Dermatol*. 2017;10:26-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recurrent+aphthous+stomatitis%3A+a+review+Edgar+2017)
+4. Brocklehurst P, Tickle M, Glenny AM, et al. Systemic interventions for recurrent aphthous stomatitis (mouth ulcers). *Cochrane Database Syst Rev*. 2012;(9):CD005411. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+interventions+for+recurrent+aphthous+stomatitis+%28mouth+ulcers%29+Brocklehurst+2012)
+5. International Team for the Revision of the International Criteria for Behçet's Disease (ITR-ICBD). The International Criteria for Behçet's Disease (ICBD): a collaborative study of 27 countries on the sensitivity and specificity of the new criteria. *J Eur Acad Dermatol Venereol*. 2014;28:338-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Criteria+for+Beh%C3%A7et%27s+Disease+%28ICBD%29%3A+a+collaborative+study+of+27+countries+on+the+sensitivity+and+specificity+of+the+new+criteria+International+2014)
+6. Hatemi G, Christensen R, Bang D, et al. 2018 update of the EULAR recommendations for the management of Behçet's syndrome. *Ann Rheum Dis*. 2018;77:808-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2018+update+of+the+EULAR+recommendations+for+the+management+of+Beh%C3%A7et%27s+syndrome+Hatemi+2018)
+7. Hatemi G, Mahr A, Ishigatsubo Y, et al. Trial of apremilast for oral ulcers in Behçet's syndrome. *N Engl J Med*. 2019;381:1918-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trial+of+apremilast+for+oral+ulcers+in+Beh%C3%A7et%27s+syndrome+Hatemi+2019)
+8. Taylor J, Glenny AM, Walsh T, et al. Interventions for the management of oral ulcers in Behçet's disease. *Cochrane Database Syst Rev*. 2014;(9):CD011018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+oral+ulcers+in+Beh%C3%A7et%27s+disease+Taylor+2014)
 9. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Aphthous ulcer](https://cks.nice.org.uk/topics/aphthous-ulcer/).
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 4.ª ed. St. Louis: Elsevier; 2016.
 11. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Wiley Blackwell; 2021.

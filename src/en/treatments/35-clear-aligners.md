@@ -146,11 +146,11 @@ In Spain, aligner orthodontics is not generally included in the common portfolio
 
 ## Sources
 
-1. Rossini G, Parrini S, Castroflorio T, Deregibus A, Debernardi CL. Efficacy of clear aligners in controlling orthodontic tooth movement: a systematic review. *Angle Orthod*. 2015;85(5):881-9.
-2. Haouili N, Kravitz ND, Vaid NR, Ferguson DJ, Makki L. Has Invisalign improved? A prospective follow-up study on the efficacy of tooth movement with Invisalign. *Am J Orthod Dentofacial Orthop*. 2020;158(3):420-5.
-3. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42(3):331-43.
-4. Jiang Q, Li J, Mei L, et al. Periodontal health during orthodontic treatment with clear aligners and fixed appliances: a meta-analysis. *J Am Dent Assoc*. 2018;149(8):712-20.
-5. Robertson L, Kaur H, Fagundes NCF, Romanyk D, Major P, Flores Mir C. Effectiveness of clear aligner therapy for orthodontic treatment: a systematic review. *Orthod Craniofac Res*. 2020;23(2):133-42.
+1. Rossini G, Parrini S, Castroflorio T, Deregibus A, Debernardi CL. Efficacy of clear aligners in controlling orthodontic tooth movement: a systematic review. *Angle Orthod*. 2015;85(5):881-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+clear+aligners+in+controlling+orthodontic+tooth+movement%3A+a+systematic+review+Rossini+2015)
+2. Haouili N, Kravitz ND, Vaid NR, Ferguson DJ, Makki L. Has Invisalign improved? A prospective follow-up study on the efficacy of tooth movement with Invisalign. *Am J Orthod Dentofacial Orthop*. 2020;158(3):420-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Has+Invisalign+improved%3F+A+prospective+follow-up+study+on+the+efficacy+of+tooth+movement+with+Invisalign+Haouili+2020)
+3. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42(3):331-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+outcome+with+orthodontic+aligners+and+fixed+appliances%3A+a+systematic+review+with+meta-analyses+Papageorgiou+2020)
+4. Jiang Q, Li J, Mei L, et al. Periodontal health during orthodontic treatment with clear aligners and fixed appliances: a meta-analysis. *J Am Dent Assoc*. 2018;149(8):712-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+during+orthodontic+treatment+with+clear+aligners+and+fixed+appliances%3A+a+meta-analysis+Jiang+2018)
+5. Robertson L, Kaur H, Fagundes NCF, Romanyk D, Major P, Flores Mir C. Effectiveness of clear aligner therapy for orthodontic treatment: a systematic review. *Orthod Craniofac Res*. 2020;23(2):133-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+clear+aligner+therapy+for+orthodontic+treatment%3A+a+systematic+review+Robertson+2020)
 6. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 7. British Orthodontic Society. [Patient information](https://www.bos.org.uk/).
 8. Sociedad Española de Ortodoncia (SEDO). [Patient information](https://www.sedo.es/).

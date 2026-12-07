@@ -111,7 +111,7 @@ El médico de familia y el pediatra ven a menudo hinchazones de las parótidas, 
 
 | Situación | Dónde derivar |
 |---|---|
-| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca, con fiebre, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias el mismo día** (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)) |
+| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca, con fiebre, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias de inmediato** (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)) |
 | Bulto en la parótida o submandibular, o ganglio del cuello sin causa que persiste más de 3 semanas | Vía rápida de **sospecha de cáncer** (cirugía oral y maxilofacial u otorrinolaringología), con ecografía y punción |
 | Bulto con parálisis facial, dolor, crecimiento rápido, dureza o fijación a planos profundos | **Derivación urgente** por sospecha de malignidad |
 | Cólico salival repetido | Cirugía oral y maxilofacial u otorrinolaringología, con ecografía |
@@ -138,10 +138,10 @@ En el Reino Unido, la guía **NICE NG12** recomienda considerar la vía de sospe
 
 ## Fuentes
 
-1. Bialek EJ, Jakubowski W, Zajkowski P, Szopinski KT, Osmolski A. US of the major salivary glands: anatomy and spatial relationships, pathologic conditions, and pitfalls. *Radiographics*. 2006;26(3):745-763.
-2. Jousse-Joulin S, D'Agostino MA, Nicolas C, et al. Video clip assessment of a salivary gland ultrasound scoring system in Sjögren's syndrome using consensual definitions: an OMERACT ultrasound working group reliability exercise. *Ann Rheum Dis*. 2019;78(7):967-973.
-3. Shiboski CH, Shiboski SC, Seror R, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Arthritis Rheumatol*. 2017;69(1):35-45.
-4. Schmidt RL, Hall BJ, Wilson AR, Layfield LJ. A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions. *Am J Clin Pathol*. 2011;136(1):45-59.
+1. Bialek EJ, Jakubowski W, Zajkowski P, Szopinski KT, Osmolski A. US of the major salivary glands: anatomy and spatial relationships, pathologic conditions, and pitfalls. *Radiographics*. 2006;26(3):745-763. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=US+of+the+major+salivary+glands%3A+anatomy+and+spatial+relationships%2C+pathologic+conditions%2C+and+pitfalls+Bialek+2006)
+2. Jousse-Joulin S, D'Agostino MA, Nicolas C, et al. Video clip assessment of a salivary gland ultrasound scoring system in Sjögren's syndrome using consensual definitions: an OMERACT ultrasound working group reliability exercise. *Ann Rheum Dis*. 2019;78(7):967-973. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Video+clip+assessment+of+a+salivary+gland+ultrasound+scoring+system+in+Sj%C3%B6gren%27s+syndrome+using+consensual+definitions%3A+an+OMERACT+ultrasound+working+group+reliability+exercise+Jousse-Joulin+2019)
+3. Shiboski CH, Shiboski SC, Seror R, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Arthritis Rheumatol*. 2017;69(1):35-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
+4. Schmidt RL, Hall BJ, Wilson AR, Layfield LJ. A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions. *Am J Clin Pathol*. 2011;136(1):45-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+the+diagnostic+accuracy+of+fine-needle+aspiration+cytology+for+parotid+gland+lesions+Schmidt+2011)
 5. Faquin WC, Rossi ED, et al. (eds.). *The Milan System for Reporting Salivary Gland Cytopathology*. 2.ª ed. Cham: Springer; 2023.
 6. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
 7. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, actualizada.

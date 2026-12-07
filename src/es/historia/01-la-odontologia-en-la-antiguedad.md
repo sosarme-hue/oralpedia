@@ -95,15 +95,15 @@ Para el profesional de atención primaria, la lección es sencilla: **ningún re
 
 ## Fuentes
 
-1. Coppa A, Bondioli L, Cucina A, Frayer DW, Jarrige C, Jarrige JF, et al. Early Neolithic tradition of dentistry. *Nature*. 2006;440:755-756.
-2. Oxilia G, Peresani M, Romandini M, Matteucci C, Spiteri CD, Henry AG, et al. Earliest evidence of dental caries manipulation in the Late Upper Palaeolithic. *Scientific Reports*. 2015;5:12150.
-3. Oxilia G, Fiorillo F, Boschin F, Boaretto E, Apicella SA, Matteucci C, et al. The dawn of dentistry in the late upper Paleolithic: an early case of pathological intervention at Riparo Fredian. *American Journal of Physical Anthropology*. 2017;163(3):446-461.
-4. Bernardini F, Tuniz C, Coppa A, Mancini L, Dreossi D, Eichert D, et al. Beeswax as dental filling on a Neolithic human tooth. *PLoS One*. 2012;7(9):e44904.
-5. Adler CJ, Dobney K, Weyrich LS, Kaidonis J, Walker AW, Haak W, et al. Sequencing ancient calcified dental plaque shows changes in oral microbiota with dietary shifts of the Neolithic and Industrial revolutions. *Nature Genetics*. 2013;45(4):450-455.
+1. Coppa A, Bondioli L, Cucina A, Frayer DW, Jarrige C, Jarrige JF, et al. Early Neolithic tradition of dentistry. *Nature*. 2006;440:755-756. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+Neolithic+tradition+of+dentistry+Coppa+2006)
+2. Oxilia G, Peresani M, Romandini M, Matteucci C, Spiteri CD, Henry AG, et al. Earliest evidence of dental caries manipulation in the Late Upper Palaeolithic. *Scientific Reports*. 2015;5:12150. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Earliest+evidence+of+dental+caries+manipulation+in+the+Late+Upper+Palaeolithic+Oxilia+2015)
+3. Oxilia G, Fiorillo F, Boschin F, Boaretto E, Apicella SA, Matteucci C, et al. The dawn of dentistry in the late upper Paleolithic: an early case of pathological intervention at Riparo Fredian. *American Journal of Physical Anthropology*. 2017;163(3):446-461. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+dawn+of+dentistry+in+the+late+upper+Paleolithic%3A+an+early+case+of+pathological+intervention+at+Riparo+Fredian+Oxilia+2017)
+4. Bernardini F, Tuniz C, Coppa A, Mancini L, Dreossi D, Eichert D, et al. Beeswax as dental filling on a Neolithic human tooth. *PLoS One*. 2012;7(9):e44904. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Beeswax+as+dental+filling+on+a+Neolithic+human+tooth+Bernardini+2012)
+5. Adler CJ, Dobney K, Weyrich LS, Kaidonis J, Walker AW, Haak W, et al. Sequencing ancient calcified dental plaque shows changes in oral microbiota with dietary shifts of the Neolithic and Industrial revolutions. *Nature Genetics*. 2013;45(4):450-455. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sequencing+ancient+calcified+dental+plaque+shows+changes+in+oral+microbiota+with+dietary+shifts+of+the+Neolithic+and+Industrial+revolutions+Adler+2013)
 6. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 7. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
-8. Becker MJ. Etruscan gold dental appliances: origins and functions as indicated by an example from Orvieto, Italy, in the Danish National Museum. *Dental Anthropology*. 1994;8(3):2-8.
-9. Forshaw RJ. The practice of dentistry in ancient Egypt. *British Dental Journal*. 2009;206(9):481-486.
+8. Becker MJ. Etruscan gold dental appliances: origins and functions as indicated by an example from Orvieto, Italy, in the Danish National Museum. *Dental Anthropology*. 1994;8(3):2-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Etruscan+gold+dental+appliances%3A+origins+and+functions+as+indicated+by+an+example+from+Orvieto%2C+Italy%2C+in+the+Danish+National+Museum+Becker+1994)
+9. Forshaw RJ. The practice of dentistry in ancient Egypt. *British Dental Journal*. 2009;206(9):481-486. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+practice+of+dentistry+in+ancient+Egypt+Forshaw+2009)
 10. Celso AC. *De Medicina* (libros VI y VII). Edición y traducción inglesa de W. G. Spencer. Loeb Classical Library; 1935-1938.
-11. Organización Mundial de la Salud. *Global Oral Health Status Report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
+11. Organización Mundial de la Salud. *Global Oral Health Status Report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 12. Sanz Serrulla J. *Historia general de la odontología española*. Madrid: Masson; 1998.

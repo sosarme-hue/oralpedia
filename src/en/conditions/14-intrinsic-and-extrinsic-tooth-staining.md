@@ -14,7 +14,7 @@ rel: sintomas/dientes-manchados-o-cambio-de-color, tratamientos/blanqueamiento-d
 - **How common it is:** A very common reason for seeing a dentist. In a UK survey, about half of adults felt their teeth were discoloured (Alkhatib and colleagues, *Journal of Dentistry*, 2004). Bacterial black stain affects a minority of children (between 2% and 18% depending on the study). There are no Spanish population figures for staining as a whole.
 - **Symptoms or how it is found:** It does not hurt. A brown, black, green, yellow, grey or white mark is visible. The dentist identifies the type from its appearance, its distribution, the history (diet, medicines, injuries) and whether it disappears with a professional clean.
 - **Treatment and follow-up:** Extrinsic stains are removed by professional cleaning and prevented by tackling the cause. Intrinsic stains may improve with whitening (external or internal), microabrasion or resin infiltration; otherwise veneers or crowns. Many need no treatment at all.
-- **When to get help:** Staining is not an emergency; go to A&E **the same day** only if it comes with swelling spreading to the face or neck, difficulty swallowing or breathing, or a high temperature.
+- **When to get help:** Staining is not an emergency; go to A&E **immediately** only if it comes with swelling spreading to the face or neck, difficulty swallowing or breathing, or a high temperature.
 
 ## What it is
 
@@ -151,7 +151,7 @@ The GP, paediatrician and practice nurse can guide and prevent:
 | A single darkened tooth, especially after a knock | Dentist, **soon** (weeks) to assess the pulp |
 | Pink patch in the crown | Dentist, **soon** (possible internal resorption) |
 | Stain with pain, a gumboil or localised swelling | Dentist, **urgently** (24-48 h) |
-| Swelling spreading to the face or neck, difficulty swallowing or breathing, high fever | **Hospital A&E** the same day |
+| Swelling spreading to the face or neck, difficulty swallowing or breathing, high fever | **Hospital A&E** immediately |
 | New unexplained dark patch on the gum or mucosa | Dentist or GP; if it does not heal or grows, oral and maxillofacial surgery |
 
 **The dental hygienist or therapist** removes extrinsic stains, teaches oral hygiene and advises on diet and tobacco; **nurses** reinforce advice at child health reviews (iron supplements, fluoride by age) and for people using chlorhexidine on prescription.
@@ -174,7 +174,7 @@ Extrinsic stains have an excellent outlook, but they **come back** if the cause 
 
 **Warning signs**: see a dentist if **a single tooth changes colour** (grey, brown or pink), especially after an injury, if the stain comes with **pain, sensitivity or a gumboil**, or if a **dark patch appears on the gum or lining of the mouth** that you cannot explain.
 
-**Act immediately**: go to A&E **the same day** if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
+**Act immediately**: go to A&E if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -195,17 +195,17 @@ Extrinsic stains have an excellent outlook, but they **come back** if the cause 
 
 ## Sources
 
-1. Watts A, Addy M. Tooth discolouration and staining: a review of the literature. *Br Dent J*. 2001;190:309-16.
-2. Nathoo SA. The chemistry and mechanisms of extrinsic and intrinsic discoloration. *J Am Dent Assoc*. 1997;128 Suppl:6S-10S.
-3. Sulieman M. An overview of tooth discoloration: extrinsic, intrinsic and internalized stains. *Dent Update*. 2005;32:463-71.
-4. Hattab FN, Qudeimat MA, al-Rimawi HS. Dental discoloration: an overview. *J Esthet Dent*. 1999;11:291-310.
-5. Alkhatib MN, Holt R, Bedi R. Prevalence of self-assessed tooth discolouration in the United Kingdom. *J Dent*. 2004;32:561-6.
-6. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676.
-7. Carey CM. Tooth whitening: what we now know. *J Evid Based Dent Pract*. 2014;14 Suppl:70-6.
-8. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70.
+1. Watts A, Addy M. Tooth discolouration and staining: a review of the literature. *Br Dent J*. 2001;190:309-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+discolouration+and+staining%3A+a+review+of+the+literature+Watts+2001)
+2. Nathoo SA. The chemistry and mechanisms of extrinsic and intrinsic discoloration. *J Am Dent Assoc*. 1997;128 Suppl:6S-10S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+chemistry+and+mechanisms+of+extrinsic+and+intrinsic+discoloration+Nathoo+1997)
+3. Sulieman M. An overview of tooth discoloration: extrinsic, intrinsic and internalized stains. *Dent Update*. 2005;32:463-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+overview+of+tooth+discoloration%3A+extrinsic%2C+intrinsic+and+internalized+stains+Sulieman+2005)
+4. Hattab FN, Qudeimat MA, al-Rimawi HS. Dental discoloration: an overview. *J Esthet Dent*. 1999;11:291-310. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+discoloration%3A+an+overview+Hattab+1999)
+5. Alkhatib MN, Holt R, Bedi R. Prevalence of self-assessed tooth discolouration in the United Kingdom. *J Dent*. 2004;32:561-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+self-assessed+tooth+discolouration+in+the+United+Kingdom+Alkhatib+2004)
+6. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Chlorhexidine+mouthrinse+as+an+adjunctive+treatment+for+gingival+health+James+2017)
+7. Carey CM. Tooth whitening: what we now know. *J Evid Based Dent Pract*. 2014;14 Suppl:70-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+whitening%3A+what+we+now+know+Carey+2014)
+8. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
 9. European Union. [Council Directive 2011/84/EU of 20 September 2011 on cosmetic products (hydrogen peroxide in tooth products)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0084).
-10. Todd SR, Dahlgren FS, Traeger MS, et al. No visible dental staining in children treated with doxycycline for suspected Rocky Mountain spotted fever. *J Pediatr*. 2015;166:1246-51.
+10. Todd SR, Dahlgren FS, Traeger MS, et al. No visible dental staining in children treated with doxycycline for suspected Rocky Mountain spotted fever. *J Pediatr*. 2015;166:1246-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=No+visible+dental+staining+in+children+treated+with+doxycycline+for+suspected+Rocky+Mountain+spotted+fever+Todd+2015)
 11. World Health Organization. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-12. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
+12. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
 
 *Sources reviewed in December 2026.*

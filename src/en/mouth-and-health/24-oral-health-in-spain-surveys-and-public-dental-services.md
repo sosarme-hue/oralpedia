@@ -97,7 +97,7 @@ The biggest difference lies in **adult care**. In the UK, NHS dentistry covers a
 
 ## The role of primary care
 
-**GPs, paediatricians and practice nurses** are often the first point of contact: during child health checks, antenatal care, chronic disease reviews or home visits they can look in the mouth, give advice and **refer to the oral health unit**. They refer urgently any lesion that has not healed in 3 weeks (suspected mouth cancer), and send people to **A&E the same day** with swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, high fever with feeling very unwell, bleeding that does not stop with pressure, or a knocked-out permanent tooth. **Dental hygienists** run school and community programmes, and **nurses** look after oral care in dependent people and care homes.
+**GPs, paediatricians and practice nurses** are often the first point of contact: during child health checks, antenatal care, chronic disease reviews or home visits they can look in the mouth, give advice and **refer to the oral health unit**. They refer urgently any lesion that has not healed in 3 weeks (suspected mouth cancer), and send people to **A&E immediately** with swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, high fever with feeling very unwell, bleeding that does not stop with pressure, or a knocked-out permanent tooth. **Dental hygienists** run school and community programmes, and **nurses** look after oral care in dependent people and care homes.
 
 ## Myths and facts
 
@@ -107,17 +107,17 @@ The biggest difference lies in **adult care**. In the UK, NHS dentistry covers a
 
 ## Sources
 
-1. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+1. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 2. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE núm. 147, 18 June 2024](https://www.boe.es/boe/dias/2024/06/18/pdfs/BOE-A-2024-12290.pdf).
 3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE núm. 115, 13 May 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
-4. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE núm. 222; 2006.
-5. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022.
-6. World Health Organization. *Oral health surveys: basic methods*. 5th ed. Geneva: WHO; 2013.
+4. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE núm. 222; 2006. [Document](https://www.boe.es/eli/es/rd/2006/09/15/1030)
+5. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022. [Document](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
+6. World Health Organization. *Oral health surveys: basic methods*. 5th ed. Geneva: WHO; 2013. [Document](https://www.who.int/publications/i/item/9789241548649)
 7. Instituto Nacional de Estadística. Encuesta Europea de Salud en España 2020. Madrid: INE; 2021.
-8. World Health Organization. *Global oral health status report*. Geneva: WHO; 2022.
+8. World Health Organization. *Global oral health status report*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 9. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024). 2025.
 10. The National Health Service (Dental Charges) (Amendment) Regulations 2025. SI 2025/310. [legislation.gov.uk](https://www.legislation.gov.uk/uksi/2025/310/made).
-11. Steele J, O'Sullivan I. *Executive summary: Adult Dental Health Survey 2009*. The Health and Social Care Information Centre; 2011.
+11. Steele J, O'Sullivan I. *Executive summary: Adult Dental Health Survey 2009*. The Health and Social Care Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 12. NHS. [How much NHS dental treatment costs](https://www.nhs.uk/nhs-services/dentists/how-much-nhs-dental-treatment-costs/).
 
 *Sources reviewed in December 2026.*

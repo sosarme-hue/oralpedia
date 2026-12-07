@@ -62,9 +62,9 @@ No hay una periodicidad fija igual para todos. Se decide tras la exploración y 
 ## Fuentes
 
 1. European Commission. Radiation Protection 136: European guidelines on radiation protection in dental radiology. Luxemburgo; 2004.
-2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxemburgo; 2012.
-3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3.ª ed. Londres: FGDP; 2018.
-4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
-5. Consejo de la Unión Europea. Directiva 2013/59/Euratom, por la que se establecen normas de seguridad básicas para la protección contra los peligros derivados de la exposición a radiaciones ionizantes.
-6. Real Decreto 601/2019, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. BOE.
+2. European Commission. Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+3. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. 3.ª ed. Londres: FGDP; 2018. [Documento](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Optimizing+radiation+safety+in+dentistry%3A+Clinical+recommendations+and+regulatory+considerations+Benavides+2024)
+5. Consejo de la Unión Europea. Directiva 2013/59/Euratom, por la que se establecen normas de seguridad básicas para la protección contra los peligros derivados de la exposición a radiaciones ionizantes. [Documento](https://eur-lex.europa.eu/eli/dir/2013/59/oj)
+6. Real Decreto 601/2019, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. BOE. [Documento](https://www.boe.es/eli/es/rd/2019/10/18/601)
 7. Consejo de Seguridad Nuclear. Información sobre la radiación natural y las dosis en España.

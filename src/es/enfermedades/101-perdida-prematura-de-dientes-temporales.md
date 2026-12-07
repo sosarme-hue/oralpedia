@@ -167,12 +167,12 @@ Con un diagnóstico a tiempo, la mayoría de las pérdidas prematuras **no dejan
 
 1. American Academy of Pediatric Dentistry. Management of the developing dentition and occlusion in pediatric dentistry. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
 2. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar: a review. *Eur Arch Paediatr Dent*. 2018;19:311-320.
-5. Northway WM, Wainright RL, Demirjian A. Effects of premature loss of deciduous molars. *Angle Orthod*. 1984;54:295-329.
-6. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-59.
-7. Whyte MP. Hypophosphatasia: aetiology, nosology, pathogenesis, diagnosis and treatment. *Nat Rev Endocrinol*. 2016;12:233-46.
-8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+4. Ahmad AJ, Parekh S, Ashley PF. Methods of space maintenance for premature loss of a primary molar: a review. *Eur Arch Paediatr Dent*. 2018;19:311-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Methods+of+space+maintenance+for+premature+loss+of+a+primary+molar%3A+a+review+Ahmad+2018)
+5. Northway WM, Wainright RL, Demirjian A. Effects of premature loss of deciduous molars. *Angle Orthod*. 1984;54:295-329. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effects+of+premature+loss+of+deciduous+molars+Northway+1984)
+6. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+7. Whyte MP. Hypophosphatasia: aetiology, nosology, pathogenesis, diagnosis and treatment. *Nat Rev Endocrinol*. 2016;12:233-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Hypophosphatasia%3A+aetiology%2C+nosology%2C+pathogenesis%2C+diagnosis+and+treatment+Whyte+2016)
+8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones).
 10. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. St. Louis: Elsevier; 2022.
 11. Sociedad Española de Odontopediatría (SEOP). [Información para padres y profesionales](https://www.odontologiapediatrica.com/).

@@ -105,14 +105,14 @@ El médico y la enfermera de familia pueden reforzar la **etapa 1**: preguntar p
 
 ## Fuentes
 
-1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
-3. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76.
-4. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis. A systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-175.
-5. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: A systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281.
-6. West N, Chapple I, Claydon N, et al. BSP implementation of European S3-level evidence-based treatment guidelines for stage I-III periodontitis in UK clinical practice. *J Dent*. 2021;106:103562.
-7. Papapanou PN, Sanz M, et al. Periodontitis: Consensus report of workgroup 2 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-8. Scottish Dental Clinical Effectiveness Programme. [Prevention and Treatment of Periodontal Diseases in Primary Care](https://www.sdcep.org.uk/). 2014.
+1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis+%E2%80%93+The+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+The+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
+3. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases – The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases+%E2%80%93+The+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+4. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis. A systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-175. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Subgingival+instrumentation+for+treatment+of+periodontitis.+A+systematic+review+Suvan+2020)
+5. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: A systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adjunctive+effect+of+systemic+antimicrobials+in+periodontitis+therapy%3A+A+systematic+review+and+meta-analysis+Teughels+2020)
+6. West N, Chapple I, Claydon N, et al. BSP implementation of European S3-level evidence-based treatment guidelines for stage I-III periodontitis in UK clinical practice. *J Dent*. 2021;106:103562. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=BSP+implementation+of+European+S3-level+evidence-based+treatment+guidelines+for+stage+I-III+periodontitis+in+UK+clinical+practice+West+2021)
+7. Papapanou PN, Sanz M, et al. Periodontitis: Consensus report of workgroup 2 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+Consensus+report+of+workgroup+2+of+the+2017+World+Workshop+Papapanou+2018)
+8. Scottish Dental Clinical Effectiveness Programme. [Prevention and Treatment of Periodontal Diseases in Primary Care](https://www.sdcep.org.uk/published-guidance/periodontal-care/). 2014.
 9. Federación Europea de Periodoncia, [EFP](https://www.efp.org/); Sociedad Española de Periodoncia y Osteointegración, [SEPA](https://www.sepa.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

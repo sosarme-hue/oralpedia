@@ -14,7 +14,7 @@ rel: farmacos/antirresortivos-y-riesgo-de-osteonecrosis, boca-y-salud-general/bi
 - **How common it is:** It is **rare in osteoporosis** (in the order of 1 case per 10,000 to 100,000 patient-years according to the 2015 international consensus) and **much more frequent with the high doses used in cancer** (around 1-5% in most series, with a published range of up to 15%).
 - **Symptoms or how it is found:** Yellowish or whitish bone visible in the gum, sometimes painless; or pain, swelling, pus, loose teeth, a bad taste or numbness of the lip. It is diagnosed clinically and assessed further with X-rays or CT.
 - **Treatment and follow-up:** Antiseptic mouthwashes, pain control, antibiotics when there is infection and, increasingly, **surgery** to remove the necrotic bone, with good results in selected cases. The most effective measure is **prevention**: checking the mouth before starting the medicine and keeping it healthy.
-- **When to get help:** See your dentist if you take or have taken these medicines and notice exposed bone, a socket that does not heal after an extraction or jaw pain. Go to A&E the same day if swelling spreads to the face or neck, or there is high fever or difficulty swallowing or opening your mouth. **Do not stop your medicine on your own.**
+- **When to get help:** See your dentist if you take or have taken these medicines and notice exposed bone, a socket that does not heal after an extraction or jaw pain. Go to A&E immediately if swelling spreads to the face or neck, or there is high fever or difficulty swallowing or opening your mouth. **Do not stop your medicine on your own.**
 
 ## What it is
 
@@ -202,13 +202,13 @@ Prevention reduces cases more than anything else. The guidelines (AAOMS 2022, MA
 
 ## Sources
 
-1. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. doi:10.1016/j.joms.2022.02.008.
-2. Yarom N, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90.
-3. Khan AA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23.
-4. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/). Dental Clinical Guidance, 2017; [supplement, March 2024](https://www.sdcep.org.uk/media/d0sb4flf/sdcep-mronj-guidance-supplement_march-2024.pdf).
-5. Beth-Tasdogan NH, et al. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432.
-6. Hellstein JW, et al. Managing the care of patients receiving antiresorptive therapy for prevention and treatment of osteoporosis: executive summary of recommendations from the American Dental Association Council on Scientific Affairs. *J Am Dent Assoc*. 2011;142:1243-51.
-7. Bedogni A, et al. Italian position paper (SIPMO-SICMF) on medication-related osteonecrosis of the jaw (MRONJ). *Oral Dis*. 2024.
+1. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. doi:10.1016/j.joms.2022.02.008. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%E2%80%942022+update+Ruggiero+2022)
+2. Yarom N, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medication-related+osteonecrosis+of+the+jaw%3A+MASCC%2FISOO%2FASCO+clinical+practice+guideline+Yarom+2019)
+3. Khan AA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+management+of+osteonecrosis+of+the+jaw%3A+a+systematic+review+and+international+consensus+Khan+2015)
+4. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/). Dental Clinical Guidance, 2017; [supplement, March 2024](https://www.sdcep.org.uk/media/d0sb4flf/sdcep-mronj-guidance-supplement_march-2024.pdf).
+5. Beth-Tasdogan NH, et al. Interventions for managing medication-related osteonecrosis of the jaw. *Cochrane Database Syst Rev*. 2022;7:CD012432. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+medication-related+osteonecrosis+of+the+jaw+Beth-Tasdogan+2022)
+6. Hellstein JW, et al. Managing the care of patients receiving antiresorptive therapy for prevention and treatment of osteoporosis: executive summary of recommendations from the American Dental Association Council on Scientific Affairs. *J Am Dent Assoc*. 2011;142:1243-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+the+care+of+patients+receiving+antiresorptive+therapy+for+prevention+and+treatment+of+osteoporosis%3A+executive+summary+of+recommendations+from+the+American+Dental+Association+Council+on+Scientific+Affairs+Hellstein+2011)
+7. Bedogni A, et al. Italian position paper (SIPMO-SICMF) on medication-related osteonecrosis of the jaw (MRONJ). *Oral Dis*. 2024. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Italian+position+paper+%28SIPMO-SICMF%29+on+medication-related+osteonecrosis+of+the+jaw+%28MRONJ%29+Bedogni+2024)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for bisphosphonates and denosumab](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

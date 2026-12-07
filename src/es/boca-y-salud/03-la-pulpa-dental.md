@@ -13,7 +13,7 @@ rel: boca-y-salud/anatomia-del-diente, boca-y-salud/esmalte-dentina-y-cemento, e
 - **Qué es:** La **pulpa dental** (lo que popularmente se llama «el nervio») es el tejido conjuntivo blando que ocupa el interior del diente. Contiene **vasos sanguíneos, nervios, odontoblastos** que forman dentina, células inmunitarias y **células madre**. Está encerrada en paredes rígidas y solo se comunica con el resto del cuerpo por el ápice de la raíz y pequeños conductos laterales.
 - **Por qué importa:** Es la responsable del **dolor de muelas** intenso. Cuando la caries, un golpe o una fisura la inflaman (**pulpitis**) puede recuperarse o morir (**necrosis**), y una pulpa muerta e infectada causa **periodontitis apical** y abscesos.
 - **Qué recomiendan las guías:** La Sociedad Europea de Endodoncia (ESE, 2019 y guía S3 de 2023) recomienda **conservar la pulpa siempre que sea posible**: retirar la caries de forma selectiva en lesiones profundas sin síntomas y, en algunos casos de pulpa expuesta o pulpitis, recubrirla o hacer una **pulpotomía** en vez de una endodoncia completa.
-- **Cuándo consultar:** Ante dolor provocado que dura más de unos segundos, dolor espontáneo o que despierta, dolor al morder o un diente que cambia de color. Ve a urgencias el mismo día si hay hinchazón de la cara que avanza, fiebre con mal estado general o dificultad para tragar, respirar o abrir la boca.
+- **Cuándo consultar:** Ante dolor provocado que dura más de unos segundos, dolor espontáneo o que despierta, dolor al morder o un diente que cambia de color. Ve a urgencias de inmediato si hay hinchazón de la cara que avanza, fiebre con mal estado general o dificultad para tragar, respirar o abrir la boca.
 
 ## Qué es la pulpa
 
@@ -133,14 +133,14 @@ El dolor dental por sí solo **no justifica antibióticos**: la pulpitis no mejo
 
 ## Fuentes
 
-1. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34.
-2. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-3. American Association of Endodontists. AAE Consensus Conference Recommended Diagnostic Terminology. *J Endod*. 2009;35:1634.
-4. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9.
-5. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702.
-6. Gronthos S, Mankani M, Brahim J, Robey PG, Shi S. Postnatal human dental pulp stem cells (DPSCs) in vitro and in vivo. *Proc Natl Acad Sci USA*. 2000;97:13625-30.
+1. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+management+of+deep+caries+and+the+exposed+pulp+Duncan+2019)
+2. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+3. American Association of Endodontists. AAE Consensus Conference Recommended Diagnostic Terminology. *J Endod*. 2009;35:1634. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+Recommended+Diagnostic+Terminology+American+2009)
+4. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimally+invasive+endodontics%3A+a+new+diagnostic+system+for+assessing+pulpitis+and+subsequent+treatment+needs+Wolters+2017)
+5. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+6. Gronthos S, Mankani M, Brahim J, Robey PG, Shi S. Postnatal human dental pulp stem cells (DPSCs) in vitro and in vivo. *Proc Natl Acad Sci USA*. 2000;97:13625-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Postnatal+human+dental+pulp+stem+cells+%28DPSCs%29+in+vitro+and+in+vivo+Gronthos+2000)
 7. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2020.
 8. Nanci A. *Ten Cate's Oral Histology*. 9.ª ed. St. Louis: Elsevier; 2018.
-9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Fuentes revisadas en diciembre de 2026.*

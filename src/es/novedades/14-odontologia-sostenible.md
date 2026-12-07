@@ -81,7 +81,7 @@ El **higienista dental** y la **enfermera** tienen un papel central: educación,
 - Pide que se agrupen tratamientos y, cuando puedas, ve a la consulta andando, en bici o en transporte público.
 - **No** pidas cambiar empastes en buen estado ni tratamientos estéticos innecesarios.
 
-**Importante:** la sostenibilidad nunca justifica retrasar una urgencia. Ante hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar o fiebre alta, acude a urgencias el mismo día o llama al **112**.
+**Importante:** la sostenibilidad nunca justifica retrasar una urgencia. Ante hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar o fiebre alta, acude a urgencias de inmediato o llama al **112**.
 
 ## Límites y riesgos
 
@@ -98,15 +98,15 @@ El **higienista dental** y la **enfermera** tienen un papel central: educación,
 
 ## Fuentes
 
-1. Public Health England. *Carbon modelling within dentistry: towards a sustainable future*. Londres: PHE; 2018.
-2. Duane B, Lee MB, White S, Stancliffe R, Steinbach I. An estimated carbon footprint of NHS primary dental care within England. How can dentistry be more environmentally sustainable? *Br Dent J*. 2017;223:589-593.
-3. Duane B, et al. Environmental sustainability in endodontics. A life cycle assessment (LCA) of a root canal treatment procedure. *BMC Oral Health*. 2020.
-4. Lyne A, et al. Combining evidence-based healthcare with environmental sustainability: using the toothbrush as a model. *Br Dent J*. 2020.
-5. Mulligan S, et al. The environmental impact of dental amalgam and resin-based composite materials. *Br Dent J*. 2018.
-6. Health Care Without Harm, Arup. *Health care's climate footprint*. 2019.
-7. NHS England. *Delivering a «Net Zero» National Health Service*. 2020 (actualizado en 2022).
+1. Public Health England. *Carbon modelling within dentistry: towards a sustainable future*. Londres: PHE; 2018. [Documento](https://www.gov.uk/government/publications/carbon-modelling-within-dentistry-towards-a-sustainable-future)
+2. Duane B, Lee MB, White S, Stancliffe R, Steinbach I. An estimated carbon footprint of NHS primary dental care within England. How can dentistry be more environmentally sustainable? *Br Dent J*. 2017;223:589-593. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+estimated+carbon+footprint+of+NHS+primary+dental+care+within+England.+How+can+dentistry+be+more+environmentally+sustainable+Duane+2017)
+3. Duane B, et al. Environmental sustainability in endodontics. A life cycle assessment (LCA) of a root canal treatment procedure. *BMC Oral Health*. 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Environmental+sustainability+in+endodontics.+A+life+cycle+assessment+%28LCA%29+of+a+root+canal+treatment+procedure+Duane+2020)
+4. Lyne A, et al. Combining evidence-based healthcare with environmental sustainability: using the toothbrush as a model. *Br Dent J*. 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Combining+evidence-based+healthcare+with+environmental+sustainability%3A+using+the+toothbrush+as+a+model+Lyne+2020)
+5. Mulligan S, et al. The environmental impact of dental amalgam and resin-based composite materials. *Br Dent J*. 2018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+environmental+impact+of+dental+amalgam+and+resin-based+composite+materials+Mulligan+2018)
+6. Health Care Without Harm, Arup. *Health care's climate footprint*. 2019. [Documento](https://noharm-global.org/documents/health-care-climate-footprint-report)
+7. NHS England. *Delivering a «Net Zero» National Health Service*. 2020 (actualizado en 2022). [Documento](https://www.england.nhs.uk/greenernhs/publication/delivering-a-net-zero-national-health-service/)
 8. FDI World Dental Federation. *Sustainability in dentistry* (declaración de política, 2017) y recursos de la iniciativa de sostenibilidad. [fdiworlddental.org](https://www.fdiworlddental.org/)
-9. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Ginebra: OMS; 2024.
-10. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: OMS; 2015.
-11. NICE. *Dental checks: intervals between oral health reviews* (CG19). 2004.
-12. Reglamento (UE) 2024/1849 sobre la amalgama dental y otros productos con mercurio añadido. 2024.
+9. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
+10. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: OMS; 2015. [Documento](https://www.who.int/publications/i/item/9789241549028)
+11. NICE. *Dental checks: intervals between oral health reviews* (CG19). 2004. [Documento](https://www.nice.org.uk/guidance/cg19)
+12. Reglamento (UE) 2024/1849 sobre la amalgama dental y otros productos con mercurio añadido. 2024. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)

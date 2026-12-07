@@ -112,12 +112,12 @@ In Spain, occlusal splints are **not generally included** in the National Health
 
 ## Sources
 
-1. Riley P, Glenny AM, Worthington HV, et al. Oral splints for patients with temporomandibular disorders or bruxism: a systematic review and economic evaluation. *Health Technol Assess*. 2020;24(7).
-2. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44.
-3. Manfredini D, Winocur E, Guarda-Nardini L, Paesani D, Lobbezoo F. Epidemiology of bruxism in adults: a systematic review of the literature. *J Orofac Pain*. 2013;27:99-110.
-4. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53.
-5. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-6. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Temporomandibular disorders (TMDs)](https://cks.nice.org.uk/). Current revision.
+1. Riley P, Glenny AM, Worthington HV, et al. Oral splints for patients with temporomandibular disorders or bruxism: a systematic review and economic evaluation. *Health Technol Assess*. 2020;24(7). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+splints+for+patients+with+temporomandibular+disorders+or+bruxism%3A+a+systematic+review+and+economic+evaluation+Riley+2020)
+2. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
+3. Manfredini D, Winocur E, Guarda-Nardini L, Paesani D, Lobbezoo F. Epidemiology of bruxism in adults: a systematic review of the literature. *J Orofac Pain*. 2013;27:99-110. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+bruxism+in+adults%3A+a+systematic+review+of+the+literature+Manfredini+2013)
+4. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
+5. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+6. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Temporomandibular disorders (TMDs)](https://cks.nice.org.uk/topics/temporomandibular-disorders-tmds/). Current revision.
 7. American Academy of Orofacial Pain. de Leeuw R, Klasser GD (eds.). Orofacial Pain: Guidelines for Assessment, Diagnosis, and Management. Current edition. Quintessence.
 8. Sociedad Española de Disfunción Craneomandibular y Dolor Orofacial (SEDCYDO). Patient information on temporomandibular disorders and bruxism.
 

@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis-apical, enfermedades/periodontitis, pruebas/prue
 - **How common it is:** There are no reliable population figures; it is uncommon compared with caries, periodontitis or apical periodontitis, which are all very common (severe periodontitis affects around **12.5%** of the world's population according to the GBD 2021 study, published in 2025).
 - **Symptoms or how it is found:** A deep, narrow pocket next to one tooth, sometimes with pus, a sinus tract, pain on biting, mobility or a swelling. Diagnosis needs **pulp sensibility testing**, full **periodontal probing** and a **periapical radiograph**; sometimes cone beam CT.
 - **Treatment and follow-up:** If the pulp is necrotic, **root canal treatment** comes first; any periodontal treatment follows and is reassessed after 2-3 months. If there is a **vertical root fracture** or a major perforation, the outlook is usually poor and extraction is considered.
-- **When to get help:** See a dentist if you notice pus from the gum, a loose tooth or pain on biting. Go to A&E **the same day** if swelling spreads to the eye, neck or floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, or if you have a high fever and feel very unwell.
+- **When to get help:** See a dentist if you notice pus from the gum, a loose tooth or pain on biting. Go to A&E **immediately** if swelling spreads to the eye, neck or floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, or if you have a high fever and feel very unwell.
 
 ## What it is
 
@@ -142,7 +142,7 @@ GPs, paediatricians and practice nurses do not diagnose endodontic-periodontal l
 | Sinus tract or pocket without pain, slightly loose tooth | Dentist, **routine** |
 | Persistent pain on biting, intermittent pus, tooth becoming looser | Dentist, **soon** (within days) |
 | Localised swelling without fever or systemic upset | Dentist, **urgent** (24-48 h) |
-| Swelling spreading to the eye, neck or floor of the mouth; trismus; difficulty swallowing or breathing; high fever | **Hospital emergency department** (oral and maxillofacial surgery) the same day; see [facial abscess and swelling](../../urgencias/flemon-e-hinchazon-facial/) |
+| Swelling spreading to the eye, neck or floor of the mouth; trismus; difficulty swallowing or breathing; high fever | **Hospital emergency department** (oral and maxillofacial surgery) immediately; see [facial abscess and swelling](../../urgencias/flemon-e-hinchazon-facial/) |
 
 **The dental hygienist or therapist** plays a central role in the periodontal phase: teaching interdental cleaning, controlling plaque and providing maintenance. **Nurses** help with education on smoking and diabetes and with mouth care for dependent people.
 
@@ -179,18 +179,18 @@ After root canal treatment the dentist usually reviews the tooth with a radiogra
 
 ## Sources
 
-1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94.
-2. Papapanou PN, Sanz M, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-3. Simon JH, Glick DH, Frank AL. The relationship of endodontic-periodontic lesions. *J Periodontol*. 1972;43:202-8.
-4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-5. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39:921-30.
-6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-7. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
-8. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. 2011.
-11. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8.
-12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-13. Rotstein I, Simon JH. Diagnosis, prognosis and decision-making in the treatment of combined periodontal-endodontic lesions. *Periodontol 2000*. 2004;34:165-203.
+1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+2. Papapanou PN, Sanz M, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+3. Simon JH, Glick DH, Frank AL. The relationship of endodontic-periodontic lesions. *J Periodontol*. 1972;43:202-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+relationship+of+endodontic-periodontic+lesions+Simon+1972)
+4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+5. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+European+2006)
+6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+7. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
+8. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
+10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+11. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+endodontics+Patel+2019)
+12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+13. Rotstein I, Simon JH. Diagnosis, prognosis and decision-making in the treatment of combined periodontal-endodontic lesions. *Periodontol 2000*. 2004;34:165-203. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis%2C+prognosis+and+decision-making+in+the+treatment+of+combined+periodontal-endodontic+lesions+Rotstein+2004)
 
 *Sources reviewed in December 2026.*

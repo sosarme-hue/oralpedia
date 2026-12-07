@@ -149,7 +149,7 @@ La anquiloglosia no se puede prevenir. Lo que sí se puede prevenir son sus cons
 
 Tras una frenotomía bien indicada, muchas madres notan menos dolor en días; el efecto sobre la duración de la lactancia es incierto. La herida cicatriza en una o dos semanas. Muchos frenillos «cortos» del bebé no causan problemas en la infancia, y la lengua gana movilidad con el crecimiento. En el adulto, el pronóstico de la frenectomía es bueno cuando se acompaña de logopedia o de los tratamientos periodontales u ortodóncicos necesarios.
 
-**Señales de alarma**: acude a **urgencias el mismo día** si tras un corte de frenillo hay **sangrado que no se detiene** tras 10-15 minutos de presión, si el bebé **rechaza todas las tomas**, tiene **fiebre**, decaimiento o signos de deshidratación (menos pañales mojados), o si hay **dificultad para respirar**. En una emergencia, llama al **112**.
+**Señales de alarma**: acude a **urgencias de inmediato** si tras un corte de frenillo hay **sangrado que no se detiene** tras 10-15 minutos de presión, si el bebé **rechaza todas las tomas**, tiene **fiebre**, decaimiento o signos de deshidratación (menos pañales mojados), o si hay **dificultad para respirar**. En una emergencia, llama al **112**.
 
 ## Mitos y realidades
 
@@ -170,14 +170,14 @@ Tras una frenotomía bien indicada, muchas madres notan menos dolor en días; el
 
 ## Fuentes
 
-1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065.
-2. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611.
-3. Thomas J, Bunik M, Holmes A, et al. Identification and management of ankyloglossia and its effect on breastfeeding in infants: clinical report. *Pediatrics*. 2024;154:e2024067605.
-4. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81.
+1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frenotomy+for+tongue-tie+in+newborn+infants+O%27Shea+2017)
+2. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+consensus+statement%3A+ankyloglossia+in+children+Messner+2020)
+3. Thomas J, Bunik M, Holmes A, et al. Identification and management of ankyloglossia and its effect on breastfeeding in infants: clinical report. *Pediatrics*. 2024;154:e2024067605. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Identification+and+management+of+ankyloglossia+and+its+effect+on+breastfeeding+in+infants%3A+clinical+report+Thomas+2024)
+4. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Academy+of+Breastfeeding+Medicine+position+statement+on+ankyloglossia+in+breastfeeding+dyads+LeFort+2021)
 5. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding (IPG149)](https://www.nice.org.uk/guidance/ipg149). 2005.
-6. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *Otolaryngol Head Neck Surg*. 2017;156:735-40.
-7. Ingram J, Johnson D, Copeland M, et al. The development of a tongue assessment tool to assist with tongue-tie identification. *Arch Dis Child Fetal Neonatal Ed*. 2015;100:F344-8.
-8. Mills N, Pransky SM, Geddes DT, Mirjalili SA. What is a tongue tie? Defining the anatomy of the in-situ lingual frenulum. *Clin Anat*. 2019;32:749-61.
+6. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *Otolaryngol Head Neck Surg*. 2017;156:735-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ankyloglossia+and+lingual+frenotomy%3A+national+trends+in+inpatient+diagnosis+and+management+in+the+United+States%2C+1997-2012+Walsh+2017)
+7. Ingram J, Johnson D, Copeland M, et al. The development of a tongue assessment tool to assist with tongue-tie identification. *Arch Dis Child Fetal Neonatal Ed*. 2015;100:F344-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+a+tongue+assessment+tool+to+assist+with+tongue-tie+identification+Ingram+2015)
+8. Mills N, Pransky SM, Geddes DT, Mirjalili SA. What is a tongue tie? Defining the anatomy of the in-situ lingual frenulum. *Clin Anat*. 2019;32:749-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=What+is+a+tongue+tie%3F+Defining+the+anatomy+of+the+in-situ+lingual+frenulum+Mills+2019)
 9. NHS. [Tongue-tie](https://www.nhs.uk/conditions/tongue-tie/).
 
 *Fuentes revisadas en diciembre de 2026.*

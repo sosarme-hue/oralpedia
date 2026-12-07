@@ -85,12 +85,12 @@ A review published in *JADA* in 2017 (Brooks and colleagues) examined 50 product
 
 ## Sources
 
-1. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148(9):661-70.
-2. Greenwall LH, Greenwall-Cohen J, Wilson NHF. Charcoal-containing dentifrices. *Br Dent J*. 2019;226(9):697-700.
+1. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148(9):661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
+2. Greenwall LH, Greenwall-Cohen J, Wilson NHF. Charcoal-containing dentifrices. *Br Dent J*. 2019;226(9):697-700. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal-containing+dentifrices+Greenwall+2019)
 3. American Dental Association. Oil pulling (Oral Health Topics, ADA Library).
 4. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
-5. Marinho VCC, et al. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278.
-6. Walsh T, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
+5. Marinho VCC, et al. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2003)
+6. Walsh T, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
 7. NHS. [How to keep your teeth clean](https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/).
 
 *Sources reviewed in December 2026.*

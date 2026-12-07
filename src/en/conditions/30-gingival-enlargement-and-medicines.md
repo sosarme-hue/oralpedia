@@ -196,15 +196,15 @@ The outlook is **good**: it is not a malignant lesion and does not in itself cau
 
 ## Sources
 
-1. Murakami S, Mealey BL, Mariotti A, Chapple ILC. Dental plaque-induced gingival conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S17-27.
-2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77.
-3. Seymour RA, Thomason JM, Ellis JS. The pathogenesis of drug-induced gingival overgrowth. *J Clin Periodontol*. 1996;23:165-75.
-4. Brown RS, Arany PR. Mechanism of drug-induced gingival overgrowth revisited: a unifying hypothesis. *Oral Dis*. 2015;21:e51-61.
-5. Ellis JS, Seymour RA, Steele JG, et al. Prevalence of gingival overgrowth induced by calcium channel blockers: a community-based study. *J Periodontol*. 1999;70:63-7.
-6. Agrawal AA. Gingival enlargements: differential diagnosis and review of literature. *World J Clin Cases*. 2015;3:779-88.
+1. Murakami S, Mealey BL, Mariotti A, Chapple ILC. Dental plaque-induced gingival conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S17-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+plaque-induced+gingival+conditions+Murakami+2018)
+2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+3. Seymour RA, Thomason JM, Ellis JS. The pathogenesis of drug-induced gingival overgrowth. *J Clin Periodontol*. 1996;23:165-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+pathogenesis+of+drug-induced+gingival+overgrowth+Seymour+1996)
+4. Brown RS, Arany PR. Mechanism of drug-induced gingival overgrowth revisited: a unifying hypothesis. *Oral Dis*. 2015;21:e51-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mechanism+of+drug-induced+gingival+overgrowth+revisited%3A+a+unifying+hypothesis+Brown+2015)
+5. Ellis JS, Seymour RA, Steele JG, et al. Prevalence of gingival overgrowth induced by calcium channel blockers: a community-based study. *J Periodontol*. 1999;70:63-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+gingival+overgrowth+induced+by+calcium+channel+blockers%3A+a+community-based+study+Ellis+1999)
+6. Agrawal AA. Gingival enlargements: differential diagnosis and review of literature. *World J Clin Cases*. 2015;3:779-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Gingival+enlargements%3A+differential+diagnosis+and+review+of+literature+Agrawal+2015)
 7. Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley Blackwell; 2021.
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.
 9. Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA: summaries of product characteristics for phenytoin, ciclosporin, nifedipine and amlodipine](https://cima.aemps.es/).
-10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
+10. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
 
 *Sources reviewed in December 2026.*

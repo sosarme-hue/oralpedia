@@ -106,9 +106,9 @@ The approach resembles [periodontal maintenance](../../tratamientos/mantenimient
 | Bleeding on brushing, red gum around the implant | Dentist, routine to soon |
 | Pus, bad taste, receding gum, implant thread visible | Dentist or periodontist, **soon** |
 | Crown or prosthesis moving, loose screw, broken prosthesis | Dentist promptly; do not force it (see [mechanical complications](../../enfermedades/complicaciones-mecanicas-de-las-protesis-sobre-implantes/)) |
-| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E the same day** |
+| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E immediately** |
 
-**Warning signs**: get checked soon if the gum around an implant **bleeds, oozes pus or hurts**, if the implant or crown **moves**, or if you can see the metal thread. Go to A&E **the same day** if there is **swelling** spreading to the face or neck, **fever** with feeling unwell, or **difficulty swallowing, breathing or opening the mouth** (call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is affected).
+**Warning signs**: get checked soon if the gum around an implant **bleeds, oozes pus or hurts**, if the implant or crown **moves**, or if you can see the metal thread. Go to A&E **immediately** if there is **swelling** spreading to the face or neck, **fever** with feeling unwell, or **difficulty swallowing, breathing or opening the mouth** (call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is affected).
 
 ## What not to do
 
@@ -133,11 +133,11 @@ The approach resembles [periodontal maintenance](../../tratamientos/mantenimient
 
 ## Sources
 
-1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76. doi:10.1111/jcpe.13823.
-2. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71.
-3. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S286-91.
-4. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45 Suppl 20:S246-66.
-5. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81.
+1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76. doi:10.1111/jcpe.13823. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+2. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+health+and+disease%3A+a+systematic+review+of+current+epidemiology+Derks+2015)
+3. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S286-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+diseases+and+conditions%3A+consensus+report+of+workgroup+4+of+the+2017+World+Workshop+Berglundh+2018)
+4. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45 Suppl 20:S246-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implantitis+Schwarz+2018)
+5. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+disease+in+subjects+with+and+without+preventive+maintenance%3A+a+5-year+follow-up+Costa+2012)
 6. European Federation of Periodontology. [Patient information on implants and peri-implant diseases](https://www.efp.org/).
 7. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley-Blackwell; 2021.
 

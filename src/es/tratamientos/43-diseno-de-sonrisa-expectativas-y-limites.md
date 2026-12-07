@@ -141,14 +141,14 @@ Lo dirige el **dentista**, a menudo con ortodoncista, periodoncista y **protési
 
 ## Fuentes
 
-1. Kokich VO Jr, Kiyak HA, Shapiro PA. Comparing the perception of dentists and lay people to altered dental esthetics. *Journal of Esthetic Dentistry*. 1999;11:311-24.
-2. Coachman C, Calamita M. Digital smile design: a tool for treatment planning and communication in esthetic dentistry. *Quintessence of Dental Technology*. 2012.
-3. Veale D, Gledhill LJ, Christodoulou P, Hodsoll J. Body dysmorphic disorder in different settings: a systematic review and estimated weighted prevalence. *Body Image*. 2016;18:168-86.
-4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for anterior teeth. *Journal of Prosthetic Dentistry*. 2002;87:503-9.
+1. Kokich VO Jr, Kiyak HA, Shapiro PA. Comparing the perception of dentists and lay people to altered dental esthetics. *Journal of Esthetic Dentistry*. 1999;11:311-24. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Comparing+the+perception+of+dentists+and+lay+people+to+altered+dental+esthetics+Kokich+1999)
+2. Coachman C, Calamita M. Digital smile design: a tool for treatment planning and communication in esthetic dentistry. *Quintessence of Dental Technology*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Digital+smile+design%3A+a+tool+for+treatment+planning+and+communication+in+esthetic+dentistry+Coachman+2012)
+3. Veale D, Gledhill LJ, Christodoulou P, Hodsoll J. Body dysmorphic disorder in different settings: a systematic review and estimated weighted prevalence. *Body Image*. 2016;18:168-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Body+dysmorphic+disorder+in+different+settings%3A+a+systematic+review+and+estimated+weighted+prevalence+Veale+2016)
+4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for anterior teeth. *Journal of Prosthetic Dentistry*. 2002;87:503-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+structure+removal+associated+with+various+preparation+designs+for+anterior+teeth+Edelhoff+2002)
 5. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
 6. Consejo General de Dentistas de España. [Código Español de Ética y Deontología Dental](https://consejodentistas.es/). Consultado en 2026.
-7. General Dental Council. [Standards for the Dental Team y guía sobre publicidad](https://www.gdc-uk.org/). Vigentes en 2026.
-8. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente. *BOE*. 2002.
-9. Montgomery v Lanarkshire Health Board [2015] UKSC 11. Tribunal Supremo del Reino Unido. 2015.
+7. General Dental Council. [Standards for the Dental Team y guía sobre publicidad](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/standards-for-the-dental-team). Vigentes en 2026.
+8. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente. *BOE*. 2002. [Documento](https://www.boe.es/eli/es/l/2002/11/14/41/con)
+9. Montgomery v Lanarkshire Health Board [2015] UKSC 11. Tribunal Supremo del Reino Unido. 2015. [Documento](https://www.supremecourt.uk/cases/uksc-2013-0136.html)
 
 *Fuentes revisadas en diciembre de 2026.*

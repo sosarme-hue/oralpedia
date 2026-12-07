@@ -145,7 +145,7 @@ GPs and practice nurses see many people with implants:
 | Implant without a check-up for more than a year, no symptoms | Dentist, **routine** |
 | Bleeding, pus or receding gum around an implant | Dentist (periodontist or implant dentist), **soon** |
 | Abscess next to the implant without systemic upset | Dentist **urgently** (24-48 h) |
-| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing; high fever and feeling very unwell | **A&E** the same day |
+| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing; high fever and feeling very unwell | **A&E** immediately |
 | Ulcer, lump or white or red patch next to the implant that has not healed in **3 weeks** | **Oral and maxillofacial surgery** or oral medicine (consider biopsy) |
 | Implant in a person treated with antiresorptives or radiotherapy, with exposed bone | Dentist and oral and maxillofacial surgery, **soon** (see [medication-related osteonecrosis](../osteonecrosis-de-los-maxilares-por-medicamentos/)) |
 
@@ -187,18 +187,18 @@ After treatment, reviews include probing and periodic X-rays. Many treated impla
 
 ## Sources
 
-1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. doi:10.1111/jcpe.13823.
-2. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S286-S291.
-3. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45(Suppl 20):S246-S266.
-4. Renvert S, Persson GR, Pirih FQ, Camargo PM. Peri-implant health, peri-implant mucositis, and peri-implantitis: case definitions and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S278-S285.
-5. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42(Suppl 16):S158-S171.
-6. Derks J, Schaller D, Håkansson J, et al. Effectiveness of implant therapy analyzed in a Swedish population: prevalence of peri-implantitis. *J Dent Res*. 2016;95:43-49.
-7. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45(12):1510-1520. doi:10.1111/jcpe.13017.
-8. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-181.
-9. Carcuac O, Derks J, Charalampakis G, et al. Adjunctive systemic and local antimicrobial therapy in the surgical treatment of peri-implantitis: a randomized controlled clinical trial. *J Dent Res*. 2016;95:50-57.
-10. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-1392.
+1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. doi:10.1111/jcpe.13823. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+2. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S286-S291. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+diseases+and+conditions%3A+consensus+report+of+workgroup+4+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Berglundh+2018)
+3. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45(Suppl 20):S246-S266. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implantitis+Schwarz+2018)
+4. Renvert S, Persson GR, Pirih FQ, Camargo PM. Peri-implant health, peri-implant mucositis, and peri-implantitis: case definitions and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S278-S285. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+health%2C+peri-implant+mucositis%2C+and+peri-implantitis%3A+case+definitions+and+diagnostic+considerations+Renvert+2018)
+5. Derks J, Tomasi C. Peri-implant health and disease. A systematic review of current epidemiology. *J Clin Periodontol*. 2015;42(Suppl 16):S158-S171. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+health+and+disease.+A+systematic+review+of+current+epidemiology+Derks+2015)
+6. Derks J, Schaller D, Håkansson J, et al. Effectiveness of implant therapy analyzed in a Swedish population: prevalence of peri-implantitis. *J Dent Res*. 2016;95:43-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+implant+therapy+analyzed+in+a+Swedish+population%3A+prevalence+of+peri-implantitis+Derks+2016)
+7. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45(12):1510-1520. doi:10.1111/jcpe.13017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+risk+indicators+of+peri-implant+diseases+in+Spain+Rodrigo+2018)
+8. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-181. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+disease+in+subjects+with+and+without+preventive+maintenance%3A+a+5-year+follow-up+Costa+2012)
+9. Carcuac O, Derks J, Charalampakis G, et al. Adjunctive systemic and local antimicrobial therapy in the surgical treatment of peri-implantitis: a randomized controlled clinical trial. *J Dent Res*. 2016;95:50-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adjunctive+systemic+and+local+antimicrobial+therapy+in+the+surgical+treatment+of+peri-implantitis%3A+a+randomized+controlled+clinical+trial+Carcuac+2016)
+10. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-1392. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+positive+relationship+between+excess+cement+and+peri-implant+disease%3A+a+prospective+clinical+endoscopic+study+Wilson+2009)
 11. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley-Blackwell; 2021.
 12. Spanish Society of Periodontology and Osseointegration (SEPA). [Patient information on implants and peri-implant health](https://www.sepa.es/).
-13. European Federation of Periodontology (EFP). [Peri-implant diseases: guideline and patient information](https://www.efp.org/).
+13. European Federation of Periodontology (EFP). [Peri-implant diseases: guideline and patient information](https://doi.org/10.1111/jcpe.13823).
 
 *Sources reviewed in December 2026.*

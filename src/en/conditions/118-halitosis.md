@@ -14,7 +14,7 @@ rel: sintomas/mal-aliento, higiene-bucodental/limpieza-de-la-lengua, higiene-buc
 - **How common it is:** A meta-analysis by **Silva and colleagues** (*Clinical Oral Investigations*, 2018) estimated a worldwide prevalence of **around 30%**, with huge differences between studies depending on how it was measured. In **about 8 out of 10 cases** the source is the **mouth**. There are no population studies with objective measurement in Spain or the UK.
 - **Symptoms or how it is found:** Other people usually notice it; it is confirmed with the **organoleptic test** (a clinician smells the breath at a distance and scores it) and sometimes with devices that measure sulphur gases.
 - **Treatment and follow-up:** **Clean the tongue** daily, clean between the teeth, **treat gingivitis, periodontitis and decay**, keep dentures clean, keep the mouth moist and, as an add-on, use mouthwashes with proven effect. If the mouth is healthy and the smell persists, causes in the nose, throat or the rest of the body are sought.
-- **When to get help:** See a **dentist** if bad breath lasts more than a few weeks despite good oral hygiene, and a **doctor** if it comes with fever, weight loss, a persistent sore throat, one-sided nasal discharge or an unusual smell (fruity, urine-like or fishy). Go to **A&E the same day** if the bad smell comes with swelling of the face or neck, high fever, or difficulty swallowing or breathing.
+- **When to get help:** See a **dentist** if bad breath lasts more than a few weeks despite good oral hygiene, and a **doctor** if it comes with fever, weight loss, a persistent sore throat, one-sided nasal discharge or an unusual smell (fruity, urine-like or fishy). Go to **A&E immediately** if the bad smell comes with swelling of the face or neck, high fever, or difficulty swallowing or breathing.
 
 ## What it is
 
@@ -180,7 +180,7 @@ GPs and practice nurses often see this complaint. A sensible approach:
 | Healthy mouth with smell also from the nose, one-sided discharge, troublesome tonsil stones | ENT | Routine |
 | Cough with foul sputum, weight loss | Medical assessment (chest X-ray) | Urgent |
 | Fruity breath with thirst, passing a lot of urine, vomiting or drowsiness | **A&E** (possible ketoacidosis) | Immediate |
-| Facial swelling, high fever, difficulty swallowing or breathing | **Hospital emergency department** | Same day |
+| Facial swelling, high fever, difficulty swallowing or breathing | **Hospital emergency department** | Immediately |
 | Intense worry with no detectable smell | Psychological support | Routine |
 
 ### Role of the dental hygienist and nursing
@@ -224,14 +224,14 @@ Oral halitosis **improves within a few weeks** once the tongue is cleaned and th
 
 ## Sources
 
-1. Silva MF, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22(1):47-55.
-2. Quirynen M, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36(11):970-5.
-3. Seemann R, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8(1):017101.
-4. Kumbargere Nagraj S, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213.
-5. Outhouse TL, et al. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;(2):CD005519.
-6. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis: clinical perspectives. *J Can Dent Assoc*. 2000;66(5):257-61.
-7. Rosenberg M, McCulloch CA. Measurement of oral malodor: current methods and future prospects. *J Periodontol*. 1992;63(9):776-82.
-8. Tangerman A, Winkel EG. Extra-oral halitosis: an overview. *J Breath Res*. 2010;4(1):017003.
+1. Silva MF, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22(1):47-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+halitosis%3A+a+systematic+review+and+meta-regression+analysis+Silva+2018)
+2. Quirynen M, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36(11):970-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Characteristics+of+2000+patients+who+visited+a+halitosis+clinic+Quirynen+2009)
+3. Seemann R, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8(1):017101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Halitosis+management+by+the+general+dental+practitioner%3A+results+of+an+international+consensus+workshop+Seemann+2014)
+4. Kumbargere Nagraj S, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+halitosis+Kumbargere+2019)
+5. Outhouse TL, et al. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;(2):CD005519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tongue+scraping+for+treating+halitosis+Outhouse+2006)
+6. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis: clinical perspectives. *J Can Dent Assoc*. 2000;66(5):257-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Examination%2C+classification%2C+and+treatment+of+halitosis%3A+clinical+perspectives+Yaegaki+2000)
+7. Rosenberg M, McCulloch CA. Measurement of oral malodor: current methods and future prospects. *J Periodontol*. 1992;63(9):776-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Measurement+of+oral+malodor%3A+current+methods+and+future+prospects+Rosenberg+1992)
+8. Tangerman A, Winkel EG. Extra-oral halitosis: an overview. *J Breath Res*. 2010;4(1):017003. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Extra-oral+halitosis%3A+an+overview+Tangerman+2010)
 9. Consejo General de Dentistas de España. [Encuesta de Salud Oral en España 2020](https://consejodentistas.es/). Madrid; 2020.
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 

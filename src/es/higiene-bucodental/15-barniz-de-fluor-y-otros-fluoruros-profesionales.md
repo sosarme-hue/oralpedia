@@ -116,16 +116,16 @@ El **pediatra y la enfermera de pediatría**, según PrevInfad, valoran el riesg
 
 ## Fuentes
 
-1. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-2. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280.
-3. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284.
-4. Kashbour W, Gupta P, Worthington HV, Boyers D. Pit and fissure sealants versus fluoride varnishes for preventing dental decay in the permanent teeth of children and adolescents. *Cochrane Database Syst Rev*. 2020;(11):CD003067.
-5. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
-6. Weyant RJ, Tracy SL, Anselmo TT, et al. Topical fluoride for caries prevention: executive summary of the updated clinical recommendations and supporting systematic review. *J Am Dent Assoc*. 2013;144:1279-91.
-7. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years: recommendation statement. *JAMA*. 2021;326:2172-8.
+1. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+2. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+gels+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2015)
+3. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+4. Kashbour W, Gupta P, Worthington HV, Boyers D. Pit and fissure sealants versus fluoride varnishes for preventing dental decay in the permanent teeth of children and adolescents. *Cochrane Database Syst Rev*. 2020;(11):CD003067. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+versus+fluoride+varnishes+for+preventing+dental+decay+in+the+permanent+teeth+of+children+and+adolescents+Kashbour+2020)
+5. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+6. Weyant RJ, Tracy SL, Anselmo TT, et al. Topical fluoride for caries prevention: executive summary of the updated clinical recommendations and supporting systematic review. *J Am Dent Assoc*. 2013;144:1279-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+fluoride+for+caries+prevention%3A+executive+summary+of+the+updated+clinical+recommendations+and+supporting+systematic+review+Weyant+2013)
+7. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years: recommendation statement. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years%3A+recommendation+statement+US+2021)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
 9. Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019.
-10. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/). Recomendaciones vigentes.
-11. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+10. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/monografia/bucodental). Recomendaciones vigentes.
+11. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Fuentes revisadas en diciembre de 2026.*

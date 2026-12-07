@@ -13,7 +13,7 @@ rel: boca-y-salud/esmalte-dentina-y-cemento, boca-y-salud/la-pulpa-dental, boca-
 - **What it is:** A tooth is a living organ made of three hard tissues (**enamel, dentine and cementum**) and a soft inner tissue, the **pulp**, which contains blood vessels and nerves. It has a **crown** (the visible part), a **neck** and a **root**, held to the bone by the **periodontal ligament**.
 - **Why it matters:** Almost every mouth problem makes more sense once you know which layer it affects: decay starts in enamel, sensitivity comes from exposed dentine, severe toothache comes from the pulp and periodontitis destroys the support of the root. According to the WHO (Global Oral Health Status Report, 2022), oral diseases affect close to **3.5 billion people**.
 - **What the guidelines recommend:** Protect the hard tissues with **fluoride toothpaste** twice a day, cut down on **free sugars**, clean between the teeth and attend **check-ups** at the interval your dentist recommends for your level of risk.
-- **When to get help:** See a dentist for toothache, persistent sensitivity, a broken or loose tooth, bleeding gums or a new spot or cavity. Seek urgent care **the same day** for swelling spreading to the face, eye or neck, difficulty swallowing or breathing, or a permanent tooth knocked out.
+- **When to get help:** See a dentist for toothache, persistent sensitivity, a broken or loose tooth, bleeding gums or a new spot or cavity. Go to A&E **immediately** for swelling spreading to the face, eye or neck, difficulty swallowing or breathing, or a permanent tooth knocked out.
 
 ## What a tooth is
 
@@ -131,12 +131,12 @@ Above it, the **gum** seals the neck of the tooth. If plaque builds up, the gum 
 2. Nelson SJ. *Wheeler's Dental Anatomy, Physiology and Occlusion*. 11th ed. St Louis: Elsevier; 2020.
 3. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. 9th ed. St Louis: Elsevier; 2018.
 4. Berkovitz BKB, Holland GR, Moxham BJ. *Oral Anatomy, Histology and Embryology*. 5th ed. Edinburgh: Elsevier; 2018.
-5. Vertucci FJ. Root canal anatomy of the human permanent teeth. *Oral Surg Oral Med Oral Pathol*. 1984;58:589-99.
-6. International Organization for Standardization. ISO 3950:2016 Dentistry: designation system for teeth and areas of the oral cavity.
-7. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030.
+5. Vertucci FJ. Root canal anatomy of the human permanent teeth. *Oral Surg Oral Med Oral Pathol*. 1984;58:589-99. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+canal+anatomy+of+the+human+permanent+teeth+Vertucci+1984)
+6. International Organization for Standardization. ISO 3950:2016 Dentistry: designation system for teeth and areas of the oral cavity. [Document](https://www.iso.org/standard/68292.html)
+7. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+Pitts+2017)
 8. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12th ed. St Louis: Elsevier; 2020.
-9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. London; 2011.
+9. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+10. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. London; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 11. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021 (with updates).
 
 *Sources reviewed in December 2026.*

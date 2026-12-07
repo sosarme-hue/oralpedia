@@ -13,7 +13,7 @@ rel: enfermedades/mucositis-oral-por-tratamiento-oncologico, enfermedades/osteor
 - **How they are linked:** Cancer treatments attack rapidly dividing cells, and the lining of the mouth renews itself every few days; head and neck radiotherapy also damages the salivary glands, the bone and the chewing muscles, and some supportive drugs (bisphosphonates, denosumab) affect the jaws.
 - **What the risks are:** Oral mucositis, infections (fungal, herpes, bacterial), dry mouth, taste changes, radiation caries, trismus, osteoradionecrosis and medication-related osteonecrosis. In children, disturbed tooth development.
 - **What to do before dental treatment:** Before cancer treatment starts, a dental check and removal of sources of infection with enough time to heal; during treatment, any dental procedure is coordinated with the oncology team (blood counts and platelets, central lines, medicines).
-- **When to get help:** Before starting chemotherapy, head and neck radiotherapy, haematopoietic stem cell transplantation or antiresorptive drugs. Fever with mouth ulcers during chemotherapy needs same-day urgent care.
+- **When to get help:** Before starting chemotherapy, head and neck radiotherapy, haematopoietic stem cell transplantation or antiresorptive drugs. Fever with mouth ulcers during chemotherapy needs emergency care immediately.
 
 ## How cancer and the mouth are linked
 
@@ -87,7 +87,7 @@ The same guideline **advises against chlorhexidine** for preventing mucositis in
 
 Fungal infections are treated with [antifungals](../../farmacos/antifungicos-orales-y-topicos/) (watching for interactions) and herpes with [antivirals](../../farmacos/antivirales-para-el-herpes-oral/), sometimes preventively in blood cancers. A mouth ulcer or oral pain with **fever during neutropenia** may be the start of a serious infection.
 
-**Act immediately** and seek same-day emergency care if you have a temperature of 38 °C or more during chemotherapy, ulcers that stop you drinking, gum bleeding that does not stop with pressure, swelling of the face or neck, or difficulty swallowing or breathing. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and seek emergency care if you have a temperature of 38 °C or more during chemotherapy, ulcers that stop you drinking, gum bleeding that does not stop with pressure, swelling of the face or neck, or difficulty swallowing or breathing. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## After treatment
 
@@ -112,7 +112,7 @@ The GP and practice or community nurse support the patient before, during and af
 | Mild mucositis, thrush or herpes without fever | Oncology team and primary care: treatment and monitoring |
 | Exposed bone in the mouth, pain or a sinus in an irradiated area | Dentist and oral and maxillofacial surgery: soon |
 | Worsening trismus | Dentist or rehabilitation: soon; rule out recurrence |
-| Fever with neutropenia, mucositis preventing drinking, neck swelling | Hospital emergency department (A&E) the same day |
+| Fever with neutropenia, mucositis preventing drinking, neck swelling | Hospital emergency department (A&E) immediately |
 
 The **dental hygienist** carries out the pre-treatment cleaning, teaches adapted oral hygiene and applies fluoride at check-ups. **Oncology nurses** assess the mouth daily during admissions and educate the patient and family.
 
@@ -143,14 +143,14 @@ The **dental hygienist** carries out the pre-treatment cleaning, teaches adapted
 
 ## Sources
 
-1. Elad S, et al. MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy. *Cancer*. 2020;126:4423-31.
-2. Peterson DE, et al. Management of oral and gastrointestinal mucosal injury: ESMO Clinical Practice Guidelines. *Ann Oncol*. 2015;26(Suppl 5):v139-51.
-3. Peterson DE, Koyfman SA, Yarom N, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42(16):1975-96.
-4. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-5. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT). *Lancet Oncol*. 2011;12:127-36.
-6. Rugo HS, et al. Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH). *Lancet Oncol*. 2017;18:654-62.
-7. Shaw RJ, et al. HOPON (Hyperbaric Oxygen for the Prevention of Osteoradionecrosis): a randomized controlled trial. *Int J Radiat Oncol Biol Phys*. 2019;104:530-9.
-8. The Royal College of Surgeons of England, British Society for Disability and Oral Health. *The oral management of oncology patients requiring radiotherapy, chemotherapy and/or bone marrow transplantation*. Clinical guideline, 2018 update.
+1. Elad S, et al. MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy. *Cancer*. 2020;126:4423-31. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=MASCC%2FISOO+clinical+practice+guidelines+for+the+management+of+mucositis+secondary+to+cancer+therapy+Elad+2020)
+2. Peterson DE, et al. Management of oral and gastrointestinal mucosal injury: ESMO Clinical Practice Guidelines. *Ann Oncol*. 2015;26(Suppl 5):v139-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+oral+and+gastrointestinal+mucosal+injury%3A+ESMO+Clinical+Practice+Guidelines+Peterson+2015)
+3. Peterson DE, Koyfman SA, Yarom N, et al. Prevention and management of osteoradionecrosis in patients with head and neck cancer treated with radiation therapy: ISOO-MASCC-ASCO guideline. *J Clin Oncol*. 2024;42(16):1975-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+management+of+osteoradionecrosis+in+patients+with+head+and+neck+cancer+treated+with+radiation+therapy%3A+ISOO-MASCC-ASCO+guideline+Peterson+2024)
+4. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws+%E2%80%93+2022+update+Ruggiero+2022)
+5. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT). *Lancet Oncol*. 2011;12:127-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parotid-sparing+intensity+modulated+versus+conventional+radiotherapy+in+head+and+neck+cancer+%28PARSPORT%29+Nutting+2011)
+6. Rugo HS, et al. Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH). *Lancet Oncol*. 2017;18:654-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+everolimus-related+stomatitis+in+women+with+hormone+receptor-positive%2C+HER2-negative+metastatic+breast+cancer+using+dexamethasone+mouthwash+%28SWISH%29+Rugo+2017)
+7. Shaw RJ, et al. HOPON (Hyperbaric Oxygen for the Prevention of Osteoradionecrosis): a randomized controlled trial. *Int J Radiat Oncol Biol Phys*. 2019;104:530-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=HOPON+%28Hyperbaric+Oxygen+for+the+Prevention+of+Osteoradionecrosis%29%3A+a+randomized+controlled+trial+Shaw+2019)
+8. The Royal College of Surgeons of England, British Society for Disability and Oral Health. *The oral management of oncology patients requiring radiotherapy, chemotherapy and/or bone marrow transplantation*. Clinical guideline, 2018 update. [Document](https://rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/RCS-Oncology-Guideline-Update--V36.pdf)
 9. National Institute of Dental and Craniofacial Research. [Cancer treatment and oral health](https://www.nidcr.nih.gov/).
 10. National Institute for Health and Care Excellence. [Cancer of the upper aerodigestive tract: assessment and management in people aged 16 and over (NG36)](https://www.nice.org.uk/guidance/ng36). 2016, updated.
 11. Sociedad Española de Oncología Médica (SEOM), REDECAN. [Las cifras del cáncer en España 2025](https://seom.org/).

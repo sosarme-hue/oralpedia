@@ -64,10 +64,10 @@ Keyes's three circles are still taught in dentistry, dental hygiene and nursing,
 
 ## Sources
 
-1. Keyes PH. The infectious and transmissible nature of experimental dental caries. Findings and implications. *Arch Oral Biol*. 1960;1:304-320.
-2. Fitzgerald RJ, Keyes PH. Demonstration of the etiologic role of streptococci in experimental caries in the hamster. *J Am Dent Assoc*. 1960;61:9-19.
-3. Keyes PH. Recent advances in dental caries research. Bacteriology. *Int Dent J*. 1962;12:443-464.
+1. Keyes PH. The infectious and transmissible nature of experimental dental caries. Findings and implications. *Arch Oral Biol*. 1960;1:304-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+infectious+and+transmissible+nature+of+experimental+dental+caries.+Findings+and+implications+Keyes+1960)
+2. Fitzgerald RJ, Keyes PH. Demonstration of the etiologic role of streptococci in experimental caries in the hamster. *J Am Dent Assoc*. 1960;61:9-19. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Demonstration+of+the+etiologic+role+of+streptococci+in+experimental+caries+in+the+hamster+Fitzgerald+1960)
+3. Keyes PH. Recent advances in dental caries research. Bacteriology. *Int Dent J*. 1962;12:443-464. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recent+advances+in+dental+caries+research.+Bacteriology+Keyes+1962)
 4. Newbrun E. *Cariology*. Baltimore: Williams & Wilkins; 1978.
-5. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8(2):263-271.
-6. Pitts NB, Zero DT, Marsh PD, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030.
-7. Wolff LF, Pihlstrom BL, Bakdash MB, et al. Four-year investigation of salt and peroxide regimen compared with conventional oral hygiene. *J Am Dent Assoc*. 1989;118(1):67-72.
+5. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8(2):263-271. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+ecology+of+dental+plaque+and+its+significance+in+health+and+disease+Marsh+1994)
+6. Pitts NB, Zero DT, Marsh PD, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+Pitts+2017)
+7. Wolff LF, Pihlstrom BL, Bakdash MB, et al. Four-year investigation of salt and peroxide regimen compared with conventional oral hygiene. *J Am Dent Assoc*. 1989;118(1):67-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Four-year+investigation+of+salt+and+peroxide+regimen+compared+with+conventional+oral+hygiene+Wolff+1989)

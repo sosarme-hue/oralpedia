@@ -139,7 +139,7 @@ GPs and practice nurses see many people with implants, particularly older people
 
 Mucositis has a **good outlook** when treated: inflammation settles within weeks. However, if it is not controlled it can progress to peri-implantitis, with bone loss and, in advanced cases, loss of the implant itself. That is why follow-up does not stop once it has healed: an implant needs regular check-ups and cleaning throughout its life.
 
-**Warning signs**: get seen within a few days if there is **pus**, **pain**, **mobility** of the implant or a **loose** prosthesis. Go to **A&E the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if **swelling spreads** to the face, eye, neck or floor of the mouth, if there is **difficulty swallowing, breathing or opening the mouth**, or a **high temperature** with feeling generally unwell.
+**Warning signs**: get seen within a few days if there is **pus**, **pain**, **mobility** of the implant or a **loose** prosthesis. Go to **A&E immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if **swelling spreads** to the face, eye, neck or floor of the mouth, if there is **difficulty swallowing, breathing or opening the mouth**, or a **high temperature** with feeling generally unwell.
 
 ## Myths and facts
 
@@ -160,15 +160,15 @@ Mucositis has a **good outlook** when treated: inflammation settles within weeks
 
 ## Sources
 
-1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. doi:10.1111/jcpe.13823.
-2. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S286-91.
-3. Heitz-Mayfield LJA, Salvi GE. Peri-implant mucositis. *J Clin Periodontol*. 2018;45(Suppl 20):S237-45.
-4. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42(Suppl 16):S158-71.
-5. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45:1510-20.
-6. Salvi GE, Aglietta M, Eick S, et al. Reversibility of experimental peri-implant mucositis compared with experimental gingivitis in humans. *Clin Oral Implants Res*. 2012;23:182-90.
-7. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81.
-8. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-92.
+1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. doi:10.1111/jcpe.13823. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+2. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S286-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+diseases+and+conditions%3A+consensus+report+of+workgroup+4+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Berglundh+2018)
+3. Heitz-Mayfield LJA, Salvi GE. Peri-implant mucositis. *J Clin Periodontol*. 2018;45(Suppl 20):S237-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+mucositis+Heitz-Mayfield+2018)
+4. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42(Suppl 16):S158-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+health+and+disease%3A+a+systematic+review+of+current+epidemiology+Derks+2015)
+5. Rodrigo D, Sanz-Sánchez I, Figuero E, et al. Prevalence and risk indicators of peri-implant diseases in Spain. *J Clin Periodontol*. 2018;45:1510-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+risk+indicators+of+peri-implant+diseases+in+Spain+Rodrigo+2018)
+6. Salvi GE, Aglietta M, Eick S, et al. Reversibility of experimental peri-implant mucositis compared with experimental gingivitis in humans. *Clin Oral Implants Res*. 2012;23:182-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reversibility+of+experimental+peri-implant+mucositis+compared+with+experimental+gingivitis+in+humans+Salvi+2012)
+7. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+disease+in+subjects+with+and+without+preventive+maintenance%3A+a+5-year+follow-up+Costa+2012)
+8. Wilson TG Jr. The positive relationship between excess cement and peri-implant disease: a prospective clinical endoscopic study. *J Periodontol*. 2009;80:1388-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+positive+relationship+between+excess+cement+and+peri-implant+disease%3A+a+prospective+clinical+endoscopic+study+Wilson+2009)
 9. Spanish Society of Periodontology (SEPA). [Information on implants and peri-implant health](https://www.sepa.es/).
-10. European Federation of Periodontology. [Peri-implant diseases S3 guideline](https://www.efp.org/).
+10. European Federation of Periodontology. [Peri-implant diseases S3 guideline](https://doi.org/10.1111/jcpe.13823).
 
 *Sources reviewed in December 2026.*

@@ -128,7 +128,7 @@ El médico y la enfermera de familia intervienen **antes** (valoración médica,
 | Labio, barbilla o lengua adormecidos tras la cirugía | Dentista o cirugía oral y maxilofacial **en 24-48 h** |
 | Síntomas nasales o dolor de mejilla tras un implante superior | Dentista o cirugía oral y maxilofacial, **preferente** |
 | Hueso expuesto en persona tratada con antirresortivos o radioterapia | Cirugía oral y maxilofacial, **preferente** |
-| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca; dificultad para tragar o respirar; fiebre alta | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca; dificultad para tragar o respirar; fiebre alta | **Urgencias hospitalarias** de inmediato |
 | Úlcera o bulto junto al implante que no cura en **3 semanas** | **Cirugía oral y maxilofacial** (valorar biopsia) |
 
 **Antes de un implante, el médico de familia puede ayudar**: informe actualizado de enfermedades y fármacos, control de la glucemia, apoyo para dejar de fumar y, en personas con antirresortivos, información sobre la indicación, la dosis y el tiempo de tratamiento.
@@ -171,15 +171,15 @@ La mayoría de los implantes que superan el primer año siguen funcionando duran
 
 ## Fuentes
 
-1. Derks J, Håkansson J, Wennström JL, et al. Effectiveness of implant therapy analyzed in a Swedish population: early and late implant loss. *J Dent Res*. 2015;94(3 Suppl):44S-51S.
-2. Jung RE, Pjetursson BE, Glauser R, et al. A systematic review of the 5-year survival and complication rates of implant-supported single crowns. *Clin Oral Implants Res*. 2008;19:119-130.
-3. Jung RE, Zembic A, Pjetursson BE, Zwahlen M, Thoma DS. Systematic review of the survival rate and the incidence of biological, technical, and aesthetic complications of single crowns on implants reported in longitudinal studies with a mean follow-up of 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):2-21.
-4. Albrektsson T, Zarb G, Worthington P, Eriksson AR. The long-term efficacy of currently used dental implants: a review and proposed criteria of success. *Int J Oral Maxillofac Implants*. 1986;1:11-25.
-5. Esposito M, Hirsch JM, Lekholm U, Thomsen P. Biological factors contributing to failures of osseointegrated oral implants. (I) Success criteria and epidemiology. *Eur J Oral Sci*. 1998;106:527-551.
-6. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-498.
-7. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76.
-8. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-943.
-9. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45(Suppl 20):S246-S266.
+1. Derks J, Håkansson J, Wennström JL, et al. Effectiveness of implant therapy analyzed in a Swedish population: early and late implant loss. *J Dent Res*. 2015;94(3 Suppl):44S-51S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+implant+therapy+analyzed+in+a+Swedish+population%3A+early+and+late+implant+loss+Derks+2015)
+2. Jung RE, Pjetursson BE, Glauser R, et al. A systematic review of the 5-year survival and complication rates of implant-supported single crowns. *Clin Oral Implants Res*. 2008;19:119-130. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+5-year+survival+and+complication+rates+of+implant-supported+single+crowns+Jung+2008)
+3. Jung RE, Zembic A, Pjetursson BE, Zwahlen M, Thoma DS. Systematic review of the survival rate and the incidence of biological, technical, and aesthetic complications of single crowns on implants reported in longitudinal studies with a mean follow-up of 5 years. *Clin Oral Implants Res*. 2012;23(Suppl 6):2-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review+of+the+survival+rate+and+the+incidence+of+biological%2C+technical%2C+and+aesthetic+complications+of+single+crowns+on+implants+reported+in+longitudinal+studies+with+a+mean+follow-up+of+5+years+Jung+2012)
+4. Albrektsson T, Zarb G, Worthington P, Eriksson AR. The long-term efficacy of currently used dental implants: a review and proposed criteria of success. *Int J Oral Maxillofac Implants*. 1986;1:11-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+efficacy+of+currently+used+dental+implants%3A+a+review+and+proposed+criteria+of+success+Albrektsson+1986)
+5. Esposito M, Hirsch JM, Lekholm U, Thomsen P. Biological factors contributing to failures of osseointegrated oral implants. (I) Success criteria and epidemiology. *Eur J Oral Sci*. 1998;106:527-551. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Biological+factors+contributing+to+failures+of+osseointegrated+oral+implants.+%28I%29+Success+criteria+and+epidemiology+Esposito+1998)
+6. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-498. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking+and+dental+implants%3A+a+systematic+review+and+meta-analysis+Chrcanovic+2015)
+7. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50(Suppl 26):4-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+8. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-943. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%3A+2022+update+Ruggiero+2022)
+9. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45(Suppl 20):S246-S266. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implantitis+Schwarz+2018)
 10. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley-Blackwell; 2021.
 11. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Información para pacientes sobre implantes](https://www.sepa.es/).
 12. Consejo General de Dentistas de España. [Información para pacientes](https://consejodentistas.es/).

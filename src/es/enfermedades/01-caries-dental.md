@@ -14,7 +14,7 @@ rel: pruebas/deteccion-de-caries-visual-icdas-y-dispositivos, tratamientos/remin
 - **Cuánto afecta:** Según el Global Oral Health Status Report de la OMS (2022), unos **2.000 millones de personas** tienen caries en dientes permanentes y **514 millones de niños** en dientes de leche; en el estudio GBD 2021 la caries no tratada de dientes permanentes es la enfermedad más prevalente del planeta (alrededor del **27,5 %** de la población, cifra estandarizada por edad). En España, la Encuesta de Salud Oral 2020 encontró caries en **uno de cada tres niños de 5-6 años**.
 - **Síntomas o cómo se detecta:** Al principio no duele (mancha blanca opaca o marrón); después, sensibilidad al dulce o al frío, un agujero y, si llega a la pulpa, dolor intenso o flemón. Se diagnostica con la exploración visual y, si hace falta, radiografías de aleta de mordida.
 - **Tratamiento y seguimiento:** Flúor, sellado o infiltración en lesiones iniciales; empaste conservador en las cavidades; endodoncia o extracción si la pulpa está afectada. Siempre, control del riesgo (azúcares, flúor, higiene) y revisiones adaptadas.
-- **Cuándo consultar o ir a urgencias:** Al dentista si notas una mancha, un agujero o sensibilidad que dura; a urgencias **el mismo día** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta.
+- **Cuándo consultar o ir a urgencias:** Al dentista si notas una mancha, un agujero o sensibilidad que dura; a urgencias **de inmediato** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta.
 
 ## Qué es
 
@@ -116,7 +116,7 @@ El médico, la enfermera y el pediatra de familia ven a menudo la caries «de pa
 | Mancha, agujero o sensibilidad sin dolor intenso | Dentista, de forma **normal** |
 | Dolor intenso persistente, dolor al morder, fístula, diente roto con dolor | Dentista, **preferente** (en días) |
 | Flemón localizado sin fiebre ni afectación general | Dentista **urgente** (24-48 h) para drenaje o tratamiento |
-| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** (cirugía oral y maxilofacial) el mismo día |
+| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** (cirugía oral y maxilofacial) de inmediato |
 | Caries extensa en un niño pequeño, sospecha de negligencia o necesidades especiales | Odontopediatría y, si procede, trabajo social |
 
 **La higienista dental** educa, aplica barniz y selladores y controla el biofilm; **enfermería** educa en la consulta del niño sano, el embarazo y las residencias, y ayuda en la higiene de personas dependientes.
@@ -138,7 +138,7 @@ El intervalo entre revisiones debe adaptarse al riesgo: la guía NICE CG19 propo
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si tienes un dolor de muelas con **hinchazón que se extiende** al ojo, la mejilla, el cuello o el suelo de la boca; **dificultad para tragar, respirar o abrir la boca**; **fiebre alta** o mal estado general; o si la lengua se eleva y la voz cambia. Son signos de una infección que se propaga. Llama al **112** si hay dificultad para respirar.
+**Acude a urgencias** de inmediato si tienes un dolor de muelas con **hinchazón que se extiende** al ojo, la mejilla, el cuello o el suelo de la boca; **dificultad para tragar, respirar o abrir la boca**; **fiebre alta** o mal estado general; o si la lengua se eleva y la voz cambia. Son signos de una infección que se propaga. Llama al **112** si hay dificultad para respirar.
 
 ## Mitos y realidades
 
@@ -157,23 +157,23 @@ El intervalo entre revisiones debe adaptarse al riesgo: la guía NICE CG19 propo
 
 ## Fuentes
 
-1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14.
-2. Pitts NB, Zero DT, Marsh PD, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030.
+1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+dental+caries+and+dental+caries+management%3A+consensus+report+of+a+workshop+organized+by+ORCA+and+Cariology+Research+Group+of+IADR+Machiulskiene+2020)
+2. Pitts NB, Zero DT, Marsh PD, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+Pitts+2017)
 3. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-4. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
-5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+4. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
+5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 6. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5 year old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024).
-7. World Health Organization. Guideline: sugars intake for adults and children. Ginebra: OMS; 2015.
-8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-9. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-10. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830.
-11. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431.
-12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039.
-13. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
-14. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+7. World Health Organization. Guideline: sugars intake for adults and children. Ginebra: OMS; 2015. [Documento](https://www.who.int/publications/i/item/9789241549028)
+8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+9. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+10. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+11. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Micro-invasive+interventions+for+managing+proximal+dental+decay+in+primary+and+permanent+teeth+Dorri+2015)
+12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+cavitated+or+dentine+carious+lesions+Schwendicke+2021)
+13. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
+14. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 15. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones).
 16. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-17. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, que modifica el Reglamento (UE) 2017/852 sobre el mercurio. *DOUE*. 2024.
+17. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, que modifica el Reglamento (UE) 2017/852 sobre el mercurio. *DOUE*. 2024. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 18. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

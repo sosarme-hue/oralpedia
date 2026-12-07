@@ -14,7 +14,7 @@ rel: enfermedades/gingivitis, enfermedades/periodontitis, enfermedades/manifesta
 - **How common it is:** It is **uncommon** in high-income countries (clearly below 1% of the population in available studies) and more frequent in young adult smokers, people with untreated HIV and malnourished children in poor countries. In its extreme form, **noma**, it was recognised by the WHO as a **neglected tropical disease** in December 2023; there are an estimated 140,000 cases a year (an old figure, from 1998), with mortality close to 90% without treatment.
 - **Symptoms or how it is found:** **Severe gum pain** of sudden onset, **papillae** between the teeth **destroyed into craters** and covered by a greyish layer, **bleeding** at the slightest touch and very marked **bad breath**; sometimes fever, swollen glands and malaise.
 - **Treatment and follow-up:** Gentle cleaning by the dentist, antiseptic mouthwash, pain relief and, if there is systemic involvement, an antibiotic such as **metronidazole**. Then treatment of the underlying gingivitis or periodontitis, correction of risk factors and, if there is no clear cause, **testing for HIV and other conditions**.
-- **When to get help:** See a dentist within 24 hours if your gums are very painful, bleed and smell bad. Go to A&E the same day if there is **high fever** and you feel very unwell, the lesion spreads to the cheek, lip or palate, or there is swelling of the face or neck.
+- **When to get help:** See a dentist within 24 hours if your gums are very painful, bleed and smell bad. Go to A&E immediately if there is **high fever** and you feel very unwell, the lesion spreads to the cheek, lip or palate, or there is swelling of the face or neck.
 
 ## What it is
 
@@ -159,7 +159,7 @@ The **dental hygienist or therapist** teaches gentle, effective cleaning during 
 
 ## Warning signs
 
-**Act immediately**: go to A&E **the same day** if necrotic gums come with a **high fever** and you feel very unwell, if the lesion **spreads to the cheek, lip or palate**, if there is **swelling of the face or neck**, **difficulty swallowing or opening the mouth**, or if **bruises, red spots on the skin or bleeding** appear elsewhere. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult or the person is very drowsy.
+**Act immediately**: go to A&E if necrotic gums come with a **high fever** and you feel very unwell, if the lesion **spreads to the cheek, lip or palate**, if there is **swelling of the face or neck**, **difficulty swallowing or opening the mouth**, or if **bruises, red spots on the skin or bleeding** appear elsewhere. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult or the person is very drowsy.
 
 ## Myths and facts
 
@@ -180,13 +180,13 @@ The **dental hygienist or therapist** teaches gentle, effective cleaning during 
 
 ## Sources
 
-1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94.
-2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177.
-3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8.
+1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+Herrera+2014)
+3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+classification+scheme+for+periodontal+and+peri-implant+diseases+and+conditions%3A+introduction+and+key+changes+from+the+1999+classification+Caton+2018)
 5. World Health Organization. [WHO officially recognizes noma as a neglected tropical disease](https://www.who.int/news/item/15-12-2023-who-officially-recognizes-noma-as-a-neglected-tropical-disease). 15 December 2023.
 6. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
+7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
 8. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Hoboken: Wiley Blackwell; 2021.
 9. Glick M, ed. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley Blackwell; 2021.
 10. European Federation of Periodontology (EFP). [Clinical practice guidelines](https://www.efp.org/).

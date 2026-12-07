@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-ortognatica, enfermedades/prognatismo-y-clase-iii, pru
 - **How common it is:** About **5%** of the population in the UK and the USA is estimated to have a dentofacial deformity that cannot be treated with orthodontics alone (Borzabadi-Farahani and colleagues, reviews on the IOFTN index, 2014-2019); there are no recent population figures for Spain.
 - **Symptoms or how it is found:** A bite that does not fit (lower jaw too far forward or back, front teeth that do not meet, a lopsided face), difficulty biting or chewing, lips that do not close without strain, sometimes snoring or sleep apnoea; it is diagnosed with examination, photographs, models or a scan, and a lateral skull radiograph with cephalometric analysis.
 - **Treatment and follow-up:** In childhood, orthopaedic and interceptive orthodontic treatment when there is growth to guide; in adults or once growth has finished, **orthodontics plus orthognathic (jaw) surgery**, planned jointly by the orthodontist and the oral and maxillofacial surgeon, with check-ups for at least one to two years.
-- **When to get help:** See your dentist or orthodontist if your bite does not fit or the shape of your face is changing; after jaw surgery, go to A&E the same day if there is bleeding that will not stop, difficulty breathing or swallowing, a high temperature, or swelling that is increasing rather than settling.
+- **When to get help:** See your dentist or orthodontist if your bite does not fit or the shape of your face is changing; after jaw surgery, go to A&E immediately if there is bleeding that will not stop, difficulty breathing or swallowing, a high temperature, or swelling that is increasing rather than settling.
 
 ## What it is
 
@@ -140,7 +140,7 @@ The GP, paediatrician or practice nurse do not diagnose the deformity, but they 
 | Adult with a bite that does not fit and functional difficulty or a wish for correction | **Dentist/orthodontist** and, through them, **oral and maxillofacial surgery** |
 | Facial asymmetry or a bite that is changing in an adult, or late-onset prognathism | **GP** to rule out a general cause (acromegaly) and **urgent maxillofacial referral** |
 | Snoring with pauses, daytime sleepiness and a small lower jaw | **GP** and sleep unit |
-| After orthognathic surgery: bleeding that will not stop, difficulty breathing or swallowing, high temperature, increasing swelling | **A&E** the same day |
+| After orthognathic surgery: bleeding that will not stop, difficulty breathing or swallowing, high temperature, increasing swelling | **A&E** immediately |
 | After surgery: lip numbness not improving at 3-6 months, persistent joint pain | **Review with the surgeon** (soon) |
 
 ### The role of the dental hygienist and of nursing
@@ -168,7 +168,7 @@ Genetic forms cannot be prevented, but their **severity or consequences can be r
 
 With a sound indication, most people who have surgery report improvement in chewing, appearance and oral health-related quality of life. The bone heals in about six weeks and residual swelling takes months to disappear. Reviews with the surgeon and orthodontist are recommended for at least one to two years, together with long-term use of retainers. The outlook depends on the stability of the correction, the health of the gums and keeping up with follow-up.
 
-**Warning signs**: after jaw surgery, go to **A&E the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if there is **difficulty breathing or swallowing**, **bleeding that will not stop** with pressure, **swelling that increases** from the third or fourth day, a **high temperature** with feeling generally unwell, or **pus** from the wound. In anyone, a **recent asymmetry or lump** in the jaw, with or without lip numbness, should be assessed promptly.
+**Warning signs**: after jaw surgery, go to **A&E immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if there is **difficulty breathing or swallowing**, **bleeding that will not stop** with pressure, **swelling that increases** from the third or fourth day, a **high temperature** with feeling generally unwell, or **pus** from the wound. In anyone, a **recent asymmetry or lump** in the jaw, with or without lip numbness, should be assessed promptly.
 
 ## Myths and facts
 
@@ -191,14 +191,14 @@ With a sound indication, most people who have surgery report improvement in chew
 ## Sources
 
 1. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
-2. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83.
-3. Borzabadi-Farahani A, Eslamipour F, Shahmoradi M. Functional needs of subjects with dentofacial deformities: a study using the IOFTN. *J Plast Reconstr Aesthet Surg*. 2016;69:796-801.
-4. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;3:CD003452.
-5. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97.
-6. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34:331-55.
+2. Ireland AJ, Cunningham SJ, Petrie A, et al. An Index of Orthognathic Functional Treatment Need (IOFTN). *J Orthod*. 2014;41:77-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+Index+of+Orthognathic+Functional+Treatment+Need+%28IOFTN%29+Ireland+2014)
+3. Borzabadi-Farahani A, Eslamipour F, Shahmoradi M. Functional needs of subjects with dentofacial deformities: a study using the IOFTN. *J Plast Reconstr Aesthet Surg*. 2016;69:796-801. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Functional+needs+of+subjects+with+dentofacial+deformities%3A+a+study+using+the+IOFTN+Borzabadi-Farahani+2016)
+4. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;3:CD003452. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+upper+front+teeth+%28Class+II+malocclusion%29+in+children+and+adolescents+Batista+2018)
+5. Holty JE, Guilleminault C. Maxillomandibular advancement for the treatment of obstructive sleep apnea: a systematic review and meta-analysis. *Sleep Med Rev*. 2010;14:287-97. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Maxillomandibular+advancement+for+the+treatment+of+obstructive+sleep+apnea%3A+a+systematic+review+and+meta-analysis+Holty+2010)
+6. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34:331-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthognathic+surgery+and+a+tale+of+how+three+procedures+came+to+be%3A+a+letter+to+the+next+generations+of+surgeons+Obwegeser+2007)
 7. Consejo General de Dentistas de España. [Oral Health Survey in Spain 2020](https://www.consejodentistas.es/).
 8. Spanish Society of Oral and Maxillofacial and Head and Neck Surgery (SECOM CyC). [Patient information](https://www.secomcyc.org/).
 9. NHS. [Jaw surgery (orthognathic surgery)](https://www.nhs.uk/).
-10. Ministerio de Sanidad. Common portfolio of services of the Spanish National Health System: oral health care (Royal Decree 1030/2006 and updates).
+10. Ministerio de Sanidad. Common portfolio of services of the Spanish National Health System: oral health care (Royal Decree 1030/2006 and updates). [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212)
 
 *Sources reviewed in December 2026.*

@@ -14,7 +14,7 @@ rel: sintomas/boca-seca, pruebas/sialometria-y-estudio-de-la-saliva, farmacos/su
 - **Cuánto afecta:** Una revisión sistemática con metarregresión (Agostini y colaboradores, *Brazilian Dental Journal*, 2018; 29 estudios poblacionales) estimó una prevalencia de boca seca del **22 %** en la población general, más alta en personas mayores. En quienes reciben radioterapia de cabeza y cuello es casi la norma.
 - **Síntomas o cómo se detecta:** Boca pastosa o pegajosa, necesidad de beber para tragar o hablar, ardor, lengua lisa y roja, mal aliento, alteraciones del gusto, prótesis que no ajustan y **caries que aparecen de repente** en el cuello de los dientes. El flujo se mide con una **sialometría**.
 - **Tratamiento y seguimiento:** Revisar y, si es posible, cambiar los fármacos responsables; tratar la causa; estimular la saliva (chicle sin azúcar, sialogogos en casos seleccionados); sustitutos de saliva; y, sobre todo, **prevención intensiva de la caries** con flúor de alta concentración y revisiones más frecuentes.
-- **Cuándo consultar o ir a urgencias:** Consulta si la sequedad dura más de unas semanas, si se acompaña de ojos secos, de hinchazón de las glándulas o de caries nuevas. Acude el mismo día si una glándula se hincha con dolor intenso, fiebre o pus, o si no puedes tragar ni beber.
+- **Cuándo consultar o ir a urgencias:** Consulta si la sequedad dura más de unas semanas, si se acompaña de ojos secos, de hinchazón de las glándulas o de caries nuevas. Acude el mismo día si una glándula se hincha con dolor intenso, fiebre o pus, y a urgencias de inmediato si no puedes tragar ni beber o la hinchazón se extiende al cuello.
 
 ## Qué es
 
@@ -128,7 +128,7 @@ En la consulta del [médico o la enfermera de familia](../../boca-y-salud-genera
 | Hinchazón glandular recurrente con las comidas | Dentista o **cirugía oral y maxilofacial / otorrinolaringología** |
 | Bulto duro y persistente en una glándula, parálisis facial | **Cirugía maxilofacial u ORL**, vía rápida de sospecha de cáncer |
 | Antes de radioterapia de cabeza y cuello | **Dentista** antes de empezar (valoración y tratamiento de focos) |
-| Glándula hinchada con fiebre, pus o dificultad para tragar | **Urgencias** el mismo día |
+| Glándula hinchada con fiebre, pus o dificultad para tragar | **Urgencias** de inmediato |
 
 **Papel del higienista dental:** enseña técnicas de higiene adaptadas, aplica barniz de flúor, controla la placa en revisiones más frecuentes y detecta caries incipientes. **Papel de enfermería:** educación sobre hidratación, cuidado de la boca en personas dependientes, en residencias y en pacientes oncológicos, y vigilancia de la prótesis. Ver [higiene oral en personas dependientes](../../higiene-bucodental/higiene-oral-en-personas-dependientes/).
 
@@ -143,7 +143,7 @@ En la consulta del [médico o la enfermera de familia](../../boca-y-salud-genera
 
 Depende de la causa. La boca seca por fármacos o deshidratación suele **mejorar en días o semanas** al corregirla. La hiposalivación tras radioterapia puede recuperarse parcialmente en 1-2 años si se respetaron las glándulas, pero a menudo es **permanente**. En el Sjögren suele ser crónica. En todos los casos, con buena prevención se pueden **evitar la mayoría de las caries** y de las infecciones. El seguimiento dental debe ser más estrecho que el de la población general.
 
-**Señales de alarma**: acude a urgencias el mismo día si una glándula salival se hincha de golpe con **dolor intenso, fiebre o pus** en la boca, si la hinchazón se extiende al cuello o al suelo de la boca, o si no puedes **tragar, respirar o beber**. Consulta pronto si notas un **bulto duro** que no desaparece en una glándula, debilidad de un lado de la cara o una llaga que no cura en tres semanas.
+**Señales de alarma**: acude a urgencias de inmediato si una glándula salival se hincha de golpe con **dolor intenso, fiebre o pus** en la boca, si la hinchazón se extiende al cuello o al suelo de la boca, o si no puedes **tragar, respirar o beber**. Consulta pronto si notas un **bulto duro** que no desaparece en una glándula, debilidad de un lado de la cara o una llaga que no cura en tres semanas.
 
 ## Mitos y realidades
 
@@ -162,15 +162,15 @@ Depende de la causa. La boca seca por fármacos o deshidratación suele **mejora
 
 ## Fuentes
 
-1. Agostini BA, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29(6):606-18.
-2. Wolff A, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17(1):1-28.
-3. Mercadante V, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39(25):2825-43.
-4. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT): a phase 3 multicentre randomised controlled trial. *Lancet Oncol*. 2011;12(2):127-36.
-5. Furness S, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934.
-6. Furness S, et al. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(8):CD009603.
-7. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782.
-8. Thomson WM, et al. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16(1):12-7.
-9. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z.
+1. Agostini BA, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29(6):606-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+common+is+dry+mouth%3F+Systematic+review+and+meta-regression+analysis+of+prevalence+estimates+Agostini+2018)
+2. Wolff A, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17(1):1-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+guide+to+medications+inducing+salivary+gland+dysfunction%2C+xerostomia%2C+and+subjective+sialorrhea%3A+a+systematic+review+sponsored+by+the+World+Workshop+on+Oral+Medicine+VI+Wolff+2017)
+3. Mercadante V, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39(25):2825-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+hypofunction+and%2For+xerostomia+induced+by+nonsurgical+cancer+therapies%3A+ISOO%2FMASCC%2FASCO+guideline+Mercadante+2021)
+4. Nutting CM, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT): a phase 3 multicentre randomised controlled trial. *Lancet Oncol*. 2011;12(2):127-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parotid-sparing+intensity+modulated+versus+conventional+radiotherapy+in+head+and+neck+cancer+%28PARSPORT%29%3A+a+phase+3+multicentre+randomised+controlled+trial+Nutting+2011)
+5. Furness S, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;(12):CD008934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+topical+therapies+Furness+2011)
+6. Furness S, et al. Interventions for the management of dry mouth: non-pharmacological interventions. *Cochrane Database Syst Rev*. 2013;(8):CD009603. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+non-pharmacological+interventions+Furness+2013)
+7. Davies AN, Thompson J. Parasympathomimetic drugs for the treatment of salivary gland dysfunction due to radiotherapy. *Cochrane Database Syst Rev*. 2015;(10):CD003782. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parasympathomimetic+drugs+for+the+treatment+of+salivary+gland+dysfunction+due+to+radiotherapy+Davies+2015)
+8. Thomson WM, et al. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16(1):12-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Xerostomia+Inventory%3A+a+multi-item+approach+to+measuring+dry+mouth+Thomson+1999)
+9. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+Sj%C3%B6gren%27s+syndrome+in+the+general+adult+population+in+Spain%3A+estimating+the+proportion+of+undiagnosed+cases+Narv%C3%A1ez+2020)
 10. Office for Health Improvement and Disparities. [Delivering Better Oral Health: an evidence-based toolkit for prevention, 4th edition](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 2021 (con actualizaciones).
 11. AEMPS. [CIMA: Centro de Información de Medicamentos](https://cima.aemps.es/) (fichas técnicas de pilocarpina y fluoruros).
 12. Glick M, et al. *Burket's Oral Medicine*. 13.ª ed. Wiley-Blackwell; 2021.

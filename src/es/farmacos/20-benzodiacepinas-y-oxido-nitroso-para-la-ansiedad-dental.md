@@ -129,14 +129,14 @@ El midazolam y otras benzodiacepinas son medicamentos con receta autorizados por
 
 ## Fuentes
 
-1. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.
+1. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sedation+of+children+undergoing+dental+treatment+Ashley+2018)
 2. Scottish Dental Clinical Effectiveness Programme. [Conscious sedation in dentistry. Dental clinical guidance](https://www.sdcep.org.uk/published-guidance/sedation/). 3.ª ed. 2017.
 3. Intercollegiate Advisory Committee for Sedation in Dentistry. [Standards for conscious sedation in the provision of dental care](https://www.rcseng.ac.uk/dental-faculties/fds/publications-guidelines/standards-for-conscious-sedation-in-the-provision-of-dental-care-and-accreditation/). Londres: Royal College of Surgeons of England; 2015 (actualizado en 2020).
 4. American Academy of Pediatric Dentistry. Use of nitrous oxide for pediatric dental patients. *The Reference Manual of Pediatric Dentistry*. Edición vigente.
-5. Silveira ER, Cademartori MG, Schuch HS, Armfield JA, Demarco FF. Estimated prevalence of dental fear in adults: a systematic review and meta-analysis. *J Dent*. 2021;108:103632.
-6. Grisolia BM, dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83.
-7. Wide Boman U, Carlsson V, Westin M, Hakeberg M. Psychological treatment of dental anxiety among adults: a systematic review. *Eur J Oral Sci*. 2013;121:225-34.
-8. U.S. Food and Drug Administration. [FDA requires strong warnings for opioid analgesic and benzodiazepine combined use](https://www.fda.gov/). 2016.
+5. Silveira ER, Cademartori MG, Schuch HS, Armfield JA, Demarco FF. Estimated prevalence of dental fear in adults: a systematic review and meta-analysis. *J Dent*. 2021;108:103632. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+dental+fear+in+adults%3A+a+systematic+review+and+meta-analysis+Silveira+2021)
+6. Grisolia BM, dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dental+anxiety+in+children+and+adolescents+globally%3A+a+systematic+review+with+meta-analyses+Grisolia+2021)
+7. Wide Boman U, Carlsson V, Westin M, Hakeberg M. Psychological treatment of dental anxiety among adults: a systematic review. *Eur J Oral Sci*. 2013;121:225-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Psychological+treatment+of+dental+anxiety+among+adults%3A+a+systematic+review+Wide+2013)
+8. U.S. Food and Drug Administration. [FDA requires strong warnings for opioid analgesic and benzodiazepine combined use](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-serious-risks-and-death-when-combining-opioid-pain-or). 2016.
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de midazolam y de óxido nitroso/oxígeno](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

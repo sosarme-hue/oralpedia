@@ -132,7 +132,7 @@ Many children and adults with OI receive **bisphosphonates** to strengthen bone.
 | Opalescent teeth or rapid wear in a child | Paediatric dentist or dentist, **urgent (soon)** (the earlier the teeth are protected, the better) |
 | Abscesses, sinuses or pain in teeth without decay | Dentist, **urgent (soon)** |
 | DI with fractures, blue sclerae or hearing loss | **Paediatrics** (bone disease service) and clinical genetics |
-| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** the same day |
+| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** immediately |
 
 **Dental hygienists and therapists** teach hygiene, apply fluoride and monitor wear. **Nurses** coordinate care for children with OI and reinforce prevention.
 
@@ -152,7 +152,7 @@ It is a **lifelong** condition. Without treatment, many teeth wear down to the g
 
 ## Warning signs
 
-**Warning signs**: a gumboil or swelling on the gum, pain or mobility in a tooth without decay, or repeated tooth fractures: see the dentist within a few days. **Act immediately** and go to A&E the same day if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
+**Warning signs**: a gumboil or swelling on the gum, pain or mobility in a tooth without decay, or repeated tooth fractures: see the dentist within a few days. **Act immediately** and go to A&E if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
 
 ## Myths and facts
 
@@ -171,14 +171,14 @@ It is a **lifelong** condition. Without treatment, many teeth wear down to the g
 
 ## Sources
 
-1. Shields ED, Bixler D, el-Kafrawy AM. A proposed classification for heritable human dentine defects with a description of a new entity. *Arch Oral Biol*. 1973;18:543-53.
-2. de La Dure-Molla M, Philippe Fournier B, Berdal A. Isolated dentinogenesis imperfecta and dentin dysplasia: revision of the classification. *Eur J Hum Genet*. 2015;23:445-51.
-3. Barron MJ, McDonnell ST, Mackie I, Dixon MJ. Hereditary dentine disorders: dentinogenesis imperfecta and dentine dysplasia. *Orphanet J Rare Dis*. 2008;3:31.
-4. Kim JW, Simmer JP. Hereditary dentin defects. *J Dent Res*. 2007;86:392-9.
+1. Shields ED, Bixler D, el-Kafrawy AM. A proposed classification for heritable human dentine defects with a description of a new entity. *Arch Oral Biol*. 1973;18:543-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+proposed+classification+for+heritable+human+dentine+defects+with+a+description+of+a+new+entity+Shields+1973)
+2. de La Dure-Molla M, Philippe Fournier B, Berdal A. Isolated dentinogenesis imperfecta and dentin dysplasia: revision of the classification. *Eur J Hum Genet*. 2015;23:445-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Isolated+dentinogenesis+imperfecta+and+dentin+dysplasia%3A+revision+of+the+classification+de+2015)
+3. Barron MJ, McDonnell ST, Mackie I, Dixon MJ. Hereditary dentine disorders: dentinogenesis imperfecta and dentine dysplasia. *Orphanet J Rare Dis*. 2008;3:31. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Hereditary+dentine+disorders%3A+dentinogenesis+imperfecta+and+dentine+dysplasia+Barron+2008)
+4. Kim JW, Simmer JP. Hereditary dentin defects. *J Dent Res*. 2007;86:392-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Hereditary+dentin+defects+Kim+2007)
 5. Simmer JP, et al. The modified Shields classification and 12 families with defined DSPP mutations. *Genes*. 2022;13:858. [doi:10.3390/genes13050858](https://doi.org/10.3390/genes13050858).
-6. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53.
-7. Marini JC, Forlino A, Bächinger HP, et al. Osteogenesis imperfecta. *Nat Rev Dis Primers*. 2017;3:17052.
-8. Orphanet. [Dentinogenesis imperfecta](https://www.orpha.net/).
+6. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%2C+dentinogenesis+imperfecta+and+dentin+dysplasia+revisited%3A+problems+in+classification+Witkop+1988)
+7. Marini JC, Forlino A, Bächinger HP, et al. Osteogenesis imperfecta. *Nat Rev Dis Primers*. 2017;3:17052. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Osteogenesis+imperfecta+Marini+2017)
+8. Orphanet. [Dentinogenesis imperfecta](https://www.orpha.net/en/disease/detail/49042).
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 
 *Sources reviewed in December 2026.*

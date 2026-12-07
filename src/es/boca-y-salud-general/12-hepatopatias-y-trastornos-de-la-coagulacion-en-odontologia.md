@@ -13,7 +13,7 @@ rel: boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental, f
 - **Qué relación hay:** El hígado fabrica casi todos los factores de la coagulación y metaboliza muchos fármacos. En la **cirrosis** y otras **hepatopatías** avanzadas, y en los **trastornos hereditarios de la coagulación** (hemofilia A y B, enfermedad de von Willebrand) o de las **plaquetas**, una extracción, una anestesia troncular o una limpieza profunda pueden sangrar más de lo habitual.
 - **Qué riesgos tiene:** Hemorragia prolongada o tardía tras extracciones y cirugía, hematomas en el suelo de la boca o el cuello tras un bloqueo anestésico, toxicidad o encefalopatía por fármacos mal metabolizados y, en la cirrosis, más infecciones. Además, la boca muestra señales: encías que sangran, petequias, ictericia del paladar o aumento de las parótidas.
 - **Qué hacer antes del tratamiento dental:** Informar del diagnóstico y del hematólogo o hepatólogo de referencia; aportar una analítica reciente (plaquetas, INR, y en la hemofilia el nivel de factor); planificar con el especialista la reposición de factor o de plaquetas si hace falta, y usar siempre **medidas hemostáticas locales**. No suspender ni empezar fármacos por cuenta propia.
-- **Cuándo consultar:** Revisiones dentales periódicas para **prevenir** extracciones; consulta preferente si las encías sangran de forma espontánea; urgencias **el mismo día** si una hemorragia no cede con 20-30 minutos de presión, si aparece hinchazón en el suelo de la boca o el cuello, o si cuesta tragar o respirar.
+- **Cuándo consultar:** Revisiones dentales periódicas para **prevenir** extracciones; consulta preferente si las encías sangran de forma espontánea; urgencias **de inmediato** si una hemorragia no cede con 20-30 minutos de presión, si aparece hinchazón en el suelo de la boca o el cuello, o si cuesta tragar o respirar.
 
 ## Qué relación hay entre el hígado, la coagulación y la boca
 
@@ -143,15 +143,15 @@ El médico y la enfermera de familia conocen el diagnóstico, la analítica y lo
 
 ## Fuentes
 
-1. European Association for the Study of the Liver. EASL Clinical Practice Guidelines on prevention and management of bleeding and thrombosis in patients with cirrhosis. *J Hepatol*. 2022;76:1151-84.
-2. O'Leary JG, et al. AGA Clinical Practice Update: coagulation in cirrhosis. *Gastroenterology*. 2019;157:34-43.
-3. Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. *Haemophilia*. 2020;26(Suppl 6):1-158.
-4. Anderson JAM, et al. Guidance on the dental management of patients with haemophilia and congenital bleeding disorders. *Br Dent J*. 2013;215:497-504.
-5. Connell NT, et al. ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease. *Blood Adv*. 2021;5:301-25.
-6. Iorio A, et al. Establishing the prevalence and prevalence at birth of hemophilia in males: a meta-analytic approach using national registries. *Ann Intern Med*. 2019;171:540-6.
-7. GBD 2017 Cirrhosis Collaborators. The global, regional, and national burden of cirrhosis by cause in 195 countries and territories, 1990-2017. *Lancet Gastroenterol Hepatol*. 2020;5:245-66.
-8. Younossi ZM, et al. The global epidemiology of nonalcoholic fatty liver disease (NAFLD) and nonalcoholic steatohepatitis (NASH): a systematic review. *Hepatology*. 2023;77:1335-47.
-9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/). 2.ª ed., 2022.
+1. European Association for the Study of the Liver. EASL Clinical Practice Guidelines on prevention and management of bleeding and thrombosis in patients with cirrhosis. *J Hepatol*. 2022;76:1151-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EASL+Clinical+Practice+Guidelines+on+prevention+and+management+of+bleeding+and+thrombosis+in+patients+with+cirrhosis+European+2022)
+2. O'Leary JG, et al. AGA Clinical Practice Update: coagulation in cirrhosis. *Gastroenterology*. 2019;157:34-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AGA+Clinical+Practice+Update%3A+coagulation+in+cirrhosis+O%27Leary+2019)
+3. Srivastava A, et al. WFH Guidelines for the Management of Hemophilia, 3rd edition. *Haemophilia*. 2020;26(Suppl 6):1-158. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=WFH+Guidelines+for+the+Management+of+Hemophilia%2C+3rd+edition+Srivastava+2020)
+4. Anderson JAM, et al. Guidance on the dental management of patients with haemophilia and congenital bleeding disorders. *Br Dent J*. 2013;215:497-504. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidance+on+the+dental+management+of+patients+with+haemophilia+and+congenital+bleeding+disorders+Anderson+2013)
+5. Connell NT, et al. ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease. *Blood Adv*. 2021;5:301-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=ASH+ISTH+NHF+WFH+2021+guidelines+on+the+management+of+von+Willebrand+disease+Connell+2021)
+6. Iorio A, et al. Establishing the prevalence and prevalence at birth of hemophilia in males: a meta-analytic approach using national registries. *Ann Intern Med*. 2019;171:540-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Establishing+the+prevalence+and+prevalence+at+birth+of+hemophilia+in+males%3A+a+meta-analytic+approach+using+national+registries+Iorio+2019)
+7. GBD 2017 Cirrhosis Collaborators. The global, regional, and national burden of cirrhosis by cause in 195 countries and territories, 1990-2017. *Lancet Gastroenterol Hepatol*. 2020;5:245-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global%2C+regional%2C+and+national+burden+of+cirrhosis+by+cause+in+195+countries+and+territories%2C+1990-2017+GBD+2020)
+8. Younossi ZM, et al. The global epidemiology of nonalcoholic fatty liver disease (NAFLD) and nonalcoholic steatohepatitis (NASH): a systematic review. *Hepatology*. 2023;77:1335-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+epidemiology+of+nonalcoholic+fatty+liver+disease+%28NAFLD%29+and+nonalcoholic+steatohepatitis+%28NASH%29%3A+a+systematic+review+Younossi+2023)
+9. Scottish Dental Clinical Effectiveness Programme. [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2.ª ed., 2022.
 10. Glick M, ed. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021 (capítulos de hepatopatías y trastornos hemorrágicos).
 
 *Fuentes revisadas en diciembre de 2026.*

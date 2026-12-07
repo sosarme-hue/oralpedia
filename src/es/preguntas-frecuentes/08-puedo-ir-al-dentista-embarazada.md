@@ -13,7 +13,7 @@ rel: boca-y-salud-general/salud-oral-en-el-embarazo, enfermedades/gingivitis-del
 - **Respuesta corta:** **Sí.** Ir al dentista durante el embarazo es seguro y recomendable. Lo arriesgado es **no ir** y dejar una caries o una infección sin tratar.
 - **Cuándo:** La revisión y la limpieza, en cuanto se sepa el embarazo; los tratamientos necesarios, en **cualquier trimestre**, aunque el **segundo** (semanas 14 a 27) es el más cómodo para lo programado. Las urgencias se atienden siempre.
 - **Qué es seguro:** La **anestesia local** dental habitual y las **radiografías** necesarias para diagnosticar; el **paracetamol** es el analgésico de elección.
-- **Cuándo consultar:** Si sangran o se hinchan las encías, aparece un bulto en la encía o duele una muela; **el mismo día** si hay hinchazón de la cara, fiebre o dificultad para tragar.
+- **Cuándo consultar:** Si sangran o se hinchan las encías, aparece un bulto en la encía o duele una muela; **el mismo día** si hay hinchazón de la cara o fiebre, y a urgencias **de inmediato** si la hinchazón se extiende al ojo o al cuello o cuesta tragar o respirar.
 
 ## La respuesta corta
 
@@ -48,7 +48,7 @@ En el **tercer trimestre**, tumbarse boca arriba mucho rato puede causar mareo p
 
 **Importante:** di siempre que estás embarazada y de cuántas semanas, y lleva la lista de medicamentos y, si tu embarazo es de riesgo, el informe de tu matrona u obstetra. La matrona, la enfermera y el médico de familia pueden recordarte la revisión dental y resolver dudas sobre fármacos.
 
-**Acude a urgencias el mismo día** si tienes hinchazón de la cara que se extiende hacia el ojo o el cuello, fiebre con mal estado general o dificultad para tragar o respirar. En España, el **112**.
+**Acude a urgencias de inmediato** si tienes hinchazón de la cara que se extiende hacia el ojo o el cuello, fiebre con mal estado general o dificultad para tragar o respirar. En España, el **112**.
 
 ## Qué no hacer
 
@@ -69,14 +69,14 @@ La cartera común del Sistema Nacional de Salud incluye para las **embarazadas**
 
 ## Fuentes
 
-1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reafirmada).
-2. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94.
-3. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
-4. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9.
+1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reafirmada). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Committee+Opinion+No.+569%3A+Oral+health+care+during+pregnancy+and+through+the+lifespan+American+2013)
+2. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+%28OPT%29+Michalowicz+2006)
+3. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
+4. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+Sanz+2013)
 5. American Dental Association. [Pregnancy: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy).
 6. European Federation of Periodontology. [Oral health and pregnancy](https://www.efp.org/).
 7. Sociedad Española de Periodoncia (SEPA). [Salud bucodental y embarazo](https://www.sepa.es/).
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de medicamentos](https://cima.aemps.es/).
-9. Ministerio de Sanidad. [Cartera común de servicios de salud bucodental del SNS](https://www.sanidad.gob.es/). Real Decreto 1030/2006 y ampliación de 2022.
+9. Ministerio de Sanidad. [Cartera común de servicios de salud bucodental del SNS](https://www.boe.es/eli/es/rd/2006/09/15/1030/con). Real Decreto 1030/2006 y ampliación de 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

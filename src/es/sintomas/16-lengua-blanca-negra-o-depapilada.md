@@ -59,7 +59,7 @@ Muchos de estos cambios son **normales o benignos**: la lengua fisurada y la len
 
 En la vía de **sospecha de cáncer oral**, toda úlcera, mancha blanca o roja o bulto que no cura en 3 semanas se deriva para valorar una [biopsia](../../pruebas/biopsia-oral/). La clasificación de los [trastornos orales potencialmente malignos](../../enfermedades/trastornos-orales-potencialmente-malignos/) se actualizó en un consenso del centro colaborador de la OMS (Warnakulasuriya y colaboradores, *Oral Diseases*, 2021).
 
-Los cambios de color de la lengua **no son una urgencia**. Ve a urgencias el mismo día solo si un niño tiene lengua «en fresa» con fiebre alta, exantema y ojos rojos, o si hay hinchazón de la lengua con dificultad para tragar o respirar (**112**).
+Los cambios de color de la lengua **no son una urgencia**. Ve a urgencias de inmediato solo si un niño tiene lengua «en fresa» con fiebre alta, exantema y ojos rojos, o si hay hinchazón de la lengua con dificultad para tragar o respirar (**112**).
 
 ## Qué preguntará y explorará el profesional
 
@@ -81,7 +81,7 @@ Los cambios de color de la lengua **no son una urgencia**. Ve a urgencias el mis
 | Placas que se desprenden, ardor, tras antibiótico o inhalador | **Médico de familia**, pediatra o **dentista** | Normal o preferente |
 | Lengua lisa y roja con cansancio o palidez | **Médico de familia** (analítica) | Preferente |
 | Mancha que no se desprende o úlcera más de 3 semanas | **Dentista** o médico → **cirugía oral y maxilofacial** o medicina oral (biopsia) | Preferente (vía de sospecha de cáncer) |
-| Niño con fiebre alta, lengua en fresa y exantema | **Pediatra** o **urgencias** | El mismo día |
+| Niño con fiebre alta, lengua en fresa y exantema | **Pediatra** o **urgencias** | De inmediato |
 
 En **atención primaria** se identifica la mayoría de las causas con la inspección y una analítica sencilla, se revisan fármacos y hábitos y se trata la candidiasis con [antifúngicos](../../farmacos/antifungicos-orales-y-topicos/) cuando está indicada. El **higienista dental** enseña la [limpieza de la lengua](../../higiene-bucodental/limpieza-de-la-lengua/) y de las prótesis y detecta cambios en las revisiones. **Enfermería** se ocupa de la higiene oral de personas encamadas o dependientes, en quienes la lengua saburral y la candidiasis son muy frecuentes, y enseña a enjuagarse tras usar un **inhalador de corticoides**.
 
@@ -104,12 +104,12 @@ En **atención primaria** se identifica la mayoría de las causas con la inspecc
 
 ## Fuentes
 
-1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50. doi:10.3748/wjg.v20.i31.10845.
-2. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34.
-3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-4. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50.
+1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50. doi:10.3748/wjg.v20.i31.10845. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+hairy+tongue+syndrome+Gurvits+2014)
+2. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Common+tongue+conditions+in+primary+care+Reamy+2010)
+3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+4. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+for+the+management+of+candidiasis%3A+2016+update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
 5. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones posteriores.
-6. Organización Mundial de la Salud. Global oral health status report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022.
+6. Organización Mundial de la Salud. Global oral health status report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St. Louis: Elsevier (edición vigente).
 

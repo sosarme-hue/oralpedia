@@ -103,15 +103,15 @@ Los **chatbots generales** (modelos de lenguaje) responden preguntas de odontolo
 
 ## Fuentes
 
-1. Schwendicke F, Samek W, Krois J. Artificial intelligence in dentistry: chances and challenges. *Journal of Dental Research*. 2020;99:769-74.
-2. Cantu AG, Gehrung S, Krois J, et al. Detecting caries lesions of different radiographic extension on bitewings using deep learning. *Journal of Dentistry*. 2020;100:103425.
-3. Mertens S, Krois J, Cantu AG, Arsiwala LT, Schwendicke F. Artificial intelligence for caries detection: randomized trial. *Journal of Dentistry*. 2021;115:103849.
-4. Mohammad-Rahimi H, Motamedian SR, Rohban MH, et al. Deep learning for caries detection: a systematic review. *Journal of Dentistry*. 2022;122:104115.
-5. Krois J, Ekert T, Meinhold L, et al. Deep learning for the radiographic detection of periodontal bone loss. *Scientific Reports*. 2019;9:8495.
-6. Schwendicke F, Singh T, Lee JH, et al. Artificial intelligence in dental research: checklist for authors, reviewers, readers. *Journal of Dentistry*. 2021;107:103610.
-7. Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial. *Diario Oficial de la Unión Europea*. 2024.
-8. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, sobre los productos sanitarios. *Diario Oficial de la Unión Europea*. 2017.
-9. World Health Organization. *Ethics and governance of artificial intelligence for health: WHO guidance*. Ginebra: OMS; 2021.
+1. Schwendicke F, Samek W, Krois J. Artificial intelligence in dentistry: chances and challenges. *Journal of Dental Research*. 2020;99:769-74. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Artificial+intelligence+in+dentistry%3A+chances+and+challenges+Schwendicke+2020)
+2. Cantu AG, Gehrung S, Krois J, et al. Detecting caries lesions of different radiographic extension on bitewings using deep learning. *Journal of Dentistry*. 2020;100:103425. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Detecting+caries+lesions+of+different+radiographic+extension+on+bitewings+using+deep+learning+Cantu+2020)
+3. Mertens S, Krois J, Cantu AG, Arsiwala LT, Schwendicke F. Artificial intelligence for caries detection: randomized trial. *Journal of Dentistry*. 2021;115:103849. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Artificial+intelligence+for+caries+detection%3A+randomized+trial+Mertens+2021)
+4. Mohammad-Rahimi H, Motamedian SR, Rohban MH, et al. Deep learning for caries detection: a systematic review. *Journal of Dentistry*. 2022;122:104115. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Deep+learning+for+caries+detection%3A+a+systematic+review+Mohammad-Rahimi+2022)
+5. Krois J, Ekert T, Meinhold L, et al. Deep learning for the radiographic detection of periodontal bone loss. *Scientific Reports*. 2019;9:8495. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Deep+learning+for+the+radiographic+detection+of+periodontal+bone+loss+Krois+2019)
+6. Schwendicke F, Singh T, Lee JH, et al. Artificial intelligence in dental research: checklist for authors, reviewers, readers. *Journal of Dentistry*. 2021;107:103610. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Artificial+intelligence+in+dental+research%3A+checklist+for+authors%2C+reviewers%2C+readers+Schwendicke+2021)
+7. Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial. *Diario Oficial de la Unión Europea*. 2024. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+8. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, sobre los productos sanitarios. *Diario Oficial de la Unión Europea*. 2017. [Documento](https://eur-lex.europa.eu/eli/reg/2017/745/oj)
+9. World Health Organization. *Ethics and governance of artificial intelligence for health: WHO guidance*. Ginebra: OMS; 2021. [Documento](https://www.who.int/publications/i/item/9789240029200)
 10. U.S. Food and Drug Administration. [Artificial Intelligence-Enabled Medical Devices](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices) (listado actualizado).
 
 *Fuentes revisadas en diciembre de 2026.*

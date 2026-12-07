@@ -14,7 +14,7 @@ rel: enfermedades/calculos-salivales, sintomas/hinchazon-de-la-cara-o-del-cuello
 - **Cuánto afecta:** En España, la vigilancia del Centro Nacional de Epidemiología registró **2.132 casos de paperas en 2022** (4,5 por 100.000 habitantes), lejos del pico de **13.944 casos en 2013**; afecta sobre todo a adolescentes y adultos jóvenes, también vacunados. La parotiditis bacteriana aguda es más rara y típica de **personas mayores deshidratadas** o recién operadas.
 - **Síntomas o cómo se detecta:** Hinchazón dolorosa delante de la oreja o bajo la mandíbula, que borra el ángulo mandibular; dolor al masticar; fiebre; en las formas bacterianas, **pus** por el orificio del conducto. Se diagnostica con la exploración y, si hace falta, ecografía, PCR del virus o cultivo del pus.
 - **Tratamiento y seguimiento:** Hidratación, analgesia, estimulación de la saliva y masaje; **antibióticos solo** en las formas bacterianas; drenaje si hay absceso. Tratar la causa (cálculo, estenosis, Sjögren). Las paperas se previenen con **dos dosis de triple vírica**.
-- **Cuándo consultar o ir a urgencias:** Consulta si una glándula se hincha más de 2-3 días o se repite. Ve a urgencias el mismo día si hay **fiebre alta con mal estado general**, **pus**, hinchazón que se extiende al cuello, **dificultad para tragar, respirar o abrir la boca**, dolor testicular intenso, dolor de cabeza con rigidez de nuca o vómitos.
+- **Cuándo consultar o ir a urgencias:** Consulta si una glándula se hincha más de 2-3 días o se repite. Ve a urgencias de inmediato si hay **fiebre alta con mal estado general**, **pus**, hinchazón que se extiende al cuello, **dificultad para tragar, respirar o abrir la boca**, dolor testicular intenso, dolor de cabeza con rigidez de nuca o vómitos.
 
 ## Qué es
 
@@ -177,12 +177,12 @@ Las **paperas** se curan en 1-2 semanas en la gran mayoría; las complicaciones 
 1. Centro Nacional de Epidemiología, ISCIII. [Informe epidemiológico sobre la situación de la parotiditis en España, 2005-2023](https://cne.isciii.es/documents/d/cne/informe_parotiditis_espana_2005-2023). Diciembre de 2024.
 2. Centro Nacional de Epidemiología, ISCIII. [Parotiditis: casos e incidencia en España, 2005-2022](https://cne.isciii.es/documents/d/cne/tabla_parotiditis_2005_2022-pdf). Septiembre de 2023.
 3. Ministerio de Sanidad. Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del Sistema Nacional de Salud (edición vigente).
-4. Centers for Disease Control and Prevention. [Mumps: clinical overview and vaccine effectiveness](https://www.cdc.gov/mumps/). Consultado en diciembre de 2026.
-5. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8.
-6. Brook I. Acute bacterial suppurative parotitis: microbiology and management. *J Craniofac Surg*. 2003;14(1):37-40.
-7. Garavello W, et al. Juvenile recurrent parotitis: a systematic review of treatment studies. *Int J Pediatr Otorhinolaryngol*. 2018;112:151-7.
-8. Wallace ZS, et al. The 2019 American College of Rheumatology/European League Against Rheumatism classification criteria for IgG4-related disease. *Ann Rheum Dis*. 2020;79(1):77-87.
-9. Hviid A, Rubin S, Mühlemann K. Mumps. *Lancet*. 2008;371(9616):932-44.
-10. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92.
+4. Centers for Disease Control and Prevention. [Mumps: clinical overview and vaccine effectiveness](https://www.cdc.gov/mumps/hcp/clinical-overview/index.html). Consultado en diciembre de 2026.
+5. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+disorders+Wilson+2014)
+6. Brook I. Acute bacterial suppurative parotitis: microbiology and management. *J Craniofac Surg*. 2003;14(1):37-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+bacterial+suppurative+parotitis%3A+microbiology+and+management+Brook+2003)
+7. Garavello W, et al. Juvenile recurrent parotitis: a systematic review of treatment studies. *Int J Pediatr Otorhinolaryngol*. 2018;112:151-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Juvenile+recurrent+parotitis%3A+a+systematic+review+of+treatment+studies+Garavello+2018)
+8. Wallace ZS, et al. The 2019 American College of Rheumatology/European League Against Rheumatism classification criteria for IgG4-related disease. *Ann Rheum Dis*. 2020;79(1):77-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+2019+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+IgG4-related+disease+Wallace+2020)
+9. Hviid A, Rubin S, Mühlemann K. Mumps. *Lancet*. 2008;371(9616):932-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mumps+Hviid+2008)
+10. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Algorithms+for+treatment+of+salivary+gland+obstructions+Koch+2009)
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -100,14 +100,14 @@ La adhesión es la base de la odontología restauradora actual y la alternativa 
 
 ## Fuentes
 
-1. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853.
-2. Bowen RL. Properties of a silica-reinforced polymer for dental restorations. *J Am Dent Assoc*. 1963;66:57-64.
-3. Fusayama T, Nakamura M, Kurosaki N, Iwaku M. Non-pressure adhesion of a new adhesive restorative resin. *J Dent Res*. 1979;58(4):1364-1370.
-4. Nakabayashi N, Kojima K, Masuhara E. The promotion of adhesion by the infiltration of monomers into tooth substrates. *J Biomed Mater Res*. 1982;16(3):265-273.
-5. Van Meerbeek B, De Munck J, Yoshida Y, et al. Buonocore Memorial Lecture. Adhesion to enamel and dentin: current status and future challenges. *Oper Dent*. 2003;28(3):215-235.
-6. Wilson AD, Kent BE. A new translucent cement for dentistry: the glass ionomer cement. *Br Dent J*. 1972;132(4):133-135.
-7. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93(10):943-949.
-8. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830.
-9. Tyas MJ, Anusavice KJ, Frencken JE, Mount GJ. Minimal intervention dentistry: a review. FDI Commission Project 1-97. *Int Dent J*. 2000;50(1):1-12.
-10. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). *The safety of dental amalgam and alternative dental restoration materials for patients and users*. Comisión Europea; 2015.
+1. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+simple+method+of+increasing+the+adhesion+of+acrylic+filling+materials+to+enamel+surfaces+Buonocore+1955)
+2. Bowen RL. Properties of a silica-reinforced polymer for dental restorations. *J Am Dent Assoc*. 1963;66:57-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Properties+of+a+silica-reinforced+polymer+for+dental+restorations+Bowen+1963)
+3. Fusayama T, Nakamura M, Kurosaki N, Iwaku M. Non-pressure adhesion of a new adhesive restorative resin. *J Dent Res*. 1979;58(4):1364-1370. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Non-pressure+adhesion+of+a+new+adhesive+restorative+resin+Fusayama+1979)
+4. Nakabayashi N, Kojima K, Masuhara E. The promotion of adhesion by the infiltration of monomers into tooth substrates. *J Biomed Mater Res*. 1982;16(3):265-273. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+promotion+of+adhesion+by+the+infiltration+of+monomers+into+tooth+substrates+Nakabayashi+1982)
+5. Van Meerbeek B, De Munck J, Yoshida Y, et al. Buonocore Memorial Lecture. Adhesion to enamel and dentin: current status and future challenges. *Oper Dent*. 2003;28(3):215-235. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Buonocore+Memorial+Lecture.+Adhesion+to+enamel+and+dentin%3A+current+status+and+future+challenges+Van+2003)
+6. Wilson AD, Kent BE. A new translucent cement for dentistry: the glass ionomer cement. *Br Dent J*. 1972;132(4):133-135. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+translucent+cement+for+dentistry%3A+the+glass+ionomer+cement+Wilson+1972)
+7. Opdam NJM, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93(10):943-949. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+a+systematic+review+and+meta-analysis+Opdam+2014)
+8. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;7:CD001830. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+9. Tyas MJ, Anusavice KJ, Frencken JE, Mount GJ. Minimal intervention dentistry: a review. FDI Commission Project 1-97. *Int Dent J*. 2000;50(1):1-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimal+intervention+dentistry%3A+a+review.+FDI+Commission+Project+1-97+Tyas+2000)
+10. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). *The safety of dental amalgam and alternative dental restoration materials for patients and users*. Comisión Europea; 2015. [Documento](https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_046.pdf)
 11. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.

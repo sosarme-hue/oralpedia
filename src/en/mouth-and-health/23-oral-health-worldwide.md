@@ -113,19 +113,19 @@ The WHO insists that oral health must be **integrated into primary care**. In pr
 
 ## Sources
 
-1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024.
-3. World Health Assembly. Resolution WHA74.5: Oral health. Geneva: WHO; 2021.
-4. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025;405:897-910.
-5. Peres MA, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60.
-6. Watt RG, et al. Ending the neglect of global oral health: time for radical action. *Lancet*. 2019;394:261-72.
+1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+3. World Health Assembly. Resolution WHA74.5: Oral health. Geneva: WHO; 2021. [Document](https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main)
+4. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025;405:897-910. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
+5. Peres MA, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+diseases%3A+a+global+public+health+challenge+Peres+2019)
+6. Watt RG, et al. Ending the neglect of global oral health: time for radical action. *Lancet*. 2019;394:261-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ending+the+neglect+of+global+oral+health%3A+time+for+radical+action+Watt+2019)
 7. World Health Organization. [Oral health: fact sheet](https://www.who.int/news-room/fact-sheets/detail/oral-health).
-8. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015.
+8. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015. [Document](https://www.who.int/publications/i/item/9789241549028)
 9. United Nations Environment Programme. *Minamata Convention on Mercury*. 2013.
-10. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam. *Official Journal of the EU*; 2024.
+10. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam. *Official Journal of the EU*; 2024. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 11. Office for Health Improvement and Disparities. [National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024). 2025.
-12. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-13. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86.
-14. FDI World Dental Federation. [Vision 2030: delivering optimal oral health for all](https://www.fdiworlddental.org/). Geneva: FDI; 2021.
+12. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+13. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+14. FDI World Dental Federation. [Vision 2030: delivering optimal oral health for all](https://fdiworlddental.org/node/1184). Geneva: FDI; 2021.
 
 *Sources reviewed in December 2026.*

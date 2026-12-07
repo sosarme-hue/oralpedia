@@ -106,9 +106,9 @@ Ratoncito Pérez, for his part, remains a bridge between popular culture and hea
 
 1. Coloma L. *Ratón Pérez*. Original edition from the early 20th century; current editions from various Spanish publishers.
 2. Wells R. The making of an icon: the tooth fairy in North American folklore and popular culture. In: Narváez P, ed. *The Good People: New Fairylore Essays*. New York: Garland; 1991.
-3. Reiss LZ. Strontium-90 absorption by deciduous teeth. *Science*. 1961;134:1669-1673.
-4. Miura M, Gronthos S, Zhao M, et al. SHED: stem cells from human exfoliated deciduous teeth. *Proceedings of the National Academy of Sciences of the USA*. 2003;100:5807-5812.
+3. Reiss LZ. Strontium-90 absorption by deciduous teeth. *Science*. 1961;134:1669-1673. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Strontium-90+absorption+by+deciduous+teeth+Reiss+1961)
+4. Miura M, Gronthos S, Zhao M, et al. SHED: stem cells from human exfoliated deciduous teeth. *Proceedings of the National Academy of Sciences of the USA*. 2003;100:5807-5812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=SHED%3A+stem+cells+from+human+exfoliated+deciduous+teeth+Miura+2003)
 5. Sanz Serrulla J. *Historia general de la odontología española*. Barcelona: Masson; 1998.
 6. American Academy of Pediatric Dentistry (AAPD). Dental growth and development. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
 7. Sociedad Española de Odontopediatría (SEOP). Information for parents.
-8. NHS. Taking care of children's teeth. https://www.nhs.uk
+8. NHS. Taking care of children's teeth. https://www.nhs.uk [Document](https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/)

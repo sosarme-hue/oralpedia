@@ -184,12 +184,12 @@ An acute dislocation reduced promptly **usually heals without after-effects**, a
 
 ## Sources
 
-1. Prechel U, Ottl P, Ahlers OM, Neff A. The treatment of temporomandibular joint dislocation: a systematic review. *Dtsch Arztebl Int*. 2018;115:59-64.
-2. Akinbami BO. Evaluation of the mechanism and principles of management of temporomandibular joint dislocation: systematic review of literature and a proposed new classification. *Head Face Med*. 2011;7:10.
-3. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
+1. Prechel U, Ottl P, Ahlers OM, Neff A. The treatment of temporomandibular joint dislocation: a systematic review. *Dtsch Arztebl Int*. 2018;115:59-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+treatment+of+temporomandibular+joint+dislocation%3A+a+systematic+review+Prechel+2018)
+2. Akinbami BO. Evaluation of the mechanism and principles of management of temporomandibular joint dislocation: systematic review of literature and a proposed new classification. *Head Face Med*. 2011;7:10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evaluation+of+the+mechanism+and+principles+of+management+of+temporomandibular+joint+dislocation%3A+systematic+review+of+literature+and+a+proposed+new+classification+Akinbami+2011)
+3. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
 4. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Elsevier; 2019.
 5. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. Elsevier; 2019.
-6. Medicines and Healthcare products Regulatory Agency (MHRA). [Metoclopramide: risk of neurological adverse effects](https://www.gov.uk/drug-safety-update).
+6. Medicines and Healthcare products Regulatory Agency (MHRA). [Metoclopramide: risk of neurological adverse effects](https://www.gov.uk/drug-safety-update/metoclopramide-risk-of-neurological-adverse-effects).
 7. Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA: summaries of product characteristics (extrapyramidal reactions to metoclopramide and antipsychotics)](https://cima.aemps.es/).
 8. NHS. [Broken or dislocated jaw](https://www.nhs.uk/conditions/broken-or-dislocated-jaw/).
 

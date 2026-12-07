@@ -63,10 +63,10 @@ Walkhoff murió en **1934**. Hoy la radiografía dental es una herramienta diari
 
 ## Fuentes
 
-1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895.
-2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511.
+1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%C3%9Cber+eine+neue+Art+von+Strahlen+R%C3%B6ntgen+1895)
+2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+pioneers+of+oral+and+maxillofacial+radiology+Langland+1995)
 3. White SC, Pharoah MJ, eds. *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8.ª ed. San Luis: Elsevier; 2019.
-4. Comisión Europea. *Radiation Protection No 172: Cone Beam CT for Dental and Maxillofacial Radiology. Evidence-based Guidelines* (SEDENTEXCT). Luxemburgo; 2012.
-5. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. [BOE](https://www.boe.es/).
+4. Comisión Europea. *Radiation Protection No 172: Cone Beam CT for Dental and Maxillofacial Radiology. Evidence-based Guidelines* (SEDENTEXCT). Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+5. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. [BOE](https://www.boe.es/eli/es/rd/2019/10/18/601).
 6. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
 7. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.

@@ -110,7 +110,7 @@ El médico, la enfermera y el farmacéutico comunitario son quienes mejor conoce
 - No aplicar **aspirina** sobre la encía para el dolor: quema la mucosa.
 - No ocultar al dentista inyecciones o tratamientos de hospital de día: también son fármacos.
 
-**Acude a urgencias**: llama al **112** si se hinchan de golpe **la lengua, los labios o la garganta** con dificultad para tragar, hablar o respirar (posible angioedema o anafilaxia). Ve a urgencias **el mismo día** si hay **hinchazón de la cara que se extiende**, **fiebre alta** durante una quimioterapia o un tratamiento inmunosupresor, o una **hemorragia que no cede** con presión tras una extracción.
+**Acude a urgencias**: llama al **112** si se hinchan de golpe **la lengua, los labios o la garganta** con dificultad para tragar, hablar o respirar (posible angioedema o anafilaxia). Ve a urgencias **de inmediato** si hay **hinchazón de la cara que se extiende**, **fiebre alta** durante una quimioterapia o un tratamiento inmunosupresor, o una **hemorragia que no cede** con presión tras una extracción.
 
 ## Mitos y realidades
 
@@ -130,13 +130,13 @@ El médico, la enfermera y el farmacéutico comunitario son quienes mejor conoce
 
 ## Fuentes
 
-1. Wolff A, Joshi RK, Ekström J, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17:1-28.
-2. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-3. Rugo HS, Seneviratne L, Beck JT, et al. Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH): a single-arm, phase 2 trial. *Lancet Oncol*. 2017;18:654-62.
-4. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
+1. Wolff A, Joshi RK, Ekström J, et al. A guide to medications inducing salivary gland dysfunction, xerostomia, and subjective sialorrhea: a systematic review sponsored by the World Workshop on Oral Medicine VI. *Drugs R D*. 2017;17:1-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+guide+to+medications+inducing+salivary+gland+dysfunction%2C+xerostomia%2C+and+subjective+sialorrhea%3A+a+systematic+review+sponsored+by+the+World+Workshop+on+Oral+Medicine+VI+Wolff+2017)
+2. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%E2%80%942022+update+Ruggiero+2022)
+3. Rugo HS, Seneviratne L, Beck JT, et al. Prevention of everolimus-related stomatitis in women with hormone receptor-positive, HER2-negative metastatic breast cancer using dexamethasone mouthwash (SWISH): a single-arm, phase 2 trial. *Lancet Oncol*. 2017;18:654-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+everolimus-related+stomatitis+in+women+with+hormone+receptor-positive%2C+HER2-negative+metastatic+breast+cancer+using+dexamethasone+mouthwash+%28SWISH%29%3A+a+single-arm%2C+phase+2+trial+Rugo+2017)
+4. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 5. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
-6. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/). 2017.
-7. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs](https://www.sdcep.org.uk/). 2022.
+6. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/). 2017.
+7. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2022.
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información de Medicamentos](https://cima.aemps.es/) (fichas técnicas).
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 4.ª ed. St. Louis: Elsevier; 2016.

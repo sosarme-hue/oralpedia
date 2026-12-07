@@ -137,7 +137,7 @@ El **pediatra**, la **enfermera de pediatría** y el **médico de familia** pued
 | Miedo que impide la exploración o hace evitar las revisiones | **Odontopediatra** o unidad de pacientes con necesidades especiales, **preferente** |
 | Caries extensas o dolor en un niño con miedo intenso | Dentista **preferente**; valorar sedación o anestesia general |
 | Fobia con ansiedad en otras situaciones, afectación de la vida diaria | **Psicología infantil**, además del dentista |
-| Hinchazón de la cara, fiebre, dificultad para tragar | **Urgencias hospitalarias** el mismo día |
+| Hinchazón de la cara, fiebre, dificultad para tragar | **Urgencias hospitalarias** de inmediato |
 
 **La higienista dental** tiene un papel clave: las primeras visitas de prevención (contar dientes, aplicar flúor, enseñar a cepillar) son experiencias **positivas y sin dolor** que construyen confianza. **Enfermería** de pediatría y escolar puede trabajar la salud oral con cuentos, juegos y visitas a la consulta.
 
@@ -155,7 +155,7 @@ El **pediatra**, la **enfermera de pediatría** y el **médico de familia** pued
 
 La mayoría de los niños con miedo leve o moderado **mejora con la edad** y con experiencias positivas. La ansiedad intensa tiende a persistir si no se aborda y es un factor de riesgo de **ansiedad dental del adulto**, evitación de la atención y peor salud oral a largo plazo. Con un abordaje adecuado, incluso los niños con fobia pueden llegar a recibir tratamiento en la consulta habitual. Se recomienda volver a medir la ansiedad periódicamente para ver la evolución.
 
-**Señales de alarma**: consulta pronto si el miedo hace **saltarse revisiones** o retrasar el tratamiento de caries, si el niño tiene **dolor** y no deja que lo miren, o si el miedo se extiende a otras situaciones médicas. Acude a **urgencias el mismo día**, aunque el niño tenga miedo, si hay **hinchazón de la cara que se extiende al ojo o al cuello**, fiebre alta con mal estado, **dificultad para tragar o respirar**, sangrado que no cede o un golpe con un diente definitivo arrancado. En una emergencia, llama al **112**.
+**Señales de alarma**: consulta pronto si el miedo hace **saltarse revisiones** o retrasar el tratamiento de caries, si el niño tiene **dolor** y no deja que lo miren, o si el miedo se extiende a otras situaciones médicas. Acude a **urgencias de inmediato**, aunque el niño tenga miedo, si hay **hinchazón de la cara que se extiende al ojo o al cuello**, fiebre alta con mal estado, **dificultad para tragar o respirar**, sangrado que no cede o un golpe con un diente definitivo arrancado. En una emergencia, llama al **112**.
 
 ## Mitos y realidades
 
@@ -177,16 +177,16 @@ La mayoría de los niños con miedo leve o moderado **mejora con la edad** y con
 
 ## Fuentes
 
-1. Grisolia BM, Dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83.
-2. Klingberg G, Broberg AG. Dental fear/anxiety and dental behaviour management problems in children and adolescents: a review of prevalence and concomitant psychological factors. *Int J Paediatr Dent*. 2007;17:391-406.
-3. Armfield JM, Stewart JF, Spencer AJ. The vicious cycle of dental fear: exploring the interplay between oral health, service utilization and dental fear. *BMC Oral Health*. 2007;7:1.
-4. Themessl-Huber M, Freeman R, Humphris G, MacGillivray S, Terzi N. Empirical evidence of the relationship between parental and child dental fear: a structured review and meta-analysis. *Int J Paediatr Dent*. 2010;20:83-101.
+1. Grisolia BM, Dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dental+anxiety+in+children+and+adolescents+globally%3A+a+systematic+review+with+meta-analyses+Grisolia+2021)
+2. Klingberg G, Broberg AG. Dental fear/anxiety and dental behaviour management problems in children and adolescents: a review of prevalence and concomitant psychological factors. *Int J Paediatr Dent*. 2007;17:391-406. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+fear%2Fanxiety+and+dental+behaviour+management+problems+in+children+and+adolescents%3A+a+review+of+prevalence+and+concomitant+psychological+factors+Klingberg+2007)
+3. Armfield JM, Stewart JF, Spencer AJ. The vicious cycle of dental fear: exploring the interplay between oral health, service utilization and dental fear. *BMC Oral Health*. 2007;7:1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+vicious+cycle+of+dental+fear%3A+exploring+the+interplay+between+oral+health%2C+service+utilization+and+dental+fear+Armfield+2007)
+4. Themessl-Huber M, Freeman R, Humphris G, MacGillivray S, Terzi N. Empirical evidence of the relationship between parental and child dental fear: a structured review and meta-analysis. *Int J Paediatr Dent*. 2010;20:83-101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Empirical+evidence+of+the+relationship+between+parental+and+child+dental+fear%3A+a+structured+review+and+meta-analysis+Themessl-Huber+2010)
 5. American Academy of Pediatric Dentistry. Behavior guidance for the pediatric dental patient. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
-6. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.
-7. Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3.ª ed. Dundee: SDCEP; 2017.
+6. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sedation+of+children+undergoing+dental+treatment+Ashley+2018)
+7. Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/sedation/). 3.ª ed. Dundee: SDCEP; 2017.
 8. National Institute for Health and Care Excellence. [Sedation in under 19s: using sedation for diagnostic and therapeutic procedures (CG112)](https://www.nice.org.uk/guidance/cg112). Londres: NICE; 2010.
-9. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90:1405-10.
-10. Porritt J, Rodd H, Morgan A, et al. Development and testing of a cognitive behavioral therapy resource for children's dental anxiety. *JDR Clin Trans Res*. 2017;2:23-37.
+9. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90:1405-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sealing+caries+in+primary+molars%3A+randomized+control+trial%2C+5-year+results+Innes+2011)
+10. Porritt J, Rodd H, Morgan A, et al. Development and testing of a cognitive behavioral therapy resource for children's dental anxiety. *JDR Clin Trans Res*. 2017;2:23-37. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Development+and+testing+of+a+cognitive+behavioral+therapy+resource+for+children%27s+dental+anxiety+Porritt+2017)
 11. Sociedad Española de Odontopediatría (SEOP). [Información para padres y profesionales](https://www.odontologiapediatrica.com/).
 
 *Fuentes revisadas en diciembre de 2026.*

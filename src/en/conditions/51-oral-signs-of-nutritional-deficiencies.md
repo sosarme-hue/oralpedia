@@ -134,7 +134,7 @@ This is very much a primary care condition: GPs and practice nurses can **suspec
 
 The outlook for the mouth lesions is **excellent** once the deficiency is corrected: the tongue regains its papillae and the mouth-corner sores and burning disappear. What determines the outlook is the **cause** (coeliac disease, pernicious anaemia or gastrointestinal bleeding) and, in B12 deficiency, nerve damage, which can be permanent if diagnosed late. Childhood enamel defects are permanent and need dental follow-up.
 
-**Warning signs**: go to A&E the same day if you have **gum bleeding that does not stop** with pressure or widespread bruising, **breathlessness or chest pain** with marked pallor, **confusion** or **loss of strength or feeling** in the legs. Call **112 in Europe, 999 in the UK, or your local emergency number** if someone collapses.
+**Warning signs**: go to A&E immediately if you have **gum bleeding that does not stop** with pressure or widespread bruising, **breathlessness or chest pain** with marked pallor, **confusion** or **loss of strength or feeling** in the legs. Call **112 in Europe, 999 in the UK, or your local emergency number** if someone collapses.
 
 ## Myths and facts
 
@@ -154,12 +154,12 @@ The outlook for the mouth lesions is **excellent** once the deficiency is correc
 ## Sources
 
 1. World Health Organization. [WHO global anaemia estimates: key findings, 2025](https://www.who.int/publications/i/item/9789240113930). Geneva: WHO; 2025.
-2. Devalia V, Hamilton MS, Molloy AM; British Committee for Standards in Haematology. Guidelines for the diagnosis and treatment of cobalamin and folate disorders. *Br J Haematol*. 2014;166:496-513.
+2. Devalia V, Hamilton MS, Molloy AM; British Committee for Standards in Haematology. Guidelines for the diagnosis and treatment of cobalamin and folate disorders. *Br J Haematol*. 2014;166:496-513. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+for+the+diagnosis+and+treatment+of+cobalamin+and+folate+disorders+Devalia+2014)
 3. National Institute for Health and Care Excellence. [Vitamin B12 deficiency in over 16s: diagnosis and management (NG239)](https://www.nice.org.uk/guidance/ng239). 2024.
-4. Volkert D, Beck AM, Cederholm T, et al. ESPEN guideline on clinical nutrition and hydration in geriatrics. *Clin Nutr*. 2019;38:10-47.
-5. World Health Organization. Noma added to the list of neglected tropical diseases (December 2023).
-6. Singh P, et al. Global prevalence of celiac disease: systematic review and meta-analysis. *Clin Gastroenterol Hepatol*. 2018;16:823-36.
-7. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015.
+4. Volkert D, Beck AM, Cederholm T, et al. ESPEN guideline on clinical nutrition and hydration in geriatrics. *Clin Nutr*. 2019;38:10-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=ESPEN+guideline+on+clinical+nutrition+and+hydration+in+geriatrics+Volkert+2019)
+5. World Health Organization. Noma added to the list of neglected tropical diseases (December 2023). [Document](https://www.who.int/news/item/15-12-2023-who-officially-recognizes-noma-as-a-neglected-tropical-disease)
+6. Singh P, et al. Global prevalence of celiac disease: systematic review and meta-analysis. *Clin Gastroenterol Hepatol*. 2018;16:823-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+prevalence+of+celiac+disease%3A+systematic+review+and+meta-analysis+Singh+2018)
+7. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015. [Document](https://www.who.int/publications/i/item/9789241549028)
 8. Glick M, ed. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 10. Scully C. *Oral and Maxillofacial Medicine: The Basis of Diagnosis and Treatment*. 3rd ed. Edinburgh: Churchill Livingstone Elsevier; 2013.

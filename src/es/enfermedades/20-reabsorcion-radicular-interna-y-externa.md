@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-haz-conico, enfermedades/traumatismos-en-dientes-perm
 - **Cuánto afecta:** La mayoría de las personas que llevan ortodoncia presentan un acortamiento mínimo de las raíces; uno grave afecta a una minoría pequeña. Un estudio con tomografía (Ericson y Kurol, 2000) encontró reabsorción en el **38 %** de los incisivos laterales vecinos de un canino incluido. La reabsorción interna y la cervical externa son poco frecuentes, aunque probablemente infradiagnosticadas.
 - **Síntomas o cómo se detecta:** Casi siempre **no duele** y se descubre en una radiografía. A veces se ve una **mancha rosada** en el cuello del diente, el diente se mueve, suena «metálico» al golpearlo o aparece dolor si se infecta.
 - **Tratamiento y seguimiento:** Depende del tipo: **endodoncia** en la interna y en la inflamatoria externa; **reparación quirúrgica** o endodoncia en la cervical externa; **pausa o ajuste** de la ortodoncia; vigilancia o extracción cuando el diente no puede salvarse. La **tomografía de haz cónico** es clave para decidir.
-- **Cuándo consultar o ir a urgencias:** Al dentista si ves una mancha rosada en un diente, si un diente que recibió un golpe cambia de color o se mueve, o durante una ortodoncia si te lo indican. A urgencias el mismo día tras un golpe con un diente arrancado o desplazado, o si aparece hinchazón que se extiende, fiebre o dificultad para tragar.
+- **Cuándo consultar o ir a urgencias:** Al dentista si ves una mancha rosada en un diente, si un diente que recibió un golpe cambia de color o se mueve, o durante una ortodoncia si te lo indican. A urgencias de inmediato tras un golpe con un diente arrancado o desplazado, o si aparece hinchazón que se extiende, fiebre o dificultad para tragar.
 
 ## Qué es
 
@@ -143,7 +143,7 @@ El médico de familia y el pediatra rara vez diagnostican una reabsorción, pero
 | Reabsorción detectada durante la ortodoncia | **Ortodoncista**, que valora pausa y controles |
 | Reabsorciones múltiples sin causa aparente | **Dentista y médico de familia**, para descartar enfermedades generales |
 | Diente permanente arrancado o desplazado | **Dentista o urgencias de inmediato** |
-| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca | **Urgencias hospitalarias** de inmediato |
 
 El **higienista dental** detecta en las revisiones manchas rosadas, sangrados localizados o cambios en el cuello del diente; la **enfermería** escolar y comunitaria difunde cómo actuar ante un diente arrancado.
 
@@ -178,7 +178,7 @@ Tras el tratamiento se hacen controles clínicos y radiográficos (a menudo con 
 
 ## Señales de alarma
 
-**Acude a urgencias** de inmediato si un **diente permanente se ha salido** de su sitio por un golpe o está claramente desplazado: el tiempo cuenta. Acude el mismo día si aparece **hinchazón que se extiende** a la cara o al cuello, **fiebre** o **dificultad para tragar, respirar o abrir la boca**, y llama al **112** si te cuesta respirar o tras un golpe facial con pérdida de conocimiento.
+**Acude a urgencias** de inmediato si un **diente permanente se ha salido** de su sitio por un golpe o está claramente desplazado: el tiempo cuenta. Ve también a urgencias de inmediato si aparece **hinchazón que se extiende** a la cara o al cuello, **fiebre** o **dificultad para tragar, respirar o abrir la boca**, y llama al **112** si te cuesta respirar o tras un golpe facial con pérdida de conocimiento.
 
 ## Mitos y realidades
 
@@ -199,15 +199,15 @@ Tras el tratamiento se hacen controles clínicos y radiográficos (a menudo con 
 
 ## Fuentes
 
-1. Patel S, et al. ESE position statement on root resorption. *Int Endod J*. 2023;56:792-801.
-2. Patel S, Saberi N, Pimental T, Teng PH. Present status and future directions: root resorption. *Int Endod J*. 2022;55(Suppl 4):892-921.
-3. Patel S, Foschi F, Mannocci F, Patel K. External cervical resorption: a three-dimensional classification. *Int Endod J*. 2018;51:206-14.
-4. Patel S, Lambrechts P, Shemesh H, Mavridou A. European Society of Endodontology position statement: external cervical resorption. *Int Endod J*. 2018;51:1323-6.
-5. Heithersay GS. Invasive cervical resorption: an analysis of potential predisposing factors. *Quintessence Int*. 1999;30:83-95.
-6. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42.
-7. Weltman B, Vig KWL, Fields HW, et al. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137:462-76.
-8. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23.
-9. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8.
+1. Patel S, et al. ESE position statement on root resorption. *Int Endod J*. 2023;56:792-801. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=ESE+position+statement+on+root+resorption+Patel+2023)
+2. Patel S, Saberi N, Pimental T, Teng PH. Present status and future directions: root resorption. *Int Endod J*. 2022;55(Suppl 4):892-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Present+status+and+future+directions%3A+root+resorption+Patel+2022)
+3. Patel S, Foschi F, Mannocci F, Patel K. External cervical resorption: a three-dimensional classification. *Int Endod J*. 2018;51:206-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=External+cervical+resorption%3A+a+three-dimensional+classification+Patel+2018)
+4. Patel S, Lambrechts P, Shemesh H, Mavridou A. European Society of Endodontology position statement: external cervical resorption. *Int Endod J*. 2018;51:1323-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+external+cervical+resorption+Patel+2018)
+5. Heithersay GS. Invasive cervical resorption: an analysis of potential predisposing factors. *Quintessence Int*. 1999;30:83-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Invasive+cervical+resorption%3A+an+analysis+of+potential+predisposing+factors+Heithersay+1999)
+6. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+7. Weltman B, Vig KWL, Fields HW, et al. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137:462-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+resorption+associated+with+orthodontic+tooth+movement%3A+a+systematic+review+Weltman+2010)
+8. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Resorption+of+incisors+after+ectopic+eruption+of+maxillary+canines%3A+a+CT+study+Ericson+2000)
+9. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+Endodontics+Patel+2019)
 10. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5.ª ed. Oxford: Wiley Blackwell; 2019.
 
 *Fuentes revisadas en diciembre de 2026.*

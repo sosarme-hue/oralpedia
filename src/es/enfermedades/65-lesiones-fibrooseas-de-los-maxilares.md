@@ -14,7 +14,7 @@ rel: pruebas/ortopantomografia, pruebas/tomografia-de-haz-conico, pruebas/biopsi
 - **Cuánto afecta:** Son poco frecuentes y no hay registros en España. La displasia cementoósea es la más habitual y suele ser un **hallazgo casual** en mujeres de mediana edad; la displasia fibrosa representa en torno al 5-7 % de los tumores óseos benignos (manuales de referencia) y el fibroma osificante es raro.
 - **Síntomas o cómo se detecta:** La displasia cementoósea casi nunca da síntomas y se ve en una radiografía dental. La displasia fibrosa y el fibroma osificante producen un **abultamiento indoloro** del maxilar o de la mandíbula, asimetría facial o desplazamiento de dientes.
 - **Tratamiento y seguimiento:** Depende del tipo. La displasia cementoósea **no se trata**: se vigila y se cuida la boca para evitar extracciones. La displasia fibrosa se vigila y, si deforma, se remodela con cirugía cuando deja de crecer. El fibroma osificante es un tumor verdadero y se **extirpa**.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si notas un bulto duro en el hueso, un cambio en la forma de la cara o dientes que se mueven sin motivo. Ve el mismo día si hay hinchazón con fiebre, pus o dificultad para abrir la boca o tragar.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si notas un bulto duro en el hueso, un cambio en la forma de la cara o dientes que se mueven sin motivo. Ve el mismo día si hay hinchazón con fiebre o pus, y a urgencias de inmediato si cuesta abrir la boca o tragar.
 
 ## Qué es
 
@@ -144,7 +144,7 @@ El médico o la enfermera de familia ven estas lesiones sobre todo como **hallaz
 | Niño con abultamiento óseo y manchas café con leche o pubertad precoz | **Pediatría y endocrinología**, además de maxilofacial |
 | Crecimiento rápido, dolor nuevo, adormecimiento del labio o de la barbilla, pérdida de visión | **Maxilofacial urgente** (vía rápida de sospecha de tumor) |
 | Úlcera, mancha o bulto en la boca que no cura en **3 semanas** | Derivación para valorar **biopsia** |
-| Hinchazón facial con fiebre, trismo o dificultad para tragar o respirar | **Urgencias hospitalarias** el mismo día |
+| Hinchazón facial con fiebre, trismo o dificultad para tragar o respirar | **Urgencias hospitalarias** de inmediato |
 
 El **higienista dental** tiene un papel clave en la displasia cementoósea: mantener la boca sana evita las extracciones que desencadenan infecciones. Enfermería refuerza la higiene en personas mayores con prótesis (ver [cuidado de las prótesis removibles](../../higiene-bucodental/cuidado-y-limpieza-de-las-protesis-removibles/)).
 
@@ -186,12 +186,12 @@ No se pueden prevenir la displasia fibrosa ni el fibroma osificante. En la displ
 ## Fuentes
 
 1. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. WHO Classification of Tumours, 5th ed., vol. 9. Lyon: IARC; 2022.
-2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75.
-3. Nelson BL, Phillips BJ. Benign fibro-osseous lesions of the head and neck. *Head Neck Pathol*. 2019;13:466-75.
-4. Javaid MK, et al. Best practice management guidelines for fibrous dysplasia/McCune-Albright syndrome: a consensus statement from the FD/MAS international consortium. *Orphanet J Rare Dis*. 2019;14:139.
-5. Boyce AM, Collins MT. Fibrous dysplasia/McCune-Albright syndrome: a rare, mosaic disease of Gαs activation. *Endocr Rev*. 2020;41:345-70.
-6. MacDonald-Jankowski DS. Florid cemento-osseous dysplasia: a systematic review. *Dentomaxillofac Radiol*. 2003;32:141-9.
-7. MacDonald-Jankowski DS. Focal cemento-osseous dysplasia: a systematic review. *Dentomaxillofac Radiol*. 2008;37:350-60.
+2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Update+from+the+5th+edition+of+the+World+Health+Organization+classification+of+head+and+neck+tumors%3A+odontogenic+and+maxillofacial+bone+tumours+Vered+2022)
+3. Nelson BL, Phillips BJ. Benign fibro-osseous lesions of the head and neck. *Head Neck Pathol*. 2019;13:466-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benign+fibro-osseous+lesions+of+the+head+and+neck+Nelson+2019)
+4. Javaid MK, et al. Best practice management guidelines for fibrous dysplasia/McCune-Albright syndrome: a consensus statement from the FD/MAS international consortium. *Orphanet J Rare Dis*. 2019;14:139. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Best+practice+management+guidelines+for+fibrous+dysplasia%2FMcCune-Albright+syndrome%3A+a+consensus+statement+from+the+FD%2FMAS+international+consortium+Javaid+2019)
+5. Boyce AM, Collins MT. Fibrous dysplasia/McCune-Albright syndrome: a rare, mosaic disease of Gαs activation. *Endocr Rev*. 2020;41:345-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fibrous+dysplasia%2FMcCune-Albright+syndrome%3A+a+rare%2C+mosaic+disease+of+G%CE%B1s+activation+Boyce+2020)
+6. MacDonald-Jankowski DS. Florid cemento-osseous dysplasia: a systematic review. *Dentomaxillofac Radiol*. 2003;32:141-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Florid+cemento-osseous+dysplasia%3A+a+systematic+review+MacDonald-Jankowski+2003)
+7. MacDonald-Jankowski DS. Focal cemento-osseous dysplasia: a systematic review. *Dentomaxillofac Radiol*. 2008;37:350-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Focal+cemento-osseous+dysplasia%3A+a+systematic+review+MacDonald-Jankowski+2008)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St. Louis: Elsevier (edición vigente).
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 

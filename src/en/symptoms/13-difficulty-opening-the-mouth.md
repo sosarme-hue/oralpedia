@@ -12,7 +12,7 @@ rel: enfermedades/pericoronaritis, enfermedades/trastornos-temporomandibulares, 
 
 - **What it may mean:** Something is stopping the chewing muscles or the [temporomandibular joint](../../boca-y-salud/la-articulacion-temporomandibular/) from moving normally. Clinicians call it **trismus** when opening is clearly restricted; in head and neck oncology the usual cut-off is a mouth opening of **35 mm or less** (Dijkstra and colleagues, 2006).
 - **Most common causes:** [Pericoronitis](../../enfermedades/pericoronaritis/) or an infected wisdom tooth, inflammation after an extraction or a dental injection, [myofascial jaw muscle pain](../../enfermedades/dolor-miofascial-masticatorio/) and a locked jaw joint disc. Rarer but important: deep neck infections, fractures, the after-effects of radiotherapy, tumours and tetanus.
-- **Warning signs:** Fever, swelling of the face or neck, difficulty swallowing, drooling, a muffled "hot potato" voice or difficulty breathing (A&E **the same day**, or **112 in Europe, 999 in the UK, or your local emergency number**); a recent injury with teeth that no longer meet properly; restriction that worsens over weeks without a clear cause.
+- **Warning signs:** Fever, swelling of the face or neck, difficulty swallowing, drooling, a muffled "hot potato" voice or difficulty breathing (A&E **immediately**, or **112 in Europe, 999 in the UK, or your local emergency number**); a recent injury with teeth that no longer meet properly; restriction that worsens over weeks without a clear cause.
 - **Who assesses it:** The **dentist** in most cases; the **GP** when there is fever, general illness or doubt about the cause; **oral and maxillofacial surgery** or **hospital A&E** if an infection is spreading, or if a fracture or tumour is suspected.
 
 ## What it is and how to describe it
@@ -56,7 +56,7 @@ In people treated for **head and neck cancer**, a systematic review (Bensadoun a
 
 ## Warning signs
 
-**Act immediately**: go to hospital A&E **the same day**, or call **112 in Europe, 999 in the UK, or your local emergency number** if there is difficulty breathing, when difficulty opening the mouth comes with **swelling spreading** to the cheek, eye, neck or floor of the mouth; **difficulty swallowing** saliva or drooling; a **muffled** or "hot potato" voice; **noisy breathing** or a choking feeling; **high fever** with feeling very unwell; a tongue that is raised or pushed back. These are the signs of a [dental infection threatening the airway](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), such as [Ludwig's angina](../../urgencias/angina-de-ludwig/).
+**Act immediately**: go to hospital A&E **immediately**, or call **112 in Europe, 999 in the UK, or your local emergency number** if there is difficulty breathing, when difficulty opening the mouth comes with **swelling spreading** to the cheek, eye, neck or floor of the mouth; **difficulty swallowing** saliva or drooling; a **muffled** or "hot potato" voice; **noisy breathing** or a choking feeling; **high fever** with feeling very unwell; a tongue that is raised or pushed back. These are the signs of a [dental infection threatening the airway](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), such as [Ludwig's angina](../../urgencias/angina-de-ludwig/).
 
 **Warning signs** that need assessment the same day or within a few days:
 
@@ -121,11 +121,11 @@ The [examination of the TMJ and jaw muscles](../../pruebas/exploracion-de-la-atm
 
 ## Sources
 
-1. Dijkstra PU, Huisman PM, Roodenburg JLN. Criteria for trismus in head and neck oncology. *Int J Oral Maxillofac Surg*. 2006;35:337-42.
-2. Bensadoun RJ, Riesenbeck D, Lockhart PB, et al. A systematic review of trismus induced by cancer therapies in head and neck cancer patients. *Support Care Cancer*. 2010;18:1033-8. doi:10.1007/s00520-010-0847-4.
-3. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP (current edition).
+1. Dijkstra PU, Huisman PM, Roodenburg JLN. Criteria for trismus in head and neck oncology. *Int J Oral Maxillofac Surg*. 2006;35:337-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Criteria+for+trismus+in+head+and+neck+oncology+Dijkstra+2006)
+2. Bensadoun RJ, Riesenbeck D, Lockhart PB, et al. A systematic review of trismus induced by cancer therapies in head and neck cancer patients. *Support Care Cancer*. 2010;18:1033-8. doi:10.1007/s00520-010-0847-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+trismus+induced+by+cancer+therapies+in+head+and+neck+cancer+patients+Bensadoun+2010)
+3. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP (current edition).
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, with later updates.
 7. World Health Organization. [Tetanus: fact sheet](https://www.who.int/news-room/fact-sheets/detail/tetanus).
 8. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. St Louis: Elsevier (current edition).

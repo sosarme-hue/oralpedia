@@ -14,7 +14,7 @@ rel: boca-y-salud/desarrollo-y-erupcion-de-los-dientes, sintomas/dientes-de-lech
 - **Cuánto afecta:** Según el metaanálisis de Khalaf y colaboradores (*Journal of Orthodontics*, 2014; 93 estudios), falta algún diente permanente, sin contar los terceros molares, en el **6,4 %** de la población; es algo más frecuente en mujeres y más del 80 % de los casos son leves (uno o dos dientes). La oligodoncia es mucho más rara (en torno al 0,1-0,2 %). Las agenesias de **muelas del juicio** son muy frecuentes: alrededor de una de cada cinco personas tiene al menos una.
 - **Síntomas o cómo se detecta:** Un **diente de leche** que no se cae o un **hueco** donde debería salir un diente; laterales superiores pequeños o en forma de clavija; dientes separados; en las formas graves, muchos huecos, encías planas y labios hundidos. Se confirma con una [ortopantomografía](../../pruebas/ortopantomografia/), idealmente hacia los **8-10 años**.
 - **Tratamiento y seguimiento:** Se planifica **en equipo** (odontopediatra, ortodoncista, dentista restaurador o prostodoncista, cirujano). Opciones: **mantener el diente de leche** mientras sea útil, **cerrar el espacio** con ortodoncia, o **abrirlo** y reponer el diente con un **puente adhesivo**, un **autotrasplante** o, cuando termina el crecimiento, un **implante**.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si a los **8-10 años** hay dientes de leche que no se mueven cuando los del otro lado ya cambiaron, o si faltan dientes visibles; con el **pediatra** si faltan muchos dientes y además hay **pelo escaso, uñas frágiles o poco sudor**. Las agenesias no son una urgencia; acude **el mismo día** solo por golpes, hinchazón que se extiende o fiebre.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si a los **8-10 años** hay dientes de leche que no se mueven cuando los del otro lado ya cambiaron, o si faltan dientes visibles; con el **pediatra** si faltan muchos dientes y además hay **pelo escaso, uñas frágiles o poco sudor**. Las agenesias no son una urgencia; acude **el mismo día** solo por golpes, y a urgencias **de inmediato** si un diente definitivo se sale o hay hinchazón que se extiende o fiebre alta.
 
 ## Qué es
 
@@ -130,7 +130,8 @@ En septiembre de 2024 comenzó en el Hospital Universitario de Kioto (Japón) el
 | Agenesia de incisivos laterales o varios premolares | Ortodoncista, **preferente** para planificar a tiempo |
 | Oligodoncia, rasgos de displasia ectodérmica o sospecha de síndrome | **Pediatría y genética**, y unidad de odontopediatría u hospitalaria |
 | Oligodoncia con antecedentes familiares de cáncer colorrectal | **Médico de familia** para valorar consejo genético |
-| Golpe en un diente, hinchazón que se extiende, fiebre | **Urgencias el mismo día** |
+| Golpe que rompe o desplaza un diente | **Dentista el mismo día** |
+| Diente definitivo arrancado, hinchazón que se extiende, fiebre alta, dificultad para tragar o respirar | **Urgencias de inmediato** |
 
 **El papel del higienista dental**: mantener sanos los dientes de leche que se conservan (flúor, selladores), higiene alrededor de puentes adhesivos y aparatos, y mantenimiento de implantes. **Enfermería**: en niños con displasia ectodérmica, educación sobre el control de la temperatura y apoyo a las familias.
 
@@ -151,7 +152,7 @@ Las agenesias genéticas **no se pueden prevenir**. Lo que sí ayuda:
 - Los implantes colocados en adultos jóvenes pueden quedar ligeramente **por encima o por debajo** de los dientes vecinos con el tiempo, por los cambios faciales que continúan en la edad adulta.
 - En la oligodoncia el tratamiento es largo, con varias etapas hasta la edad adulta.
 
-**Señales de alarma**: las agenesias en sí no son urgentes, pero acude **el mismo día** si un golpe arranca, rompe o desplaza un diente o un implante, si hay **hinchazón** que se extiende hacia el ojo o el cuello, **fiebre alta** o **dificultad para tragar o respirar** (en ese caso, llama al **112**).
+**Señales de alarma**: las agenesias en sí no son urgentes, pero acude **el mismo día** si un golpe rompe o desplaza un diente o un implante, y a urgencias **de inmediato** si arranca un diente definitivo, si hay **hinchazón** que se extiende hacia el ojo o el cuello, **fiebre alta** o **dificultad para tragar o respirar** (en ese caso, llama al **112**).
 
 ## Mitos y realidades
 
@@ -174,12 +175,12 @@ Las agenesias genéticas **no se pueden prevenir**. Lo que sí ayuda:
 ## Fuentes
 
 1. Khalaf K, Miskelly J, Voge E, Macfarlane TV. Prevalence of hypodontia and associated factors: a systematic review and meta-analysis. *J Orthod*. 2014;41:299-316. [PubMed 25404667](https://pubmed.ncbi.nlm.nih.gov/25404667/).
-2. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26.
-3. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94.
-4. Lammi L, Arte S, Somer M, et al. Mutations in AXIN2 cause familial tooth agenesis and predispose to colorectal cancer. *Am J Hum Genet*. 2004;74:1043-50.
+2. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+prevalence+of+dental+agenesis+of+permanent+teeth+Polder+2004)
+3. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
+4. Lammi L, Arte S, Somer M, et al. Mutations in AXIN2 cause familial tooth agenesis and predispose to colorectal cancer. *Am J Hum Genet*. 2004;74:1043-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mutations+in+AXIN2+cause+familial+tooth+agenesis+and+predispose+to+colorectal+cancer+Lammi+2004)
 5. Hobkirk JA, Gill DS, Jones SP, et al. *Hypodontia: A Team Approach to Management*. Wiley-Blackwell; 2011.
-6. Bjerklin K, Bennett J. The long-term survival of lower second primary molars in subjects with agenesis of the premolars. *Eur J Orthod*. 2000;22:245-55.
-7. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-55.
+6. Bjerklin K, Bennett J. The long-term survival of lower second primary molars in subjects with agenesis of the premolars. *Eur J Orthod*. 2000;22:245-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+survival+of+lower+second+primary+molars+in+subjects+with+agenesis+of+the+premolars+Bjerklin+2000)
+7. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten-year+outcome+of+zirconia+ceramic+cantilever+resin-bonded+fixed+dental+prostheses+and+the+influence+of+the+reasons+for+missing+incisors+Kern+2017)
 8. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
 9. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. Elsevier; 2021.
 10. Sociedad Española de Odontopediatría (SEOP). [Información para familias](https://www.odontologiapediatrica.com/).

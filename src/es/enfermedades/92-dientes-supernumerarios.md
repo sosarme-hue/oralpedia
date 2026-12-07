@@ -14,7 +14,7 @@ rel: enfermedades/caninos-incluidos-y-dientes-retenidos, sintomas/dientes-de-lec
 - **Cuánto afecta:** Las revisiones sitúan su prevalencia entre el **0,1 % y el 3,8 %** en la dentición permanente y por debajo del **1 %** en la temporal. Es aproximadamente **el doble de frecuente en varones** y la gran mayoría (alrededor del 90 %) aparece en el **maxilar superior**.
 - **Síntomas o cómo se detecta:** Un **incisivo central superior que no sale** o sale torcido, una **separación entre los incisivos** que no se cierra, un diente extra visible, apiñamiento o, rara vez, un quiste o una infección. Se confirma con radiografías ([ortopantomografía](../../pruebas/ortopantomografia/), [periapicales](../../pruebas/radiografia-periapical/) y, en casos seleccionados, [tomografía de haz cónico](../../pruebas/tomografia-de-haz-conico/)).
 - **Tratamiento y seguimiento:** Si causa problemas (retrasa la erupción, desplaza dientes, impide la ortodoncia, forma un quiste), se **extrae**, a menudo con ortodoncia para crear espacio. Si no causa ninguno, se puede **vigilar** con controles. Tras retirar un supernumerario que bloquea un incisivo, este **sale solo** en muchos casos en los meses siguientes.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si un incisivo central superior **no ha salido a los 8 años** o **6 meses después** que el del otro lado, o si se ve un diente extra. Ve **el mismo día** si hay **hinchazón** que se extiende, fiebre o un golpe que arranca, rompe o desplaza un diente.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si un incisivo central superior **no ha salido a los 8 años** o **6 meses después** que el del otro lado, o si se ve un diente extra. Ve **el mismo día** si un golpe rompe o desplaza un diente, y a urgencias **de inmediato** si lo arranca o si hay **hinchazón** que se extiende con fiebre o dificultad para tragar o abrir la boca.
 
 ## Qué es
 
@@ -140,7 +140,7 @@ El pediatra, el médico y la enfermera de familia pueden detectar pronto el retr
 | Diente extra visible, diastema que no se cierra | Dentista u ortodoncista, **normal** |
 | Supernumerario que bloquea o desplaza dientes | **Cirugía bucal o maxilofacial** coordinada con ortodoncia |
 | Varios supernumerarios u osteomas en la radiografía | **Médico de familia o pediatría** para estudio (genética, digestivo) |
-| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca, golpe con diente arrancado | **Urgencias el mismo día** |
+| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca, golpe con diente arrancado | **Urgencias de inmediato** |
 
 **El papel del higienista dental**: higiene alrededor de los dientes desplazados y de la ortodoncia, flúor, detección en las revisiones escolares. **Enfermería**: educación a las familias sobre la cronología normal de erupción y cuidados tras la cirugía (dieta blanda, cepillado suave, frío local).
 
@@ -161,7 +161,7 @@ Los supernumerarios **no se pueden prevenir**. Lo importante es la **detección 
 - Los supernumerarios que se dejan necesitan **revisión radiográfica** periódica, a un ritmo que decidirá el dentista.
 - Los **premolares supernumerarios** pueden aparecer tarde, incluso después de un tratamiento de ortodoncia.
 
-**Señales de alarma**: acude **el mismo día** a urgencias si hay **hinchazón** de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca**, o **sangrado** que no cede con presión tras una cirugía (ver [hemorragia tras una extracción](../../urgencias/hemorragia-tras-una-extraccion/)). Si la dificultad para respirar es grave, llama al **112**.
+**Señales de alarma**: acude **de inmediato** a urgencias si hay **hinchazón** de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca**, o **sangrado** que no cede con presión tras una cirugía (ver [hemorragia tras una extracción](../../urgencias/hemorragia-tras-una-extraccion/)). Si la dificultad para respirar es grave, llama al **112**.
 
 ## Mitos y realidades
 
@@ -182,12 +182,12 @@ Los supernumerarios **no se pueden prevenir**. Lo importante es la **detección 
 
 ## Fuentes
 
-1. Rajab LD, Hamdan MA. Supernumerary teeth: review of the literature and a survey of 152 cases. *Int J Paediatr Dent*. 2002;12:244-54.
-2. Anthonappa RP, King NM, Rabie AB. Aetiology of supernumerary teeth: a literature review. *Eur Arch Paediatr Dent*. 2013;14:279-88.
-3. Garvey MT, Barry HJ, Blake M. Supernumerary teeth: an overview of classification, diagnosis and management. *J Can Dent Assoc*. 1999;65:612-6.
+1. Rajab LD, Hamdan MA. Supernumerary teeth: review of the literature and a survey of 152 cases. *Int J Paediatr Dent*. 2002;12:244-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Supernumerary+teeth%3A+review+of+the+literature+and+a+survey+of+152+cases+Rajab+2002)
+2. Anthonappa RP, King NM, Rabie AB. Aetiology of supernumerary teeth: a literature review. *Eur Arch Paediatr Dent*. 2013;14:279-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Aetiology+of+supernumerary+teeth%3A+a+literature+review+Anthonappa+2013)
+3. Garvey MT, Barry HJ, Blake M. Supernumerary teeth: an overview of classification, diagnosis and management. *J Can Dent Assoc*. 1999;65:612-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Supernumerary+teeth%3A+an+overview+of+classification%2C+diagnosis+and+management+Garvey+1999)
 4. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of unerupted maxillary incisors](https://www.rcseng.ac.uk/-/media/files/rcs/fds/publications/incisor-guideline-2016.pdf). Yaqoob O, O'Neill J, Patel S, et al. 2010; revisada en 2016-2017 (resumen: Seehra J, Yaqoob O, Patel S, et al. *Br Dent J*. 2018;224(10):779-85).
-5. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Ginebra: ISO; 2023.
-6. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxemburgo; 2012.
+5. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Ginebra: ISO; 2023. [Documento](https://www.iso.org/standard/83669.html)
+6. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 7. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 8. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. Elsevier; 2021.
 9. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.

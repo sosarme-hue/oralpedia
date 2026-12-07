@@ -13,7 +13,7 @@ rel: enfermedades/recesion-gingival, enfermedades/diente-fisurado, urgencias/her
 - **Qué es:** Un piercing oral es una perforación de la lengua, los labios, las mejillas, el frenillo o la úvula para colocar una joya (barra, aro o *labret*). Es una práctica estética; no tiene ningún beneficio para la salud.
 - **Por qué importa:** Una revisión sistemática (Hennequin-Hoenderdos y colaboradores, 2012) estimó que en torno al **5 % de los adultos jóvenes** lleva o ha llevado un piercing oral. Otra revisión de los mismos autores (2016) encontró **retracción de la encía** en alrededor del **50 %** de quienes llevan piercing labial y del **44 %** con piercing lingual, y **dientes dañados** (astillados o fisurados) en el **26 %** y hasta el **37 %**, respectivamente.
 - **Qué recomiendan las guías:** Las asociaciones dentales, como la ADA y la AAPD, desaconsejan los piercings intraorales. Si se hace, que sea en un establecimiento autorizado, con material estéril, vacunación de hepatitis B y tétanos al día, joya de material biocompatible y del tamaño adecuado, y revisiones dentales para detectar el daño a tiempo.
-- **Cuándo consultar:** Al dentista si notas un diente astillado o sensible, la encía «bajada» detrás de los incisivos inferiores o una herida que no cura. **Urgencias el mismo día** si la lengua o el suelo de la boca se hinchan mucho, hay fiebre, dificultad para tragar, hablar o respirar, o una hemorragia que no cede con presión.
+- **Cuándo consultar:** Al dentista si notas un diente astillado o sensible, la encía «bajada» detrás de los incisivos inferiores o una herida que no cura. **Urgencias de inmediato** si la lengua o el suelo de la boca se hinchan mucho, hay fiebre, dificultad para tragar, hablar o respirar, o una hemorragia que no cede con presión.
 
 ## Qué es
 
@@ -123,12 +123,12 @@ El **dentista** explora los dientes cercanos a la joya, la encía (con sondaje y
 
 ## Fuentes
 
-1. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The prevalence of oral and peri-oral piercings in young adults: a systematic review. *Int J Dent Hyg*. 2012;10:223-8.
-2. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The incidence of complications associated with lip and/or tongue piercings: a systematic review. *Int J Dent Hyg*. 2016;14:62-73.
-3. American Academy of Pediatric Dentistry. Policy on intraoral and perioral piercing and oral jewelry/accessories. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente).
+1. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The prevalence of oral and peri-oral piercings in young adults: a systematic review. *Int J Dent Hyg*. 2012;10:223-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+prevalence+of+oral+and+peri-oral+piercings+in+young+adults%3A+a+systematic+review+Hennequin-Hoenderdos+2012)
+2. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The incidence of complications associated with lip and/or tongue piercings: a systematic review. *Int J Dent Hyg*. 2016;14:62-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+incidence+of+complications+associated+with+lip+and%2For+tongue+piercings%3A+a+systematic+review+Hennequin-Hoenderdos+2016)
+3. American Academy of Pediatric Dentistry. Policy on intraoral and perioral piercing and oral jewelry/accessories. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (edición vigente). [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/intraoral-perioral-piercing-and-oral-jewelry-accessories/)
 4. American Dental Association. Oral piercing: policy and patient information. [ADA](https://www.ada.org/).
-5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-6. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
+5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+6. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
 7. Consejo General de Dentistas de España. [Información para pacientes](https://consejodentistas.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

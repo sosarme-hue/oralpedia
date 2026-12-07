@@ -61,7 +61,7 @@ Otros motivos para consultar pronto:
 - **Hinchazón persistente** de los labios.
 - Labios agrietados con **fiebre**, mal estado general o lesiones en la piel, sobre todo en niños.
 
-**Acude a urgencias** el mismo día si el labio o la cara se **hinchan bruscamente** con dificultad para respirar o tragar (posible reacción alérgica grave: llama al **112**), o si hay fiebre alta con mal estado general.
+**Acude a urgencias** de inmediato si el labio o la cara se **hinchan bruscamente** con dificultad para respirar o tragar (posible reacción alérgica grave: llama al **112**), o si hay fiebre alta con mal estado general.
 
 ## Qué preguntará y explorará el profesional
 
@@ -125,12 +125,12 @@ Otros motivos para consultar pronto:
 ## Fuentes
 
 1. Federico JR, Basehore BM, Zito PM. Angular Cheilitis. En: *StatPearls*. Treasure Island (FL): StatPearls Publishing; actualización 2024. [NCBI Bookshelf NBK536929](https://www.ncbi.nlm.nih.gov/books/NBK536929/).
-2. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: *Angular cheilitis*. [cks.nice.org.uk](https://cks.nice.org.uk/).
-3. Warnakulasuriya S, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+2. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: *Angular cheilitis*. [cks.nice.org.uk](https://cks.nice.org.uk/topics/angular-cheilitis/).
+3. Warnakulasuriya S, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 4. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 4.ª ed. St. Louis: Elsevier; 2016.
 5. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
-6. McCrindle BW, et al. Diagnosis, treatment, and long-term management of Kawasaki disease: a scientific statement for health professionals from the American Heart Association. *Circulation*. 2017;135:e927-99.
-7. Medicines and Healthcare products Regulatory Agency. Miconazole (Daktarin): over-the-counter oral gel contraindicated in patients taking warfarin. *Drug Safety Update*. 2016.
+6. McCrindle BW, et al. Diagnosis, treatment, and long-term management of Kawasaki disease: a scientific statement for health professionals from the American Heart Association. *Circulation*. 2017;135:e927-99. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis%2C+treatment%2C+and+long-term+management+of+Kawasaki+disease%3A+a+scientific+statement+for+health+professionals+from+the+American+Heart+Association+McCrindle+2017)
+7. Medicines and Healthcare products Regulatory Agency. Miconazole (Daktarin): over-the-counter oral gel contraindicated in patients taking warfarin. *Drug Safety Update*. 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Miconazole+%28Daktarin%29%3A+over-the-counter+oral+gel+contraindicated+in+patients+taking+warfarin+Medicines+2016)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de miconazol e isotretinoína](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

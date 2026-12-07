@@ -113,7 +113,7 @@ El médico o la enfermera de familia pueden orientar a la persona que consulta p
 | No mejora tras 4-8 semanas | Dentista (normal) |
 | Dolor espontáneo, nocturno o que dura minutos | Dentista (preferente): posible pulpitis |
 | Dolor al morder en un punto concreto | Dentista (preferente): posible fisura |
-| Hinchazón, fiebre o dificultad para tragar | Urgencias el mismo día |
+| Hinchazón, fiebre o dificultad para tragar | Urgencias de inmediato |
 
 ## Situación en España
 
@@ -131,14 +131,14 @@ Las pastas desensibilizantes se venden en farmacias y supermercados como **cosm�
 
 ## Fuentes
 
-1. Poulsen S, Errboe M, Lescay Mevil Y, Glenny AM. Potassium containing toothpastes for dentine hypersensitivity. *Cochrane Database Syst Rev*. 2006;(3):CD001476.
-2. Martins CC, Firmino RT, Riva JJ, et al. Desensitizing toothpastes for dentin hypersensitivity: a network meta-analysis. *J Dent Res*. 2020;99:514-22.
-3. Lin PY, Cheng YW, Chu CY, Chien KL, Lin CP, Tu YK. In-office treatment for dentin hypersensitivity: a systematic review and network meta-analysis. *J Clin Periodontol*. 2013;40:53-64.
-4. Favaro Zeola L, Soares PV, Cunha-Cruz J. Prevalence of dentin hypersensitivity: systematic review and meta-analysis. *J Dent*. 2019;81:1-6.
-5. West NX, Sanz M, Lussi A, Bartlett D, Bouchard P, Bourgeois D. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51.
-6. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6.
-7. Holland GR, Narhi MN, Addy M, Gangarosa L, Orchardson R. Guidelines for the design and conduct of clinical trials on dentine hypersensitivity. *J Clin Periodontol*. 1997;24:808-13.
+1. Poulsen S, Errboe M, Lescay Mevil Y, Glenny AM. Potassium containing toothpastes for dentine hypersensitivity. *Cochrane Database Syst Rev*. 2006;(3):CD001476. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Potassium+containing+toothpastes+for+dentine+hypersensitivity+Poulsen+2006)
+2. Martins CC, Firmino RT, Riva JJ, et al. Desensitizing toothpastes for dentin hypersensitivity: a network meta-analysis. *J Dent Res*. 2020;99:514-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Desensitizing+toothpastes+for+dentin+hypersensitivity%3A+a+network+meta-analysis+Martins+2020)
+3. Lin PY, Cheng YW, Chu CY, Chien KL, Lin CP, Tu YK. In-office treatment for dentin hypersensitivity: a systematic review and network meta-analysis. *J Clin Periodontol*. 2013;40:53-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=In-office+treatment+for+dentin+hypersensitivity%3A+a+systematic+review+and+network+meta-analysis+Lin+2013)
+4. Favaro Zeola L, Soares PV, Cunha-Cruz J. Prevalence of dentin hypersensitivity: systematic review and meta-analysis. *J Dent*. 2019;81:1-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dentin+hypersensitivity%3A+systematic+review+and+meta-analysis+Favaro+2019)
+5. West NX, Sanz M, Lussi A, Bartlett D, Bouchard P, Bourgeois D. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dentine+hypersensitivity+and+study+of+associated+factors%3A+a+European+population-based+cross-sectional+study+West+2013)
+6. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus-based+recommendations+for+the+diagnosis+and+management+of+dentin+hypersensitivity+Canadian+2003)
+7. Holland GR, Narhi MN, Addy M, Gangarosa L, Orchardson R. Guidelines for the design and conduct of clinical trials on dentine hypersensitivity. *J Clin Periodontol*. 1997;24:808-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+for+the+design+and+conduct+of+clinical+trials+on+dentine+hypersensitivity+Holland+1997)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-9. Ministerio de Sanidad. [Cartera común de servicios del Sistema Nacional de Salud: salud bucodental](https://www.sanidad.gob.es/).
+9. Ministerio de Sanidad. [Cartera común de servicios del Sistema Nacional de Salud: salud bucodental](https://www.boe.es/eli/es/rd/2006/09/15/1030/con).
 
 *Fuentes revisadas en diciembre de 2026.*

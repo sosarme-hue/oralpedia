@@ -164,7 +164,7 @@ GPs, practice nurses, health visitors and paediatricians see a lot of thrush: in
 | Frequent recurrences with no clear cause | GP (blood tests) and dentist or oral medicine | Soon |
 | White patch that **does not wipe off** or red patch lasting **more than 3 weeks** | Dentist or oral and maxillofacial surgery to consider biopsy | Urgent suspected cancer pathway (NICE NG12) |
 | Failure of two treatments or suspected resistance | Oral medicine, internal medicine or infectious diseases | Soon |
-| Painful swallowing with fever, severe immunosuppression, unable to drink | A&E | Same day |
+| Painful swallowing with fever, severe immunosuppression, unable to drink | A&E | Immediately |
 | Baby refusing feeds, few wet nappies, unwell | GP, paediatrics or A&E | Same day |
 
 **The role of the dental hygienist and of nurses** is essential in prevention: teaching how to clean and store dentures, checking inhaler technique, caring for the mouths of dependent people and those having cancer treatment, and spotting lesions early in care homes (see [oral hygiene for dependent people](../../higiene-bucodental/higiene-oral-en-personas-dependientes/)).
@@ -185,7 +185,7 @@ In most healthy people thrush **clears within one or two weeks** with treatment 
 
 ## Warning signs
 
-**Warning signs**: go to A&E **the same day** if there is **severe pain on swallowing** or you cannot eat or drink, **high fever** or you feel very unwell (especially if you are having chemotherapy, take immunosuppressants or have HIV), or if a baby refuses feeds, is listless or has few wet nappies. Also seek emergency help if swelling spreads to the face, neck or floor of the mouth, or if breathing or opening the mouth becomes difficult (112 in Europe, 999 in the UK, or your local emergency number). See a dentist or GP if a white patch does not wipe off or a red patch lasts more than three weeks.
+**Warning signs**: go to A&E **immediately** if there is **severe pain on swallowing** or you cannot eat or drink, **high fever** or you feel very unwell (especially if you are having chemotherapy, take immunosuppressants or have HIV), or if a baby refuses feeds, is listless or has few wet nappies. Also seek emergency help if swelling spreads to the face, neck or floor of the mouth, or if breathing or opening the mouth becomes difficult (112 in Europe, 999 in the UK, or your local emergency number). See a dentist or GP if a white patch does not wipe off or a red patch lasts more than three weeks.
 
 ## Myths and facts
 
@@ -204,17 +204,17 @@ In most healthy people thrush **clears within one or two weeks** with treatment 
 
 ## Sources
 
-1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50.
-2. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9.
-3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-4. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-5. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972.
-6. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807.
+1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+for+the+management+of+candidiasis%3A+2016+update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
+2. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+candidiasis+Akpan+2002)
+3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+4. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures+Felton+2011)
+5. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
+6. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+preventing+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
 7. Medicines and Healthcare products Regulatory Agency (MHRA). [Topical miconazole, including oral gel: reminder of potential for serious interactions with warfarin](https://www.gov.uk/drug-safety-update/topical-miconazole-including-oral-gel-reminder-of-potential-for-serious-interactions-with-warfarin). Drug Safety Update, 2016.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
-11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 12. NHS. [Oral thrush in adults](https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/).
 
 *Sources reviewed in December 2026.*

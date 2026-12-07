@@ -43,7 +43,7 @@ A good programme works on **three levels**:
 
 ### The common benefits package and its expansion
 
-The [Spanish NHS oral health benefits package](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) is set out in **Royal Decree 1030/2006**. For years it was basic and vague, which led to large differences between the autonomous communities.
+The [Spanish National Health System (SNS) oral health benefits package](../../guias/cartera-de-servicios-de-salud-bucodental-en-espana/) is set out in **Royal Decree 1030/2006**. For years it was basic and vague, which led to large differences between the autonomous communities.
 
 - On **15 June 2022**, the Interterritorial Council approved the **Plan to expand the common oral health benefits package**, prioritising **children and adolescents** (in two groups, **0-5** and **6-14 years**), pregnant women, people with disabilities and people with head and neck cancer.
 - **Order SND/606/2024** of 13 June updated the oral health section of the primary care annex of Royal Decree 1030/2006, specifying preventive and treatment services.
@@ -87,7 +87,7 @@ Paediatricians, GPs, health visitors and practice nurses see children many times
 | Situation | What to do | Priority |
 |---|---|---|
 | White spots or decay in a young child | Refer to the children's dental service | Soon |
-| Toothache with fever or facial swelling | Dentist the same day; A&E if swelling reaches the eye or neck or the child is unwell | Urgent |
+| Toothache with fever or facial swelling | Dentist the same day; A&E immediately if swelling reaches the eye or neck or the child is unwell | Urgent |
 | Knocked tooth | See [knocks to baby teeth](../../urgencias/golpes-en-los-dientes-de-leche/) or [knocked-out tooth](../../urgencias/diente-arrancado-de-un-golpe/) | Same day |
 | Child with no dental check-up by age 3 | Explain the programme and arrange an appointment | Routine |
 
@@ -122,18 +122,18 @@ In many public services and school programmes, **dental hygienists and therapist
 ## Sources
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024.
+2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
 3. Ministerio de Sanidad. [Sanidad distribuye 68 millones de euros a las comunidades autónomas para ampliar la cartera de salud bucodental](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6457). Press release.
 4. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE-A-2024-12290](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
-5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-6. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-7. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;(7):CD001830.
-8. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284.
-9. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
-10. Macpherson LMD, Anopa Y, Conway DI, McMahon AD. National supervised toothbrushing program and dental decay in Scotland. *J Dent Res*. 2013;92:109-13.
-11. Anopa Y, McMahon AD, Conway DI, et al. Improving child oral health: cost analysis of a national nursery toothbrushing programme. *PLoS One*. 2015;10:e0136211.
+5. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+6. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+7. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;(7):CD001830. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+8. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+9. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+10. Macpherson LMD, Anopa Y, Conway DI, McMahon AD. National supervised toothbrushing program and dental decay in Scotland. *J Dent Res*. 2013;92:109-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=National+supervised+toothbrushing+program+and+dental+decay+in+Scotland+Macpherson+2013)
+11. Anopa Y, McMahon AD, Conway DI, et al. Improving child oral health: cost analysis of a national nursery toothbrushing programme. *PLoS One*. 2015;10:e0136211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Improving+child+oral+health%3A+cost+analysis+of+a+national+nursery+toothbrushing+programme+Anopa+2015)
 12. Office for Health Improvement and Disparities. [Delivering better oral health](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021.
-13. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+13. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 14. PrevInfad (AEPap). Prevención de la caries en la infancia (current recommendations).
 
 *Sources reviewed in December 2026.*

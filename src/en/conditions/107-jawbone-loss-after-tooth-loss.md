@@ -152,7 +152,7 @@ Resorption **never stops completely**, but its pace slows greatly after the firs
 
 ## Warning signs
 
-**Warning signs**: seek advice promptly if you notice **exposed bone** in the mouth, an **ulcer or lump that does not heal within 3 weeks**, **tingling or loss of feeling** in the lip or chin, or pus from a toothless area. **Act immediately** and go to A&E the same day if after a blow you have **severe pain and your bite does not meet**, if there is **swelling spreading to the face or neck**, **difficulty swallowing or breathing**, or **high fever with feeling very unwell**. Call 112 in Europe, 999 in the UK, or your local emergency number.
+**Warning signs**: seek advice promptly if you notice **exposed bone** in the mouth, an **ulcer or lump that does not heal within 3 weeks**, **tingling or loss of feeling** in the lip or chin, or pus from a toothless area. **Act immediately** and go to A&E if after a blow you have **severe pain and your bite does not meet**, if there is **swelling spreading to the face or neck**, **difficulty swallowing or breathing**, or **high fever with feeling very unwell**. Call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Myths and facts
 
@@ -173,17 +173,17 @@ Resorption **never stops completely**, but its pace slows greatly after the firs
 
 ## Sources
 
-1. Tan WL, Wong TLT, Wong MCM, Lang NP. A systematic review of post-extractional alveolar hard and soft tissue dimensional changes in humans. *Clin Oral Implants Res*. 2012;23(Suppl 5):1-21.
-2. Schropp L, Wenzel A, Kostopoulos L, Karring T. Bone healing and soft tissue contour changes following single-tooth extraction: a clinical and radiographic 12-month prospective study. *Int J Periodontics Restorative Dent*. 2003;23:313-23.
-3. Araújo MG, Lindhe J. Dimensional ridge alterations following tooth extraction: an experimental study in the dog. *J Clin Periodontol*. 2005;32:212-8.
-4. Atwood DA. Reduction of residual ridges: a major oral disease entity. *J Prosthet Dent*. 1971;26:266-79.
-5. Tallgren A. The continuing reduction of the residual alveolar ridges in complete denture wearers: a mixed-longitudinal study covering 25 years. *J Prosthet Dent*. 1972;27:120-32.
-6. Cawood JI, Howell RA. A classification of the edentulous jaws. *Int J Oral Maxillofac Surg*. 1988;17:232-6.
-7. Avila-Ortiz G, Chambrone L, Vignoletti F. Effect of alveolar ridge preservation interventions following tooth extraction: a systematic review and meta-analysis. *J Clin Periodontol*. 2019;46(Suppl 21):195-223.
-8. Atieh MA, Alsabeeha NH, Payne AG, et al. Interventions for replacing missing teeth: alveolar ridge preservation techniques for dental implant site development. *Cochrane Database Syst Rev*. 2021;4:CD010176.
+1. Tan WL, Wong TLT, Wong MCM, Lang NP. A systematic review of post-extractional alveolar hard and soft tissue dimensional changes in humans. *Clin Oral Implants Res*. 2012;23(Suppl 5):1-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+post-extractional+alveolar+hard+and+soft+tissue+dimensional+changes+in+humans+Tan+2012)
+2. Schropp L, Wenzel A, Kostopoulos L, Karring T. Bone healing and soft tissue contour changes following single-tooth extraction: a clinical and radiographic 12-month prospective study. *Int J Periodontics Restorative Dent*. 2003;23:313-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bone+healing+and+soft+tissue+contour+changes+following+single-tooth+extraction%3A+a+clinical+and+radiographic+12-month+prospective+study+Schropp+2003)
+3. Araújo MG, Lindhe J. Dimensional ridge alterations following tooth extraction: an experimental study in the dog. *J Clin Periodontol*. 2005;32:212-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dimensional+ridge+alterations+following+tooth+extraction%3A+an+experimental+study+in+the+dog+Ara%C3%BAjo+2005)
+4. Atwood DA. Reduction of residual ridges: a major oral disease entity. *J Prosthet Dent*. 1971;26:266-79. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reduction+of+residual+ridges%3A+a+major+oral+disease+entity+Atwood+1971)
+5. Tallgren A. The continuing reduction of the residual alveolar ridges in complete denture wearers: a mixed-longitudinal study covering 25 years. *J Prosthet Dent*. 1972;27:120-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+continuing+reduction+of+the+residual+alveolar+ridges+in+complete+denture+wearers%3A+a+mixed-longitudinal+study+covering+25+years+Tallgren+1972)
+6. Cawood JI, Howell RA. A classification of the edentulous jaws. *Int J Oral Maxillofac Surg*. 1988;17:232-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+classification+of+the+edentulous+jaws+Cawood+1988)
+7. Avila-Ortiz G, Chambrone L, Vignoletti F. Effect of alveolar ridge preservation interventions following tooth extraction: a systematic review and meta-analysis. *J Clin Periodontol*. 2019;46(Suppl 21):195-223. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+alveolar+ridge+preservation+interventions+following+tooth+extraction%3A+a+systematic+review+and+meta-analysis+Avila-Ortiz+2019)
+8. Atieh MA, Alsabeeha NH, Payne AG, et al. Interventions for replacing missing teeth: alveolar ridge preservation techniques for dental implant site development. *Cochrane Database Syst Rev*. 2021;4:CD010176. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+alveolar+ridge+preservation+techniques+for+dental+implant+site+development+Atieh+2021)
 9. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-11. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011.
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+11. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 12. Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Hoboken: Wiley-Blackwell; 2021.
 
 *Sources reviewed in December 2026.*

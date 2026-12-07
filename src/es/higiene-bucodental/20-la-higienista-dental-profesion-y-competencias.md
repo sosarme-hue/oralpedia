@@ -97,7 +97,7 @@ En los **centros de salud** con unidad de salud bucodental, el higienista trabaj
 | Caries cavitada, diente roto o dolor | Valoración por el dentista |
 | Bolsas periodontales profundas, movilidad, pus | Diagnóstico periodontal por el dentista o periodoncista |
 | Úlcera, mancha blanca o roja o bulto que no cura en 3 semanas | Derivación para valorar biopsia (ver [cáncer oral](../../enfermedades/cancer-oral/)) |
-| Hinchazón facial, fiebre, dificultad para tragar o abrir la boca | Dentista el mismo día o urgencias |
+| Hinchazón facial, fiebre, dificultad para tragar o abrir la boca | Urgencias de inmediato |
 | Sangrado de encías intenso y persistente con hematomas o cansancio | Médico de familia (descartar trastornos de la coagulación o de la sangre) |
 
 ## Qué esperar en una cita de higiene
@@ -138,13 +138,13 @@ Como cualquier profesional sanitario, el higienista está obligado a la **confid
 
 ## Fuentes
 
-1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*.
+1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*. [Documento](https://www.boe.es/eli/es/l/1986/03/17/10)
 2. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986, que regula la profesión de Odontólogo, Protésico e Higienista dental. [BOE-A-1994-20039](https://www.boe.es/eli/es/rd/1994/07/15/1594/con).
 3. Real Decreto 769/2014, por el que se establece el título de Técnico Superior en Higiene Bucodental y se fijan sus enseñanzas mínimas. *BOE*.
-4. General Dental Council. [Scope of practice](https://www.gdc-uk.org/). Londres: GDC.
+4. General Dental Council. [Scope of practice](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/scope-of-practice). Londres: GDC.
 5. General Dental Council. [GDC welcomes change that improves dental care delivery from hygienists and therapists](https://www.gdc-uk.org/news-blogs/news/detail/2024/06/26/gdc-welcomes-change-that-improves-dental-care-delivery-from-hygienists-and-therapists). 26 de junio de 2024.
 6. NHS England. [Supply and administration of medicines by dental hygienists and dental therapists](https://www.england.nhs.uk/long-read/supply-and-administration-of-medicines-by-dental-hygienists-and-dental-therapists/).
-7. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024.
+7. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
 8. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 9. Federación Española de Higienistas Bucodentales (HIDES). [Información sobre la profesión](https://www.hides.es/).
 10. International Federation of Dental Hygienists (IFDH). [Información sobre la profesión](https://www.ifdh.org/).

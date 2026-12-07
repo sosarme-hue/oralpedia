@@ -129,11 +129,11 @@ To understand what a good initial assessment looks like, see [the first visit to
 2. American Dental Association. Policy on direct-to-consumer dental treatment. Chicago: ADA. [ada.org](https://www.ada.org/).
 3. British Orthodontic Society. [Direct-to-consumer orthodontics: guidance for patients](https://www.bos.org.uk/).
 4. General Dental Council. Statement on direct-to-consumer orthodontic treatment. London: GDC. [gdc-uk.org](https://www.gdc-uk.org/).
-5. Kravitz ND, Burris B, Butler D, Dabney CW. Teledentistry, do-it-yourself orthodontics, and remote treatment monitoring. *J Clin Orthod*. 2016;50:718-26.
-6. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42:331-43.
-7. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
+5. Kravitz ND, Burris B, Butler D, Dabney CW. Teledentistry, do-it-yourself orthodontics, and remote treatment monitoring. *J Clin Orthod*. 2016;50:718-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Teledentistry%2C+do-it-yourself+orthodontics%2C+and+remote+treatment+monitoring+Kravitz+2016)
+6. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42:331-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+outcome+with+orthodontic+aligners+and+fixed+appliances%3A+a+systematic+review+with+meta-analyses+Papageorgiou+2020)
+7. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
 8. Consejo General de Dentistas de España. [Patient information and statements](https://www.consejodentistas.es/).
-9. Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices.
-10. Spain. Law 44/2003 on the organisation of the health professions, and Law 10/1986 on dentists and other dental health professionals. *BOE*.
+9. Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices. [Document](https://eur-lex.europa.eu/eli/reg/2017/745/oj)
+10. Spain. Law 44/2003 on the organisation of the health professions, and Law 10/1986 on dentists and other dental health professionals. *BOE*. [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340)
 
 *Sources reviewed in December 2026.*

@@ -13,7 +13,7 @@ rel: enfermedades/ansiedad-dental-infantil, farmacos/benzodiacepinas-y-oxido-nit
 - **What the link is:** Fear of the dentist is very common: a worldwide meta-analysis (Silveira and colleagues, *Journal of Dentistry*, 2021) put it at around **15% of adults**. At its most severe, **dental phobia**, it leads people to avoid care, to let problems progress and to attend only when in pain, which reinforces the fear (the **vicious cycle**).
 - **What the risks are:** More untreated decay, more lost teeth, more emergencies and infections, poorer quality of life and, often, embarrassment and isolation.
 - **What to do before dental treatment:** Mention the fear when you first phone, ask for an appointment just to talk, agree a stop signal and ask about psychological techniques and, if needed, **conscious sedation**. Your GP can treat an underlying anxiety disorder.
-- **When to get help:** If fear makes you put off check-ups or live with pain, seek help now. Go to A&E **the same day** if you have swelling of the face or neck, fever, or difficulty swallowing, breathing or opening your mouth, even if you are frightened.
+- **When to get help:** If fear makes you put off check-ups or live with pain, seek help now. Go to A&E **immediately** if you have swelling of the face or neck, fever, or difficulty swallowing, breathing or opening your mouth, even if you are frightened.
 
 ## What it is
 
@@ -106,7 +106,7 @@ GPs and practice nurses see many people who have not seen a dentist for years an
 | Toothache without swelling or fever | Dentist | Urgent (days) |
 | Phobia preventing any treatment | Dentist experienced in sedation; psychology or mental health (CBT) | Urgent |
 | Ulcer, white or red patch or lump not healed in 3 weeks | Dentist or oral and maxillofacial surgery to consider biopsy | Suspected cancer pathway |
-| Swelling towards the eye, neck or floor of the mouth, high fever, difficulty swallowing, breathing or opening the mouth | Hospital A&E | Same day |
+| Swelling towards the eye, neck or floor of the mouth, high fever, difficulty swallowing, breathing or opening the mouth | Hospital A&E | Immediately |
 
 The [dental hygienist](../../higiene-bucodental/la-higienista-dental-profesion-y-competencias/) is often the first to work in an anxious patient's mouth: short, predictable sessions of [professional cleaning](../../higiene-bucodental/limpieza-profesional-y-tartrectomia/) act as graded exposure and build trust. Nurses can reinforce home care and help prepare for the appointment.
 
@@ -119,7 +119,7 @@ The [dental hygienist](../../higiene-bucodental/la-higienista-dental-profesion-y
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day, even if you are very frightened, if you have facial swelling spreading towards the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever and feeling very unwell; bleeding that does not stop with pressure; or a permanent tooth knocked out. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**. Mentioning your fear on arrival helps staff treat you more calmly.
+**Act immediately** and go to A&E, even if you are very frightened, if you have facial swelling spreading towards the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever and feeling very unwell; bleeding that does not stop with pressure; or a permanent tooth knocked out. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**. Mentioning your fear on arrival helps staff treat you more calmly.
 
 ## Myths and facts
 
@@ -137,15 +137,15 @@ The [dental hygienist](../../higiene-bucodental/la-higienista-dental-profesion-y
 
 ## Sources
 
-1. Silveira ER, Cademartori MG, Schuch HS, Armfield JA, Demarco FF. Estimated prevalence of dental fear in adults: a systematic review and meta-analysis. *J Dent*. 2021;108:103632.
-2. Armfield JM, Stewart JF, Spencer AJ. The vicious cycle of dental fear: exploring the interplay between oral health, service utilization and dental fear. *BMC Oral Health*. 2007;7:1.
-3. Oosterink FM, de Jongh A, Hoogstraten J. Prevalence of dental fear and phobia relative to other fear and phobia subtypes. *Eur J Oral Sci*. 2009;117:135-43.
-4. Health and Social Care Information Centre. Adult Dental Health Survey 2009. Leeds: NHS Information Centre; 2011.
-5. Grisolia BM, Dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83.
-6. Humphris GM, Morrison T, Lindsay SJ. The Modified Dental Anxiety Scale: validation and United Kingdom norms. *Community Dent Health*. 1995;12:143-50.
-7. Kvale G, Berggren U, Milgrom P. Dental fear in adults: a meta-analysis of behavioral interventions. *Community Dent Oral Epidemiol*. 2004;32:250-64.
-8. Wide Boman U, Carlsson V, Westin M, Hakeberg M. Psychological treatment of dental anxiety among adults: a systematic review. *Eur J Oral Sci*. 2013;121:225-34.
-9. Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2017.
-10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+1. Silveira ER, Cademartori MG, Schuch HS, Armfield JA, Demarco FF. Estimated prevalence of dental fear in adults: a systematic review and meta-analysis. *J Dent*. 2021;108:103632. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+dental+fear+in+adults%3A+a+systematic+review+and+meta-analysis+Silveira+2021)
+2. Armfield JM, Stewart JF, Spencer AJ. The vicious cycle of dental fear: exploring the interplay between oral health, service utilization and dental fear. *BMC Oral Health*. 2007;7:1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+vicious+cycle+of+dental+fear%3A+exploring+the+interplay+between+oral+health%2C+service+utilization+and+dental+fear+Armfield+2007)
+3. Oosterink FM, de Jongh A, Hoogstraten J. Prevalence of dental fear and phobia relative to other fear and phobia subtypes. *Eur J Oral Sci*. 2009;117:135-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dental+fear+and+phobia+relative+to+other+fear+and+phobia+subtypes+Oosterink+2009)
+4. Health and Social Care Information Centre. Adult Dental Health Survey 2009. Leeds: NHS Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+5. Grisolia BM, Dos Santos APP, Dhyppolito IM, Buchanan H, Hill K, Oliveira BH. Prevalence of dental anxiety in children and adolescents globally: a systematic review with meta-analyses. *Int J Paediatr Dent*. 2021;31:168-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dental+anxiety+in+children+and+adolescents+globally%3A+a+systematic+review+with+meta-analyses+Grisolia+2021)
+6. Humphris GM, Morrison T, Lindsay SJ. The Modified Dental Anxiety Scale: validation and United Kingdom norms. *Community Dent Health*. 1995;12:143-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Modified+Dental+Anxiety+Scale%3A+validation+and+United+Kingdom+norms+Humphris+1995)
+7. Kvale G, Berggren U, Milgrom P. Dental fear in adults: a meta-analysis of behavioral interventions. *Community Dent Oral Epidemiol*. 2004;32:250-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+fear+in+adults%3A+a+meta-analysis+of+behavioral+interventions+Kvale+2004)
+8. Wide Boman U, Carlsson V, Westin M, Hakeberg M. Psychological treatment of dental anxiety among adults: a systematic review. *Eur J Oral Sci*. 2013;121:225-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Psychological+treatment+of+dental+anxiety+among+adults%3A+a+systematic+review+Wide+2013)
+9. Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/sedation/). 3rd ed. Dundee: SDCEP; 2017.
+10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Sources reviewed in December 2026.*

@@ -83,14 +83,14 @@ El cepillo y la pasta muestran cómo un gesto cotidiano, respaldado por la cienc
 ## Fuentes
 
 1. Fauchard P. *Le chirurgien dentiste, ou traité des dents*. París: Mariette; 1728.
-2. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278.
-3. Walsh T, Worthington HV, Glenny AM, Marinho VCC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-4. Yaacob M, Worthington HV, Deacon SA, et al. Powered versus manual toothbrushing for oral health. *Cochrane Database Syst Rev*. 2014;(6):CD002281.
-5. Bratthall D, Hänsel-Petersson G, Sundberg H. Reasons for the caries decline: what do the experts believe? *Eur J Oral Sci*. 1996;104:416-422.
-6. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187.
-7. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148(9):661-670.
+2. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2003)
+3. Walsh T, Worthington HV, Glenny AM, Marinho VCC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+4. Yaacob M, Worthington HV, Deacon SA, et al. Powered versus manual toothbrushing for oral health. *Cochrane Database Syst Rev*. 2014;(6):CD002281. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Powered+versus+manual+toothbrushing+for+oral+health+Yaacob+2014)
+5. Bratthall D, Hänsel-Petersson G, Sundberg H. Reasons for the caries decline: what do the experts believe? *Eur J Oral Sci*. 1996;104:416-422. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reasons+for+the+caries+decline%3A+what+do+the+experts+believe+Bratthall+1996)
+6. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+7. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148(9):661-670. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-516.
+9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-516. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 11. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 12. Catulo. *Carmina*, poema 39.

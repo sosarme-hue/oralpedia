@@ -12,7 +12,7 @@ rel: enfermedades/pericoronaritis, enfermedades/trastornos-temporomandibulares, 
 
 - **Qué puede significar:** Que algo impide que los músculos de la masticación o la [articulación temporomandibular](../../boca-y-salud/la-articulacion-temporomandibular/) se muevan con normalidad. Los profesionales lo llaman **trismo** cuando la apertura queda claramente limitada; en oncología de cabeza y cuello se usa como referencia una apertura **igual o menor de 35 mm** (Dijkstra y colaboradores, 2006).
 - **Causas más frecuentes:** Una [pericoronaritis](../../enfermedades/pericoronaritis/) o una infección de una muela del juicio, la inflamación tras una extracción o una anestesia dental, el [dolor muscular masticatorio](../../enfermedades/dolor-miofascial-masticatorio/) y el bloqueo del disco de la articulación. Más raras pero importantes: infecciones profundas del cuello, fracturas, secuelas de la radioterapia, tumores y el tétanos.
-- **Signos de alarma:** Fiebre, hinchazón de la cara o del cuello, dificultad para tragar, babeo, voz «de patata caliente» o dificultad para respirar (urgencias **el mismo día** o **112**); traumatismo previo con una mordida que no encaja; limitación que empeora durante semanas sin causa clara.
+- **Signos de alarma:** Fiebre, hinchazón de la cara o del cuello, dificultad para tragar, babeo, voz «de patata caliente» o dificultad para respirar (urgencias **de inmediato** o **112**); traumatismo previo con una mordida que no encaja; limitación que empeora durante semanas sin causa clara.
 - **Quién lo valora:** El **dentista** en la mayoría de los casos; el **médico de familia** cuando hay fiebre, afectación general o dudas sobre el origen; **cirugía oral y maxilofacial** o **urgencias hospitalarias** si hay infección que se extiende, fractura o sospecha de tumor.
 
 ## Qué es y cómo describirlo
@@ -56,7 +56,7 @@ En el estudio de los pacientes tratados por **cáncer de cabeza y cuello**, una 
 
 ## Signos de alarma
 
-**Acude a urgencias**: ve a urgencias hospitalarias **el mismo día**, o llama al **112** si hay dificultad para respirar, cuando la dificultad para abrir la boca se acompaña de **hinchazón que se extiende** a la mejilla, el ojo, el cuello o el suelo de la boca; **dificultad para tragar** la saliva o babeo; **voz apagada** o «de patata caliente»; **ruido al respirar** o sensación de ahogo; **fiebre alta** con mal estado general; lengua levantada o empujada hacia atrás. Son los signos de una [infección dental que compromete la vía aérea](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), como la [angina de Ludwig](../../urgencias/angina-de-ludwig/).
+**Acude a urgencias**: ve a urgencias hospitalarias **de inmediato**, o llama al **112** si hay dificultad para respirar, cuando la dificultad para abrir la boca se acompaña de **hinchazón que se extiende** a la mejilla, el ojo, el cuello o el suelo de la boca; **dificultad para tragar** la saliva o babeo; **voz apagada** o «de patata caliente»; **ruido al respirar** o sensación de ahogo; **fiebre alta** con mal estado general; lengua levantada o empujada hacia atrás. Son los signos de una [infección dental que compromete la vía aérea](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), como la [angina de Ludwig](../../urgencias/angina-de-ludwig/).
 
 **Señales de alarma** que piden valoración el mismo día o en pocos días:
 
@@ -121,11 +121,11 @@ La [exploración de la ATM y la musculatura](../../pruebas/exploracion-de-la-atm
 
 ## Fuentes
 
-1. Dijkstra PU, Huisman PM, Roodenburg JLN. Criteria for trismus in head and neck oncology. *Int J Oral Maxillofac Surg*. 2006;35:337-42.
-2. Bensadoun RJ, Riesenbeck D, Lockhart PB, et al. A systematic review of trismus induced by cancer therapies in head and neck cancer patients. *Support Care Cancer*. 2010;18:1033-8. doi:10.1007/s00520-010-0847-4.
-3. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP (edición vigente).
+1. Dijkstra PU, Huisman PM, Roodenburg JLN. Criteria for trismus in head and neck oncology. *Int J Oral Maxillofac Surg*. 2006;35:337-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Criteria+for+trismus+in+head+and+neck+oncology+Dijkstra+2006)
+2. Bensadoun RJ, Riesenbeck D, Lockhart PB, et al. A systematic review of trismus induced by cancer therapies in head and neck cancer patients. *Support Care Cancer*. 2010;18:1033-8. doi:10.1007/s00520-010-0847-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+trismus+induced+by+cancer+therapies+in+head+and+neck+cancer+patients+Bensadoun+2010)
+3. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP (edición vigente).
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones posteriores.
 7. Organización Mundial de la Salud. [Tétanos: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/tetanus).
 8. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. St. Louis: Elsevier (edición vigente).

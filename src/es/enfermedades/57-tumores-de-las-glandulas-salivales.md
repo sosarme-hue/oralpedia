@@ -152,7 +152,7 @@ No hay una forma demostrada de prevenir la mayoría de estos tumores. Ayudan **n
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta en pocos días si un bulto de la cara, bajo la oreja, bajo la mandíbula o en el paladar **crece deprisa**, **duele**, se **endurece y no se mueve**, la piel se pone roja o se abre, aparecen **ganglios en el cuello** o **no puedes cerrar un ojo o se te tuerce la boca**. Acude a urgencias **el mismo día** (o llama al 112) si la hinchazón se acompaña de **fiebre alta y mal estado general**, se extiende al ojo, al cuello o al suelo de la boca, o tienes **dificultad para tragar, respirar o abrir la boca**. Una parálisis facial brusca con debilidad de un brazo o dificultad para hablar puede ser un ictus: llama al 112.
+**Señales de alarma**: consulta en pocos días si un bulto de la cara, bajo la oreja, bajo la mandíbula o en el paladar **crece deprisa**, **duele**, se **endurece y no se mueve**, la piel se pone roja o se abre, aparecen **ganglios en el cuello** o **no puedes cerrar un ojo o se te tuerce la boca**. Acude a urgencias **de inmediato** (o llama al 112) si la hinchazón se acompaña de **fiebre alta y mal estado general**, se extiende al ojo, al cuello o al suelo de la boca, o tienes **dificultad para tragar, respirar o abrir la boca**. Una parálisis facial brusca con debilidad de un brazo o dificultad para hablar puede ser un ictus: llama al 112.
 
 ## Mitos y realidades
 
@@ -172,11 +172,11 @@ No hay una forma demostrada de prevenir la mayoría de estos tumores. Ayudan **n
 ## Fuentes
 
 1. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed., vol. 9. Lyon: IARC; 2024.
-2. van Herpen C, Vander Poorten V, Skalova A, et al. Salivary gland cancer: ESMO-European Reference Network on Rare Adult Solid Cancers (EURACAN) Clinical Practice Guideline for diagnosis, treatment and follow-up. *ESMO Open*. 2022;7:100602.
-3. Geiger JL, Ismaila N, Beadle B, et al. Management of salivary gland malignancy: ASCO guideline. *J Clin Oncol*. 2021;39:1909-41.
-4. Gatta G, Guzzo M, Locati LD, et al. Major and minor salivary gland tumours. *Crit Rev Oncol Hematol*. 2020;152:102959.
+2. van Herpen C, Vander Poorten V, Skalova A, et al. Salivary gland cancer: ESMO-European Reference Network on Rare Adult Solid Cancers (EURACAN) Clinical Practice Guideline for diagnosis, treatment and follow-up. *ESMO Open*. 2022;7:100602. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+cancer%3A+ESMO-European+Reference+Network+on+Rare+Adult+Solid+Cancers+%28EURACAN%29+Clinical+Practice+Guideline+for+diagnosis%2C+treatment+and+follow-up+van+2022)
+3. Geiger JL, Ismaila N, Beadle B, et al. Management of salivary gland malignancy: ASCO guideline. *J Clin Oncol*. 2021;39:1909-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+salivary+gland+malignancy%3A+ASCO+guideline+Geiger+2021)
+4. Gatta G, Guzzo M, Locati LD, et al. Major and minor salivary gland tumours. *Crit Rev Oncol Hematol*. 2020;152:102959. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Major+and+minor+salivary+gland+tumours+Gatta+2020)
 5. Faquin WC, Rossi ED, et al., eds. *The Milan System for Reporting Salivary Gland Cytopathology*. 2.ª ed. Cham: Springer; 2023.
-6. Schmidt RL, Hall BJ, Wilson AR, Layfield LJ. A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions. *Am J Clin Pathol*. 2011;136:45-59.
+6. Schmidt RL, Hall BJ, Wilson AR, Layfield LJ. A systematic review and meta-analysis of the diagnostic accuracy of fine-needle aspiration cytology for parotid gland lesions. *Am J Clin Pathol*. 2011;136:45-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+the+diagnostic+accuracy+of+fine-needle+aspiration+cytology+for+parotid+gland+lesions+Schmidt+2011)
 7. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.

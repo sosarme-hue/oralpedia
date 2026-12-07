@@ -205,17 +205,17 @@ Más información en [flemón e hinchazón facial](../../urgencias/flemon-e-hinc
 
 ## Fuentes
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-2. Segura-Egea JJ, Gould K, Şen BH, et al. European Society of Endodontology position statement: the use of antibiotics in endodontics. *Int Endod J*. 2018;51:20-5.
-3. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136).
-4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-5. Shah AC, Leong KK, Lee MK, Allareddy V. Outcomes of hospitalizations attributed to periapical abscess from 2000 to 2008: a longitudinal trend analysis. *J Endod*. 2013;39:1104-10.
-6. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-7. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73.
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Segura-Egea JJ, Gould K, Şen BH, et al. European Society of Endodontology position statement: the use of antibiotics in endodontics. *Int Endod J*. 2018;51:20-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+the+use+of+antibiotics+in+endodontics+Segura-Egea+2018)
+3. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2024)
+4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+5. Shah AC, Leong KK, Lee MK, Allareddy V. Outcomes of hospitalizations attributed to periapical abscess from 2000 to 2008: a longitudinal trend analysis. *J Endod*. 2013;39:1104-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcomes+of+hospitalizations+attributed+to+periapical+abscess+from+2000+to+2008%3A+a+longitudinal+trend+analysis+Shah+2013)
+6. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+7. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+apical+periodontitis+and+frequency+of+root-filled+teeth+in+an+adult+Spanish+population+Jim%C3%A9nez-Pinz%C3%B3n+2004)
 8. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed. y actualizaciones.
-9. Faculty of General Dental Practice (UK). *Antimicrobial Prescribing in Dentistry: Good Practice Guidelines*. 3.ª ed. 2020.
+9. Faculty of General Dental Practice (UK). *Antimicrobial Prescribing in Dentistry: Good Practice Guidelines*. 3.ª ed. 2020. [Documento](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
 10. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). [Web oficial del PRAN](https://resistenciaantibioticos.es/). Agencia Española de Medicamentos y Productos Sanitarios.
-11. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52.
+11. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Odontogenic+infections+Ogle+2017)
 12. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

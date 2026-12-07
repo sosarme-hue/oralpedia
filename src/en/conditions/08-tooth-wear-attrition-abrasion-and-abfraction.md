@@ -14,7 +14,7 @@ rel: enfermedades/erosion-dental, enfermedades/bruxismo, sintomas/dientes-desgas
 - **How common it is:** In the 2009 Adult Dental Health Survey (England, Wales and Northern Ireland), **77%** of adults had some wear on their front teeth, **15%** moderate and **2%** severe; moderate wear had risen from 11% in 1998 to 15%. Across seven European countries, **29%** of adults aged 18 to 35 had moderate or severe wear on at least one surface (Bartlett and colleagues, 2013).
 - **Symptoms or how it is found:** Shorter, flatter or chipped teeth, notches at the neck next to the gum, **sensitivity** and, in severe cases, pain and changes in appearance and bite. A dentist assesses it; indices such as **BEWE** and the **TWES** system are available.
 - **Treatment and follow-up:** First, **identify and control the causes** (bruxism, brushing technique, acids) and **monitor** with records. If there is pain, a functional or aesthetic problem, or wear is progressing, **adhesive restorations** that are as conservative as possible. **Splints** protect the teeth in sleep bruxism.
-- **When to get help:** See a dentist if your teeth are getting shorter, chipping, changing colour or becoming sensitive, or if you are told you grind your teeth. Go to A&E the same day if a broken tooth shows a red spot (pulp), swelling spreads, you have a high fever or cannot open your mouth.
+- **When to get help:** See a dentist if your teeth are getting shorter, chipping, changing colour or becoming sensitive, or if you are told you grind your teeth. See a dentist the same day if a broken tooth shows a red spot (pulp), and go to A&E immediately if swelling spreads, you have a high fever or cannot open your mouth.
 
 ## What it is
 
@@ -209,16 +209,16 @@ Lost tissue does not come back, but wear **can be slowed**. With the causes unde
 
 ## Sources
 
-1. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9.
-2. Wetselaar P, Lobbezoo F. The tooth wear evaluation system: a modular clinical guideline for the diagnosis and management planning of worn dentitions. *J Oral Rehabil*. 2016;43:69-80.
-3. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54(1):2-6. doi:10.1159/000503308.
-4. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13.
-5. Salas MMS, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43(1):42-50.
+1. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+tooth+wear%3A+European+consensus+statement+on+management+guidelines+Loomans+2017)
+2. Wetselaar P, Lobbezoo F. The tooth wear evaluation system: a modular clinical guideline for the diagnosis and management planning of worn dentitions. *J Oral Rehabil*. 2016;43:69-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+tooth+wear+evaluation+system%3A+a+modular+clinical+guideline+for+the+diagnosis+and+management+planning+of+worn+dentitions+Wetselaar+2016)
+3. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54(1):2-6. doi:10.1159/000503308. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+erosive+tooth+wear%3A+consensus+report+of+a+workshop+organized+by+the+ORCA+and+the+Cariology+Research+Group+of+the+IADR+Schlueter+2020)
+4. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+tooth+wear+on+buccal+and+lingual+surfaces+and+possible+risk+factors+in+young+European+adults+Bartlett+2013)
+5. Salas MMS, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43(1):42-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+erosive+tooth+wear+in+permanent+teeth+of+children+and+adolescents%3A+an+epidemiological+systematic+review+and+meta-regression+analysis+Salas+2015)
 6. Office for Health Improvement and Disparities. [Delivering better oral health, chapter 7: tooth wear](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-7-tooth-wear). 4th ed. 2021 (with updates).
-7. Steele J, O'Sullivan I. Executive summary: Adult Dental Health Survey 2009. The Health and Social Care Information Centre; 2011.
-8. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44.
-9. Grippo JO. Abfractions: a new classification of hard tissue lesions of teeth. *J Esthet Dent*. 1991;3:14-9.
-10. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8.
-11. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+7. Steele J, O'Sullivan I. Executive summary: Adult Dental Health Survey 2009. The Health and Social Care Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+8. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
+9. Grippo JO. Abfractions: a new classification of hard tissue lesions of teeth. *J Esthet Dent*. 1991;3:14-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Abfractions%3A+a+new+classification+of+hard+tissue+lesions+of+teeth+Grippo+1991)
+10. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Basic+Erosive+Wear+Examination+%28BEWE%29%3A+a+new+scoring+system+for+scientific+and+clinical+needs+Bartlett+2008)
+11. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 
 *Sources reviewed in December 2026.*

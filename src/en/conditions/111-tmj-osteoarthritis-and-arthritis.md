@@ -168,7 +168,7 @@ In **osteoarthritis**, the outlook is usually **good**: pain tends to lessen ove
 
 ## Warning signs
 
-**Warning signs**: go to **A&E the same day** if the area in front of the ear is **hot, red, swollen and very painful** with **fever**, if you **cannot open or close your mouth**, or after a **blow** with a bite that does not fit. Seek prompt advice if your **bite is gradually opening**, you notice increasing **asymmetry** (especially in children), facial **numbness** or a **lump** in front of the ear.
+**Warning signs**: go to **A&E immediately** if the area in front of the ear is **hot, red, swollen and very painful** with **fever**, if you **cannot open or close your mouth**, or after a **blow** with a bite that does not fit. Seek prompt advice if your **bite is gradually opening**, you notice increasing **asymmetry** (especially in children), facial **numbness** or a **lump** in front of the ear.
 
 ## Myths and facts
 
@@ -187,13 +187,13 @@ In **osteoarthritis**, the outlook is usually **good**: pain tends to lessen ove
 
 ## Sources
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62.
-3. Stoustrup P, Twilt M, Spiegel L, et al. Clinical orofacial examination in juvenile idiopathic arthritis: international consensus-based recommendations for monitoring patients in clinical practice and research studies. *J Rheumatol*. 2017;44:326-33.
-4. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-5. Nitzan DW, Dolwick MF, Martinez GA. Temporomandibular joint arthrocentesis: a simplified treatment for severe, limited mouth opening. *J Oral Maxillofac Surg*. 1991;49:1163-7.
-6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
-7. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Research+diagnostic+criteria+for+temporomandibular+disorders%3A+a+systematic+review+of+axis+I+epidemiologic+findings+Manfredini+2011)
+3. Stoustrup P, Twilt M, Spiegel L, et al. Clinical orofacial examination in juvenile idiopathic arthritis: international consensus-based recommendations for monitoring patients in clinical practice and research studies. *J Rheumatol*. 2017;44:326-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+orofacial+examination+in+juvenile+idiopathic+arthritis%3A+international+consensus-based+recommendations+for+monitoring+patients+in+clinical+practice+and+research+studies+Stoustrup+2017)
+4. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+5. Nitzan DW, Dolwick MF, Martinez GA. Temporomandibular joint arthrocentesis: a simplified treatment for severe, limited mouth opening. *J Oral Maxillofac Surg*. 1991;49:1163-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+joint+arthrocentesis%3A+a+simplified+treatment+for+severe%2C+limited+mouth+opening+Nitzan+1991)
+6. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
+7. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+Durham+2015)
 8. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St. Louis: Elsevier; 2019.
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 4th ed. St. Louis: Elsevier; 2016.
 10. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).

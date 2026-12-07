@@ -3,7 +3,7 @@ title: Swelling of the face or neck
 desc: A swollen face or neck is almost always due to a dental infection (abscess), an inflamed salivary gland, a reactive lymph node or an allergic reaction. Some swellings are emergencies. Causes, warning signs, who should assess it and what not to do.
 img: sintom-hinchazon-de-la-cara-o-del-
 img_alt: Person with one cheek swollen
-img_pie: Swelling that spreads to the eye, neck or floor of the mouth needs attention the same day.
+img_pie: Swelling that spreads to the eye, neck or floor of the mouth needs immediate attention.
 health: si
 grupo: From symptom to context
 rel: urgencias/flemon-e-hinchazon-facial, enfermedades/infecciones-odontogenas-y-celulitis-facial, enfermedades/sialoadenitis-y-parotiditis, urgencias/angina-de-ludwig, pruebas/ecografia-de-glandulas-salivales-y-cuello, farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no
@@ -114,13 +114,13 @@ On ACE inhibitor angioedema, a cohort study in Tennessee (Brown and colleagues, 
 
 ## Sources
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/) and [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). Dundee: SDCEP (current editions).
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/) and [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). Dundee: SDCEP (current editions).
 3. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, with later updates.
-4. Brown NJ, Ray WA, Snowden M, Griffin MR. Black Americans have an increased rate of angiotensin converting enzyme inhibitor-associated angioedema. *Clin Pharmacol Ther*. 1996;60:8-13.
-5. Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77:1961-90.
-6. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52.
-7. World Health Organization. Global oral health status report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022.
+4. Brown NJ, Ray WA, Snowden M, Griffin MR. Black Americans have an increased rate of angiotensin converting enzyme inhibitor-associated angioedema. *Clin Pharmacol Ther*. 1996;60:8-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+Americans+have+an+increased+rate+of+angiotensin+converting+enzyme+inhibitor-associated+angioedema+Brown+1996)
+5. Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77:1961-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+international+WAO%2FEAACI+guideline+for+the+management+of+hereditary+angioedema%3A+the+2021+revision+and+update+Maurer+2022)
+6. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Odontogenic+infections+Ogle+2017)
+7. World Health Organization. Global oral health status report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 8. NHS. [Mumps](https://www.nhs.uk/conditions/mumps/) and [Angioedema](https://www.nhs.uk/conditions/angioedema/).
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St Louis: Elsevier (current edition).

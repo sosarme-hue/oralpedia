@@ -14,7 +14,7 @@ rel: enfermedades/candidiasis-oral, enfermedades/enfermedades-periodontales-necr
 - **Cuánto afecta:** Según ONUSIDA, unos **40,8 millones de personas vivían con el VIH en 2024**, y en España se notificaron **3.340 nuevos diagnósticos en 2024**, la mitad de ellos tardíos (Ministerio de Sanidad, informe de vigilancia 2025). Con el tratamiento antirretroviral eficaz, las lesiones orales son mucho menos frecuentes que en los años noventa.
 - **Síntomas o cómo se detecta:** Placas blancas que se desprenden o zonas rojas en el paladar, estrías blancas verticales en los bordes de la lengua que no se desprenden, manchas violáceas, encías que sangran y se necrosan con dolor intenso, llagas grandes que no curan, verrugas o boca seca. Muchas se diagnostican a simple vista; otras necesitan biopsia.
 - **Tratamiento y seguimiento:** El tratamiento de fondo es el **tratamiento antirretroviral**, que recupera las defensas y hace desaparecer o reduce la mayoría de las lesiones. Cada lesión tiene además su tratamiento local o general, y la persona necesita revisiones dentales como cualquier otra.
-- **Cuándo consultar o ir a urgencias:** Consulta si aparece una candidiasis sin causa aparente, una lesión blanca o roja que no se va, llagas que no curan en **3 semanas** o manchas violáceas. Ve a urgencias el mismo día si hay dolor intenso de encías con fiebre y mal estado general, dificultad para tragar o respirar, o una hinchazón que se extiende por la cara o el cuello.
+- **Cuándo consultar o ir a urgencias:** Consulta si aparece una candidiasis sin causa aparente, una lesión blanca o roja que no se va, llagas que no curan en **3 semanas** o manchas violáceas. Ve a urgencias de inmediato si hay dolor intenso de encías con fiebre y mal estado general, dificultad para tragar o respirar, o una hinchazón que se extiende por la cara o el cuello.
 
 ## Qué es
 
@@ -175,7 +175,7 @@ El médico y la enfermera de familia, junto con el dentista, son muchas veces lo
 
 Con el tratamiento antirretroviral, la **esperanza de vida** de una persona diagnosticada a tiempo se acerca a la de la población general, y la mayoría de las lesiones orales clásicas se vuelven raras. Su reaparición debe interpretarse como un aviso: puede indicar **resistencia, mala adherencia o interacciones**. Algunas lesiones, como las verrugas por VPH, pueden persistir pese a un buen control. Las personas que envejecen con el VIH acumulan además los problemas orales propios de la edad, como la [caries radicular](../caries-radicular/) y la periodontitis, y deben seguir las mismas revisiones que el resto.
 
-**Señales de alarma**: acude a urgencias el mismo día si tienes **dolor intenso de encías con necrosis y fiebre**, **dificultad para tragar o respirar**, una **hinchazón** que se extiende hacia el ojo, el cuello o el suelo de la boca, o **sangrado que no cede** con presión. Pide cita preferente si tienes una **mancha violácea**, un **bulto que crece** o una **úlcera de más de 3 semanas**.
+**Señales de alarma**: acude a urgencias de inmediato si tienes **dolor intenso de encías con necrosis y fiebre**, **dificultad para tragar o respirar**, una **hinchazón** que se extiende hacia el ojo, el cuello o el suelo de la boca, o **sangrado que no cede** con presión. Pide cita preferente si tienes una **mancha violácea**, un **bulto que crece** o una **úlcera de más de 3 semanas**.
 
 ## Mitos y realidades
 
@@ -196,16 +196,16 @@ Con el tratamiento antirretroviral, la **esperanza de vida** de una persona diag
 
 ## Fuentes
 
-1. EC-Clearinghouse on Oral Problems Related to HIV Infection and WHO Collaborating Centre on Oral Manifestations of the Immunodeficiency Virus. Classification and diagnostic criteria for oral lesions in HIV infection. *J Oral Pathol Med*. 1993;22:289-91.
+1. EC-Clearinghouse on Oral Problems Related to HIV Infection and WHO Collaborating Centre on Oral Manifestations of the Immunodeficiency Virus. Classification and diagnostic criteria for oral lesions in HIV infection. *J Oral Pathol Med*. 1993;22:289-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+and+diagnostic+criteria+for+oral+lesions+in+HIV+infection+EC-Clearinghouse+1993)
 2. ONUSIDA (UNAIDS). [Global HIV & AIDS statistics — Fact sheet 2025](https://www.unaids.org/sites/default/files/2025-07/2025_Global_HIV_Factsheet_en.pdf).
 3. Ministerio de Sanidad, Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica del VIH y sida en España 2024. Actualización 30 de junio de 2025](https://www.sanidad.gob.es/eu/ciudadanos/enfLesiones/enfTransmisibles/sida/vigilancia/docs/Informe_VIH_SIDA_2024_Nov_2025.pdf). Madrid; noviembre de 2025.
 4. Revisión sistemática y metanálisis sobre la prevalencia de lesiones orales en adultos con VIH con y sin tratamiento antirretroviral de gran actividad. 2017. [PubMed 28684301](https://pubmed.ncbi.nlm.nih.gov/28684301/).
-5. Tappuni AR. The global changing pattern of the oral manifestations of HIV. *Oral Dis*. 2020;26 Suppl 1:22-7.
-6. Organización Mundial de la Salud. *Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring*. Ginebra: OMS; 2021 (y actualizaciones).
+5. Tappuni AR. The global changing pattern of the oral manifestations of HIV. *Oral Dis*. 2020;26 Suppl 1:22-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+changing+pattern+of+the+oral+manifestations+of+HIV+Tappuni+2020)
+6. Organización Mundial de la Salud. *Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring*. Ginebra: OMS; 2021 (y actualizaciones). [Documento](https://www.who.int/publications/i/item/9789240031593)
 7. GeSIDA. Documento de consenso de GeSIDA sobre tratamiento antirretroviral en adultos infectados por el VIH (actualización vigente).
-8. Ministerio de Sanidad. Guía de recomendaciones para el diagnóstico precoz del VIH en el ámbito sanitario. Madrid; 2014.
-9. British HIV Association, British Association for Sexual Health and HIV, British Infection Association. Adult HIV testing guidelines 2020.
-10. Herrera D, et al. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94.
+8. Ministerio de Sanidad. Guía de recomendaciones para el diagnóstico precoz del VIH en el ámbito sanitario. Madrid; 2014. [Documento](https://www.sanidad.gob.es/ciudadanos/enfLesiones/enfTransmisibles/sida/docs/GUIA_DX_VIH.pdf)
+9. British HIV Association, British Association for Sexual Health and HIV, British Infection Association. Adult HIV testing guidelines 2020. [Documento](https://www.bhiva.org/HIV-testing-guidelines)
+10. Herrera D, et al. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
 11. Glick M, ed. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 12. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 

@@ -180,15 +180,15 @@ Effects are more likely when the injury happened **before age 3** and after **in
 
 ## Sources
 
-1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
-4. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11.
+1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+4. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+traumatic+dental+injuries%3A+a+12+year+review+of+the+literature+Glendor+2008)
 5. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5th ed. Oxford: Wiley-Blackwell; 2019.
 6. American Academy of Pediatric Dentistry. Management of acute dental trauma. *The Reference Manual of Pediatric Dentistry*. Current edition.
-7. National Institute for Health and Care Excellence. *Child maltreatment: when to suspect maltreatment in under 18s* (CG89). London: NICE; current edition.
-8. National Institute for Health and Care Excellence. *Head injury: assessment and early management* (NG232). London: NICE; 2023.
+7. National Institute for Health and Care Excellence. *Child maltreatment: when to suspect maltreatment in under 18s* (CG89). London: NICE; current edition. [Document](https://www.nice.org.uk/guidance/cg89)
+8. National Institute for Health and Care Excellence. *Head injury: assessment and early management* (NG232). London: NICE; 2023. [Document](https://www.nice.org.uk/guidance/ng232)
 9. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022.
-10. [International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). 2020 guidelines and ToothSOS app.
+10. [International Association of Dental Traumatology](https://doi.org/10.1111/edt.12574). 2020 guidelines and ToothSOS app.
 
 *Sources reviewed in December 2026.*

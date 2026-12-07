@@ -186,8 +186,8 @@ The **dental hygienist** teaches tongue-cleaning technique, advises on products 
 
 ## Sources
 
-1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50.
-2. Schlager E, St Claire C, Ashack K, Khachemoune A. Black hairy tongue: predisposing factors, diagnosis, and treatment. *Am J Clin Dermatol*. 2017;18:563-9.
+1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+hairy+tongue+syndrome+Gurvits+2014)
+2. Schlager E, St Claire C, Ashack K, Khachemoune A. Black hairy tongue: predisposing factors, diagnosis, and treatment. *Am J Clin Dermatol*. 2017;18:563-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+hairy+tongue%3A+predisposing+factors%2C+diagnosis%2C+and+treatment+Schlager+2017)
 3. Linezolid-induced black hairy tongue: a case report. *J Med Case Rep*. 2013;7:46.
 4. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 5. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.

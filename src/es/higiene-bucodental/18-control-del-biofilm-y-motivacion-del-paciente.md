@@ -122,15 +122,15 @@ El control del biofilm forma parte de un **control global de factores de riesgo*
 
 ## Fuentes
 
-1. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87.
-2. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-3. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42(Suppl 16):S71-6.
-4. Newton JT, Asimakopoulou K. Managing oral hygiene as a risk factor for periodontal disease: a systematic review of psychological approaches to behaviour change for improved plaque control in periodontal management. *J Clin Periodontol*. 2015;42(Suppl 16):S36-46.
-5. Werner H, Hakeberg M, Dahlström L, et al. Psychological interventions for poor oral health: a systematic review. *J Dent Res*. 2016;95:506-14.
-6. Axelsson P, Nyström B, Lindhe J. The long-term effect of a plaque control program on tooth mortality, caries and periodontal disease in adults. Results after 30 years of maintenance. *J Clin Periodontol*. 2004;31:749-57.
-7. O'Leary TJ, Drake RB, Naylor JE. The plaque control record. *J Periodontol*. 1972;43:38.
+1. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+2. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+3. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42(Suppl 16):S71-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Primary+prevention+of+periodontitis%3A+managing+gingivitis+Chapple+2015)
+4. Newton JT, Asimakopoulou K. Managing oral hygiene as a risk factor for periodontal disease: a systematic review of psychological approaches to behaviour change for improved plaque control in periodontal management. *J Clin Periodontol*. 2015;42(Suppl 16):S36-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+oral+hygiene+as+a+risk+factor+for+periodontal+disease%3A+a+systematic+review+of+psychological+approaches+to+behaviour+change+for+improved+plaque+control+in+periodontal+management+Newton+2015)
+5. Werner H, Hakeberg M, Dahlström L, et al. Psychological interventions for poor oral health: a systematic review. *J Dent Res*. 2016;95:506-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Psychological+interventions+for+poor+oral+health%3A+a+systematic+review+Werner+2016)
+6. Axelsson P, Nyström B, Lindhe J. The long-term effect of a plaque control program on tooth mortality, caries and periodontal disease in adults. Results after 30 years of maintenance. *J Clin Periodontol*. 2004;31:749-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+effect+of+a+plaque+control+program+on+tooth+mortality%2C+caries+and+periodontal+disease+in+adults.+Results+after+30+years+of+maintenance+Axelsson+2004)
+7. O'Leary TJ, Drake RB, Naylor JE. The plaque control record. *J Periodontol*. 1972;43:38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+plaque+control+record+O%27Leary+1972)
 8. Miller WR, Rollnick S. *Motivational interviewing: helping people change and grow*. 4.ª ed. Nueva York: Guilford Press; 2023.
-9. Michie S, van Stralen MM, West R. The behaviour change wheel: a new method for characterising and designing behaviour change interventions. *Implement Sci*. 2011;6:42.
+9. Michie S, van Stralen MM, West R. The behaviour change wheel: a new method for characterising and designing behaviour change interventions. *Implement Sci*. 2011;6:42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+behaviour+change+wheel%3A+a+new+method+for+characterising+and+designing+behaviour+change+interventions+Michie+2011)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (capítulo de cambio de conducta).
 11. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 12. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Información para pacientes](https://sepa.es/).

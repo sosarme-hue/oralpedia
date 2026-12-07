@@ -13,7 +13,7 @@ rel: enfermedades/gingivitis-del-embarazo-y-epulis, preguntas-frecuentes/puedo-i
 - **Qué relación hay:** Los estrógenos y la progesterona aumentan la respuesta inflamatoria de la encía a la placa; las náuseas, los vómitos, los antojos y la menor higiene favorecen la caries y la erosión. La salud oral de la madre influye además en la del bebé.
 - **Qué riesgos tiene:** Gingivitis del embarazo (muy frecuente), épulis o granuloma del embarazo, empeoramiento de una periodontitis previa, caries y erosión del esmalte. La periodontitis se asocia en estudios observacionales con parto prematuro y bajo peso, pero tratarla durante el embarazo no ha demostrado reducir esos resultados.
 - **Qué hacer antes del tratamiento dental:** Decir siempre que se está embarazada y de cuántas semanas, llevar la lista de fármacos y el informe obstétrico si hay riesgo. La revisión y la limpieza se pueden hacer en cualquier trimestre; el segundo es el más cómodo para tratamientos programados. Las urgencias se tratan siempre.
-- **Cuándo consultar:** Al saber que se está embarazada (revisión), si sangran o se hinchan las encías, si aparece un bulto en la encía, dolor de muelas o sensibilidad. Hinchazón de la cara con fiebre o dificultad para tragar o abrir la boca es una urgencia el mismo día.
+- **Cuándo consultar:** Al saber que se está embarazada (revisión), si sangran o se hinchan las encías, si aparece un bulto en la encía, dolor de muelas o sensibilidad. Hinchazón de la cara con fiebre o dificultad para tragar o abrir la boca es una urgencia: acude de inmediato.
 
 ## Qué relación hay entre embarazo y boca
 
@@ -98,11 +98,11 @@ La matrona, la enfermera, el médico de familia y el obstetra ven a la embarazad
 | Épulis que sangra mucho o molesta | Dentista: preferente |
 | Dolor de muelas, caries visible | Dentista: preferente, sin esperar al parto |
 | Lesión blanca, roja o úlcera que no cura en 3 semanas | Dentista o cirugía oral y maxilofacial para valorar biopsia |
-| Flemón con fiebre, hinchazón al ojo o al cuello, dificultad para tragar o abrir la boca | Urgencias hospitalarias el mismo día |
+| Flemón con fiebre, hinchazón al ojo o al cuello, dificultad para tragar o abrir la boca | Urgencias hospitalarias de inmediato |
 
 El **higienista dental** enseña técnicas adaptadas a las náuseas y hace la limpieza profesional; la **enfermería** y la **matrona** integran estos consejos en la educación maternal.
 
-**Acude a urgencias** el mismo día si tienes hinchazón de la cara que se extiende al ojo, al cuello o al suelo de la boca, fiebre con mal estado general, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede tras presionar 20 minutos. En una emergencia, llama al **112**.
+**Acude a urgencias** de inmediato si tienes hinchazón de la cara que se extiende al ojo, al cuello o al suelo de la boca, fiebre con mal estado general, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede tras presionar 20 minutos. En una emergencia, llama al **112**.
 
 ## Situación en España y otros países
 
@@ -127,10 +127,10 @@ En España, la cartera común de servicios de salud bucodental del Sistema Nacio
 
 ## Fuentes
 
-1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reafirmada).
-2. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9.
-3. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94.
-4. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
+1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reafirmada). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Committee+Opinion+No.+569%3A+Oral+health+care+during+pregnancy+and+through+the+lifespan+American+2013)
+2. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+Sanz+2013)
+3. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+%28OPT%29+Michalowicz+2006)
+4. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
 5. European Federation of Periodontology. [Oral health and pregnancy](https://www.efp.org/).
 6. Sociedad Española de Periodoncia (SEPA). [Salud bucodental y embarazo](https://www.sepa.es/).
 7. American Dental Association. [Pregnancy: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy).

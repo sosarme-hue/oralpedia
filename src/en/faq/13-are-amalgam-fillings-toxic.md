@@ -76,14 +76,14 @@ In the EU, amalgam has not been placed in pregnant or breastfeeding women or und
 
 ## Sources
 
-1. SCENIHR (European Commission). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. 2015.
-2. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295(15):1775-83.
-3. DeRouen TA, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295(15):1784-92.
+1. SCENIHR (European Commission). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. 2015. [Document](https://ec.europa.eu/health/scientific_committees/emerging/docs/scenihr_o_046.pdf)
+2. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295(15):1775-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neuropsychological+and+renal+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+Bellinger+2006)
+3. DeRouen TA, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295(15):1784-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neurobehavioral+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+DeRouen+2006)
 4. [Regulation (EU) 2017/852 of the European Parliament and of the Council on mercury](https://eur-lex.europa.eu/eli/reg/2017/852/oj).
 5. [Regulation (EU) 2024/1849 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products](https://eur-lex.europa.eu/eli/reg/2024/1849/oj).
 6. [Minamata Convention on Mercury](https://minamataconvention.org/).
 7. FDA. [Recommendations about the use of dental amalgam in certain high-risk populations](https://www.fda.gov/medical-devices/dental-amalgam-fillings/recommendations-about-use-dental-amalgam-certain-high-risk-populations). September 2020.
-8. Rasines Alcaraz MG, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620.
+8. Rasines Alcaraz MG, et al. Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth. *Cochrane Database Syst Rev*. 2014;(3):CD005620. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+composite+resin+fillings+versus+amalgam+fillings+for+permanent+or+adult+posterior+teeth+Rasines+2014)
 9. World Health Organization. Future use of materials for dental restoration. Geneva: WHO; 2011.
 10. FDI World Dental Federation. Dental amalgam phase down (policy statement).
 

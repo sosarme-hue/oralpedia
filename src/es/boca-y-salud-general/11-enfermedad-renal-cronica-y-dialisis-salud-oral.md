@@ -13,7 +13,7 @@ rel: boca-y-salud-general/trasplantes-inmunosupresion-y-boca, boca-y-salud-gener
 - **Qué relación hay:** La **enfermedad renal crónica (ERC)** altera la saliva, el sabor, el hueso y la coagulación, y reduce las defensas; en la boca se traduce en **sequedad**, **aliento con olor a amoniaco**, mayor riesgo de **periodontitis** y cambios en los maxilares. La inflamación oral, a su vez, se suma a la inflamación crónica que ya tienen las personas con ERC.
 - **Qué riesgos tiene:** Sangrado más fácil tras una extracción, infecciones más graves, toxicidad de fármacos que se eliminan por el riñón y, en diálisis, problemas con la fístula arteriovenosa. Un estudio multinacional en hemodiálisis (ORAL-D, 2015) asoció la **pérdida total de dientes** con mayor mortalidad.
 - **Qué hacer antes del tratamiento dental:** Informar al dentista del estadio de la ERC, del tipo de diálisis y de todos los fármacos; en hemodiálisis, programar la cita **el día sin diálisis**; no tomar la tensión ni pinchar en el brazo de la fístula; revisar con el nefrólogo analgésicos y antibióticos.
-- **Cuándo consultar:** Al dentista **antes de entrar en lista de trasplante** y al menos una o dos veces al año; consulta preferente si hay dolor, encías que sangran o boca muy seca; urgencias **el mismo día** si hay hinchazón que se extiende, fiebre alta o una hemorragia que no cede con presión.
+- **Cuándo consultar:** Al dentista **antes de entrar en lista de trasplante** y al menos una o dos veces al año; consulta preferente si hay dolor, encías que sangran o boca muy seca; urgencias **de inmediato** si hay hinchazón que se extiende, fiebre alta o una hemorragia que no cede con presión.
 
 ## Qué relación hay entre el riñón y la boca
 
@@ -112,7 +112,7 @@ El médico y la enfermera de familia, que siguen a muchas personas con ERC en es
 | Persona que va a entrar en lista de trasplante | **Dentista** de forma preferente para eliminar focos |
 | Dolor dental o infección localizada | **Dentista** preferente; coordinar fármacos con médico o nefrólogo |
 | Lesiones óseas en la radiografía, tumor pardo, úlcera o mancha que no cura en 3 semanas | **Cirugía oral y maxilofacial** (valorar biopsia) |
-| Hinchazón que se extiende a ojo, cuello o suelo de la boca; fiebre alta; dificultad para tragar o respirar; hemorragia que no cede con presión | **Urgencias hospitalarias** el mismo día (112) |
+| Hinchazón que se extiende a ojo, cuello o suelo de la boca; fiebre alta; dificultad para tragar o respirar; hemorragia que no cede con presión | **Urgencias hospitalarias** de inmediato (112) |
 
 **El papel del higienista dental**: tartrectomías regulares, instrucción de higiene adaptada (cepillado suave, limpieza interdental), flúor y consejos para la boca seca. **Enfermería** de diálisis es clave: ve a la persona tres veces por semana y puede detectar problemas orales, reforzar la higiene y recordar las revisiones.
 
@@ -145,13 +145,13 @@ En la infancia, la ERC coincide con la formación de los dientes: son frecuentes
 
 ## Fuentes
 
-1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. *Kidney Int*. 2024;105(4S):S117-S314.
-2. GBD Chronic Kidney Disease Collaboration. Global, regional, and national burden of chronic kidney disease, 1990-2017. *Lancet*. 2020;395:709-33.
-3. Kovesdy CP. Epidemiology of chronic kidney disease: an update 2022. *Kidney Int Suppl*. 2022;12:7-11.
-4. Otero A, et al. Prevalencia de la insuficiencia renal crónica en España: resultados del estudio EPIRCE. *Nefrología*. 2010;30:78-86.
-5. Gorostidi M, et al. Chronic kidney disease in Spain: prevalence and impact of accumulation of cardiovascular risk factors. *Nefrología*. 2018;38:606-15.
-6. Ruospo M, et al. Prevalence and severity of oral disease in adults with chronic kidney disease: a systematic review of observational studies. *Nephrol Dial Transplant*. 2014;29:364-75.
-7. Palmer SC, et al. Dental health and mortality in people with end-stage kidney disease treated with hemodialysis: a multinational cohort study. *Am J Kidney Dis*. 2015;66:666-76.
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. *Kidney Int*. 2024;105(4S):S117-S314. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=KDIGO+2024+Clinical+Practice+Guideline+for+the+Evaluation+and+Management+of+Chronic+Kidney+Disease+Kidney+2024)
+2. GBD Chronic Kidney Disease Collaboration. Global, regional, and national burden of chronic kidney disease, 1990-2017. *Lancet*. 2020;395:709-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global%2C+regional%2C+and+national+burden+of+chronic+kidney+disease%2C+1990-2017+GBD+2020)
+3. Kovesdy CP. Epidemiology of chronic kidney disease: an update 2022. *Kidney Int Suppl*. 2022;12:7-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+chronic+kidney+disease%3A+an+update+2022+Kovesdy+2022)
+4. Otero A, et al. Prevalencia de la insuficiencia renal crónica en España: resultados del estudio EPIRCE. *Nefrología*. 2010;30:78-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalencia+de+la+insuficiencia+renal+cr%C3%B3nica+en+Espa%C3%B1a%3A+resultados+del+estudio+EPIRCE+Otero+2010)
+5. Gorostidi M, et al. Chronic kidney disease in Spain: prevalence and impact of accumulation of cardiovascular risk factors. *Nefrología*. 2018;38:606-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Chronic+kidney+disease+in+Spain%3A+prevalence+and+impact+of+accumulation+of+cardiovascular+risk+factors+Gorostidi+2018)
+6. Ruospo M, et al. Prevalence and severity of oral disease in adults with chronic kidney disease: a systematic review of observational studies. *Nephrol Dial Transplant*. 2014;29:364-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+severity+of+oral+disease+in+adults+with+chronic+kidney+disease%3A+a+systematic+review+of+observational+studies+Ruospo+2014)
+7. Palmer SC, et al. Dental health and mortality in people with end-stage kidney disease treated with hemodialysis: a multinational cohort study. *Am J Kidney Dis*. 2015;66:666-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+health+and+mortality+in+people+with+end-stage+kidney+disease+treated+with+hemodialysis%3A+a+multinational+cohort+study+Palmer+2015)
 8. Sociedad Española de Nefrología. Registro Español de Enfermos Renales (REER). Informes anuales.
 9. Glick M, ed. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021 (capítulo de enfermedad renal).
 10. Little JW, Miller CS, Rhodus NL. *Little and Falace's Dental Management of the Medically Compromised Patient*. St. Louis: Elsevier (última edición).

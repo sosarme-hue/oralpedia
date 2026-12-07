@@ -114,18 +114,18 @@ Las diferencias son de matiz; el **mensaje común** es el mismo: **pasta con fl�
 
 ## Fuentes
 
-1. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+1. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 2. Office for Health Improvement and Disparities, DHSC, NHS England. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021.
-3. Scottish Dental Clinical Effectiveness Programme. Prevention and Management of Dental Caries in Children. 2.ª ed. Dundee: SDCEP; 2018.
-4. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868.
-5. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-6. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284.
-7. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;(10):CD010856 (actualización de la revisión de 2015).
-8. Weyant RJ, Tracy SL, Anselmo TT, et al. Topical fluoride for caries prevention: executive summary of the updated clinical recommendations and supporting systematic review. *J Am Dent Assoc*. 2013;144:1279-91.
-9. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
+3. Scottish Dental Clinical Effectiveness Programme. Prevention and Management of Dental Caries in Children. 2.ª ed. Dundee: SDCEP; 2018. [Documento](https://www.sdcep.org.uk/published-guidance/caries-in-children/)
+4. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;(3):CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+5. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+6. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;(7):CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+7. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;(10):CD010856 (actualización de la revisión de 2015). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2024)
+8. Weyant RJ, Tracy SL, Anselmo TT, et al. Topical fluoride for caries prevention: executive summary of the updated clinical recommendations and supporting systematic review. *J Am Dent Assoc*. 2013;144:1279-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+fluoride+for+caries+prevention%3A+executive+summary+of+the+updated+clinical+recommendations+and+supporting+systematic+review+Weyant+2013)
+9. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-11. World Health Organization. Guideline: sugars intake for adults and children. Ginebra: OMS; 2015.
-12. National Toxicology Program. NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition. Research Triangle Park: NTP; agosto de 2024.
+11. World Health Organization. Guideline: sugars intake for adults and children. Ginebra: OMS; 2015. [Documento](https://www.who.int/publications/i/item/9789241549028)
+12. National Toxicology Program. NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition. Research Triangle Park: NTP; agosto de 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
 13. Sociedad Española de Odontopediatría. [Recomendaciones sobre el uso de fluoruros](https://www.odontologiapediatrica.com/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -135,18 +135,18 @@ In Spain, **Law 41/2002** on patient autonomy requires the clinical record to be
 
 ## Sources
 
-1. International Organization for Standardization. ISO 3950:2016. *Dentistry: Designation system for teeth and areas of the oral cavity*. Geneva: ISO; 2016.
-2. World Health Organization. *Oral Health Surveys: Basic Methods*. 5th ed. Geneva: WHO; 2013.
-3. Klein H, Palmer CE, Knutson JW. Studies on dental caries. I. Dental status and dental needs of elementary school children. *Public Health Rep*. 1938;53:751-65.
-4. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8.
-5. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS): methods for staging of the caries process and enabling dentists to manage caries. *Community Dent Oral Epidemiol*. 2013;41(1):e41-52.
+1. International Organization for Standardization. ISO 3950:2016. *Dentistry: Designation system for teeth and areas of the oral cavity*. Geneva: ISO; 2016. [Document](https://www.iso.org/standard/68292.html)
+2. World Health Organization. *Oral Health Surveys: Basic Methods*. 5th ed. Geneva: WHO; 2013. [Document](https://www.who.int/publications/i/item/9789241548649)
+3. Klein H, Palmer CE, Knutson JW. Studies on dental caries. I. Dental status and dental needs of elementary school children. *Public Health Rep*. 1938;53:751-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Studies+on+dental+caries.+I.+Dental+status+and+dental+needs+of+elementary+school+children+Klein+1938)
+4. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Caries+Detection+and+Assessment+System+%28ICDAS%29%3A+an+integrated+system+for+measuring+dental+caries+Ismail+2007)
+5. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS): methods for staging of the caries process and enabling dentists to manage caries. *Community Dent Oral Epidemiol*. 2013;41(1):e41-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Caries+Detection+and+Assessment+System+%28ICDAS%29+and+its+International+Caries+Classification+and+Management+System+%28ICCMS%29%3A+methods+for+staging+of+the+caries+process+and+enabling+dentists+to+manage+caries+Pitts+2013)
 6. Faculty of General Dental Practice (UK). *Clinical Examination and Record-Keeping: Good Practice Guidelines*. 3rd ed. London: FGDP; 2016.
-7. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. 2011.
-9. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente (Spain). *Boletín Oficial del Estado*. 2002;274.
-10. Regulation (EU) 2016/679 of the European Parliament and of the Council (General Data Protection Regulation). *Official Journal of the European Union*. 2016;L119.
-11. NHS England. Never Events policy and framework and Never Events list (current edition).
-12. Interpol. *Disaster Victim Identification Guide* (current edition).
+7. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
+8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+9. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente (Spain). *Boletín Oficial del Estado*. 2002;274. [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188)
+10. Regulation (EU) 2016/679 of the European Parliament and of the Council (General Data Protection Regulation). *Official Journal of the European Union*. 2016;L119. [Document](https://eur-lex.europa.eu/eli/reg/2016/679/oj)
+11. NHS England. Never Events policy and framework and Never Events list (current edition). [Document](https://www.england.nhs.uk/patient-safety/patient-safety-insight/revised-never-events-policy-and-framework/)
+12. Interpol. *Disaster Victim Identification Guide* (current edition). [Document](https://www.interpol.int/en/content/download/589/file/18Y1344)
 13. Nelson SJ. *Wheeler's Dental Anatomy, Physiology and Occlusion*. 11th ed. Elsevier; 2020.
 
 *Sources reviewed in December 2026.*

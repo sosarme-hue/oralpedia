@@ -14,7 +14,7 @@ rel: sintomas/dolor-de-muelas, pruebas/pruebas-de-vitalidad-pulpar, tratamientos
 - **How common it is:** There are no reliable population figures for pulpitis, but its main cause, caries, is the most common disease on the planet: about **2 billion people** have caries in permanent teeth (WHO, Global Oral Health Status Report, 2022). Pulpitis is one of the commonest causes of toothache and of urgent dental visits.
 - **Symptoms or how it is found:** In reversible pulpitis, brief pain with cold or sweet things that fades within seconds once the trigger is removed. In symptomatic irreversible pulpitis, severe pain that is spontaneous or lingers for minutes after cold or heat, wakes you at night and is hard to pinpoint. The dentist confirms it with the history, cold testing and an X-ray.
 - **Treatment and follow-up:** Reversible: treat the decay or other cause and seal the tooth well. Irreversible: **pulpotomy** (in selected cases), **root canal treatment** or extraction; meanwhile, painkillers as appropriate. **Antibiotics do not work** for pulpitis.
-- **When to get help:** Go to A&E **the same day** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
+- **When to get help:** Go to A&E **immediately** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
 
 ## What it is
 
@@ -135,7 +135,7 @@ GPs and practice nurses often see toothache, especially outside dental surgery h
 | Brief sensitivity to cold or sweet | Dentist, **routine** (weeks) |
 | Spontaneous pain, lingering after cold or heat, at night | Dentist, **urgent** (a few days) |
 | Pain on biting with localised swelling, no fever or systemic upset | Dentist **urgently** (24-48 h) |
-| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever and unwell | **Hospital A&E** the same day (oral and maxillofacial surgery) |
+| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever and unwell | **Hospital A&E** immediately (oral and maxillofacial surgery) |
 | Facial pain with no dental cause after dental assessment | GP; consider neurology or an orofacial pain service |
 
 **The dental hygienist or therapist** detects caries and risk factors at check-ups, applies fluoride and sealants and gives advice; **nurses** reinforce prevention (sugars, fluoride toothpaste) and the correct use of painkillers.
@@ -158,7 +158,7 @@ GPs and practice nurses often see toothache, especially outside dental surgery h
 
 **Warning signs**: see a dentist within a few days if the pain is **spontaneous**, **wakes you**, lingers for minutes after cold or heat, or if severe pain **suddenly stops** and then the tooth hurts on biting. Go sooner if a **lump or gumboil** appears on the gum.
 
-**Act immediately**: go to A&E **the same day** if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. See [severe toothache: what to do](../../urgencias/dolor-de-muelas-intenso-que-hacer/) and abscess and facial swelling.
+**Act immediately**: go to A&E if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. See [severe toothache: what to do](../../urgencias/dolor-de-muelas-intenso-que-hacer/) and abscess and facial swelling.
 
 ## Myths and facts
 
@@ -178,23 +178,23 @@ GPs and practice nurses often see toothache, especially outside dental surgery h
 
 ## Sources
 
-1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20.
+1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+on+Diagnostic+Terminology%3A+background+and+perspectives+Glickman+2009)
 2. American Association of Endodontists. [Glossary of Endodontic Terms](https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/). 10th ed. Chicago: AAE; 2020.
-3. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34.
-4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-5. American Association of Endodontists. AAE position statement on vital pulp therapy. *J Endod*. 2021;47:1340-4.
-6. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9.
-7. Ricucci D, Loghin S, Siqueira JF Jr. Correlation between clinical and histologic pulp diagnoses. *J Endod*. 2014;40:1932-9.
-8. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702.
-9. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-11. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65.
-12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039.
-13. Li Y, Wang W, Zeng Q, et al. Efficacy of pulpotomy in managing irreversible pulpitis in mature permanent teeth: a systematic review and meta-analysis. *J Dent*. 2024;144:104923.
-14. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89.
+3. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+management+of+deep+caries+and+the+exposed+pulp+Duncan+2019)
+4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+5. American Association of Endodontists. AAE position statement on vital pulp therapy. *J Endod*. 2021;47:1340-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+position+statement+on+vital+pulp+therapy+American+2021)
+6. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimally+invasive+endodontics%3A+a+new+diagnostic+system+for+assessing+pulpitis+and+subsequent+treatment+needs+Wolters+2017)
+7. Ricucci D, Loghin S, Siqueira JF Jr. Correlation between clinical and histologic pulp diagnoses. *J Endod*. 2014;40:1932-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Correlation+between+clinical+and+histologic+pulp+diagnoses+Ricucci+2014)
+8. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+9. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+11. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+cavitated+or+dentine+carious+lesions+Schwendicke+2021)
+13. Li Y, Wang W, Zeng Q, et al. Efficacy of pulpotomy in managing irreversible pulpitis in mature permanent teeth: a systematic review and meta-analysis. *J Dent*. 2024;144:104923. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+pulpotomy+in+managing+irreversible+pulpitis+in+mature+permanent+teeth%3A+a+systematic+review+and+meta-analysis+Li+2024)
+14. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+survival+following+non-surgical+root+canal+treatment%3A+a+systematic+review+of+the+literature+Ng+2010)
 15. World Health Organization. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 16. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
-17. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020 (Spanish General Dental Council). *RCOE*. 2020;25(4):12-69.
-18. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
+17. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020 (Spanish General Dental Council). *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+%28Spanish+General+Dental+Council%29+Bravo+2020)
+18. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
 
 *Sources reviewed in December 2026.*

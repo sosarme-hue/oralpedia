@@ -142,10 +142,10 @@ En España se comercializan sobre todo **articaína con adrenalina 1:100.000 y 1
 ## Fuentes
 
 1. Malamed SF. *Handbook of Local Anesthesia*. 7.ª ed. Elsevier; 2019.
-2. Bader JD, Bonito AJ, Shugars DA. A systematic review of cardiovascular effects of epinephrine on hypertensive dental patients. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2002;93:647-53.
-3. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database Syst Rev*. 2018;(7):CD006487.
+2. Bader JD, Bonito AJ, Shugars DA. A systematic review of cardiovascular effects of epinephrine on hypertensive dental patients. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2002;93:647-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+cardiovascular+effects+of+epinephrine+on+hypertensive+dental+patients+Bader+2002)
+3. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database Syst Rev*. 2018;(7):CD006487. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Injectable+local+anaesthetic+agents+for+dental+anaesthesia+St+2018)
 4. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de articaína, lidocaína, mepivacaína y prilocaína con vasoconstrictor](https://cima.aemps.es/).
-5. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3.ª ed., 2016, con actualizaciones.
+5. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed., 2016, con actualizaciones.
 6. Joint Formulary Committee. *British National Formulary* (BNF), sección de anestésicos locales y adrenalina. [bnf.nice.org.uk](https://bnf.nice.org.uk/). Consultado en 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

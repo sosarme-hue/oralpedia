@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis-apical, enfermedades/quistes-odontogenicos, trat
 - **How common it is:** It is the **most common cyst of the jaws**: around half of odontogenic cysts in pathology series (52% in a 30-year UK series, 2006; 58.6% in a Chilean series of 4,777 cases classified with the 2022 WHO criteria). About 15% of periapical lesions are cysts (Nair, 1996).
 - **Symptoms or how it is found:** It almost never **hurts** and is found on an X-ray as a rounded dark area at the root tip. If it grows large it can expand the bone, move teeth or become infected and form an abscess.
 - **Treatment and follow-up:** First, treat the tooth with **root canal treatment** and monitor healing; if the lesion persists, **apical surgery** with complete removal and **histological examination**. If the tooth is extracted, the cyst must be removed too. X-ray checks over several years.
-- **When to get help:** See a dentist about an X-ray finding, a hard lump on the gum or a darkened tooth. Go to A&E the same day if swelling spreads to the face or neck, or if you have fever or difficulty swallowing or opening your mouth.
+- **When to get help:** See a dentist about an X-ray finding, a hard lump on the gum or a darkened tooth. Go to A&E immediately if swelling spreads to the face or neck, or if you have fever or difficulty swallowing or opening your mouth.
 
 ## What it is
 
@@ -142,7 +142,7 @@ GPs usually come across the cyst as a **finding** (for example on a sinus X-ray 
 | Radiographic finding without symptoms | **Dentist**, routine appointment (to check vitality and plan) |
 | Bony swelling, mobile teeth, large lesion | **Dentist, soon** or **oral and maxillofacial surgery** |
 | Tingling of the lip or chin, rapid growth, lesion on a vital tooth, poorly defined borders | **Oral and maxillofacial surgery, urgent** (to rule out an aggressive lesion) |
-| Spreading swelling, fever, difficulty swallowing, breathing or opening the mouth | **A&E** the same day |
+| Spreading swelling, fever, difficulty swallowing, breathing or opening the mouth | **A&E** immediately |
 
 The **dental hygienist or therapist** helps prevent decay, the ultimate cause of the cyst, and spots discoloured teeth at check-ups; **nurses** may notice changes in the mouths of dependent people.
 
@@ -169,7 +169,7 @@ The outlook is **very good**: the radicular cyst is benign, and both root canal 
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day if you develop **swelling spreading** to the face, eye or neck, **fever** with malaise, or **difficulty swallowing, breathing or opening your mouth**: the cyst may have become infected. Call **112 in Europe, 999 in the UK, or your local emergency number** if you are struggling to breathe. See a dentist soon if you notice **tingling or numbness** of the lip or chin, a growing lump or loosening teeth.
+**Act immediately** and go to A&E if you develop **swelling spreading** to the face, eye or neck, **fever** with malaise, or **difficulty swallowing, breathing or opening your mouth**: the cyst may have become infected. Call **112 in Europe, 999 in the UK, or your local emergency number** if you are struggling to breathe. See a dentist soon if you notice **tingling or numbness** of the lip or chin, a growing lump or loosening teeth.
 
 ## Myths and facts
 
@@ -190,13 +190,13 @@ The outlook is **very good**: the radicular cyst is benign, and both root canal 
 
 ## Sources
 
-1. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84.
-2. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102.
-3. Nair PNR. New perspectives on radicular cysts: do they heal? *Int Endod J*. 1998;31:155-60.
-4. Lin LM, Huang GTJ, Rosenberg PA. Proliferation of epithelial cell rests, formation of apical cysts, and regression of apical cysts after periapical wound healing. *J Endod*. 2007;33:908-16.
-5. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7.
-6. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-7. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8.
+1. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+World+Health+Organization+classification+of+odontogenic+lesions%3A+a+summary+of+the+changes+of+the+2022+%285th%29+edition+Soluk-Tekkesin+2022)
+2. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Types+and+incidence+of+human+periapical+lesions+obtained+with+extracted+teeth+Nair+1996)
+3. Nair PNR. New perspectives on radicular cysts: do they heal? *Int Endod J*. 1998;31:155-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=New+perspectives+on+radicular+cysts%3A+do+they+heal+Nair+1998)
+4. Lin LM, Huang GTJ, Rosenberg PA. Proliferation of epithelial cell rests, formation of apical cysts, and regression of apical cysts after periapical wound healing. *J Endod*. 2007;33:908-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Proliferation+of+epithelial+cell+rests%2C+formation+of+apical+cysts%2C+and+regression+of+apical+cysts+after+periapical+wound+healing+Lin+2007)
+5. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Range+and+demographics+of+odontogenic+cysts+diagnosed+in+a+UK+population+over+a+30-year+period+Jones+2006)
+6. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+7. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+Endodontics+Patel+2019)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2024.
 9. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2021.
 10. Epidemiological features of 4777 cysts and odontogenic tumors based on the 2022 WHO classification. Chilean pathology series; 2025.

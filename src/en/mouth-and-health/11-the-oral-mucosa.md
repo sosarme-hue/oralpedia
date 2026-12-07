@@ -103,7 +103,7 @@ The mouth is part of the GP's and practice nurse's examination: they ask how lon
 | Very frequent or large aphthae, or general symptoms | **Blood tests** in primary care; oral medicine or gastroenterology as appropriate |
 | White patch that does not wipe off, lichen planus, red patch | **Dentist or oral medicine** (soon) |
 | Ulcer, patch or lump not healed in **3 weeks**, indurated or fixed lesion, persistent neck lump | **Urgent suspected-cancer pathway** (oral and maxillofacial surgery, ENT or oral medicine) |
-| Widespread ulcers with fever, skin or eye lesions, or unable to drink | **Same-day emergency care** |
+| Widespread ulcers with fever, skin or eye lesions, or unable to drink | **Emergency care immediately** |
 
 **Warning signs**: see someone without delay if an **ulcer, white or red patch or lump has not healed in 3 weeks**, or if you notice a **hard** area, **unexplained bleeding**, **numbness** of the lip or tongue, **difficulty swallowing or moving the tongue**, a **tooth loosening for no reason** or a **lump in the neck** that persists. Go for same-day care if you have **widespread ulcers with fever**, blisters on the skin or eyes, or cannot drink.
 
@@ -138,13 +138,13 @@ The mouth is part of the GP's and practice nurse's examination: they ask how lon
 
 ## Sources
 
-1. Squier CA, Kremer MJ. Biology of oral mucosa and esophagus. *J Natl Cancer Inst Monogr*. 2001;(29):7-15.
+1. Squier CA, Kremer MJ. Biology of oral mucosa and esophagus. *J Natl Cancer Inst Monogr*. 2001;(29):7-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Biology+of+oral+mucosa+and+esophagus+Squier+2001)
 2. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. 9th ed. St Louis: Elsevier; 2018.
-3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-4. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40.
-5. Aguirre-Urizar JM, Lafuente-Ibáñez de Mendoza I, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and meta-analysis of the last 5 decades. *Oral Dis*. 2021;27:1881-95.
-6. González-Moles MÁ, Warnakulasuriya S, González-Ruiz I, et al. Worldwide prevalence of oral lichen planus: a systematic review and meta-analysis. *Oral Dis*. 2021;27:813-28.
-7. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
+3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+4. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oral+potentially+malignant+disorders%3A+a+systematic+review+and+meta-analysis+Mello+2018)
+5. Aguirre-Urizar JM, Lafuente-Ibáñez de Mendoza I, Warnakulasuriya S. Malignant transformation of oral leukoplakia: systematic review and meta-analysis of the last 5 decades. *Oral Dis*. 2021;27:1881-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Malignant+transformation+of+oral+leukoplakia%3A+systematic+review+and+meta-analysis+of+the+last+5+decades+Aguirre-Urizar+2021)
+6. González-Moles MÁ, Warnakulasuriya S, González-Ruiz I, et al. Worldwide prevalence of oral lichen planus: a systematic review and meta-analysis. *Oral Dis*. 2021;27:813-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Worldwide+prevalence+of+oral+lichen+planus%3A+a+systematic+review+and+meta-analysis+Gonz%C3%A1lez-Moles+2021)
+7. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 8. International Agency for Research on Cancer. [Global Cancer Observatory: lip, oral cavity fact sheet (GLOBOCAN 2022)](https://gco.iarc.who.int/media/globocan/factsheets/cancers/1-lip-oral-cavity-fact-sheet.pdf).
 9. Sociedad Española de Oncología Médica (SEOM), REDECAN. [Las cifras del cáncer en España 2024](https://seom.org/images/Informe_Cifras_Cancer_2024.pdf).
 10. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).

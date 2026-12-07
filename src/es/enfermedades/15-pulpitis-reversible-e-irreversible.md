@@ -14,7 +14,7 @@ rel: sintomas/dolor-de-muelas, pruebas/pruebas-de-vitalidad-pulpar, tratamientos
 - **Cuánto afecta:** No hay cifras poblacionales fiables de pulpitis, pero su causa principal, la caries, es la enfermedad más frecuente del planeta: unos **2.000 millones de personas** tienen caries en dientes permanentes (OMS, Global Oral Health Status Report, 2022). La pulpitis es una de las causas más frecuentes de dolor dental y de consulta urgente al dentista.
 - **Síntomas o cómo se detecta:** En la reversible, dolor breve con el frío o el dulce que cede en segundos al retirar el estímulo. En la irreversible sintomática, dolor intenso, espontáneo o que dura minutos tras el frío o el calor, que despierta por la noche y cuesta localizar. El dentista lo confirma con la historia, las pruebas de frío y la radiografía.
 - **Tratamiento y seguimiento:** Reversible: tratar la caries o la causa y sellar bien el diente. Irreversible: **pulpotomía** (en casos seleccionados), **endodoncia** o extracción; mientras tanto, analgésicos según indicación. **Los antibióticos no sirven** para la pulpitis.
-- **Cuándo consultar o ir a urgencias:** Al dentista en pocos días si tienes dolor espontáneo o que dura tras el frío o el calor; en días a semanas si solo es sensibilidad breve. A urgencias **el mismo día** si aparece hinchazón que se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Al dentista en pocos días si tienes dolor espontáneo o que dura tras el frío o el calor; en días a semanas si solo es sensibilidad breve. A urgencias **de inmediato** si aparece hinchazón que se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -135,7 +135,7 @@ El médico y la enfermera de familia ven a menudo el dolor de muelas, sobre todo
 | Sensibilidad breve al frío o al dulce | Dentista, **normal** (semanas) |
 | Dolor espontáneo, persistente tras el frío o el calor, nocturno | Dentista, **preferente** (pocos días) |
 | Dolor al morder con flemón localizado sin fiebre ni afectación general | Dentista **urgente** (24-48 h) |
-| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** el mismo día (cirugía oral y maxilofacial) |
+| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** de inmediato (cirugía oral y maxilofacial) |
 | Dolor facial sin causa dental tras la valoración del dentista | Médico de familia; valorar neurología o unidad de dolor orofacial |
 
 **El higienista dental** detecta caries y factores de riesgo en las revisiones, aplica flúor y selladores y educa; **enfermería** refuerza la prevención (azúcares, dentífrico fluorado) y el uso correcto de los analgésicos.
@@ -158,7 +158,7 @@ El médico y la enfermera de familia ven a menudo el dolor de muelas, sobre todo
 
 **Señales de alarma**: consulta al dentista en pocos días si el dolor es **espontáneo**, te **despierta**, dura minutos tras el frío o el calor, o si el dolor intenso **desaparece de golpe** y luego duele al morder. Consulta antes si aparece un **bulto o fístula** en la encía.
 
-**Acude a urgencias**: ve **el mismo día** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil. Ver [dolor de muelas intenso: qué hacer](../../urgencias/dolor-de-muelas-intenso-que-hacer/) y flemón e hinchazón facial.
+**Acude a urgencias**: ve **de inmediato** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil. Ver [dolor de muelas intenso: qué hacer](../../urgencias/dolor-de-muelas-intenso-que-hacer/) y flemón e hinchazón facial.
 
 ## Mitos y realidades
 
@@ -178,23 +178,23 @@ El médico y la enfermera de familia ven a menudo el dolor de muelas, sobre todo
 
 ## Fuentes
 
-1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20.
+1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+on+Diagnostic+Terminology%3A+background+and+perspectives+Glickman+2009)
 2. American Association of Endodontists. [Glossary of Endodontic Terms](https://www.aae.org/specialty/clinical-resources/glossary-endodontic-terms/). 10.ª ed. Chicago: AAE; 2020.
-3. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34.
-4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-5. American Association of Endodontists. AAE position statement on vital pulp therapy. *J Endod*. 2021;47:1340-4.
-6. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9.
-7. Ricucci D, Loghin S, Siqueira JF Jr. Correlation between clinical and histologic pulp diagnoses. *J Endod*. 2014;40:1932-9.
-8. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702.
-9. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-11. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65.
-12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039.
-13. Li Y, Wang W, Zeng Q, et al. Efficacy of pulpotomy in managing irreversible pulpitis in mature permanent teeth: a systematic review and meta-analysis. *J Dent*. 2024;144:104923.
-14. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89.
+3. Duncan HF, Galler KM, Tomson PL, et al. European Society of Endodontology position statement: management of deep caries and the exposed pulp. *Int Endod J*. 2019;52:923-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+management+of+deep+caries+and+the+exposed+pulp+Duncan+2019)
+4. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+5. American Association of Endodontists. AAE position statement on vital pulp therapy. *J Endod*. 2021;47:1340-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+position+statement+on+vital+pulp+therapy+American+2021)
+6. Wolters WJ, Duncan HF, Tomson PL, et al. Minimally invasive endodontics: a new diagnostic system for assessing pulpitis and subsequent treatment needs. *Int Endod J*. 2017;50:825-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Minimally+invasive+endodontics%3A+a+new+diagnostic+system+for+assessing+pulpitis+and+subsequent+treatment+needs+Wolters+2017)
+7. Ricucci D, Loghin S, Siqueira JF Jr. Correlation between clinical and histologic pulp diagnoses. *J Endod*. 2014;40:1932-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Correlation+between+clinical+and+histologic+pulp+diagnoses+Ricucci+2014)
+8. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+9. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+10. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+11. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+12. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database Syst Rev*. 2021;7:CD013039. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+cavitated+or+dentine+carious+lesions+Schwendicke+2021)
+13. Li Y, Wang W, Zeng Q, et al. Efficacy of pulpotomy in managing irreversible pulpitis in mature permanent teeth: a systematic review and meta-analysis. *J Dent*. 2024;144:104923. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+pulpotomy+in+managing+irreversible+pulpitis+in+mature+permanent+teeth%3A+a+systematic+review+and+meta-analysis+Li+2024)
+14. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+survival+following+non-surgical+root+canal+treatment%3A+a+systematic+review+of+the+literature+Ng+2010)
 15. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 16. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
-17. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020 (Consejo General de Dentistas de España). *RCOE*. 2020;25(4):12-69.
-18. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
+17. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020 (Consejo General de Dentistas de España). *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+%28Consejo+General+de+Dentistas+de+Espa%C3%B1a%29+Bravo+2020)
+18. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
 
 *Fuentes revisadas en diciembre de 2026.*

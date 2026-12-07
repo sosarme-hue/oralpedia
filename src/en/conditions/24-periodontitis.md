@@ -14,7 +14,7 @@ rel: pruebas/sondaje-periodontal-y-periodontograma, tratamientos/raspado-y-alisa
 - **How common it is:** Severe periodontitis has an age-standardised prevalence of around **12.5%** worldwide (GBD 2021, *Lancet*, 2025); the WHO (2022) estimates **more than 1 billion cases**. In Spain, the 2020 Oral Health Survey found periodontal pockets in **25-34%** of adults and deep pockets in **8-12%**; in the UK, about **45%** of dentate adults had pockets of 4 mm or more (Adult Dental Health Survey 2009).
 - **Symptoms or how it is found:** Gums that bleed, swell or recede; bad breath; teeth that look longer, drift apart or become loose; sometimes pus or abscesses. Early on it is **painless**. It is diagnosed with full **periodontal probing** and radiographs.
 - **Treatment and follow-up:** **Stepwise** treatment (EFP S3 guideline, 2020): oral hygiene and risk factor control (smoking, diabetes), **scaling and root planing**, surgery if deep pockets remain, and **lifelong supportive periodontal care** every 3-12 months.
-- **When to get help:** See a dentist if your gums bleed, your teeth feel loose or are drifting apart, or you have diabetes. Seek help **the same day** for an abscess or severe pain, and go to A&E if swelling spreads to the eye, neck or floor of the mouth, or you have a high fever.
+- **When to get help:** See a dentist if your gums bleed, your teeth feel loose or are drifting apart, or you have diabetes. Seek help **the same day** for an abscess or severe pain, and go to A&E immediately if swelling spreads to the eye, neck or floor of the mouth, or you have a high fever.
 
 ## What it is
 
@@ -137,7 +137,7 @@ GPs and practice nurses have a special role because they see people with **diabe
 | Bleeding gums, bad breath, no recent check-up | Dentist, **routine** |
 | Diabetes, smoking or pregnancy with inflamed gums; loose or drifting teeth | Dentist or periodontist, **soon** |
 | Localised gum abscess without systemic upset | Dentist, **urgent** (24-48 h) |
-| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing; high fever | **Hospital emergency department** the same day |
+| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing; high fever | **Hospital emergency department** immediately |
 | Rapid, atypical bone loss, or an ulcer that has not healed in 3 weeks | **Oral and maxillofacial surgery** or oral medicine (consider biopsy) |
 
 **The dental hygienist or therapist** is essential in steps 1, 2 and 4: education, instrumentation and maintenance. **Nurses** contribute to health education on diabetes and smoking and to mouth care for dependent people.
@@ -176,19 +176,19 @@ Periodontitis is a **chronic disease**: it can be **controlled** and stabilised,
 
 ## Sources
 
-1. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161.
-3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-4. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
-5. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
+1. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+4. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
+5. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
 6. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-7. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. 2011.
-9. Eke PI, Thornton-Evans GO, Wei L, et al. Periodontitis in US adults: National Health and Nutrition Examination Survey 2009-2014. *J Am Dent Assoc*. 2018;149:576-88.
-10. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;(4):CD004714.
-11. Sanz M, Marco del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88.
-12. Hirschfeld L, Wasserman B. A long-term survey of tooth loss in 600 treated periodontal patients. *J Periodontol*. 1978;49:225-37.
-13. Hajishengallis G. Periodontitis: from microbial immune subversion to systemic inflammation. *Nat Rev Immunol*. 2015;15:30-44.
-14. British Society of Periodontology and Implant Dentistry. The Good Practitioner's Guide to Periodontology / Basic Periodontal Examination (BPE). 2019.
+7. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
+8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+9. Eke PI, Thornton-Evans GO, Wei L, et al. Periodontitis in US adults: National Health and Nutrition Examination Survey 2009-2014. *J Am Dent Assoc*. 2018;149:576-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+in+US+adults%3A+National+Health+and+Nutrition+Examination+Survey+2009-2014+Eke+2018)
+10. Simpson TC, Clarkson JE, Worthington HV, et al. Treatment of periodontitis for glycaemic control in people with diabetes mellitus. *Cochrane Database Syst Rev*. 2022;(4):CD004714. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontitis+for+glycaemic+control+in+people+with+diabetes+mellitus+Simpson+2022)
+11. Sanz M, Marco del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+cardiovascular+diseases%3A+consensus+report+Sanz+2020)
+12. Hirschfeld L, Wasserman B. A long-term survey of tooth loss in 600 treated periodontal patients. *J Periodontol*. 1978;49:225-37. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+long-term+survey+of+tooth+loss+in+600+treated+periodontal+patients+Hirschfeld+1978)
+13. Hajishengallis G. Periodontitis: from microbial immune subversion to systemic inflammation. *Nat Rev Immunol*. 2015;15:30-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+from+microbial+immune+subversion+to+systemic+inflammation+Hajishengallis+2015)
+14. British Society of Periodontology and Implant Dentistry. The Good Practitioner's Guide to Periodontology / Basic Periodontal Examination (BPE). 2019. [Document](https://www.bsperio.org.uk/assets/downloads/BSP_BPE_Guidelines_2019.pdf)
 
 *Sources reviewed in December 2026.*

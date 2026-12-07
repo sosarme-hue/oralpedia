@@ -14,7 +14,7 @@ rel: enfermedades/sialoadenitis-y-parotiditis, pruebas/ecografia-de-glandulas-sa
 - **Cuánto afecta:** Es la causa más frecuente de enfermedad de las glándulas salivales en adultos de mediana edad. Se han encontrado cálculos en alrededor del **1 %** de las autopsias, pero los que dan síntomas y requieren tratamiento se estiman en unos **30-60 casos por millón de habitantes y año** (Escudier y McGurk, *British Dental Journal*, 1999). Entre el **80 y el 90 %** asientan en la glándula **submandibular**.
 - **Síntomas o cómo se detecta:** Hinchazón dolorosa bajo la mandíbula o delante de la oreja que aparece **al empezar a comer** y baja en horas («cólico salival»); a veces se palpa la piedra bajo la lengua. Se confirma con **ecografía** y, si hace falta, TC o sialoendoscopia.
 - **Tratamiento y seguimiento:** Los cálculos pequeños pueden salir solos con hidratación, masaje y estimulantes de la saliva. Si no, se extraen por la boca, con **sialoendoscopia** o con técnicas combinadas que **conservan la glándula**; extirparla es hoy excepcional.
-- **Cuándo consultar o ir a urgencias:** Consulta si una glándula se hincha repetidamente al comer. Ve a urgencias el mismo día si hay **fiebre, pus en la boca, enrojecimiento de la piel** o hinchazón que se extiende al suelo de la boca o al cuello, o dificultad para tragar o respirar.
+- **Cuándo consultar o ir a urgencias:** Consulta si una glándula se hincha repetidamente al comer. Ve a urgencias de inmediato si hay **fiebre, pus en la boca, enrojecimiento de la piel** o hinchazón que se extiende al suelo de la boca o al cuello, o dificultad para tragar o respirar.
 
 ## Qué es
 
@@ -155,7 +155,7 @@ No existe una prevención probada, pero son razonables: **buena hidratación**, 
 
 El pronóstico es **bueno**. Tras retirar el cálculo, la mayoría de las glándulas recuperan una función suficiente. Las **recidivas** (nuevos cálculos o estenosis) ocurren en una minoría, por lo que conviene consultar si vuelven los síntomas. Las glándulas con muchos años de obstrucción pueden quedar fibrosas y con poca saliva, sin que eso suela causar boca seca notable si las demás funcionan.
 
-**Señales de alarma**: acude a urgencias el mismo día si la hinchazón se acompaña de **fiebre alta**, **piel roja y caliente**, **pus** que sale en la boca, hinchazón del **suelo de la boca** que levanta la lengua, o **dificultad para tragar, hablar o respirar** (en España, **112**). Ver también [infección con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
+**Señales de alarma**: acude a urgencias de inmediato si la hinchazón se acompaña de **fiebre alta**, **piel roja y caliente**, **pus** que sale en la boca, hinchazón del **suelo de la boca** que levanta la lengua, o **dificultad para tragar, hablar o respirar** (en España, **112**). Ver también [infección con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
 
 ## Mitos y realidades
 
@@ -174,13 +174,13 @@ El pronóstico es **bueno**. Tras retirar el cálculo, la mayoría de las glánd
 
 ## Fuentes
 
-1. Escudier MP, McGurk M. Symptomatic sialoadenitis and sialolithiasis in the English population, an estimate of the cost of hospital treatment. *Br Dent J*. 1999;186(9):463-6.
-2. Kraaij S, et al. Salivary stones: symptoms, aetiology, biochemical composition and treatment. *Br Dent J*. 2014;217(11):E23.
-3. Iro H, et al. Outcome of minimally invasive management of salivary calculi in 4,691 patients. *Laryngoscope*. 2009;119(2):263-8.
-4. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92.
-5. Marchal F, Dulguerov P. Sialolithiasis management: the state of the art. *Arch Otolaryngol Head Neck Surg*. 2003;129(9):951-6.
-6. Atienza G, López-Cedrún JL. Management of obstructive salivary disorders by sialendoscopy: a systematic review. *Br J Oral Maxillofac Surg*. 2015;53(6):507-19.
-7. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8.
+1. Escudier MP, McGurk M. Symptomatic sialoadenitis and sialolithiasis in the English population, an estimate of the cost of hospital treatment. *Br Dent J*. 1999;186(9):463-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Symptomatic+sialoadenitis+and+sialolithiasis+in+the+English+population%2C+an+estimate+of+the+cost+of+hospital+treatment+Escudier+1999)
+2. Kraaij S, et al. Salivary stones: symptoms, aetiology, biochemical composition and treatment. *Br Dent J*. 2014;217(11):E23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+stones%3A+symptoms%2C+aetiology%2C+biochemical+composition+and+treatment+Kraaij+2014)
+3. Iro H, et al. Outcome of minimally invasive management of salivary calculi in 4,691 patients. *Laryngoscope*. 2009;119(2):263-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+minimally+invasive+management+of+salivary+calculi+in+4%2C691+patients+Iro+2009)
+4. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Algorithms+for+treatment+of+salivary+gland+obstructions+Koch+2009)
+5. Marchal F, Dulguerov P. Sialolithiasis management: the state of the art. *Arch Otolaryngol Head Neck Surg*. 2003;129(9):951-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sialolithiasis+management%3A+the+state+of+the+art+Marchal+2003)
+6. Atienza G, López-Cedrún JL. Management of obstructive salivary disorders by sialendoscopy: a systematic review. *Br J Oral Maxillofac Surg*. 2015;53(6):507-19. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+obstructive+salivary+disorders+by+sialendoscopy%3A+a+systematic+review+Atienza+2015)
+7. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+disorders+Wilson+2014)
 8. Neville BW, et al. *Oral and Maxillofacial Pathology*. 5.ª ed. Elsevier; 2023.
 
 *Fuentes revisadas en diciembre de 2026.*

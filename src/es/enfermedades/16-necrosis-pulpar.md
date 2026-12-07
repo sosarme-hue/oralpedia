@@ -14,7 +14,7 @@ rel: enfermedades/pulpitis-reversible-e-irreversible, enfermedades/periodontitis
 - **Cuánto afecta:** Su consecuencia más visible, la periodontitis apical, afecta a alrededor de **la mitad de los adultos del mundo** en al menos un diente, y al 39 % de los dientes endodonciados frente al 3 % de los no tratados (metaanálisis de Tibúrcio-Machado y colaboradores, *International Endodontic Journal*, 2021).
 - **Síntomas o cómo se detecta:** Muchas veces no duele. Puede haber un diente que se oscurece, que ya no nota el frío, que duele al morder, una fístula («granito» en la encía) o un flemón. Se diagnostica con pruebas de vitalidad pulpar y radiografía.
 - **Tratamiento y seguimiento:** **Endodoncia** (tratamiento de conductos) para conservar el diente; en dientes jóvenes, técnicas que permiten cerrar o completar la raíz; **extracción** si el diente no se puede restaurar. Los antibióticos solo están indicados si la infección se extiende o hay afectación general.
-- **Cuándo consultar o ir a urgencias:** Al dentista si un diente cambia de color, si tienes una fístula o dolor al morder. A urgencias **el mismo día** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Al dentista si un diente cambia de color, si tienes una fístula o dolor al morder. A urgencias **de inmediato** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -134,7 +134,7 @@ Las guías de la **IADT** (2020) piden **no hacer la endodoncia solo porque el d
 | Diente oscurecido sin síntomas, hallazgo en una radiografía | Dentista, **normal** (semanas) |
 | Fístula, dolor al morder | Dentista, **preferente** (días) |
 | Flemón localizado sin fiebre ni afectación general | Dentista **urgente** (24-48 h) para drenar y tratar |
-| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** el mismo día (cirugía oral y maxilofacial) |
+| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta con mal estado general | **Urgencias hospitalarias** de inmediato (cirugía oral y maxilofacial) |
 | Fístula cutánea crónica en la cara o el cuello | Dentista para descartar origen dental antes de otras pruebas |
 
 **El higienista dental** detecta en las revisiones dientes oscurecidos, fístulas y caries profundas, y refuerza la prevención; **enfermería** educa sobre la prevención de la caries y de los traumatismos (protectores bucales) y ayuda a reconocer la infección en personas dependientes o en residencias.
@@ -156,7 +156,7 @@ Si no se trata, la necrosis no se cura: la lesión puede permanecer silenciosa d
 
 **Señales de alarma**: consulta al dentista en pocos días si un diente **cambia de color**, si notas **dolor al morder**, un **granito que supura** en la encía o si un dolor intenso **desapareció de golpe**.
 
-**Acude a urgencias**: ve **el mismo día** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil. No apliques calor sobre la hinchazón. Ver flemón e hinchazón facial e [infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
+**Acude a urgencias**: ve **de inmediato** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil. No apliques calor sobre la hinchazón. Ver flemón e hinchazón facial e [infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
 
 ## Mitos y realidades
 
@@ -177,19 +177,19 @@ Si no se trata, la necrosis no se cura: la lesión puede permanecer silenciosa d
 
 ## Fuentes
 
-1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20.
-2. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-3. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73.
-4. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702.
-5. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-6. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8.
-7. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609.
-8. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival. *Int Endod J*. 2011;44:610-25.
-9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
-10. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42.
-11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-12. Siqueira JF Jr, Rôças IN. Present status and future directions: microbiology of endodontic infections. *Int Endod J*. 2022;55(Suppl 3):512-30.
+1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+on+Diagnostic+Terminology%3A+background+and+perspectives+Glickman+2009)
+2. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+3. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+apical+periodontitis+and+frequency+of+root-filled+teeth+in+an+adult+Spanish+population+Jim%C3%A9nez-Pinz%C3%B3n+2004)
+4. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+5. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+6. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+endodontics+Patel+2019)
+7. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+prospective+study+of+the+factors+affecting+outcomes+of+nonsurgical+root+canal+treatment%3A+part+1%3A+periapical+health+Ng+2011)
+8. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival. *Int Endod J*. 2011;44:610-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+prospective+study+of+the+factors+affecting+outcomes+of+non-surgical+root+canal+treatment%3A+part+2%3A+tooth+survival+Ng+2011)
+9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+10. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+12. Siqueira JF Jr, Rôças IN. Present status and future directions: microbiology of endodontic infections. *Int Endod J*. 2022;55(Suppl 3):512-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Present+status+and+future+directions%3A+microbiology+of+endodontic+infections+Siqueira+2022)
 13. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2020.
-14. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30.
+14. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+of+the+European+Society+of+Endodontology+European+2006)
 
 *Fuentes revisadas en diciembre de 2026.*

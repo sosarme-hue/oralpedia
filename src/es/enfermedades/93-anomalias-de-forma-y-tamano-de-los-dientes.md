@@ -165,7 +165,7 @@ Las anomalías en sí **no se pueden prevenir**, porque casi siempre son genéti
 
 El pronóstico es **bueno** en la gran mayoría. Las anomalías de tamaño suelen ser solo un asunto estético o de espacio, que se resuelve con técnicas conservadoras. Las que comunican con la pulpa (dens invaginatus, dens evaginatus) tienen mejor pronóstico cuanto **antes se detectan**; cuando se descubren con un absceso, el diente a menudo puede conservarse, pero con tratamientos más complejos.
 
-**Señales de alarma**: consulta pronto si un diente de forma rara empieza a doler, aparece un granito con pus en la encía o el diente se oscurece. Ve a **urgencias el mismo día** si hay hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
+**Señales de alarma**: consulta pronto si un diente de forma rara empieza a doler, aparece un granito con pus en la encía o el diente se oscurece. Ve a **urgencias de inmediato** si hay hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
 
 ## Mitos y realidades
 
@@ -183,15 +183,15 @@ El pronóstico es **bueno** en la gran mayoría. Las anomalías de tamaño suele
 ## Fuentes
 
 1. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023. Capítulo 2: Abnormalities of teeth.
-2. Hua F, He H, Ngan P, Bouzid W. Prevalence of peg-shaped maxillary permanent lateral incisors: a meta-analysis. *Am J Orthod Dentofacial Orthop*. 2013;144:97-109.
-3. Alani A, Bishop K. Dens invaginatus. Part 1: classification, prevalence and aetiology. *Int Endod J*. 2008;41:1123-1136.
-4. Oehlers FAC. Dens invaginatus (dilated composite odontome). I. Variations of the invagination process and associated anterior crown forms. *Oral Surg Oral Med Oral Pathol*. 1957;10:1204-1218.
-5. Levitan ME, Himel VT. Dens evaginatus: literature review, pathophysiology, and comprehensive treatment regimen. *J Endod*. 2006;32:1-9.
-6. Jafarzadeh H, Azarpazhooh A, Mayhall JT. Taurodontism: a review of the condition and endodontic treatment challenges. *Int Endod J*. 2008;41:375-388.
-7. Brook AH. Multilevel complex interactions between genetic, epigenetic and environmental factors in the aetiology of anomalies of dental development. *Arch Oral Biol*. 2009;54(Suppl 1):S3-S17.
+2. Hua F, He H, Ngan P, Bouzid W. Prevalence of peg-shaped maxillary permanent lateral incisors: a meta-analysis. *Am J Orthod Dentofacial Orthop*. 2013;144:97-109. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+peg-shaped+maxillary+permanent+lateral+incisors%3A+a+meta-analysis+Hua+2013)
+3. Alani A, Bishop K. Dens invaginatus. Part 1: classification, prevalence and aetiology. *Int Endod J*. 2008;41:1123-1136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dens+invaginatus.+Part+1%3A+classification%2C+prevalence+and+aetiology+Alani+2008)
+4. Oehlers FAC. Dens invaginatus (dilated composite odontome). I. Variations of the invagination process and associated anterior crown forms. *Oral Surg Oral Med Oral Pathol*. 1957;10:1204-1218. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dens+invaginatus+%28dilated+composite+odontome%29.+I.+Variations+of+the+invagination+process+and+associated+anterior+crown+forms+Oehlers+1957)
+5. Levitan ME, Himel VT. Dens evaginatus: literature review, pathophysiology, and comprehensive treatment regimen. *J Endod*. 2006;32:1-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dens+evaginatus%3A+literature+review%2C+pathophysiology%2C+and+comprehensive+treatment+regimen+Levitan+2006)
+6. Jafarzadeh H, Azarpazhooh A, Mayhall JT. Taurodontism: a review of the condition and endodontic treatment challenges. *Int Endod J*. 2008;41:375-388. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Taurodontism%3A+a+review+of+the+condition+and+endodontic+treatment+challenges+Jafarzadeh+2008)
+7. Brook AH. Multilevel complex interactions between genetic, epigenetic and environmental factors in the aetiology of anomalies of dental development. *Arch Oral Biol*. 2009;54(Suppl 1):S3-S17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Multilevel+complex+interactions+between+genetic%2C+epigenetic+and+environmental+factors+in+the+aetiology+of+anomalies+of+dental+development+Brook+2009)
 8. Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. St. Louis: Elsevier; 2022.
 9. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 11. Sociedad Española de Odontopediatría (SEOP). [Información para familias](https://www.odontologiapediatrica.com/).
 
 *Fuentes revisadas en diciembre de 2026.*

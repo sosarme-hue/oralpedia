@@ -129,15 +129,15 @@ La exploración visual no tiene riesgos. Una sonda afilada aplicada con fuerza p
 
 ## Fuentes
 
-1. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-178.
+1. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-178. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Caries+Detection+and+Assessment+System+%28ICDAS%29%3A+an+integrated+system+for+measuring+dental+caries+Ismail+2007)
 2. Pitts NB, Ismail AI, Martignon S, Ekstrand K, Douglas GVA, Longbottom C. *ICCMS Guide for Practitioners and Educators*. ICDAS Foundation; 2014.
-3. Innes NPT, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on terminology. *Adv Dent Res*. 2016;28(2):49-57.
-4. Nyvad B, Machiulskiene V, Baelum V. Reliability of a new caries diagnostic system differentiating between active and inactive caries lesions. *Caries Res*. 1999;33(4):252-260.
-5. Martignon S, Pitts NB, Goffin G, et al. CariesCare practice guide: consensus on evidence into practice. *Br Dent J*. 2019;227(5):353-362.
-6. Schwendicke F, Tzschoppe M, Paris S. Radiographic caries detection: a systematic review and meta-analysis. *J Dent*. 2015;43(8):924-933.
-7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021.
-8. Macey R, Walsh T, Riley P, et al. Fluorescence devices for the detection of dental caries. *Cochrane Database Syst Rev*. 2020.
-9. Walsh T, Macey R, Riley P, et al. Imaging modalities to inform the detection and diagnosis of early caries. *Cochrane Database Syst Rev*. 2021.
-10. Schwendicke F, Splieth C, Breschi L, et al. When to intervene in the caries process? An expert Delphi consensus statement. *Clin Oral Investig*. 2019;23(10):3691-3703.
+3. Innes NPT, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on terminology. *Adv Dent Res*. 2016;28(2):49-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+terminology+Innes+2016)
+4. Nyvad B, Machiulskiene V, Baelum V. Reliability of a new caries diagnostic system differentiating between active and inactive caries lesions. *Caries Res*. 1999;33(4):252-260. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reliability+of+a+new+caries+diagnostic+system+differentiating+between+active+and+inactive+caries+lesions+Nyvad+1999)
+5. Martignon S, Pitts NB, Goffin G, et al. CariesCare practice guide: consensus on evidence into practice. *Br Dent J*. 2019;227(5):353-362. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=CariesCare+practice+guide%3A+consensus+on+evidence+into+practice+Martignon+2019)
+6. Schwendicke F, Tzschoppe M, Paris S. Radiographic caries detection: a systematic review and meta-analysis. *J Dent*. 2015;43(8):924-933. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Radiographic+caries+detection%3A+a+systematic+review+and+meta-analysis+Schwendicke+2015)
+7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Visual+or+visual-tactile+examination+to+detect+and+inform+the+diagnosis+of+enamel+caries+Macey+2021)
+8. Macey R, Walsh T, Riley P, et al. Fluorescence devices for the detection of dental caries. *Cochrane Database Syst Rev*. 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluorescence+devices+for+the+detection+of+dental+caries+Macey+2020)
+9. Walsh T, Macey R, Riley P, et al. Imaging modalities to inform the detection and diagnosis of early caries. *Cochrane Database Syst Rev*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Imaging+modalities+to+inform+the+detection+and+diagnosis+of+early+caries+Walsh+2021)
+10. Schwendicke F, Splieth C, Breschi L, et al. When to intervene in the caries process? An expert Delphi consensus statement. *Clin Oral Investig*. 2019;23(10):3691-3703. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=When+to+intervene+in+the+caries+process%3F+An+expert+Delphi+consensus+statement+Schwendicke+2019)
 11. Fejerskov O, Nyvad B, Kidd E (eds.). *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Wiley Blackwell; 2015.
 12. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.

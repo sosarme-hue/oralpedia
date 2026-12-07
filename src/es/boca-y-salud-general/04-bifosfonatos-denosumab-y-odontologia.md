@@ -13,7 +13,7 @@ rel: enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos, farmacos/anti
 - **Qué relación hay:** Los **antirresortivos** (bifosfonatos como alendronato, risedronato, ibandronato o ácido zoledrónico, y el anticuerpo **denosumab**) frenan la destrucción de hueso. Se usan en la **osteoporosis** y, a dosis mucho más altas, en **metástasis óseas y mieloma**. En una minoría de personas se asocian a la **osteonecrosis de los maxilares por medicamentos (ONMM)**: hueso expuesto en la boca que no cicatriza.
 - **Qué riesgos tiene:** En osteoporosis el riesgo es **muy bajo** (del orden de 1 caso por cada varios miles de personas tratadas); en cáncer, con dosis altas mensuales, es **mucho mayor** (del orden del 1-5 %). El desencadenante más frecuente es una **extracción** o una infección dental.
 - **Qué hacer antes del tratamiento dental:** Decir al dentista que tomas o has tomado estos fármacos, cuál, desde cuándo y para qué. Lo ideal es una **revisión dental antes de empezar** el tratamiento, sobre todo en cáncer. **No suspendas el fármaco** por tu cuenta: dejar el denosumab de golpe puede provocar fracturas vertebrales.
-- **Cuándo consultar:** Si notas un trozo de hueso blanco o amarillento en la encía, una herida que no cierra tras una extracción, dolor o hinchazón en la mandíbula, un diente que se afloja sin motivo, pus o adormecimiento del labio, consulta al dentista en pocos días; si hay fiebre, hinchazón que se extiende o dificultad para tragar, el mismo día.
+- **Cuándo consultar:** Si notas un trozo de hueso blanco o amarillento en la encía, una herida que no cierra tras una extracción, dolor o hinchazón en la mandíbula, un diente que se afloja sin motivo, pus o adormecimiento del labio, consulta al dentista en pocos días; si hay fiebre, hinchazón que se extiende o dificultad para tragar, a urgencias de inmediato.
 
 ## Qué son estos fármacos y por qué afectan a los maxilares
 
@@ -99,7 +99,7 @@ El médico de familia prescribe con frecuencia bifosfonatos orales y denosumab p
 | Va a empezar un antirresortivo por osteoporosis | Dentista, revisión habitual | Normal |
 | Hueso expuesto, fístula, herida que no cierra más de 8 semanas tras una extracción | Dentista o **cirugía oral y maxilofacial** | Preferente |
 | Hueso expuesto con dolor, pus o hinchazón | Cirugía oral y maxilofacial | Preferente o el mismo día |
-| Adormecimiento del labio inferior, fractura mandibular, hinchazón con fiebre o dificultad para tragar | **Urgencias hospitalarias** | El mismo día |
+| Adormecimiento del labio inferior, fractura mandibular, hinchazón con fiebre o dificultad para tragar | **Urgencias hospitalarias** | De inmediato |
 | Úlcera o lesión que no cura en 3 semanas sin antecedente claro | Valorar biopsia (descartar cáncer o metástasis) | Preferente |
 
 ## El papel del higienista y de enfermería
@@ -123,7 +123,7 @@ El **higienista dental** hace las revisiones y [limpiezas profesionales](../../h
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta en pocos días si tienes **hueso visible en la boca**, una herida que no cierra tras una extracción, dolor mandibular sin causa dental clara, un diente que se afloja de repente, pus o mal sabor persistente. **Acude a urgencias** el mismo día si aparece **adormecimiento del labio o la barbilla**, hinchazón de la cara o del cuello con fiebre, **dificultad para tragar o abrir la boca**, o dolor brusco con movilidad de la mandíbula (posible fractura).
+**Señales de alarma**: consulta en pocos días si tienes **hueso visible en la boca**, una herida que no cierra tras una extracción, dolor mandibular sin causa dental clara, un diente que se afloja de repente, pus o mal sabor persistente. **Acude a urgencias** de inmediato si aparece **adormecimiento del labio o la barbilla**, hinchazón de la cara o del cuello con fiebre, **dificultad para tragar o abrir la boca**, o dolor brusco con movilidad de la mandíbula (posible fractura).
 
 ## Mitos y realidades
 
@@ -142,14 +142,14 @@ El **higienista dental** hace las revisiones y [limpiezas profesionales](../../h
 
 ## Fuentes
 
-1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90.
-3. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw: dental clinical guidance](https://www.sdcep.org.uk/). 2017.
-4. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the phase 3 randomised FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23.
-5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22.
-6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65.
-7. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81.
-8. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23.
+1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%3A+2022+update+Ruggiero+2022)
+2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medication-related+osteonecrosis+of+the+jaw%3A+MASCC%2FISOO%2FASCO+clinical+practice+guideline+Yarom+2019)
+3. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/). 2017.
+4. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the phase 3 randomised FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=10+years+of+denosumab+treatment+in+postmenopausal+women+with+osteoporosis%3A+results+from+the+phase+3+randomised+FREEDOM+trial+and+open-label+extension+Bone+2017)
+5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Once-yearly+zoledronic+acid+for+treatment+of+postmenopausal+osteoporosis+%28HORIZON%29+Black+2007)
+6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denosumab+for+prevention+of+fractures+in+postmenopausal+women+with+osteoporosis+%28FREEDOM%29+Cummings+2009)
+7. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fracture+risk+and+management+of+discontinuation+of+denosumab+therapy%3A+a+systematic+review+and+position+statement+by+ECTS+Tsourdi+2021)
+8. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+management+of+osteonecrosis+of+the+jaw%3A+a+systematic+review+and+international+consensus+Khan+2015)
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de alendronato, ácido zoledrónico y denosumab](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

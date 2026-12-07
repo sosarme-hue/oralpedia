@@ -61,7 +61,7 @@ Depending on the risk, [fluoride varnish](../../higiene-bucodental/barniz-de-flu
 - A knock to the mouth with a loose, displaced, broken or lost tooth.
 - If no tooth has come through by the first birthday, or the order is very different from usual.
 
-**Warning signs**: if the face swells, there is a high fever or the child cannot swallow or is listless, go to A&E the same day. If a baby tooth is knocked out it is **not** put back, but the dentist should still check the mouth.
+**Warning signs**: if the face swells, there is a high fever or the child cannot swallow or is listless, go to A&E immediately. If a baby tooth is knocked out it is **not** put back, but the dentist should still check the mouth.
 
 ## Common myths
 
@@ -72,9 +72,9 @@ Depending on the risk, [fluoride varnish](../../higiene-bucodental/barniz-de-flu
 ## Sources
 
 1. Sociedad Española de Odontopediatría (SEOP). Recommendations on the first visit to the paediatric dentist and caries prevention in childhood.
-2. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
-3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-516.
-4. World Health Organization. Global Oral Health Status Report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022.
-5. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th ed. London; 2021 (with later updates).
-6. National Institute for Health and Care Excellence. Dental checks: intervals between oral health reviews (CG19). London: NICE; 2004.
+2. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition. [Document](https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/)
+3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-516. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+4. World Health Organization. Global Oral Health Status Report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+5. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th ed. London; 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+6. National Institute for Health and Care Excellence. Dental checks: intervals between oral health reviews (CG19). London: NICE; 2004. [Document](https://www.nice.org.uk/guidance/cg19)
 7. British Society of Paediatric Dentistry. Dental Check by One campaign.

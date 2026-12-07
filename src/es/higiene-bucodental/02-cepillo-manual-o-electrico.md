@@ -135,16 +135,16 @@ Pide cita si, pese a cepillarte bien, **las encías siguen sangrando** más de d
 
 ## Fuentes
 
-1. Yaacob M, Worthington HV, Deacon SA, et al. Powered versus manual toothbrushing for oral health. *Cochrane Database Syst Rev*. 2014;(6):CD002281.
-2. Deacon SA, Glenny AM, Deery C, et al. Different powered toothbrushes for plaque control and gingival health. *Cochrane Database Syst Rev*. 2010;(12):CD004971.
-3. Elkerbout TA, Slot DE, Rosema NAM, Van der Weijden GA. How effective is a powered toothbrush as compared to a manual toothbrush? A systematic review and meta-analysis of single brushing exercises. *Int J Dent Hyg*. 2020;18:17-26.
-4. Pitchika V, Pink C, Völzke H, et al. Long-term impact of powered toothbrush on oral health: 11-year cohort study. *J Clin Periodontol*. 2019;46:713-22.
-5. Van der Weijden FA, Campbell SL, Dörfer CE, et al. Safety of oscillating-rotating powered brushes compared to manual toothbrushes: a systematic review. *J Periodontol*. 2011;82:5-24.
-6. Heasman PA, Holliday R, Bryant A, Preshaw PM. Evidence for the occurrence of gingival recession and non-carious cervical lesions as a consequence of traumatic toothbrushing. *J Clin Periodontol*. 2015;42 Suppl 16:S237-55.
+1. Yaacob M, Worthington HV, Deacon SA, et al. Powered versus manual toothbrushing for oral health. *Cochrane Database Syst Rev*. 2014;(6):CD002281. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Powered+versus+manual+toothbrushing+for+oral+health+Yaacob+2014)
+2. Deacon SA, Glenny AM, Deery C, et al. Different powered toothbrushes for plaque control and gingival health. *Cochrane Database Syst Rev*. 2010;(12):CD004971. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Different+powered+toothbrushes+for+plaque+control+and+gingival+health+Deacon+2010)
+3. Elkerbout TA, Slot DE, Rosema NAM, Van der Weijden GA. How effective is a powered toothbrush as compared to a manual toothbrush? A systematic review and meta-analysis of single brushing exercises. *Int J Dent Hyg*. 2020;18:17-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+effective+is+a+powered+toothbrush+as+compared+to+a+manual+toothbrush%3F+A+systematic+review+and+meta-analysis+of+single+brushing+exercises+Elkerbout+2020)
+4. Pitchika V, Pink C, Völzke H, et al. Long-term impact of powered toothbrush on oral health: 11-year cohort study. *J Clin Periodontol*. 2019;46:713-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long-term+impact+of+powered+toothbrush+on+oral+health%3A+11-year+cohort+study+Pitchika+2019)
+5. Van der Weijden FA, Campbell SL, Dörfer CE, et al. Safety of oscillating-rotating powered brushes compared to manual toothbrushes: a systematic review. *J Periodontol*. 2011;82:5-24. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Safety+of+oscillating-rotating+powered+brushes+compared+to+manual+toothbrushes%3A+a+systematic+review+Van+2011)
+6. Heasman PA, Holliday R, Bryant A, Preshaw PM. Evidence for the occurrence of gingival recession and non-carious cervical lesions as a consequence of traumatic toothbrushing. *J Clin Periodontol*. 2015;42 Suppl 16:S237-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+for+the+occurrence+of+gingival+recession+and+non-carious+cervical+lesions+as+a+consequence+of+traumatic+toothbrushing+Heasman+2015)
 7. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-8. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6.
-9. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-10. Van der Weijden F, Slot DE. Oral hygiene in the prevention of periodontal diseases: the evidence. *Periodontol 2000*. 2011;55:104-23.
+8. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Primary+prevention+of+periodontitis%3A+managing+gingivitis+Chapple+2015)
+9. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+10. Van der Weijden F, Slot DE. Oral hygiene in the prevention of periodontal diseases: the evidence. *Periodontol 2000*. 2011;55:104-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+hygiene+in+the+prevention+of+periodontal+diseases%3A+the+evidence+Van+2011)
 11. American Dental Association. [Toothbrushes](https://www.ada.org/resources/ada-library/oral-health-topics/toothbrushes). ADA Oral Health Topics.
 
 *Fuentes revisadas en diciembre de 2026.*

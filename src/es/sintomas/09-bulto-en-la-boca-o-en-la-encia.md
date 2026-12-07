@@ -60,7 +60,7 @@ Otras causas menos frecuentes son los lipomas, las lesiones vasculares (hemangio
 - Aparece con un **ganglio duro** en el cuello, ronquera o dolor de oído persistente, o con pérdida de peso.
 - Ocurre en una persona que **fuma, bebe alcohol** con regularidad, mastica betel o ha tenido antes un cáncer de cabeza y cuello o un [trastorno oral potencialmente maligno](../../enfermedades/trastornos-orales-potencialmente-malignos/).
 
-**Acude a urgencias**: el mismo día si la hinchazón se extiende hacia el ojo, el cuello o el **suelo de la boca**, si hay **dificultad para tragar, respirar o abrir la boca**, fiebre alta con mal estado general o un sangrado que no cede con presión. Puede tratarse de una infección que se propaga (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/) e [hinchazón de la cara o del cuello](../hinchazon-de-la-cara-o-del-cuello/)). Si cuesta respirar, llama al **112**.
+**Acude a urgencias** de inmediato si la hinchazón se extiende hacia el ojo, el cuello o el **suelo de la boca**, si hay **dificultad para tragar, respirar o abrir la boca**, fiebre alta con mal estado general o un sangrado que no cede con presión. Puede tratarse de una infección que se propaga (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/) e [hinchazón de la cara o del cuello](../hinchazon-de-la-cara-o-del-cuello/)). Si cuesta respirar, llama al **112**.
 
 ## Qué preguntará y explorará el profesional
 
@@ -86,7 +86,7 @@ Las pruebas de autofluorescencia, la citología o los tintes pueden ayudar a ele
 | Bulto óseo duro de años de evolución (torus), sin cambios | **Dentista** en la revisión | Ordinario |
 | Bulto que persiste más de 3 semanas, duro, que crece, sangra o se ulcera | **Dentista** o **médico de familia**, que derivan a **cirugía oral y maxilofacial** o medicina oral | **Vía rápida** de sospecha de cáncer |
 | Bulto con ganglio duro en el cuello, adormecimiento o diente flojo sin causa | **Cirugía oral y maxilofacial** u otorrinolaringología por vía preferente | Vía rápida |
-| Hinchazón que se extiende, fiebre alta, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias** | El mismo día |
+| Hinchazón que se extiende, fiebre alta, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias** | De inmediato |
 
 En el Reino Unido, la guía **NICE NG12** de sospecha de cáncer recomienda que el médico de familia considere derivar a valoración urgente (en 2 semanas) por un dentista a las personas con un bulto en el labio o en la cavidad oral, y la OMS y las sociedades de medicina oral recomiendan la misma regla de las 3 semanas.
 
@@ -118,15 +118,15 @@ En el Reino Unido, la guía **NICE NG12** de sospecha de cáncer recomienda que 
 
 ## Fuentes
 
-1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
+1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 2. Sociedad Española de Oncología Médica (SEOM), REDECAN. [Las cifras del cáncer en España 2024](https://seom.org/images/Informe_Cifras_Cancer_2024.pdf). Madrid: SEOM; 2024.
 3. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, actualizada.
-4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 5. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 6. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds). *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
-8. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276.
-9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21.
+8. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+tests+for+oral+cancer+and+potentially+malignant+disorders+in+patients+presenting+with+clinically+evident+lesions+Walsh+2021)
+9. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling%3A+a+report+from+the+American+Dental+Association+Lockhart+2019)
 10. National Institute of Dental and Craniofacial Research (NIDCR). [Oral cancer](https://www.nidcr.nih.gov/health-info/oral-cancer).
 
 *Fuentes revisadas en diciembre de 2026.*

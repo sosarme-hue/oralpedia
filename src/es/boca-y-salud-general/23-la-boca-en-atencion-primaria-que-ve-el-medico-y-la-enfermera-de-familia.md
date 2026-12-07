@@ -13,7 +13,7 @@ rel: pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion, boca-y-salud/odont
 - **Qué relación hay:** Muchas personas consultan antes al centro de salud que al dentista, y algunas no van nunca al dentista. El médico y la enfermera de familia ven la boca de pacientes de todas las edades y pueden detectar caries y enfermedad de las encías, infecciones, efectos de fármacos, signos orales de enfermedades generales y lesiones sospechosas de cáncer.
 - **Qué riesgos tiene:** No mirar la boca supone perder diagnósticos (un [cáncer oral](../../enfermedades/cancer-oral/) en fase inicial, una diabetes, una anemia), recetar antibióticos que no curan el dolor dental y dejar sin prevención a niños con alto riesgo de caries.
 - **Qué hacer antes del tratamiento dental:** Desde primaria se puede ayudar a preparar al paciente: lista de fármacos, control de diabetes o tensión, información sobre anticoagulantes y antirresortivos, y un informe para el dentista cuando haga falta.
-- **Cuándo consultar:** Pide que te miren la boca si tienes una llaga, mancha o bulto que no cura en **3 semanas**, dolor dental, encías que sangran o boca seca. A urgencias **el mismo día** si hay hinchazón que se extiende al ojo, al cuello o al suelo de la boca, fiebre o dificultad para tragar, respirar o abrir la boca.
+- **Cuándo consultar:** Pide que te miren la boca si tienes una llaga, mancha o bulto que no cura en **3 semanas**, dolor dental, encías que sangran o boca seca. A urgencias **de inmediato** si hay hinchazón que se extiende al ojo, al cuello o al suelo de la boca, fiebre o dificultad para tragar, respirar o abrir la boca.
 
 ## Por qué importa
 
@@ -94,7 +94,7 @@ La guía de la ADA (Lockhart y colaboradores, 2019) recomienda **no dar antibió
 | Dolor dental, diente roto, prótesis que hace daño | Dentista | Preferente (días) |
 | Úlcera, mancha blanca o roja o bulto que no cura en **3 semanas**; ganglio cervical duro y persistente | Dentista o cirugía oral y maxilofacial para valorar biopsia | Preferente, vía de sospecha de cáncer |
 | Hueso expuesto, parestesia del labio o la barbilla sin causa | Cirugía oral y maxilofacial | Preferente |
-| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca; trismo; dificultad para tragar o respirar; fiebre alta | Urgencias hospitalarias | Mismo día |
+| Hinchazón que se extiende al ojo, al cuello o al suelo de la boca; trismo; dificultad para tragar o respirar; fiebre alta | Urgencias hospitalarias | De inmediato |
 | Diente permanente avulsionado; traumatismo facial con mordida que no encaja | Dentista urgente o urgencias | Inmediato |
 
 En el Reino Unido, la guía NICE NG12 sobre sospecha de cáncer establece criterios similares: úlcera oral inexplicada de más de 3 semanas o bulto cervical persistente para derivación urgente, y bulto en labio o boca o mancha roja o roja y blanca para valoración dental urgente.
@@ -113,7 +113,7 @@ La **enfermera de familia** educa en higiene oral, revisa la boca en las visitas
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si hay hinchazón de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca; dificultad para tragar, respirar o abrir la boca; fiebre alta con mal estado general; hemorragia que no cede con presión; un diente permanente arrancado; o un traumatismo facial con mordida que no encaja o pérdida de conocimiento. Si cuesta respirar, llama al **112**.
+**Acude a urgencias** de inmediato si hay hinchazón de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca; dificultad para tragar, respirar o abrir la boca; fiebre alta con mal estado general; hemorragia que no cede con presión; un diente permanente arrancado; o un traumatismo facial con mordida que no encaja o pérdida de conocimiento. Si cuesta respirar, llama al **112**.
 
 ## Mitos y realidades
 
@@ -124,15 +124,15 @@ La **enfermera de familia** educa en higiene oral, revisa la boca en las visitas
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024.
-3. Asamblea Mundial de la Salud. Resolución WHA74.5: Salud bucodental. 2021.
-4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8.
+2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
+3. Asamblea Mundial de la Salud. Resolución WHA74.5: Salud bucodental. 2021. [Documento](https://apps.who.int/gb/ebwha/pdf_files/WHA74/A74_R5-en.pdf)
+4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years+US+2021)
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones.
 7. PrevInfad (AEPap). Prevención de la caries en la infancia y la adolescencia. Recomendación vigente.
 8. Ministerio de Sanidad. Plan de ampliación de la cartera común de servicios de salud bucodental. 2022.
-9. Glick M, Williams DM, Kleinman DV, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7.
-10. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+9. Glick M, Williams DM, Kleinman DV, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+definition+for+oral+health+developed+by+the+FDI+World+Dental+Federation+opens+the+door+to+a+universal+definition+of+oral+health+Glick+2016)
+10. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 11. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

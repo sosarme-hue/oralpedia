@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis-apical, enfermedades/quistes-odontogenicos, trat
 - **Cuánto afecta:** Es el **quiste más frecuente de los maxilares**: supone en torno a la mitad de los quistes odontogénicos en las series de anatomía patológica (52 % en una serie británica de 30 años, 2006; 58,6 % en una serie chilena de 4.777 casos clasificada con los criterios de la OMS de 2022). Alrededor del 15 % de las lesiones periapicales son quistes (Nair, 1996).
 - **Síntomas o cómo se detecta:** Casi siempre **no duele** y se descubre en una radiografía como una zona oscura redondeada en la punta de la raíz. Si crece mucho puede abombar el hueso, mover dientes o infectarse y formar un absceso.
 - **Tratamiento y seguimiento:** Primero, tratar el diente con **endodoncia** y vigilar la curación; si la lesión persiste, **cirugía apical** con extirpación completa y **estudio histológico**. Si el diente se extrae, hay que eliminar también el quiste. Controles radiográficos durante varios años.
-- **Cuándo consultar o ir a urgencias:** Al dentista ante un hallazgo radiográfico, un bulto duro en la encía o un diente oscurecido. A urgencias el mismo día si aparece hinchazón que se extiende a la cara o al cuello, fiebre o dificultad para tragar o abrir la boca.
+- **Cuándo consultar o ir a urgencias:** Al dentista ante un hallazgo radiográfico, un bulto duro en la encía o un diente oscurecido. A urgencias de inmediato si aparece hinchazón que se extiende a la cara o al cuello, fiebre o dificultad para tragar o abrir la boca.
 
 ## Qué es
 
@@ -142,7 +142,7 @@ El médico de familia suele encontrarse con el quiste como **hallazgo** (por eje
 | Hallazgo radiográfico sin síntomas | **Dentista**, cita normal (para valorar la vitalidad y planificar) |
 | Abombamiento, dientes que se mueven, lesión grande | **Dentista preferente** o **cirugía oral y maxilofacial** |
 | Hormigueo del labio o la barbilla, crecimiento rápido, lesión en diente vital, bordes mal definidos | **Cirugía oral y maxilofacial preferente** (descartar lesión agresiva) |
-| Hinchazón que se extiende, fiebre, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende, fiebre, dificultad para tragar, respirar o abrir la boca | **Urgencias hospitalarias** de inmediato |
 
 El **higienista dental** contribuye a prevenir la caries, causa última del quiste, y a detectar dientes con cambios de color en las revisiones; la **enfermería** puede advertir cambios en la boca de personas dependientes.
 
@@ -169,7 +169,7 @@ El pronóstico es **muy bueno**: el quiste radicular es benigno, y tanto la endo
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si aparece **hinchazón que se extiende** a la cara, el ojo o el cuello, **fiebre** con malestar o **dificultad para tragar, respirar o abrir la boca**: el quiste puede haberse infectado. Llama al **112** si te cuesta respirar. Consulta pronto si notas **hormigueo o adormecimiento** del labio o la barbilla, un bulto que crece o dientes que se mueven.
+**Acude a urgencias** de inmediato si aparece **hinchazón que se extiende** a la cara, el ojo o el cuello, **fiebre** con malestar o **dificultad para tragar, respirar o abrir la boca**: el quiste puede haberse infectado. Llama al **112** si te cuesta respirar. Consulta pronto si notas **hormigueo o adormecimiento** del labio o la barbilla, un bulto que crece o dientes que se mueven.
 
 ## Mitos y realidades
 
@@ -190,13 +190,13 @@ El pronóstico es **muy bueno**: el quiste radicular es benigno, y tanto la endo
 
 ## Fuentes
 
-1. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84.
-2. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102.
-3. Nair PNR. New perspectives on radicular cysts: do they heal? *Int Endod J*. 1998;31:155-60.
-4. Lin LM, Huang GTJ, Rosenberg PA. Proliferation of epithelial cell rests, formation of apical cysts, and regression of apical cysts after periapical wound healing. *J Endod*. 2007;33:908-16.
-5. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7.
-6. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-7. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8.
+1. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+World+Health+Organization+classification+of+odontogenic+lesions%3A+a+summary+of+the+changes+of+the+2022+%285th%29+edition+Soluk-Tekkesin+2022)
+2. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Types+and+incidence+of+human+periapical+lesions+obtained+with+extracted+teeth+Nair+1996)
+3. Nair PNR. New perspectives on radicular cysts: do they heal? *Int Endod J*. 1998;31:155-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=New+perspectives+on+radicular+cysts%3A+do+they+heal+Nair+1998)
+4. Lin LM, Huang GTJ, Rosenberg PA. Proliferation of epithelial cell rests, formation of apical cysts, and regression of apical cysts after periapical wound healing. *J Endod*. 2007;33:908-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Proliferation+of+epithelial+cell+rests%2C+formation+of+apical+cysts%2C+and+regression+of+apical+cysts+after+periapical+wound+healing+Lin+2007)
+5. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Range+and+demographics+of+odontogenic+cysts+diagnosed+in+a+UK+population+over+a+30-year+period+Jones+2006)
+6. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+7. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+Endodontics+Patel+2019)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2024.
 9. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
 10. Epidemiological features of 4777 cysts and odontogenic tumors based on the 2022 WHO classification. Serie chilena de anatomía patológica; 2025.

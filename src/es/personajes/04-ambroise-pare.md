@@ -75,6 +75,6 @@ Paré dio prestigio a los cirujanos-barberos, de cuyo tronco saldrían los [ciru
 
 1. Paré A. *Les Œuvres de M. Ambroise Paré*. París: Gabriel Buon; 1575.
 2. Packard FR. *Life and Times of Ambroise Paré, 1510-1590*. Nueva York: Paul B. Hoeber; 1921.
-3. Drucker CB. Ambroise Paré and the birth of the gentle art of surgery. *Yale J Biol Med*. 2008;81(4):199-202.
+3. Drucker CB. Ambroise Paré and the birth of the gentle art of surgery. *Yale J Biol Med*. 2008;81(4):199-202. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ambroise+Par%C3%A9+and+the+birth+of+the+gentle+art+of+surgery+Drucker+2008)
 4. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
-5. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-342.
+5. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-342. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)

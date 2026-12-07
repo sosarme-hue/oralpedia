@@ -13,7 +13,7 @@ rel: higiene-bucodental/la-higienista-dental-profesion-y-competencias, boca-y-sa
 - **Qué es:** Un mapa de las profesiones que cuidan la boca. El **dentista** diagnostica y trata dientes, encías y mucosa; el **higienista dental** se dedica a la prevención y al mantenimiento; el **protésico dental** fabrica las prótesis; el **cirujano oral y maxilofacial** es un médico especialista en la cirugía de boca, maxilares y cara; y el **médico, el pediatra y la enfermera de familia** detectan problemas, cuidan los factores de riesgo y derivan.
 - **Por qué importa:** Saber a quién acudir ahorra tiempo, evita tratamientos inútiles (como el antibiótico sin tratar la causa) y permite detectar a tiempo infecciones graves o un cáncer oral. Muchas enfermedades generales (diabetes, anticoagulación, antirresortivos, cáncer) exigen coordinación entre la consulta dental y la médica.
 - **Qué recomiendan las guías:** La OMS pide integrar la salud oral en la atención primaria y aprovechar a todo el equipo, incluidos higienistas y enfermería (plan de acción 2023-2030). En España las competencias las fijan la Ley 10/1986 y el Real Decreto 1594/1994; en Reino Unido, el General Dental Council.
-- **Cuándo consultar:** Al dentista para revisiones, dolor, caries o encías que sangran; al médico de familia si hay fiebre o mal estado general o si tomas fármacos que afectan a la boca; a urgencias el mismo día si la hinchazón se extiende o cuesta tragar o respirar.
+- **Cuándo consultar:** Al dentista para revisiones, dolor, caries o encías que sangran; al médico de familia si hay fiebre o mal estado general o si tomas fármacos que afectan a la boca; a urgencias de inmediato si la hinchazón se extiende o cuesta tragar o respirar.
 
 ## Por qué hace falta un mapa
 
@@ -73,7 +73,7 @@ En muchos centros de salud españoles hay **odontólogos e higienistas públicos
 | Golpe con diente arrancado | Dentista de urgencia en menos de una hora | Urgencias si hay traumatismo facial o pérdida de conocimiento |
 | Antes de radioterapia, antirresortivos o trasplante | Dentista, a petición del médico | Equipo hospitalario |
 
-**Acude a urgencias** el mismo día si la hinchazón llega al ojo, al cuello o al suelo de la boca, si hay dificultad para tragar, respirar o abrir la boca, fiebre alta con mal estado general, una hemorragia que no cede con presión, un diente permanente arrancado o un golpe en la cara con mordida que no encaja o pérdida de conocimiento. Si cuesta respirar, llama al **112**.
+**Acude a urgencias** de inmediato si la hinchazón llega al ojo, al cuello o al suelo de la boca, si hay dificultad para tragar, respirar o abrir la boca, fiebre alta con mal estado general, una hemorragia que no cede con presión, un diente permanente arrancado o un golpe en la cara con mordida que no encaja o pérdida de conocimiento. Si cuesta respirar, llama al **112**.
 
 ## Cómo deberían colaborar
 
@@ -99,15 +99,15 @@ En muchos centros de salud españoles hay **odontólogos e higienistas públicos
 
 ## Fuentes
 
-1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*.
-2. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *BOE*.
-3. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *BOE*.
+1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*. [Documento](https://www.boe.es/eli/es/l/1986/03/17/10)
+2. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *BOE*. [Documento](https://www.boe.es/eli/es/rd/1994/07/15/1594)
+3. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *BOE*. [Documento](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340)
 4. Instituto Nacional de Estadística. Estadística de Profesionales Sanitarios Colegiados 2024. Madrid: INE; 2025.
-5. General Dental Council. Scope of practice guidance. Londres: GDC; 2025.
-6. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024.
-7. Glick M, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7.
-8. Sanz M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49.
-9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8.
+5. General Dental Council. Scope of practice guidance. Londres: GDC; 2025. [Documento](https://www.gdc-uk.org/docs/default-source/information-standards-and-guidance/scope-of-practice/scope-of-practice-guidance-2025-(1).pdf?sfvrsn=18b7c40e_10)
+6. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
+7. Glick M, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+definition+for+oral+health+developed+by+the+FDI+World+Dental+Federation+opens+the+door+to+a+universal+definition+of+oral+health+Glick+2016)
+8. Sanz M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Scientific+evidence+on+the+links+between+periodontal+diseases+and+diabetes%3A+consensus+report+and+guidelines+of+the+joint+workshop+on+periodontal+diseases+and+diabetes+by+the+IDF+and+the+EFP+Sanz+2018)
+9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years+US+2021)
 11. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). Londres: NICE; 2016.
 12. Ministerio de Sanidad. Plan de ampliación de la cartera común de servicios de salud bucodental. 2022.

@@ -166,13 +166,13 @@ Ver también [qué hago si se me cae un diente de un golpe](../../preguntas-frec
 
 ## Fuentes
 
-1. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-42.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
-4. Andreasen JO, Borum MK, Jacobsen HL, Andreasen FM. Replantation of 400 avulsed permanent incisors. 4. Factors related to periodontal ligament healing. *Endod Dent Traumatol*. 1995;11(2):76-89.
+1. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36(4):331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+4. Andreasen JO, Borum MK, Jacobsen HL, Andreasen FM. Replantation of 400 avulsed permanent incisors. 4. Factors related to periodontal ligament healing. *Endod Dent Traumatol*. 1995;11(2):76-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Replantation+of+400+avulsed+permanent+incisors.+4.+Factors+related+to+periodontal+ligament+healing+Andreasen+1995)
 5. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5.ª ed. Oxford: Wiley-Blackwell; 2019.
-6. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11.
-7. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21(5):503-15.
+6. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+traumatic+dental+injuries%3A+a+12+year+review+of+the+literature+Glendor+2008)
+7. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21(5):503-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+relationship+between+overjet+size+and+traumatic+dental+injuries+Nguyen+1999)
 8. American Academy of Pediatric Dentistry. Management of acute dental trauma. *The Reference Manual of Pediatric Dentistry*. Edición vigente.
 9. [International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). Guías 2020 y aplicación ToothSOS.
 

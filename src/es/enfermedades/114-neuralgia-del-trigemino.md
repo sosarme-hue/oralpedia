@@ -178,14 +178,14 @@ La neuralgia del trigémino suele ser **crónica y recurrente**, con remisiones 
 
 ## Fuentes
 
-1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211.
-2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221.
-3. Cruccu G, Finnerup NB, Jensen TS, et al. Trigeminal neuralgia: new classification and diagnostic grading for practice and research. *Neurology*. 2016;87(2):220-8.
-4. Bendtsen L, Zakrzewska JM, Abbott J, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26(6):831-49.
-5. Cruccu G, Di Stefano G, Truini A. Trigeminal neuralgia. *N Engl J Med*. 2020;383(8):754-62.
-6. De Toledo IP, Conti Réus J, Fernandes M, et al. Prevalence of trigeminal neuralgia: a systematic review. *J Am Dent Assoc*. 2016;147(7):570-6.
-7. Koopman JS, Dieleman JP, Huygen FJ, et al. Incidence of facial pain in the general population. *Pain*. 2009;147(1-3):122-7.
-8. Barker FG 2nd, Jannetta PJ, Bissonette DJ, Larkins MV, Jho HD. The long-term outcome of microvascular decompression for trigeminal neuralgia. *N Engl J Med*. 1996;334(17):1077-83.
+1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
+2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221. [doi](https://doi.org/10.1177/0333102419893823)
+3. Cruccu G, Finnerup NB, Jensen TS, et al. Trigeminal neuralgia: new classification and diagnostic grading for practice and research. *Neurology*. 2016;87(2):220-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trigeminal+neuralgia%3A+new+classification+and+diagnostic+grading+for+practice+and+research+Cruccu+2016)
+4. Bendtsen L, Zakrzewska JM, Abbott J, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26(6):831-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Academy+of+Neurology+guideline+on+trigeminal+neuralgia+Bendtsen+2019)
+5. Cruccu G, Di Stefano G, Truini A. Trigeminal neuralgia. *N Engl J Med*. 2020;383(8):754-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trigeminal+neuralgia+Cruccu+2020)
+6. De Toledo IP, Conti Réus J, Fernandes M, et al. Prevalence of trigeminal neuralgia: a systematic review. *J Am Dent Assoc*. 2016;147(7):570-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+trigeminal+neuralgia%3A+a+systematic+review+De+2016)
+7. Koopman JS, Dieleman JP, Huygen FJ, et al. Incidence of facial pain in the general population. *Pain*. 2009;147(1-3):122-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+of+facial+pain+in+the+general+population+Koopman+2009)
+8. Barker FG 2nd, Jannetta PJ, Bissonette DJ, Larkins MV, Jho HD. The long-term outcome of microvascular decompression for trigeminal neuralgia. *N Engl J Med*. 1996;334(17):1077-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+outcome+of+microvascular+decompression+for+trigeminal+neuralgia+Barker+1996)
 9. NICE. [Neuropathic pain in adults: pharmacological management in non-specialist settings (CG173)](https://www.nice.org.uk/guidance/cg173).
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de carbamazepina y oxcarbazepina](https://cima.aemps.es/).
 

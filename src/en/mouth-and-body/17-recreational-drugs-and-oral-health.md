@@ -81,10 +81,10 @@ In general practice, the GP and practice nurse ask about drug use **without judg
 | Toothache without swelling | Dentist, urgent appointment; see [toothache](../../sintomas/dolor-de-muelas/) |
 | Palatal perforation, ulcer, patch or lump not healed in 3 weeks | Urgent referral to oral and maxillofacial surgery (or ENT) for biopsy |
 | Problem use or wish to stop | GP and drug and alcohol services |
-| Facial swelling with fever, trismus, difficulty swallowing or breathing | **Hospital A&E the same day** |
+| Facial swelling with fever, trismus, difficulty swallowing or breathing | **Hospital A&E immediately** |
 | Chest pain, palpitations, seizures, agitation or drowsiness after use | **112 in Europe, 999 in the UK, or your local emergency number** |
 
-**Warning signs**: go to A&E the same day if swelling spreads to the eye, the neck or the floor of the mouth, if you have a **high fever** and feel very unwell, **difficulty swallowing, breathing or opening your mouth**, or bleeding that does not stop with pressure (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)). Call **112 (999 in the UK)** for chest pain, loss of consciousness or seizures after using.
+**Warning signs**: go to A&E immediately if swelling spreads to the eye, the neck or the floor of the mouth, if you have a **high fever** and feel very unwell, **difficulty swallowing, breathing or opening your mouth**, or bleeding that does not stop with pressure (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)). Call **112 (999 in the UK)** for chest pain, loss of consciousness or seizures after using.
 
 ## Prevention and home care
 
@@ -119,16 +119,16 @@ In general practice, the GP and practice nurse ask about drug use **without judg
 
 ## Sources
 
-1. United Nations Office on Drugs and Crime. *World Drug Report 2024*. Vienna: UNODC; 2024.
-2. Delegación del Gobierno para el Plan Nacional sobre Drogas. *Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2024*. Ministerio de Sanidad; 2024.
-3. Baghaie H, Kisely S, Forbes M, Sawyer E, Siskind DJ. A systematic review and meta-analysis of the association between poor oral health and substance abuse. *Addiction*. 2017;112:765-79.
-4. Shetty V, Harrell L, Clague J, et al. Dental disease patterns in methamphetamine users: findings in a large urban sample. *J Am Dent Assoc*. 2015;146:875-85.
-5. Shariff JA, Ahluwalia KP, Papapanou PN. Relationship between frequent recreational cannabis (marijuana and hashish) use and periodontitis in adults in the United States: NHANES 2011-2012. *J Periodontol*. 2017;88:273-80.
-6. U.S. Food and Drug Administration. FDA warns about dental problems with buprenorphine medicines dissolved in the mouth to treat opioid use disorder and pain. Drug Safety Communication; January 2022.
-7. Trimarchi M, Bertazzoni G, Bussi M. Cocaine induced midline destructive lesions. *Rhinology*. 2014;52:104-11.
+1. United Nations Office on Drugs and Crime. *World Drug Report 2024*. Vienna: UNODC; 2024. [Document](https://www.unodc.org/unodc/en/data-and-analysis/world-drug-report-2024.html)
+2. Delegación del Gobierno para el Plan Nacional sobre Drogas. *Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2024*. Ministerio de Sanidad; 2024. [Document](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_EDADES.pdf)
+3. Baghaie H, Kisely S, Forbes M, Sawyer E, Siskind DJ. A systematic review and meta-analysis of the association between poor oral health and substance abuse. *Addiction*. 2017;112:765-79. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+the+association+between+poor+oral+health+and+substance+abuse+Baghaie+2017)
+4. Shetty V, Harrell L, Clague J, et al. Dental disease patterns in methamphetamine users: findings in a large urban sample. *J Am Dent Assoc*. 2015;146:875-85. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+disease+patterns+in+methamphetamine+users%3A+findings+in+a+large+urban+sample+Shetty+2015)
+5. Shariff JA, Ahluwalia KP, Papapanou PN. Relationship between frequent recreational cannabis (marijuana and hashish) use and periodontitis in adults in the United States: NHANES 2011-2012. *J Periodontol*. 2017;88:273-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Relationship+between+frequent+recreational+cannabis+%28marijuana+and+hashish%29+use+and+periodontitis+in+adults+in+the+United+States%3A+NHANES+2011-2012+Shariff+2017)
+6. U.S. Food and Drug Administration. FDA warns about dental problems with buprenorphine medicines dissolved in the mouth to treat opioid use disorder and pain. Drug Safety Communication; January 2022. [Document](https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-about-dental-problems-buprenorphine-medicines-dissolved-mouth-treat-opioid-use-disorder)
+7. Trimarchi M, Bertazzoni G, Bussi M. Cocaine induced midline destructive lesions. *Rhinology*. 2014;52:104-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cocaine+induced+midline+destructive+lesions+Trimarchi+2014)
 8. Scully C. *Medical Problems in Dentistry*. 7th ed. Elsevier; 2014 (chapter on drugs of abuse).
-9. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-10. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates).
+9. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+10. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
 11. Office for National Statistics. *Drug misuse in England and Wales* (Crime Survey for England and Wales), latest annual release.
 
 *Sources reviewed in December 2026.*

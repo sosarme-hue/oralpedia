@@ -191,13 +191,13 @@ Un **episodio aislado** reducido pronto suele tener **buen pronóstico**. El rie
 
 ## Fuentes
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. Prechel U, Ottl P, Ahlers OM, Neff A. The treatment of temporomandibular joint dislocation: a systematic review. *Dtsch Arztebl Int*. 2018;115:59-64.
-3. Lowery LE, Beeson MS, Lum KK. The wrist pivot method, a novel technique for temporomandibular joint reduction. *J Emerg Med*. 2004;27:167-70.
-4. Schiffman EL, Look JO, Hodges JS, et al. Randomized effectiveness study of four therapeutic strategies for TMJ closed lock. *J Dent Res*. 2007;86:58-63.
-5. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. Prechel U, Ottl P, Ahlers OM, Neff A. The treatment of temporomandibular joint dislocation: a systematic review. *Dtsch Arztebl Int*. 2018;115:59-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+treatment+of+temporomandibular+joint+dislocation%3A+a+systematic+review+Prechel+2018)
+3. Lowery LE, Beeson MS, Lum KK. The wrist pivot method, a novel technique for temporomandibular joint reduction. *J Emerg Med*. 2004;27:167-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+wrist+pivot+method%2C+a+novel+technique+for+temporomandibular+joint+reduction+Lowery+2004)
+4. Schiffman EL, Look JO, Hodges JS, et al. Randomized effectiveness study of four therapeutic strategies for TMJ closed lock. *J Dent Res*. 2007;86:58-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+effectiveness+study+of+four+therapeutic+strategies+for+TMJ+closed+lock+Schiffman+2007)
+5. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+Durham+2015)
 6. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8.ª ed. St. Louis: Elsevier; 2019.
-7. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
+7. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
 8. Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Web oficial](https://secom.org/).
 9. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
 

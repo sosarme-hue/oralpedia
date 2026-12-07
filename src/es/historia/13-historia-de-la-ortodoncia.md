@@ -115,14 +115,14 @@ La ortodoncia actual combina el **aparato fijo heredero del edgewise**, los apar
 
 ## Fuentes
 
-1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357.
-2. Wahl N. Orthodontics in 3 millennia. Serie de artículos históricos. *American Journal of Orthodontics and Dentofacial Orthopedics*. 2005-2006;127-130.
+1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+of+malocclusion+Angle+1899)
+2. Wahl N. Orthodontics in 3 millennia. Serie de artículos históricos. *American Journal of Orthodontics and Dentofacial Orthopedics*. 2005-2006;127-130. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontics+in+3+millennia.+Serie+de+art%C3%ADculos+hist%C3%B3ricos+Wahl+2005)
 3. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Filadelfia: Elsevier; 2019 (capítulo de historia y conceptos).
-4. Broadbent BH. A new X-ray technique and its application to orthodontia. *Angle Orthodontist*. 1931;1:45-66.
-5. Newman GV. Epoxy adhesives for orthodontic attachments: progress report. *American Journal of Orthodontics*. 1965;51:901-912.
-6. Andrews LF. The six keys to normal occlusion. *American Journal of Orthodontics*. 1972;62:296-309.
-7. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *American Journal of Orthodontics and Dentofacial Orthopedics*. 1988;93:423-428.
-8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *European Journal of Orthodontics*. 1989;11:309-320.
-9. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database of Systematic Reviews*. 2018;(3):CD003452.
-10. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database of Systematic Reviews*. 2016;(1):CD002283.
+4. Broadbent BH. A new X-ray technique and its application to orthodontia. *Angle Orthodontist*. 1931;1:45-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+X-ray+technique+and+its+application+to+orthodontia+Broadbent+1931)
+5. Newman GV. Epoxy adhesives for orthodontic attachments: progress report. *American Journal of Orthodontics*. 1965;51:901-912. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epoxy+adhesives+for+orthodontic+attachments%3A+progress+report+Newman+1965)
+6. Andrews LF. The six keys to normal occlusion. *American Journal of Orthodontics*. 1972;62:296-309. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+six+keys+to+normal+occlusion+Andrews+1972)
+7. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *American Journal of Orthodontics and Dentofacial Orthopedics*. 1988;93:423-428. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+evaluation+of+changes+in+mandibular+anterior+alignment+from+10+to+20+years+postretention+Little+1988)
+8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *European Journal of Orthodontics*. 1989;11:309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
+9. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database of Systematic Reviews*. 2018;(3):CD003452. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+upper+front+teeth+%28Class+II+malocclusion%29+in+children+and+adolescents+Batista+2018)
+10. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database of Systematic Reviews*. 2016;(1):CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Littlewood+2016)
 11. Sociedad Española de Ortodoncia y Ortopedia Dentofacial (SEDO). Información para pacientes. https://www.sedo.es

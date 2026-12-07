@@ -60,9 +60,9 @@ Angle died on **11 August 1930** in **Pasadena (California)**, aged 75. Every or
 
 ## Sources
 
-1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357.
+1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+of+malocclusion+Angle+1899)
 2. Angle EH. *Treatment of Malocclusion of the Teeth*. 7th ed. Philadelphia: S. S. White Dental Manufacturing; 1907.
-3. Wahl N. Orthodontics in 3 millennia. Chapter 2: Entering the modern era. *Am J Orthod Dentofacial Orthop*. 2005;127(4):510-515.
+3. Wahl N. Orthodontics in 3 millennia. Chapter 2: Entering the modern era. *Am J Orthod Dentofacial Orthop*. 2005;127(4):510-515. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontics+in+3+millennia.+Chapter+2%3A+Entering+the+modern+era+Wahl+2005)
 4. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
 5. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.
 6. American Association of Orthodontists. [AAO](https://www.aaoinfo.org/).

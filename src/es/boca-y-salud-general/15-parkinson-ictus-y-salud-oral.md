@@ -116,7 +116,7 @@ El babeo afecta a la piel, a la vida social y aumenta el riesgo de aspiración. 
 - No dar de comer o beber a una persona que acaba de tener un ictus hasta que se haya valorado la deglución.
 - No usar torundas de limón y glicerina ni colutorios con alcohol.
 
-**Acude a urgencias**: llama al **112** si aparecen de repente **boca torcida, debilidad o adormecimiento de un lado, dificultad para hablar o entender, pérdida de visión o un dolor de cabeza brusco y muy intenso**: pueden ser un ictus y cada minuto cuenta. Ve a urgencias **el mismo día** si hay **hinchazón de la cara que se extiende**, **fiebre alta**, **dificultad para tragar o respirar** o una hemorragia que no cede con presión.
+**Acude a urgencias**: llama al **112** si aparecen de repente **boca torcida, debilidad o adormecimiento de un lado, dificultad para hablar o entender, pérdida de visión o un dolor de cabeza brusco y muy intenso**: pueden ser un ictus y cada minuto cuenta. Ve a urgencias **de inmediato** si hay **hinchazón de la cara que se extiende**, **fiebre alta**, **dificultad para tragar o respirar** o una hemorragia que no cede con presión.
 
 ## Mitos y realidades
 
@@ -136,16 +136,16 @@ El babeo afecta a la piel, a la vida social y aumenta el riesgo de aspiración. 
 
 ## Fuentes
 
-1. Organización Mundial de la Salud. *Parkinson disease: a public health approach. Technical brief*. Ginebra: OMS; 2022.
-2. GBD 2021 Stroke Risk Factor Collaborators. Global, regional, and national burden of stroke and its risk factors, 1990-2021. *Lancet Neurol*. 2024;23:973-1003.
-3. Kalf JG, de Swart BJM, Borm GF, et al. Prevalence and definition of drooling in Parkinson's disease: a systematic review. *J Neurol*. 2009;256:1391-6.
-4. Kalf JG, de Swart BJM, Bloem BR, Munneke M. Prevalence of oropharyngeal dysphagia in Parkinson's disease: a meta-analysis. *Parkinsonism Relat Disord*. 2012;18:311-5.
-5. Martino R, Foley N, Bhogal S, et al. Dysphagia after stroke: incidence, diagnosis, and pulmonary complications. *Stroke*. 2005;36:2756-63.
-6. Westendorp WF, Nederkoorn PJ, Vermeij JD, et al. Post-stroke infection: a systematic review and meta-analysis. *BMC Neurol*. 2011;11:110.
-7. Campbell P, Bain B, Furlanetto DL, Brady MC. Interventions for improving oral health in people after stroke. *Cochrane Database Syst Rev*. 2020;(12):CD003864.
+1. Organización Mundial de la Salud. *Parkinson disease: a public health approach. Technical brief*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240050983)
+2. GBD 2021 Stroke Risk Factor Collaborators. Global, regional, and national burden of stroke and its risk factors, 1990-2021. *Lancet Neurol*. 2024;23:973-1003. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global%2C+regional%2C+and+national+burden+of+stroke+and+its+risk+factors%2C+1990-2021+GBD+2024)
+3. Kalf JG, de Swart BJM, Borm GF, et al. Prevalence and definition of drooling in Parkinson's disease: a systematic review. *J Neurol*. 2009;256:1391-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+definition+of+drooling+in+Parkinson%27s+disease%3A+a+systematic+review+Kalf+2009)
+4. Kalf JG, de Swart BJM, Bloem BR, Munneke M. Prevalence of oropharyngeal dysphagia in Parkinson's disease: a meta-analysis. *Parkinsonism Relat Disord*. 2012;18:311-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oropharyngeal+dysphagia+in+Parkinson%27s+disease%3A+a+meta-analysis+Kalf+2012)
+5. Martino R, Foley N, Bhogal S, et al. Dysphagia after stroke: incidence, diagnosis, and pulmonary complications. *Stroke*. 2005;36:2756-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dysphagia+after+stroke%3A+incidence%2C+diagnosis%2C+and+pulmonary+complications+Martino+2005)
+6. Westendorp WF, Nederkoorn PJ, Vermeij JD, et al. Post-stroke infection: a systematic review and meta-analysis. *BMC Neurol*. 2011;11:110. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Post-stroke+infection%3A+a+systematic+review+and+meta-analysis+Westendorp+2011)
+7. Campbell P, Bain B, Furlanetto DL, Brady MC. Interventions for improving oral health in people after stroke. *Cochrane Database Syst Rev*. 2020;(12):CD003864. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+improving+oral+health+in+people+after+stroke+Campbell+2020)
 8. Intercollegiate Stroke Working Party. [National Clinical Guideline for Stroke for the UK and Ireland](https://www.strokeguideline.org/). Londres; 2023.
-9. Sanz M, Marco Del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88.
+9. Sanz M, Marco Del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+cardiovascular+diseases%3A+consensus+report+Sanz+2020)
 10. National Institute for Health and Care Excellence. [Parkinson's disease in adults (NG71)](https://www.nice.org.uk/guidance/ng71). 2017.
-11. Organización Mundial de la Salud. *Global oral health status report*. Ginebra: OMS; 2022.
+11. Organización Mundial de la Salud. *Global oral health status report*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 
 *Fuentes revisadas en diciembre de 2026.*

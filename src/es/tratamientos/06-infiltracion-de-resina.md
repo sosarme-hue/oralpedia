@@ -112,16 +112,16 @@ La infiltración de resina no figura de forma específica en la **cartera común
 
 ## Fuentes
 
-1. Paris S, Meyer-Lueckel H, Kielbassa AM. Resin infiltration of natural caries lesions. *J Dent Res*. 2007;86:662-6.
-2. Meyer-Lueckel H, Bitter K, Paris S. Randomized controlled clinical trial on proximal caries infiltration: three-year follow-up. *Caries Res*. 2012;46:544-8.
-3. Paris S, Bitter K, Krois J, Meyer-Lueckel H. Seven-year efficacy of proximal caries infiltration: randomized clinical trial. *J Dent*. 2020;93:103277.
-4. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431.
-5. Urquhart O, Tampi MP, Pilcher L, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. *J Dent Res*. 2019;98:14-26.
-6. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
-7. Höchli D, Hersberger-Zurfluh M, Papageorgiou SN, Eliades T. Interventions for orthodontically induced white spot lesions: a systematic review and meta-analysis. *Eur J Orthod*. 2017;39:122-33.
-8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67.
-9. Splieth CH, Banerjee A, Bottenberg P, et al. How to intervene in the caries process in children: a joint ORCA and EFCD expert Delphi consensus statement. *Caries Res*. 2020;54:297-305.
-10. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14.
+1. Paris S, Meyer-Lueckel H, Kielbassa AM. Resin infiltration of natural caries lesions. *J Dent Res*. 2007;86:662-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Resin+infiltration+of+natural+caries+lesions+Paris+2007)
+2. Meyer-Lueckel H, Bitter K, Paris S. Randomized controlled clinical trial on proximal caries infiltration: three-year follow-up. *Caries Res*. 2012;46:544-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+controlled+clinical+trial+on+proximal+caries+infiltration%3A+three-year+follow-up+Meyer-Lueckel+2012)
+3. Paris S, Bitter K, Krois J, Meyer-Lueckel H. Seven-year efficacy of proximal caries infiltration: randomized clinical trial. *J Dent*. 2020;93:103277. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Seven-year+efficacy+of+proximal+caries+infiltration%3A+randomized+clinical+trial+Paris+2020)
+4. Dorri M, Dunne SM, Walsh T, Schwendicke F. Micro-invasive interventions for managing proximal dental decay in primary and permanent teeth. *Cochrane Database Syst Rev*. 2015;(11):CD010431. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Micro-invasive+interventions+for+managing+proximal+dental+decay+in+primary+and+permanent+teeth+Dorri+2015)
+5. Urquhart O, Tampi MP, Pilcher L, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. *J Dent Res*. 2019;98:14-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nonrestorative+treatments+for+caries%3A+systematic+review+and+network+meta-analysis+Urquhart+2019)
+6. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
+7. Höchli D, Hersberger-Zurfluh M, Papageorgiou SN, Eliades T. Interventions for orthodontically induced white spot lesions: a systematic review and meta-analysis. *Eur J Orthod*. 2017;39:122-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+orthodontically+induced+white+spot+lesions%3A+a+systematic+review+and+meta-analysis+H%C3%B6chli+2017)
+8. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+9. Splieth CH, Banerjee A, Bottenberg P, et al. How to intervene in the caries process in children: a joint ORCA and EFCD expert Delphi consensus statement. *Caries Res*. 2020;54:297-305. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+to+intervene+in+the+caries+process+in+children%3A+a+joint+ORCA+and+EFCD+expert+Delphi+consensus+statement+Splieth+2020)
+10. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+dental+caries+and+dental+caries+management%3A+consensus+report+of+a+workshop+organized+by+ORCA+and+Cariology+Research+Group+of+IADR+Machiulskiene+2020)
 11. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

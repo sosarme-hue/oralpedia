@@ -65,11 +65,11 @@ Para la atención primaria y la enfermería, el mensaje es que existen **tratami
 
 ## Fuentes
 
-1. Wilson AD, Kent BE. A new translucent cement for dentistry. The glass ionomer cement. *Br Dent J*. 1972;132(4):133-135.
-2. Smith DC. A new dental cement. *Br Dent J*. 1968;124(9):381-384.
+1. Wilson AD, Kent BE. A new translucent cement for dentistry. The glass ionomer cement. *Br Dent J*. 1972;132(4):133-135. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+translucent+cement+for+dentistry.+The+glass+ionomer+cement+Wilson+1972)
+2. Smith DC. A new dental cement. *Br Dent J*. 1968;124(9):381-384. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+dental+cement+Smith+1968)
 3. Wilson AD, McLean JW. *Glass-Ionomer Cement*. Chicago: Quintessence; 1988.
 4. Wilson AD, Nicholson JW. *Acid-Base Cements: Their Biomedical and Industrial Applications*. Cambridge: Cambridge University Press; 1993.
-5. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *J Funct Biomater*. 2016;7(3):16.
-6. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clin Oral Investig*. 2012;16(5):1337-1346.
-7. World Health Organization. *Global Oral Health Status Report: Towards Universal Health Coverage for Oral Health by 2030*. Ginebra: OMS; 2022.
+5. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *J Funct Biomater*. 2016;7(3):16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+review+of+glass-ionomer+cements+for+clinical+dentistry+Sidhu+2016)
+6. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clin Oral Investig*. 2012;16(5):1337-1346. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Twenty-five-year+atraumatic+restorative+treatment+%28ART%29+approach%3A+a+comprehensive+overview+Frencken+2012)
+7. World Health Organization. *Global Oral Health Status Report: Towards Universal Health Coverage for Oral Health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 8. Royal College of Surgeons of England. Wilson, Alan Donald (1928-2011). *Plarr's Lives of the Fellows*; y obituario [Alan Donald Wilson OBE (1928–2011)](https://pocketdentistry.com/alan-donald-wilson-obe-1928-2011/).

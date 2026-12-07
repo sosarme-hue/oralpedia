@@ -112,7 +112,7 @@ Muchas personas necesitan **unos días de baja** laboral o académica, según el
 ## Qué se hace en atención primaria
 
 - Valorar al adulto joven con dolor en la zona de la muela del juicio: inspección con luz y depresor, trismo, fiebre, adenopatías y afectación general. La pericoronaritis leve se trata localmente (limpieza, enjuagues, analgésicos) y se deriva al dentista; los antibióticos se reservan para la afectación general o la extensión de la infección.
-- Derivar **urgentemente** si hay hinchazón que se extiende, trismo importante, dificultad para tragar o fiebre alta (ver [infecciones odontógenas y celulitis facial](../../enfermedades/infecciones-odontogenas-y-celulitis-facial/)).
+- Derivar a **urgencias hospitalarias de inmediato** si hay hinchazón que se extiende, trismo importante, dificultad para tragar o fiebre alta (ver [infecciones odontógenas y celulitis facial](../../enfermedades/infecciones-odontogenas-y-celulitis-facial/)).
 - Tras la cirugía, distinguir la evolución normal de las complicaciones.
 
 | Situación | A quién acudir |
@@ -149,13 +149,13 @@ La extracción de las muelas del juicio con indicación clínica forma parte de 
 ## Fuentes
 
 1. National Institute for Health and Care Excellence (NICE). [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). Londres: NICE; 2000.
-2. Ghaeminia H, Nienhuijs ME, Toedtling V, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
-3. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
-4. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28:20-5.
-5. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12.
-6. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-7. Moore PA, Hersh EV. Combining ibuprofen and acetaminophen for acute pain management after third-molar extractions. *J Am Dent Assoc*. 2013;144:898-908.
-8. American Association of Oral and Maxillofacial Surgeons. [Management of third molar teeth: white paper](https://www.aaoms.org/). AAOMS.
+2. Ghaeminia H, Nienhuijs ME, Toedtling V, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
+3. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
+4. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28:20-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+radiological+prediction+of+inferior+alveolar+nerve+injury+during+third+molar+surgery+Rood+1990)
+5. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomised+controlled+clinical+trial+to+compare+the+incidence+of+injury+to+the+inferior+alveolar+nerve+as+a+result+of+coronectomy+and+removal+of+mandibular+third+molars+Renton+2005)
+6. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+7. Moore PA, Hersh EV. Combining ibuprofen and acetaminophen for acute pain management after third-molar extractions. *J Am Dent Assoc*. 2013;144:898-908. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Combining+ibuprofen+and+acetaminophen+for+acute+pain+management+after+third-molar+extractions+Moore+2013)
+8. American Association of Oral and Maxillofacial Surgeons. [Management of third molar teeth: white paper](https://aaoms.org/wp-content/uploads/2022/06/management_third_molar_white_paper.pdf). AAOMS.
 9. Sociedad Española de Cirugía Bucal (SECIB). [Información para pacientes](https://www.secibonline.com/).
 10. Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Información para pacientes](https://www.secomcyc.org/).
 

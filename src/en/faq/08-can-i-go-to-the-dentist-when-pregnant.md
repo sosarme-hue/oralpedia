@@ -13,7 +13,7 @@ rel: boca-y-salud-general/salud-oral-en-el-embarazo, enfermedades/gingivitis-del
 - **Short answer:** **Yes.** Seeing a dentist during pregnancy is safe and advisable. The risk lies in **not going** and leaving decay or an infection untreated.
 - **When:** A check-up and clean as soon as you know you are pregnant; necessary treatment in **any trimester**, although the **second** (weeks 14 to 27) is the most comfortable for planned work. Emergencies are always treated.
 - **What is safe:** Routine dental **local anaesthesia** and **X-rays** needed for diagnosis; **paracetamol** is the painkiller of choice.
-- **When to get help:** If your gums bleed or swell, a lump appears on the gum or a tooth aches; **the same day** if your face swells, you have a temperature or you find it hard to swallow.
+- **When to get help:** If your gums bleed or swell, a lump appears on the gum or a tooth aches; **the same day** if your face swells or you have a temperature, and go to A&E **immediately** if the swelling spreads to the eye or neck or you find it hard to swallow or breathe.
 
 ## The short answer
 
@@ -48,7 +48,7 @@ In the **third trimester**, lying flat on your back for a long time can make you
 
 **Important:** always say that you are pregnant and how many weeks, and bring your list of medicines and, if your pregnancy is high-risk, a letter from your midwife or obstetrician. Your midwife, practice nurse and GP can remind you about the dental check-up and answer questions about medicines.
 
-**Act immediately** and go to A&E the same day if facial swelling spreads towards the eye or neck, or you have a temperature and feel very unwell, or find it hard to swallow or breathe. Call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and go to A&E if facial swelling spreads towards the eye or neck, or you have a temperature and feel very unwell, or find it hard to swallow or breathe. Call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## What not to do
 
@@ -69,14 +69,14 @@ In the **UK**, NHS dental treatment is free during pregnancy and for 12 months a
 
 ## Sources
 
-1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reaffirmed).
-2. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94.
-3. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
-4. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9.
+1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reaffirmed). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Committee+Opinion+No.+569%3A+Oral+health+care+during+pregnancy+and+through+the+lifespan+American+2013)
+2. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+%28OPT%29+Michalowicz+2006)
+3. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
+4. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+Sanz+2013)
 5. American Dental Association. [Pregnancy: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy).
 6. European Federation of Periodontology. [Oral health and pregnancy](https://www.efp.org/).
-7. NHS. [Dental treatment during pregnancy and free NHS dental care](https://www.nhs.uk/).
+7. NHS. [Dental treatment during pregnancy and free NHS dental care](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/bleeding-gums/).
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed., 2021, with updates.
-9. Spanish Ministry of Health. [Common oral health services package of the National Health System](https://www.sanidad.gob.es/). Royal Decree 1030/2006 and 2022 expansion.
+9. Spanish Ministry of Health. [Common oral health services package of the National Health System](https://www.boe.es/eli/es/rd/2006/09/15/1030). Royal Decree 1030/2006 and 2022 expansion.
 
 *Sources reviewed in December 2026.*

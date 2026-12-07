@@ -67,7 +67,7 @@ The 2024 Order has a misleading title for anyone looking for the dental part: it
 
 - **Ask about the mouth** at child health checks, antenatal care, chronic disease reviews and home visits, and **refer** to the oral health unit when appropriate.
 - The portfolio guarantees **early detection of premalignant lesions** for everyone: any ulcer, white or red patch or lump that has not healed within **3 weeks** should be assessed for biopsy. See [oral cancer](../../enfermedades/cancer-oral/).
-- Serious dental infections (swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever with feeling very unwell) go to **hospital A&E the same day**, not to the routine dental clinic. See [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/).
+- Serious dental infections (swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever with feeling very unwell) go to **hospital A&E immediately**, not to the routine dental clinic. See [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/).
 - Toothache on its own **does not justify antibiotics**: the portfolio includes treatment of the source (drainage or extraction). See [antibiotics in dentistry](../../farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no/).
 - The unit's **dental hygienist** runs school programmes, sealants and fluoride, and **nurses** look after the mouths of dependent people and care home residents.
 
@@ -105,14 +105,14 @@ The expansion does not cover **adults without special conditions** or **older pe
 
 ## Sources
 
-1. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE no. 222, 16 September 2006.
+1. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud y el procedimiento para su actualización. BOE no. 222, 16 September 2006. [Document](https://www.boe.es/eli/es/rd/2006/09/15/1030)
 2. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE no. 147, 18 June 2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
 3. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE no. 115, 13 May 2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-9277).
 4. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. Madrid; 2022. [Press release, 15 June 2022](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=5783) (in Spanish).
-5. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-6. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-7. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Geneva: WHO; 2024.
-8. World Health Assembly. Resolution WHA74.5 on oral health. 2021.
+5. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+6. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+7. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+8. World Health Assembly. Resolution WHA74.5 on oral health. 2021. [Document](https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main)
 9. NHS. [How much will I pay for NHS dental treatment?](https://www.nhs.uk/nhs-services/dentists/dental-costs/how-much-will-i-pay-for-nhs-dental-treatment/).
 10. Consejo General de Dentistas de España. [Oral health observatory](https://consejodentistas.es/).
 

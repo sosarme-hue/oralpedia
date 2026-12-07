@@ -126,17 +126,17 @@ El **higienista dental** refuerza el cepillado, aplica flúor y selladores; la *
 
 ## Fuentes
 
-1. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
-2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+1. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
+2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 3. Dean JA, editor. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11.ª ed. Elsevier; 2021.
 4. Proffit WR, et al. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
 5. Nanci A. *Ten Cate's Oral Histology*. 9.ª ed. Elsevier; 2018.
-6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90.
-7. Polder BJ, et al. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26.
-8. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94.
-9. Lygidakis NA, et al. Best clinical practice guidance for clinicians dealing with children presenting with MIH: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2022;23(1):3-21.
-10. Toumba KJ, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
-11. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024. 2025.
-12. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (edición vigente).
+6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+London+atlas+of+human+tooth+development+and+eruption+AlQahtani+2010)
+7. Polder BJ, et al. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+prevalence+of+dental+agenesis+of+permanent+teeth+Polder+2004)
+8. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
+9. Lygidakis NA, et al. Best clinical practice guidance for clinicians dealing with children presenting with MIH: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2022;23(1):3-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Best+clinical+practice+guidance+for+clinicians+dealing+with+children+presenting+with+MIH%3A+an+updated+EAPD+policy+document+Lygidakis+2022)
+10. Toumba KJ, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+11. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024. 2025. [Documento](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024)
+12. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (edición vigente). [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/)
 
 *Fuentes revisadas en diciembre de 2026.*

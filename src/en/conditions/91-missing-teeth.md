@@ -14,7 +14,7 @@ rel: boca-y-salud/desarrollo-y-erupcion-de-los-dientes, sintomas/dientes-de-lech
 - **How common it is:** According to the meta-analysis by Khalaf and colleagues (*Journal of Orthodontics*, 2014; 93 studies), at least one adult tooth, excluding third molars, is missing in **6.4%** of people; it is slightly more common in females and over 80% of cases are mild (one or two teeth). Oligodontia is much rarer (around 0.1-0.2%). Missing **wisdom teeth** are very common: about one person in five lacks at least one.
 - **Symptoms or how it is found:** A **baby tooth** that does not fall out or a **gap** where a tooth should appear; small or peg-shaped upper laterals; spaced teeth; in severe forms, many gaps, flat gums and sunken lips. It is confirmed with a [panoramic radiograph](../../pruebas/ortopantomografia/), ideally at around **8 to 10 years**.
 - **Treatment and follow-up:** Planned **as a team** (paediatric dentist, orthodontist, restorative dentist or prosthodontist, surgeon). Options: **keeping the baby tooth** while it is useful, **closing the space** with orthodontics, or **opening it** and replacing the tooth with a **resin-bonded bridge**, an **autotransplant** or, once growth has finished, an **implant**.
-- **When to get help:** See a dentist if at **8 to 10 years** some baby teeth are not loosening when those on the other side have already changed, or if visible teeth are missing; see the **GP or paediatrician** if many teeth are missing together with **sparse hair, brittle nails or reduced sweating**. Hypodontia is not an emergency; seek **same-day** care only for injuries, spreading swelling or fever.
+- **When to get help:** See a dentist if at **8 to 10 years** some baby teeth are not loosening when those on the other side have already changed, or if visible teeth are missing; see the **GP or paediatrician** if many teeth are missing together with **sparse hair, brittle nails or reduced sweating**. Hypodontia is not an emergency; seek **same-day** care only for injuries, and go to A&E **immediately** if a permanent tooth is knocked out or there is spreading swelling or high fever.
 
 ## What it is
 
@@ -130,7 +130,8 @@ In September 2024 the first human trial (phase 1, focused on **safety**, in adul
 | Missing lateral incisors or several premolars | Orthodontist, **soon**, to plan in time |
 | Oligodontia, features of ectodermal dysplasia or a suspected syndrome | **Paediatrics and clinical genetics**, and a paediatric or hospital dental unit |
 | Oligodontia with a family history of bowel cancer | **GP** to consider genetic counselling |
-| Injury to a tooth, spreading swelling, fever | **A&E or urgent dental care the same day** |
+| Blow that breaks or displaces a tooth | **Dentist the same day** |
+| Knocked-out permanent tooth, spreading swelling, high fever, difficulty swallowing or breathing | **A&E immediately** |
 
 **The role of the dental hygienist and therapist**: keeping retained baby teeth healthy (fluoride, fissure sealants), cleaning around resin-bonded bridges and appliances, and implant maintenance. **Nursing**: in children with ectodermal dysplasia, education on temperature control and support for families.
 
@@ -151,7 +152,7 @@ Genetic hypodontia **cannot be prevented**. What helps:
 - Implants placed in young adults may, over time, end up slightly **above or below** neighbouring teeth because facial changes continue into adulthood.
 - In oligodontia treatment is long, with several stages into adulthood.
 
-**Warning signs**: hypodontia itself is not urgent, but seek care **the same day** if a blow knocks out, breaks or displaces a tooth or an implant, if there is **swelling** spreading towards the eye or neck, **high fever** or **difficulty swallowing or breathing** (in that case call **112 in Europe, 999 in the UK, or your local emergency number**).
+**Warning signs**: hypodontia itself is not urgent, but seek care **the same day** if a blow breaks or displaces a tooth or an implant, and go to A&E **immediately** if it knocks out a permanent tooth, if there is **swelling** spreading towards the eye or neck, **high fever** or **difficulty swallowing or breathing** (in that case call **112 in Europe, 999 in the UK, or your local emergency number**).
 
 ## Myths and facts
 
@@ -174,12 +175,12 @@ Genetic hypodontia **cannot be prevented**. What helps:
 ## Sources
 
 1. Khalaf K, Miskelly J, Voge E, Macfarlane TV. Prevalence of hypodontia and associated factors: a systematic review and meta-analysis. *J Orthod*. 2014;41:299-316. [PubMed 25404667](https://pubmed.ncbi.nlm.nih.gov/25404667/).
-2. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26.
-3. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94.
-4. Lammi L, Arte S, Somer M, et al. Mutations in AXIN2 cause familial tooth agenesis and predispose to colorectal cancer. *Am J Hum Genet*. 2004;74:1043-50.
+2. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+prevalence+of+dental+agenesis+of+permanent+teeth+Polder+2004)
+3. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
+4. Lammi L, Arte S, Somer M, et al. Mutations in AXIN2 cause familial tooth agenesis and predispose to colorectal cancer. *Am J Hum Genet*. 2004;74:1043-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mutations+in+AXIN2+cause+familial+tooth+agenesis+and+predispose+to+colorectal+cancer+Lammi+2004)
 5. Hobkirk JA, Gill DS, Jones SP, et al. *Hypodontia: A Team Approach to Management*. Wiley-Blackwell; 2011.
-6. Bjerklin K, Bennett J. The long-term survival of lower second primary molars in subjects with agenesis of the premolars. *Eur J Orthod*. 2000;22:245-55.
-7. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-55.
+6. Bjerklin K, Bennett J. The long-term survival of lower second primary molars in subjects with agenesis of the premolars. *Eur J Orthod*. 2000;22:245-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+long-term+survival+of+lower+second+primary+molars+in+subjects+with+agenesis+of+the+premolars+Bjerklin+2000)
+7. Kern M, Passia N, Sasse M, Yazigi C. Ten-year outcome of zirconia ceramic cantilever resin-bonded fixed dental prostheses and the influence of the reasons for missing incisors. *J Dent*. 2017;65:51-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten-year+outcome+of+zirconia+ceramic+cantilever+resin-bonded+fixed+dental+prostheses+and+the+influence+of+the+reasons+for+missing+incisors+Kern+2017)
 8. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 9. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2021.
 10. Spanish Society of Paediatric Dentistry (SEOP). [Information for families](https://www.odontologiapediatrica.com/).

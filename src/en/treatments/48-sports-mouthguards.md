@@ -127,11 +127,11 @@ In Spain, mouthguards are **not funded** by the National Health System; stock an
 
 ## Sources
 
-1. Knapik JJ, Marshall SW, Lee RB, et al. Mouthguards in sport activities: history, physical properties and injury prevention effectiveness. *Sports Med*. 2007;37:117-44.
-2. Fernandes LM, Neto JCL, Lima TFR, et al. The use of mouthguards and prevalence of dento-alveolar trauma among athletes: a systematic review and meta-analysis. *Dent Traumatol*. 2019;35:54-72.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86.
-4. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36:309-13. [IADT](https://www.iadt-dentaltrauma.org/).
-5. Patricios JS, Schneider KJ, Dvorak J, et al. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport, Amsterdam, October 2022. *Br J Sports Med*. 2023;57:695-711.
+1. Knapik JJ, Marshall SW, Lee RB, et al. Mouthguards in sport activities: history, physical properties and injury prevention effectiveness. *Sports Med*. 2007;37:117-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mouthguards+in+sport+activities%3A+history%2C+physical+properties+and+injury+prevention+effectiveness+Knapik+2007)
+2. Fernandes LM, Neto JCL, Lima TFR, et al. The use of mouthguards and prevalence of dento-alveolar trauma among athletes: a systematic review and meta-analysis. *Dent Traumatol*. 2019;35:54-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+use+of+mouthguards+and+prevalence+of+dento-alveolar+trauma+among+athletes%3A+a+systematic+review+and+meta-analysis+Fernandes+2019)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+4. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36:309-13. [IADT](https://doi.org/10.1111/edt.12574).
+5. Patricios JS, Schneider KJ, Dvorak J, et al. Consensus statement on concussion in sport: the 6th International Conference on Concussion in Sport, Amsterdam, October 2022. *Br J Sports Med*. 2023;57:695-711. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus+statement+on+concussion+in+sport%3A+the+6th+International+Conference+on+Concussion+in+Sport%2C+Amsterdam%2C+October+2022+Patricios+2023)
 6. FDI World Dental Federation. [Policy statement: Sports dentistry](https://www.fdiworlddental.org/). Current edition.
 7. American Dental Association. [Mouthguards](https://www.ada.org/resources/ada-library/oral-health-topics/mouthguards). Oral Health Topics.
 8. NHS. [Dental treatment and charges: what is available on the NHS](https://www.nhs.uk/nhs-services/dentists/).

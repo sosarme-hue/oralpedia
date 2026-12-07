@@ -122,15 +122,15 @@ Pide una revisión cuando salgan las primeras muelas permanentes (hacia los 6 a�
 
 ## Fuentes
 
-1. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;(7):CD001830.
-2. Wright JT, Crall JJ, Fontana M, et al. Evidence-based clinical practice guideline for the use of pit-and-fissure sealants: a report of the American Dental Association and the American Academy of Pediatric Dentistry. *J Am Dent Assoc*. 2016;147:672-82.
-3. Kashbour W, Gupta P, Worthington HV, Boyers D. Pit and fissure sealants versus fluoride varnishes for preventing dental decay in the permanent teeth of children and adolescents. *Cochrane Database Syst Rev*. 2020;(11):CD003067.
-4. Fleisch AF, Sheffield PE, Chinn C, et al. Bisphenol A and related compounds in dental materials. *Pediatrics*. 2010;126:760-8.
+1. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database Syst Rev*. 2017;(7):CD001830. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+2. Wright JT, Crall JJ, Fontana M, et al. Evidence-based clinical practice guideline for the use of pit-and-fissure sealants: a report of the American Dental Association and the American Academy of Pediatric Dentistry. *J Am Dent Assoc*. 2016;147:672-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+use+of+pit-and-fissure+sealants%3A+a+report+of+the+American+Dental+Association+and+the+American+Academy+of+Pediatric+Dentistry+Wright+2016)
+3. Kashbour W, Gupta P, Worthington HV, Boyers D. Pit and fissure sealants versus fluoride varnishes for preventing dental decay in the permanent teeth of children and adolescents. *Cochrane Database Syst Rev*. 2020;(11):CD003067. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+versus+fluoride+varnishes+for+preventing+dental+decay+in+the+permanent+teeth+of+children+and+adolescents+Kashbour+2020)
+4. Fleisch AF, Sheffield PE, Chinn C, et al. Bisphenol A and related compounds in dental materials. *Pediatrics*. 2010;126:760-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bisphenol+A+and+related+compounds+in+dental+materials+Fleisch+2010)
 5. Centers for Disease Control and Prevention. [Dental sealants](https://www.cdc.gov/oral-health/prevention/dental-sealants.html).
 6. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-7. Scottish Dental Clinical Effectiveness Programme. [Prevention and management of dental caries in children](https://www.sdcep.org.uk/). 2.ª ed. 2018.
-8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
-9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+7. Scottish Dental Clinical Effectiveness Programme. [Prevention and management of dental caries in children](https://www.sdcep.org.uk/published-guidance/caries-in-children/). 2.ª ed. 2018.
+8. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
+9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 10. Sociedad Española de Odontopediatría (SEOP). [Información para profesionales y familias](https://www.odontologiapediatrica.com/).
 
 *Fuentes revisadas en diciembre de 2026.*

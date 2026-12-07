@@ -83,10 +83,10 @@ El **pediatra y la enfermera de pediatría** ven al niño muchas veces antes que
 |---|---|
 | Manchas blancas opacas, manchas marrones o cavidades | Dentista, preferente |
 | Dolor de muelas o «granito» en la encía (fístula) | Dentista en pocos días; el mismo día si hay fiebre o hinchazón |
-| Hinchazón hacia el ojo o el cuello, fiebre alta, no traga o está decaído | **Urgencias hospitalarias el mismo día** |
+| Hinchazón hacia el ojo o el cuello, fiebre alta, no traga o está decaído | **Urgencias hospitalarias de inmediato** |
 | Golpe en un diente de leche | Dentista; ver [golpes en los dientes de leche](../../urgencias/golpes-en-los-dientes-de-leche/) |
 
-**Señales de alarma**: acude a urgencias **el mismo día** si el niño tiene la **cara hinchada** hacia el ojo o el cuello, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca**, o sangrado que no cede tras un golpe. Si se ha tragado mucha pasta o comprimidos de flúor, llama al **Servicio de Información Toxicológica (91 562 04 20)**; en una emergencia, al **112**.
+**Señales de alarma**: acude a urgencias **de inmediato** si el niño tiene la **cara hinchada** hacia el ojo o el cuello, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca**, o sangrado que no cede tras un golpe. Si se ha tragado mucha pasta o comprimidos de flúor, llama al **Servicio de Información Toxicológica (91 562 04 20)**; en una emergencia, al **112**.
 
 ## Qué no hacer
 
@@ -111,15 +111,15 @@ El **pediatra y la enfermera de pediatría** ven al niño muchas veces antes que
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 3. Office for Health Improvement and Disparities. [Oral health survey of 5 year old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024). Londres; 2025.
-4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 5. Office for Health Improvement and Disparities. [Delivering better oral health](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021 (actualizado).
-6. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *Reference Manual of Pediatric Dentistry*. Edición vigente.
-7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-9. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84.
-10. Fidler Mis N, Braegger C, Bronsky J, et al. Sugar in infants, children and adolescents: a position paper of the ESPGHAN Committee on Nutrition. *J Pediatr Gastroenterol Nutr*. 2017;65:681-96.
-11. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/).
+6. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *Reference Manual of Pediatric Dentistry*. Edición vigente. [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/)
+7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+9. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Breastfeeding+and+the+risk+of+dental+caries%3A+a+systematic+review+and+meta-analysis+Tham+2015)
+10. Fidler Mis N, Braegger C, Bronsky J, et al. Sugar in infants, children and adolescents: a position paper of the ESPGHAN Committee on Nutrition. *J Pediatr Gastroenterol Nutr*. 2017;65:681-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sugar+in+infants%2C+children+and+adolescents%3A+a+position+paper+of+the+ESPGHAN+Committee+on+Nutrition+Fidler+2017)
+11. PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/monografia/bucodental).
 
 *Fuentes revisadas en diciembre de 2026.*

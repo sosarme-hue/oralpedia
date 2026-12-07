@@ -58,10 +58,10 @@ McKay murió en **1959** y Dean en **1962**. Su método (observar, medir y compr
 
 ## Fuentes
 
-1. Black GV, McKay FS. Mottled teeth: an endemic developmental imperfection of the enamel of the teeth heretofore unknown in the literature of dentistry. *Dental Cosmos*. 1916;58:129-156.
-2. Dean HT, Arnold FA, Elvove E. Domestic water and dental caries. V. *Public Health Rep*. 1942;57:1155-1179.
-3. National Institute of Dental and Craniofacial Research. [The Story of Fluoridation](https://www.nidcr.nih.gov/).
-4. Centers for Disease Control and Prevention. Ten great public health achievements, United States, 1900-1999: fluoridation of drinking water to prevent dental caries. *MMWR*. 1999;48(41):933-940.
-5. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;CD010856.
-6. National Toxicology Program. *NTP Monograph on the State of the Science Concerning Fluoride Exposure and Neurodevelopment and Cognition*. 2024.
-7. US Public Health Service. Recommendation for fluoride concentration in drinking water for the prevention of dental caries. *Public Health Rep*. 2015;130(4):318-331.
+1. Black GV, McKay FS. Mottled teeth: an endemic developmental imperfection of the enamel of the teeth heretofore unknown in the literature of dentistry. *Dental Cosmos*. 1916;58:129-156. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mottled+teeth%3A+an+endemic+developmental+imperfection+of+the+enamel+of+the+teeth+heretofore+unknown+in+the+literature+of+dentistry+Black+1916)
+2. Dean HT, Arnold FA, Elvove E. Domestic water and dental caries. V. *Public Health Rep*. 1942;57:1155-1179. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Domestic+water+and+dental+caries.+V+Dean+1942)
+3. National Institute of Dental and Craniofacial Research. [The Story of Fluoridation](https://www.nidcr.nih.gov/health-info/fluoride/the-story-of-fluoridation).
+4. Centers for Disease Control and Prevention. Ten great public health achievements, United States, 1900-1999: fluoridation of drinking water to prevent dental caries. *MMWR*. 1999;48(41):933-940. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten+great+public+health+achievements%2C+United+States%2C+1900-1999%3A+fluoridation+of+drinking+water+to+prevent+dental+caries+Centers+1999)
+5. Iheozor-Ejiofor Z, Walsh T, Lewis SR, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;CD010856. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2024)
+6. National Toxicology Program. *NTP Monograph on the State of the Science Concerning Fluoride Exposure and Neurodevelopment and Cognition*. 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
+7. US Public Health Service. Recommendation for fluoride concentration in drinking water for the prevention of dental caries. *Public Health Rep*. 2015;130(4):318-331. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recommendation+for+fluoride+concentration+in+drinking+water+for+the+prevention+of+dental+caries+US+2015)

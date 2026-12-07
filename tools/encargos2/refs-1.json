@@ -1,0 +1,794 @@
+[
+{
+"id": 0,
+"ref": "World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022."
+},
+{
+"id": 1,
+"ref": "National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review*. Research Triangle Park (NC): NTP; 2024."
+},
+{
+"id": 2,
+"ref": "Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London: OHID; 2021."
+},
+{
+"id": 3,
+"ref": "Scottish Dental Clinical Effectiveness Programme. *Drug Prescribing for Dentistry: Dental Clinical Guidance*. 3rd ed. Dundee: SDCEP; 2016 (with later updates)."
+},
+{
+"id": 4,
+"ref": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). *Official Journal of the European Union*. 2024."
+},
+{
+"id": 5,
+"ref": "Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices. *Official Journal of the European Union*. 2017."
+},
+{
+"id": 6,
+"ref": "World Health Organization. *Ethics and governance of artificial intelligence for health: WHO guidance*. Geneva: WHO; 2021."
+},
+{
+"id": 7,
+"ref": "Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera común de servicios de salud bucodental). *BOE*. 2024."
+},
+{
+"id": 8,
+"ref": "Fejerskov O, Nyvad B, Kidd E (eds). *Dental Caries: The Disease and its Clinical Management*. 3rd ed. Oxford: Wiley Blackwell; 2015."
+},
+{
+"id": 9,
+"ref": "American Association of Endodontists. [AAE Clinical Considerations for a Regenerative Procedure](https://www.aae.org/). Current revision."
+},
+{
+"id": 10,
+"ref": "Regulation (EC) No 1394/2007 of the European Parliament and of the Council on advanced therapy medicinal products. *Official Journal of the European Union*. 2007."
+},
+{
+"id": 11,
+"ref": "International Society for Stem Cell Research. *Guidelines for Stem Cell Research and Clinical Translation*. 2021 (later updates)."
+},
+{
+"id": 12,
+"ref": "Kyoto University Hospital and Toregem BioPharma. Public information on the phase 1 trial of TRG-035 (started autumn 2024). Japan Registry of Clinical Trials (jRCT)."
+},
+{
+"id": 13,
+"ref": "Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. Elsevier, current edition."
+},
+{
+"id": 14,
+"ref": "European Food Safety Authority (EFSA). EU Register of nutrition and health claims made on foods. efsa.europa.eu"
+},
+{
+"id": 15,
+"ref": "World Health Organization. Guidelines on HIV self-testing and partner notification. Geneva: WHO; 2016 (and later updates of the consolidated HIV guidelines)."
+},
+{
+"id": 16,
+"ref": "National Institute for Health and Care Excellence (NICE). Suspected cancer: recognition and referral (NG12). Current edition. nice.org.uk"
+},
+{
+"id": 17,
+"ref": "Regulation (EU) 2017/745 on medical devices; Spanish Royal Decree 192/2023 of 21 March regulating medical devices."
+},
+{
+"id": 18,
+"ref": "Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [EUR-Lex](https://eur-lex.europa.eu/)"
+},
+{
+"id": 19,
+"ref": "Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury."
+},
+{
+"id": 20,
+"ref": "European Commission. Proposal for a revision of the Mercury Regulation and accompanying impact assessment. July 2023."
+},
+{
+"id": 21,
+"ref": "United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/): decisions of the Conference of the Parties (COP-4, 2022; COP-6, 2025). UNEP press release: [Minamata Convention COP-6 agrees end to use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034) (7 November 2025)."
+},
+{
+"id": 22,
+"ref": "SCENIHR. *Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users*. European Commission, 2015."
+},
+{
+"id": 23,
+"ref": "FDI World Dental Federation. *Policy statement: Dental amalgam and the Minamata Convention on Mercury*. [fdiworlddental.org](https://www.fdiworlddental.org/)"
+},
+{
+"id": 24,
+"ref": "Public Health England. *Carbon modelling within dentistry: towards a sustainable future*. London: PHE; 2018."
+},
+{
+"id": 25,
+"ref": "Health Care Without Harm, Arup. *Health care's climate footprint*. 2019."
+},
+{
+"id": 26,
+"ref": "NHS England. *Delivering a \"Net Zero\" National Health Service*. 2020 (updated 2022)."
+},
+{
+"id": 27,
+"ref": "FDI World Dental Federation. *Sustainability in dentistry* (policy statement, 2017) and resources of its sustainability initiative. [fdiworlddental.org](https://www.fdiworlddental.org/)"
+},
+{
+"id": 28,
+"ref": "World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Geneva: WHO; 2024."
+},
+{
+"id": 29,
+"ref": "World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015."
+},
+{
+"id": 30,
+"ref": "NICE. *Dental checks: intervals between oral health reviews* (CG19). 2004."
+},
+{
+"id": 31,
+"ref": "Regulation (EU) 2024/1849 on dental amalgam and other mercury-added products. 2024."
+},
+{
+"id": 32,
+"ref": "American Academy of Pediatric Dentistry. Policy on early childhood caries (ECC): classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition)."
+},
+{
+"id": 33,
+"ref": "PrevInfad (AEPap). [Recommendations on preventing dental caries in childhood](https://previnfad.aepap.org/) (in Spanish)."
+},
+{
+"id": 34,
+"ref": "Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 on mercury (amending Regulation (EU) 2017/852)."
+},
+{
+"id": 35,
+"ref": "Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley Blackwell; 2021."
+},
+{
+"id": 36,
+"ref": "Steele J, O'Sullivan I. Executive summary: Adult Dental Health Survey 2009. The Health and Social Care Information Centre; 2011."
+},
+{
+"id": 37,
+"ref": "Dean HT. The investigation of physiological effects by the epidemiological method. In: Moulton FR, ed. *Fluorine and Dental Health*. Washington: AAAS; 1942. p. 23-31."
+},
+{
+"id": 38,
+"ref": "World Health Organization. *Guidelines for drinking-water quality*. 4th ed. incorporating the first and second addenda. Geneva: WHO; 2022."
+},
+{
+"id": 39,
+"ref": "Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5th ed. Oxford: Wiley-Blackwell; 2019."
+},
+{
+"id": 40,
+"ref": "American Academy of Pediatric Dentistry. Pulp therapy for primary and immature permanent teeth. *The Reference Manual of Pediatric Dentistry*. Current edition."
+},
+{
+"id": 41,
+"ref": "[International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). Guidelines and ToothSOS app."
+},
+{
+"id": 42,
+"ref": "American Academy of Pediatric Dentistry. Management of the developing dentition and occlusion in pediatric dentistry. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition)."
+},
+{
+"id": 43,
+"ref": "Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022."
+},
+{
+"id": 44,
+"ref": "Sociedad Española de Odontopediatría (SEOP). [Information for parents and professionals](https://www.odontologiapediatrica.com/)."
+},
+{
+"id": 45,
+"ref": "American Academy of Pediatric Dentistry. Management of dental patients with special health care needs. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition)."
+},
+{
+"id": 46,
+"ref": "American Academy of Pediatric Dentistry. Behavior guidance for the pediatric dental patient. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition)."
+},
+{
+"id": 47,
+"ref": "Scottish Dental Clinical Effectiveness Programme. [Conscious Sedation in Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2017."
+},
+{
+"id": 48,
+"ref": "Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Hoboken: Wiley-Blackwell; 2021."
+},
+{
+"id": 49,
+"ref": "NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011."
+},
+{
+"id": 50,
+"ref": "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St Louis: Elsevier; 2023."
+},
+{
+"id": 51,
+"ref": "Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021."
+},
+{
+"id": 52,
+"ref": "Medicines and Healthcare products Regulatory Agency. Miconazole (Daktarin) oral gel and warfarin: reminder of potentially serious interaction. *Drug Safety Update*; 2016."
+},
+{
+"id": 53,
+"ref": "US Food and Drug Administration. Communication on zinc-containing denture adhesive creams and the risk of copper deficiency, 2011. [fda.gov](https://www.fda.gov/)."
+},
+{
+"id": 54,
+"ref": "International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221."
+},
+{
+"id": 55,
+"ref": "Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St. Louis: Elsevier; 2019."
+},
+{
+"id": 56,
+"ref": "Orphanet. [Amelogenesis imperfecta](https://www.orpha.net/)."
+},
+{
+"id": 57,
+"ref": "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 4th ed. St. Louis: Elsevier; 2016."
+},
+{
+"id": 58,
+"ref": "Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Official website](https://secom.org/)."
+},
+{
+"id": 59,
+"ref": "American Academy of Sleep Medicine. *International Classification of Sleep Disorders*, 3rd ed., text revision (ICSD-3-TR). 2023."
+},
+{
+"id": 60,
+"ref": "Spanish Agency of Medicines and Medical Devices. [CIMA: summaries of product characteristics for botulinum toxin type A](https://cima.aemps.es/)."
+},
+{
+"id": 61,
+"ref": "International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221."
+},
+{
+"id": 62,
+"ref": "Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021."
+},
+{
+"id": 63,
+"ref": "Sharav Y, Benoliel R, eds. *Orofacial Pain and Headache*. 2nd ed. Quintessence; 2015."
+},
+{
+"id": 64,
+"ref": "Okeson JP. *Bell's Oral and Facial Pain*. 7th ed. Chicago: Quintessence; 2014."
+},
+{
+"id": 65,
+"ref": "Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013."
+},
+{
+"id": 66,
+"ref": "Glick M (ed.). *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021 (orofacial pain chapters)."
+},
+{
+"id": 67,
+"ref": "Consejo General de Dentistas de España. [Encuesta de Salud Oral en España 2020](https://consejodentistas.es/). Madrid; 2020."
+},
+{
+"id": 68,
+"ref": "Orphanet. [Dentinogenesis imperfecta](https://www.orpha.net/)."
+},
+{
+"id": 69,
+"ref": "International Association of Dental Traumatology. [Dental Trauma Guidelines and ToothSOS app](https://www.iadt-dentaltrauma.org/)."
+},
+{
+"id": 70,
+"ref": "Spanish Society of Allergology and Clinical Immunology (SEAIC). GALAXIA: Spanish guideline for the management of anaphylaxis. Current edition."
+},
+{
+"id": 71,
+"ref": "US Food and Drug Administration. FDA warns about rare but serious allergic reactions with the skin antiseptic chlorhexidine gluconate. Drug Safety Communication, February 2017."
+},
+{
+"id": 72,
+"ref": "Glick M, et al. *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021."
+},
+{
+"id": 73,
+"ref": "Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2020."
+},
+{
+"id": 74,
+"ref": "Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2021."
+},
+{
+"id": 75,
+"ref": "Faculty of General Dental Practice (UK). *Antimicrobial Prescribing in Dentistry: Good Practice Guidelines*. 3rd ed. 2020."
+},
+{
+"id": 76,
+"ref": "Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). [Official PRAN website](https://resistenciaantibioticos.es/). Spanish Agency of Medicines and Medical Devices."
+},
+{
+"id": 77,
+"ref": "Epidemiological features of 4777 cysts and odontogenic tumors based on the 2022 WHO classification. Chilean pathology series; 2025."
+},
+{
+"id": 78,
+"ref": "WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5th ed. Lyon: IARC; 2022."
+},
+{
+"id": 79,
+"ref": "NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. 2011."
+},
+{
+"id": 80,
+"ref": "British Society of Periodontology and Implant Dentistry. The Good Practitioner's Guide to Periodontology / Basic Periodontal Examination (BPE). 2019."
+},
+{
+"id": 81,
+"ref": "NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. London; 2011."
+},
+{
+"id": 82,
+"ref": "European Federation of Periodontology (EFP). [Clinical practice guidelines](https://www.efp.org/)."
+},
+{
+"id": 83,
+"ref": "Global prevalence of aggressive periodontitis: a systematic review and meta-analysis. *J Clin Periodontol*. 2020."
+},
+{
+"id": 84,
+"ref": "British Society of Periodontology and Implant Dentistry; British Society of Paediatric Dentistry. Periodontal screening and management of patients under the age of 18 years. 2021."
+},
+{
+"id": 85,
+"ref": "Glick M, ed. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley Blackwell; 2021."
+},
+{
+"id": 86,
+"ref": "Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug prescribing for dentistry](https://www.sdcep.org.uk/). 3rd ed. 2016 (with updates)."
+},
+{
+"id": 87,
+"ref": "European Federation of Periodontology. [Information for patients](https://www.efp.org/)."
+},
+{
+"id": 88,
+"ref": "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023."
+},
+{
+"id": 89,
+"ref": "Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA: summaries of product characteristics for phenytoin, ciclosporin, nifedipine and amlodipine](https://cima.aemps.es/)."
+},
+{
+"id": 90,
+"ref": "NHS. [Pregnancy and dental care](https://www.nhs.uk/)."
+},
+{
+"id": 91,
+"ref": "European Federation of Periodontology. [Oral health and pregnancy: information for patients](https://www.efp.org/)."
+},
+{
+"id": 92,
+"ref": "International Diabetes Federation. [IDF Diabetes Atlas, 11th edition](https://diabetesatlas.org/). 2025."
+},
+{
+"id": 93,
+"ref": "European Federation of Periodontology. [Perio and diabetes: information for patients and professionals](https://www.efp.org/)."
+},
+{
+"id": 94,
+"ref": "Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs](https://www.sdcep.org.uk/). 2015 (with later updates)."
+},
+{
+"id": 95,
+"ref": "Office for National Statistics. Adult smoking habits in the UK: 2023. 2024."
+},
+{
+"id": 96,
+"ref": "World Health Organization. *WHO Classification of Tumours: Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024."
+},
+{
+"id": 97,
+"ref": "Linezolid-induced black hairy tongue: a case report. *J Med Case Rep*. 2013;7:46."
+},
+{
+"id": 98,
+"ref": "Ministerio de Sanidad (Spain). Calendario común de vacunación e inmunización a lo largo de toda la vida. Consejo Interterritorial del SNS; current edition."
+},
+{
+"id": 99,
+"ref": "UK Health Security Agency. HPV vaccination programme: guidance for healthcare practitioners (single-dose schedule from September 2023). GOV.UK."
+},
+{
+"id": 100,
+"ref": "Systematic review and meta-analysis of the prevalence of oral lesions in adults with HIV with and without highly active antiretroviral therapy. 2017. [PubMed 28684301](https://pubmed.ncbi.nlm.nih.gov/28684301/)."
+},
+{
+"id": 101,
+"ref": "World Health Organization. *Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring*. Geneva: WHO; 2021 (and updates)."
+},
+{
+"id": 102,
+"ref": "GeSIDA. Consensus document on antiretroviral therapy in adults with HIV infection (current update)."
+},
+{
+"id": 103,
+"ref": "Ministerio de Sanidad. Guía de recomendaciones para el diagnóstico precoz del VIH en el ámbito sanitario. Madrid; 2014."
+},
+{
+"id": 104,
+"ref": "British HIV Association, British Association for Sexual Health and HIV, British Infection Association. Adult HIV testing guidelines 2020."
+},
+{
+"id": 105,
+"ref": "Nieri M, et al. Enamel defects and aphthous stomatitis in celiac and healthy subjects: systematic review and meta-analysis of controlled studies. *J Dent*. 2017. [PubMed 28688949](https://pubmed.ncbi.nlm.nih.gov/28688949/)."
+},
+{
+"id": 106,
+"ref": "World Health Organization. Noma added to the list of neglected tropical diseases (December 2023)."
+},
+{
+"id": 107,
+"ref": "Scully C. *Oral and Maxillofacial Medicine: The Basis of Diagnosis and Treatment*. 3rd ed. Edinburgh: Churchill Livingstone Elsevier; 2013."
+},
+{
+"id": 108,
+"ref": "Amin MB, et al., eds. *AJCC Cancer Staging Manual*. 8th ed. New York: Springer; 2017."
+},
+{
+"id": 109,
+"ref": "AEMPS. [CIMA: Spanish medicines information centre](https://cima.aemps.es/) (product information for pilocarpine and fluorides)."
+},
+{
+"id": 110,
+"ref": "Neville BW, et al. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023."
+},
+{
+"id": 111,
+"ref": "Spanish Ministry of Health. Common vaccination and immunisation schedule throughout life. Interterritorial Council of the National Health System (current edition)."
+},
+{
+"id": 112,
+"ref": "Centers for Disease Control and Prevention. [Mumps: clinical overview and vaccine effectiveness](https://www.cdc.gov/mumps/). Accessed December 2026."
+},
+{
+"id": 113,
+"ref": "Faquin WC, Rossi ED, et al., eds. *The Milan System for Reporting Salivary Gland Cytopathology*. 2nd ed. Cham: Springer; 2023."
+},
+{
+"id": 114,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/)."
+},
+{
+"id": 115,
+"ref": "WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024."
+},
+{
+"id": 116,
+"ref": "Population-based analysis of trends in incidence and survival of human papilloma virus-related oropharyngeal cancer in a low-burden region of Southern Europe (Girona cancer registry). *Int J Environ Res Public Health*. 2022;19(8):4802."
+},
+{
+"id": 117,
+"ref": "Time trends in the prevalence of HPV in oropharyngeal squamous cell carcinomas in northern Spain (1990-2009). *Int J Cancer*. 2014 ([PubMed 23824638](https://pubmed.ncbi.nlm.nih.gov/23824638/))."
+},
+{
+"id": 118,
+"ref": "Population-based study from the Swedish Cancer Register on squamous cell carcinoma of the vermilion lip, 2008-2022 (2,111 cases)."
+},
+{
+"id": 119,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Hidroclorotiazida: riesgo de cáncer de piel no melanoma. Safety information note, 2018."
+},
+{
+"id": 120,
+"ref": "Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St. Louis: Elsevier (current edition)."
+},
+{
+"id": 121,
+"ref": "Scottish Dental Clinical Effectiveness Programme (SDCEP). [Oral health management of patients at risk of medication-related osteonecrosis of the jaw](https://www.sdcep.org.uk/). Dental Clinical Guidance, 2017; [supplement, March 2024](https://www.sdcep.org.uk/media/d0sb4flf/sdcep-mronj-guidance-supplement_march-2024.pdf)."
+},
+{
+"id": 122,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for bisphosphonates and denosumab](https://cima.aemps.es/)."
+},
+{
+"id": 123,
+"ref": "Royal College of Surgeons of England, British Society for Disability and Oral Health. *The oral management of oncology patients requiring radiotherapy, chemotherapy and/or bone marrow transplantation*. Clinical guidelines, 2018."
+},
+{
+"id": 124,
+"ref": "World Health Organization. *WHO handbook for reporting results of cancer treatment*. Geneva: WHO; 1979 (oral mucositis scale)."
+},
+{
+"id": 125,
+"ref": "Baltensperger M, Eyrich G, eds. *Osteomyelitis of the Jaws*. Berlin: Springer; 2009."
+},
+{
+"id": 126,
+"ref": "Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Philadelphia: Elsevier; 2019."
+},
+{
+"id": 127,
+"ref": "Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. London: RCS England; 2020."
+},
+{
+"id": 128,
+"ref": "Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with later updates)."
+},
+{
+"id": 129,
+"ref": "Consejo General de Dentistas de España. *Encuesta de Salud Oral en España 2020*. RCOE. 2020;25(4)."
+},
+{
+"id": 130,
+"ref": "Craig JR, et al. Management of odontogenic sinusitis: multidisciplinary consensus statement. *Int Forum Allergy Rhinol*. (Treatment consensus from the same international group.)"
+},
+{
+"id": 131,
+"ref": "Royal College of Surgeons of England, Faculty of Dental Surgery. *Parameters of care for patients undergoing mandibular third molar surgery*. 2020."
+},
+{
+"id": 132,
+"ref": "AO Foundation. [AO Surgery Reference: CMF](https://surgeryreference.aofoundation.org/cmf). Current online edition."
+},
+{
+"id": 133,
+"ref": "American College of Surgeons. *ATLS: Advanced Trauma Life Support*. 10th ed. 2018."
+},
+{
+"id": 134,
+"ref": "Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019."
+},
+{
+"id": 135,
+"ref": "Consejo General de Dentistas de España. [Oral Health Survey in Spain 2020](https://www.consejodentistas.es/)."
+},
+{
+"id": 136,
+"ref": "Spanish Society of Oral and Maxillofacial and Head and Neck Surgery (SECOM CyC). [Patient information](https://www.secomcyc.org/)."
+},
+{
+"id": 137,
+"ref": "NHS. [Jaw surgery (orthognathic surgery)](https://www.nhs.uk/)."
+},
+{
+"id": 138,
+"ref": "Ministerio de Sanidad. Common portfolio of services of the Spanish National Health System: oral health care (Royal Decree 1030/2006 and updates)."
+},
+{
+"id": 139,
+"ref": "Cleft Registry and Audit Network (CRANE). [Annual reports](https://www.crane-database.org.uk/)."
+},
+{
+"id": 140,
+"ref": "Spanish Collaborative Study of Congenital Malformations (ECEMC). Periodic epidemiological surveillance reports."
+},
+{
+"id": 141,
+"ref": "Spanish Society of Periodontology (SEPA). [Information on implants and peri-implant health](https://www.sepa.es/)."
+},
+{
+"id": 142,
+"ref": "European Federation of Periodontology. [Peri-implant diseases S3 guideline](https://www.efp.org/)."
+},
+{
+"id": 143,
+"ref": "Spanish Society of Periodontology and Osseointegration (SEPA). [Patient information on implants and peri-implant health](https://www.sepa.es/)."
+},
+{
+"id": 144,
+"ref": "European Federation of Periodontology (EFP). [Peri-implant diseases: guideline and patient information](https://www.efp.org/)."
+},
+{
+"id": 145,
+"ref": "European Federation of Periodontology (EFP). [Patient information on implants and peri-implant diseases](https://www.efp.org/)."
+},
+{
+"id": 146,
+"ref": "Spanish Society of Prosthodontics and Aesthetics (SEPES). [Patient information](https://www.sepes.org/)."
+},
+{
+"id": 147,
+"ref": "European Federation of Periodontology (EFP). [Patient information on implants](https://www.efp.org/)."
+},
+{
+"id": 148,
+"ref": "Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019."
+},
+{
+"id": 149,
+"ref": "British Standards Institute. *British Standard Glossary of Dental Terms* (BS 4492). London: BSI; 1983."
+},
+{
+"id": 150,
+"ref": "Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/)."
+},
+{
+"id": 151,
+"ref": "General Council of Dentists of Spain. [Oral Health Survey of Spain 2020](https://www.consejodentistas.es/)."
+},
+{
+"id": 152,
+"ref": "Dean JA (ed.). *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2022."
+},
+{
+"id": 153,
+"ref": "American Association of Orthodontists. [Orthodontic check-up by age 7](https://aaoinfo.org/)."
+},
+{
+"id": 154,
+"ref": "European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012."
+},
+{
+"id": 155,
+"ref": "Becker A. *Orthodontic Treatment of Impacted Teeth*. 3rd ed. Wiley-Blackwell; 2012."
+},
+{
+"id": 156,
+"ref": "Khalaf K, Miskelly J, Voge E, Macfarlane TV. Prevalence of hypodontia and associated factors: a systematic review and meta-analysis. *J Orthod*. 2014;41:299-316. [PubMed 25404667](https://pubmed.ncbi.nlm.nih.gov/25404667/)."
+},
+{
+"id": 157,
+"ref": "Hobkirk JA, Gill DS, Jones SP, et al. *Hypodontia: A Team Approach to Management*. Wiley-Blackwell; 2011."
+},
+{
+"id": 158,
+"ref": "Spanish Society of Paediatric Dentistry (SEOP). [Information for families](https://www.odontologiapediatrica.com/)."
+},
+{
+"id": 159,
+"ref": "International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023."
+},
+{
+"id": 160,
+"ref": "British Orthodontic Society. [Patient information](https://www.bos.org.uk/)."
+},
+{
+"id": 161,
+"ref": "Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019. Chapter on retention."
+},
+{
+"id": 162,
+"ref": "American Academy of Pediatric Dentistry. Policy on early childhood caries: classifications, consequences, and preventive strategies. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition."
+},
+{
+"id": 163,
+"ref": "U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain. Safety communication, December 2018."
+},
+{
+"id": 164,
+"ref": "American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition."
+},
+{
+"id": 165,
+"ref": "U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. Drug Safety Communication. 2018."
+},
+{
+"id": 166,
+"ref": "U.S. Food and Drug Administration. FDA recommends not using lidocaine to treat teething pain and requires new boxed warning. 2014."
+},
+{
+"id": 167,
+"ref": "McDonald RE, Avery DR, Dean JA. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022."
+},
+{
+"id": 168,
+"ref": "Regulation (EU) 2024/1849 of the European Parliament and of the Council on mercury (amending Regulation (EU) 2017/852)."
+},
+{
+"id": 169,
+"ref": "American Academy of Pediatric Dentistry. Oral health care for the pediatric patient with traumatic dental injuries / Child abuse and neglect. *The Reference Manual of Pediatric Dentistry*. Current edition."
+},
+{
+"id": 170,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [Metamizol y riesgo de agranulocitosis (safety note MUH (FV) 15/2018)](https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2018/ni_muh_fv-15-2018-metamizol-agranulocitosis/) and [CIMA: product information for paracetamol, ibuprofen, metamizole, codeine and tramadol](https://cima.aemps.es/)."
+},
+{
+"id": 171,
+"ref": "European Medicines Agency. Restrictions on use of codeine for pain relief in children (2013) and review of the risk of agranulocytosis with metamizole (PRAC, 2024)."
+},
+{
+"id": 172,
+"ref": "European Medicines Agency. Statement on the use of paracetamol during pregnancy (September 2025)."
+},
+{
+"id": 173,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for paracetamol](https://cima.aemps.es/)."
+},
+{
+"id": 174,
+"ref": "European Medicines Agency. Diclofenac: new measures to minimise cardiovascular risks (2013) and High-dose ibuprofen: cardiovascular risk (PRAC, 2015)."
+},
+{
+"id": 175,
+"ref": "U.S. Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid. 2020."
+},
+{
+"id": 176,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for ibuprofen, naproxen, dexketoprofen and diclofenac](https://cima.aemps.es/)."
+},
+{
+"id": 177,
+"ref": "World Health Organization. The WHO AWaRe (Access, Watch, Reserve) antibiotic book. Geneva: WHO; 2022."
+},
+{
+"id": 178,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [National Plan against Antibiotic Resistance (PRAN)](https://www.resistenciaantibioticos.es/) and [CIMA](https://cima.aemps.es/)."
+},
+{
+"id": 179,
+"ref": "Plan Nacional frente a la Resistencia a los Antibióticos (Spain). [resistenciaantibioticos.es](https://www.resistenciaantibioticos.es/)."
+},
+{
+"id": 180,
+"ref": "AEMPS. [CIMA: summaries of product characteristics for amoxicillin and amoxicillin/clavulanic acid](https://cima.aemps.es/)."
+},
+{
+"id": 181,
+"ref": "Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2nd ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 March 2026 (support tools, June 2026; adjustments, August 2026). Replaces the first edition of 2018."
+},
+{
+"id": 182,
+"ref": "Malamed SF. *Handbook of Local Anesthesia*. 7th ed. Elsevier; 2019."
+},
+{
+"id": 183,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for articaine, lidocaine, mepivacaine, prilocaine and bupivacaine](https://cima.aemps.es/)."
+},
+{
+"id": 184,
+"ref": "Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed., 2016, with updates."
+},
+{
+"id": 185,
+"ref": "General Dental Council. [Scope of Practice](https://www.gdc-uk.org/). 2013 (current)."
+},
+{
+"id": 186,
+"ref": "Joint Formulary Committee. *British National Formulary* (BNF), local anaesthetics and adrenaline. [bnf.nice.org.uk](https://bnf.nice.org.uk/). Accessed 2026."
+},
+{
+"id": 187,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for oral chlorhexidine](https://cima.aemps.es/)."
+},
+{
+"id": 188,
+"ref": "Sociedad Española de Odontopediatría (SEOP). Uso de compuestos fluorados en odontopediatría: recomendaciones para profesionales. 2019."
+},
+{
+"id": 189,
+"ref": "PrevInfad (AEPap). [Prevención de la caries en la infancia y la adolescencia](https://previnfad.aepap.org/). Current recommendations."
+},
+{
+"id": 190,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics of high-strength sodium fluoride toothpastes and gels](https://cima.aemps.es/)."
+},
+{
+"id": 191,
+"ref": "European Medicines Agency. Ketoconazole-containing medicines: suspension of marketing authorisations for oral use. 2013."
+},
+{
+"id": 192,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: online medicines information centre](https://cima.aemps.es/)."
+},
+{
+"id": 193,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summary of product characteristics for oral pilocarpine](https://cima.aemps.es/)."
+},
+{
+"id": 194,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for tranexamic acid](https://cima.aemps.es/)."
+},
+{
+"id": 195,
+"ref": "American Academy of Pediatric Dentistry. Use of nitrous oxide for pediatric dental patients. *The Reference Manual of Pediatric Dentistry*. Current edition."
+},
+{
+"id": 196,
+"ref": "U.S. Food and Drug Administration. [FDA requires strong warnings for opioid analgesic and benzodiazepine combined use](https://www.fda.gov/). 2016."
+},
+{
+"id": 197,
+"ref": "Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for midazolam and nitrous oxide/oxygen](https://cima.aemps.es/)."
+}
+]

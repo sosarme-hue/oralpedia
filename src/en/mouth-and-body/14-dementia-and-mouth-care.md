@@ -13,7 +13,7 @@ rel: higiene-bucodental/higiene-oral-en-personas-dependientes, boca-y-salud-gene
 - **What the link is:** Dementia erodes memory, the ability to organise tasks and communication. People stop brushing properly, forget their denture and **cannot explain that something hurts**. At the same time, several observational studies link **tooth loss and periodontitis** with a higher risk of cognitive decline, although it has not been shown that one causes the other.
 - **What the risks are:** Fast-spreading root decay, infected roots, gum disease, denture sores, infections and [aspiration pneumonia](../salud-oral-y-neumonia-en-personas-mayores/). Unspoken dental pain may show up as agitation, refusing food or poor sleep.
 - **What to do before dental treatment:** See the dentist **soon after diagnosis**, while the person can still cooperate and take part in decisions; plan simple treatment that is easy to maintain, step up fluoride prevention and agree who will help with mouth care.
-- **When to get help:** For any change in behaviour at mealtimes, touching or pulling at the face or mouth, refusing the denture, bad breath, bleeding or swelling. Spreading swelling, high fever or difficulty swallowing or breathing needs **A&E the same day**.
+- **When to get help:** For any change in behaviour at mealtimes, touching or pulling at the face or mouth, refusing the denture, bad breath, bleeding or swelling. Spreading swelling, high fever or difficulty swallowing or breathing needs **A&E immediately**.
 
 ## How dementia and the mouth are linked
 
@@ -120,7 +120,7 @@ The GP and practice or community nurse support people with dementia for years. T
 - Do not put off the dentist until there is pain.
 - Do not treat dental infections with antibiotics alone without dealing with the source.
 
-**Warning signs**: go to A&E **the same day** if there is **facial swelling spreading** towards the eye, neck or floor of the mouth, **high fever with general malaise**, **difficulty swallowing, breathing or opening the mouth**, or bleeding that does not stop with pressure. Call **112 in Europe, 999 in the UK, or your local emergency number** if there is difficulty breathing.
+**Warning signs**: go to A&E **immediately** if there is **facial swelling spreading** towards the eye, neck or floor of the mouth, **high fever with general malaise**, **difficulty swallowing, breathing or opening the mouth**, or bleeding that does not stop with pressure. Call **112 in Europe, 999 in the UK, or your local emergency number** if there is difficulty breathing.
 
 ## Myths and facts
 
@@ -141,15 +141,15 @@ The GP and practice or community nurse support people with dementia for years. T
 ## Sources
 
 1. World Health Organization. [Dementia: fact sheet](https://www.who.int/news-room/fact-sheets/detail/dementia). 2023.
-2. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628.
-3. Delwel S, Binnekade TT, Perez RSGM, et al. Oral hygiene and oral health in older people with dementia: a comprehensive review with focus on oral soft tissues. *Clin Oral Investig*. 2018;22:93-108.
-4. Qi X, Zhu Z, Plassman BL, Wu B. Dose-response meta-analysis on tooth loss with the risk of cognitive impairment and dementia. *J Am Med Dir Assoc*. 2021;22:2039-45.
-5. Dominy SS, Lynch C, Ermini F, et al. *Porphyromonas gingivalis* in Alzheimer's disease brains: evidence for disease causation and treatment with small-molecule inhibitors. *Sci Adv*. 2019;5:eaau3333.
-6. Jablonski RA, Therrien B, Mahoney EK, et al. An intervention to reduce care-resistant behavior in persons with dementia during oral hygiene: a pilot study. *Spec Care Dentist*. 2011;31:77-87.
-7. Warden V, Hurley AC, Volicer L. Development and psychometric evaluation of the Pain Assessment in Advanced Dementia (PAINAD) scale. *J Am Med Dir Assoc*. 2003;4:9-15.
+2. Livingston G, Huntley J, Liu KY, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *Lancet*. 2024;404:572-628. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dementia+prevention%2C+intervention%2C+and+care%3A+2024+report+of+the+Lancet+standing+Commission+Livingston+2024)
+3. Delwel S, Binnekade TT, Perez RSGM, et al. Oral hygiene and oral health in older people with dementia: a comprehensive review with focus on oral soft tissues. *Clin Oral Investig*. 2018;22:93-108. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+hygiene+and+oral+health+in+older+people+with+dementia%3A+a+comprehensive+review+with+focus+on+oral+soft+tissues+Delwel+2018)
+4. Qi X, Zhu Z, Plassman BL, Wu B. Dose-response meta-analysis on tooth loss with the risk of cognitive impairment and dementia. *J Am Med Dir Assoc*. 2021;22:2039-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dose-response+meta-analysis+on+tooth+loss+with+the+risk+of+cognitive+impairment+and+dementia+Qi+2021)
+5. Dominy SS, Lynch C, Ermini F, et al. *Porphyromonas gingivalis* in Alzheimer's disease brains: evidence for disease causation and treatment with small-molecule inhibitors. *Sci Adv*. 2019;5:eaau3333. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Porphyromonas+gingivalis+in+Alzheimer%27s+disease+brains%3A+evidence+for+disease+causation+and+treatment+with+small-molecule+inhibitors+Dominy+2019)
+6. Jablonski RA, Therrien B, Mahoney EK, et al. An intervention to reduce care-resistant behavior in persons with dementia during oral hygiene: a pilot study. *Spec Care Dentist*. 2011;31:77-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+intervention+to+reduce+care-resistant+behavior+in+persons+with+dementia+during+oral+hygiene%3A+a+pilot+study+Jablonski+2011)
+7. Warden V, Hurley AC, Volicer L. Development and psychometric evaluation of the Pain Assessment in Advanced Dementia (PAINAD) scale. *J Am Med Dir Assoc*. 2003;4:9-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Development+and+psychometric+evaluation+of+the+Pain+Assessment+in+Advanced+Dementia+%28PAINAD%29+scale+Warden+2003)
 8. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). 2016.
-9. Ley 8/2021, de 2 de junio, por la que se reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica. *BOE*. 2021.
+9. Ley 8/2021, de 2 de junio, por la que se reforma la legislación civil y procesal para el apoyo a las personas con discapacidad en el ejercicio de su capacidad jurídica. *BOE*. 2021. [Document](https://www.boe.es/eli/es/l/2021/06/02/8)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
-11. World Health Organization. *Global oral health status report*. Geneva: WHO; 2022.
+11. World Health Organization. *Global oral health status report*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 
 *Sources reviewed in December 2026.*

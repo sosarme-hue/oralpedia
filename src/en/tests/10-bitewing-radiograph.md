@@ -122,12 +122,12 @@ The **dentist** prescribes the radiograph, interprets it and decides. A **dental
 
 ## Sources
 
-1. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018).
-2. American Dental Association, U.S. Food and Drug Administration. *Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure*. 2012.
-3. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020.
-4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
-5. Schwendicke F, Tzschoppe M, Paris S. Radiographic caries detection: A systematic review and meta-analysis. *J Dent*. 2015;43(8):924-933.
+1. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018). [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+2. American Dental Association, U.S. Food and Drug Administration. *Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Food+and+Drug+Administration+American+2012)
+3. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020. [Document](https://www.rqia.org.uk/RQIA/files/44/449bdd1c-ccb0-4322-b0df-616a0de88fe4.pdf)
+4. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Optimizing+radiation+safety+in+dentistry%3A+Clinical+recommendations+and+regulatory+considerations+Benavides+2024)
+5. Schwendicke F, Tzschoppe M, Paris S. Radiographic caries detection: A systematic review and meta-analysis. *J Dent*. 2015;43(8):924-933. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Radiographic+caries+detection%3A+A+systematic+review+and+meta-analysis+Schwendicke+2015)
 6. Pitts NB, Ismail AI, Martignon S, et al. *ICCMS Guide for Practitioners and Educators*. ICDAS Foundation; 2014.
 7. European Commission. *Radiation Protection 136: European Guidelines on Radiation Protection in Dental Radiology*. Luxembourg; 2004.
-8. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK Statutory Instruments 2017 No. 1322.
-9. UNSCEAR. *Sources and Effects of Ionizing Radiation*. Report to the United Nations General Assembly; 2008.
+8. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK Statutory Instruments 2017 No. 1322. [Document](https://www.legislation.gov.uk/uksi/2017/1322/contents/made)
+9. UNSCEAR. *Sources and Effects of Ionizing Radiation*. Report to the United Nations General Assembly; 2008. [Document](https://digitallibrary.un.org/record/692851)

@@ -114,7 +114,7 @@ In **general practice**, the GP or practice nurse can take a swab from a lesion 
 |---|---|
 | Localised dental abscess, no systemic involvement | Dentist within 24-48 h to drain or treat the tooth; no culture |
 | Infection not improving with treatment, recurrent or in an immunosuppressed person | Dentist or oral and maxillofacial surgery; consider pus culture |
-| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing | **A&E** the same day |
+| Swelling spreading to the eye, neck or floor of the mouth; difficulty swallowing or breathing | **A&E** immediately |
 | Oral ulcer or patch not healing within 3 weeks | Refer for biopsy (suspected oral cancer pathway) and consider serology |
 | Recurrent candidiasis with no obvious cause | Consider diabetes, HIV, steroid inhalers or dentures; culture if not responding |
 
@@ -129,13 +129,13 @@ In **general practice**, the GP or practice nurse can take a swab from a lesion 
 
 ## Sources
 
-1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis—The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-2. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: Consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S162-S170.
-3. Listgarten MA, Loomer PM. Microbial identification in the management of periodontal diseases. A systematic review. *Ann Periodontol*. 2003;8(1):182-192.
-4. Tellez M, Gomez J, Pretty I, Ellwood R, Ismail AI. Evidence on existing caries risk assessment systems: are they predictive of future caries? *Community Dent Oral Epidemiol*. 2013;41(1):67-78.
-5. Senneby A, Mejàre I, Sahlin NE, Svensäter G, Rohlin M. Diagnostic accuracy of different caries risk assessment methods. A systematic review. *J Dent*. 2015;43(12):1385-1393.
-6. Pappas PG, Kauffman CA, Andes DR, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62(4):e1-e50.
-7. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150(11):906-921.
-8. Dewhirst FE, Chen T, Izard J, et al. The human oral microbiome. *J Bacteriol*. 2010;192(19):5002-5017.
-9. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/).
+1. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis—The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%E2%80%94The+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+2. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: Consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+Consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+3. Listgarten MA, Loomer PM. Microbial identification in the management of periodontal diseases. A systematic review. *Ann Periodontol*. 2003;8(1):182-192. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+identification+in+the+management+of+periodontal+diseases.+A+systematic+review+Listgarten+2003)
+4. Tellez M, Gomez J, Pretty I, Ellwood R, Ismail AI. Evidence on existing caries risk assessment systems: are they predictive of future caries? *Community Dent Oral Epidemiol*. 2013;41(1):67-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+on+existing+caries+risk+assessment+systems%3A+are+they+predictive+of+future+caries+Tellez+2013)
+5. Senneby A, Mejàre I, Sahlin NE, Svensäter G, Rohlin M. Diagnostic accuracy of different caries risk assessment methods. A systematic review. *J Dent*. 2015;43(12):1385-1393. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+different+caries+risk+assessment+methods.+A+systematic+review+Senneby+2015)
+6. Pappas PG, Kauffman CA, Andes DR, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62(4):e1-e50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+Practice+Guideline+for+the+Management+of+Candidiasis%3A+2016+Update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
+7. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling%3A+a+report+from+the+American+Dental+Association+Lockhart+2019)
+8. Dewhirst FE, Chen T, Izard J, et al. The human oral microbiome. *J Bacteriol*. 2010;192(19):5002-5017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+human+oral+microbiome+Dewhirst+2010)
+9. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/).
 10. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021.

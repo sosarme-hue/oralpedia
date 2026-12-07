@@ -56,7 +56,7 @@ Ayuda al profesional que digas: **qué zona** exacta notas (dibújala ante el es
 
 - Adormecimiento de la cara **junto con** caída de un lado de la boca, dificultad para hablar, pérdida de fuerza o de sensibilidad en un brazo o una pierna, visión doble o mareo intenso: **llama al 112**.
 - Hormigueo alrededor de la boca y en las manos con **calambres o espasmos** tras una cirugía de tiroides o paratiroides: urgencias el mismo día.
-- Adormecimiento con **hinchazón de la cara o el cuello, fiebre, dificultad para abrir la boca o tragar**: el mismo día ([hinchazón de la cara o del cuello](../hinchazon-de-la-cara-o-del-cuello/), [dificultad para abrir la boca](../dificultad-para-abrir-la-boca/)).
+- Adormecimiento con **hinchazón de la cara o el cuello, fiebre, dificultad para abrir la boca o tragar**: urgencias de inmediato ([hinchazón de la cara o del cuello](../hinchazon-de-la-cara-o-del-cuello/), [dificultad para abrir la boca](../dificultad-para-abrir-la-boca/)).
 
 **Señales de alarma**
 
@@ -133,9 +133,9 @@ El **médico de familia** y la **enfermería** son claves en el adormecimiento *
 ## Fuentes
 
 1. Sarikov R, Juodzbalys G. Inferior alveolar nerve injury after mandibular third molar extraction: a literature review. *J Oral Maxillofac Res*. 2014;5(4):e1. [Texto completo](https://pmc.ncbi.nlm.nih.gov/articles/PMC4306319/)
-2. Renton T, Yilmaz Z. Managing iatrogenic trigeminal nerve injury: a case series and review of the literature. *Int J Oral Maxillofac Surg*. 2012;41:629-37.
-3. Renton T. Prevention of iatrogenic inferior alveolar nerve injuries in relation to dental procedures. *Dent Update*. 2010;37:350-63.
-4. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *J Can Dent Assoc*. 1995;61:319-30.
+2. Renton T, Yilmaz Z. Managing iatrogenic trigeminal nerve injury: a case series and review of the literature. *Int J Oral Maxillofac Surg*. 2012;41:629-37. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+iatrogenic+trigeminal+nerve+injury%3A+a+case+series+and+review+of+the+literature+Renton+2012)
+3. Renton T. Prevention of iatrogenic inferior alveolar nerve injuries in relation to dental procedures. *Dent Update*. 2010;37:350-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+iatrogenic+inferior+alveolar+nerve+injuries+in+relation+to+dental+procedures+Renton+2010)
+4. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *J Can Dent Assoc*. 1995;61:319-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+21+year+retrospective+study+of+reports+of+paresthesia+following+local+anesthetic+administration+Haas+1995)
 5. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 6. National Institute for Health and Care Excellence. [Stroke and transient ischaemic attack in over 16s: diagnosis and initial management (NG128)](https://www.nice.org.uk/guidance/ng128). Versión vigente.
 7. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. St. Louis: Elsevier; 2019.

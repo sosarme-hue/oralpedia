@@ -136,7 +136,7 @@ In the GP or practice nurse's consulting room, denture stomatitis usually shows 
 | Denture that rubs, moves or has broken; sores that do not heal after adjustment | Dentist | Soon |
 | Relapses despite good hygiene and antifungal treatment | Dentist; GP to rule out diabetes, deficiencies or immunosuppression | Soon |
 | Ulcer, white or red patch or lump that does not heal within **3 weeks** | Dentist or oral and maxillofacial surgery to consider a biopsy (suspected oral cancer pathway) | Urgent |
-| Extensive candidiasis with painful swallowing in an immunosuppressed person | GP or A&E | Same day |
+| Extensive candidiasis with painful swallowing in an immunosuppressed person | GP or A&E | Immediately |
 
 **The dental hygienist** plays a central role: teaching how to clean the denture and the mouth, checking hygiene at each visit and, in care homes, training carers. **Nurses** build denture cleaning and the night-time rest into care plans for dependent people with a simple routine (see [oral hygiene in dependent people](../../higiene-bucodental/higiene-oral-en-personas-dependientes/)) and make sure dentures are labelled with the owner's name in care settings.
 
@@ -154,7 +154,7 @@ The outlook is **good**: with hygiene, a night-time rest and a suitable denture,
 
 ## Warning signs
 
-**Warning signs**: seek advice promptly for an **ulcer, white or red patch or lump that does not heal within 3 weeks**, **unexplained bleeding**, **increasing pain** or a lesion that **does not match the shape of the denture**. Go to A&E the same day if you have **swelling spreading to the face, neck or floor of the mouth**, **difficulty swallowing or breathing**, or **high fever with feeling very unwell**, especially if you are immunosuppressed. In an emergency call 112 in Europe, 999 in the UK, or your local emergency number.
+**Warning signs**: seek advice promptly for an **ulcer, white or red patch or lump that does not heal within 3 weeks**, **unexplained bleeding**, **increasing pain** or a lesion that **does not match the shape of the denture**. Go to A&E immediately if you have **swelling spreading to the face, neck or floor of the mouth**, **difficulty swallowing or breathing**, or **high fever with feeling very unwell**, especially if you are immunosuppressed. In an emergency call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Myths and facts
 
@@ -175,17 +175,17 @@ The outlook is **good**: with hygiene, a night-time rest and a suitable denture,
 
 ## Sources
 
-1. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-2. Newton AV. Denture sore mouth: a possible aetiology. *Br Dent J*. 1962;112:357-60.
-3. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-4. Yarborough A, Cooper L, Duqum I, et al. Evidence regarding the treatment of denture stomatitis. *J Prosthodont*. 2016;25:288-301.
-5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
+1. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+2. Newton AV. Denture sore mouth: a possible aetiology. *Br Dent J*. 1962;112:357-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+sore+mouth%3A+a+possible+aetiology+Newton+1962)
+3. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+4. Yarborough A, Cooper L, Duqum I, et al. Evidence regarding the treatment of denture stomatitis. *J Prosthodont*. 2016;25:288-301. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+regarding+the+treatment+of+denture+stomatitis+Yarborough+2016)
+5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
 6. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-7. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011.
+7. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+8. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St Louis: Elsevier; 2023.
 10. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 11. NHS. [Dentures (false teeth)](https://www.nhs.uk/tests-and-treatments/dentures/).
-12. Medicines and Healthcare products Regulatory Agency. Miconazole (Daktarin) oral gel and warfarin: reminder of potentially serious interaction. *Drug Safety Update*; 2016.
+12. Medicines and Healthcare products Regulatory Agency. Miconazole (Daktarin) oral gel and warfarin: reminder of potentially serious interaction. *Drug Safety Update*; 2016. [Document](https://www.gov.uk/drug-safety-update/topical-miconazole-including-oral-gel-reminder-of-potential-for-serious-interactions-with-warfarin)
 
 *Sources reviewed in December 2026.*

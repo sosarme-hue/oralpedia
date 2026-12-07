@@ -108,10 +108,10 @@ The examination itself **carries no risk and uses no radiation**. The risk lies 
 ## Sources
 
 1. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St Louis: Elsevier; 2019.
-2. The Academy of Prosthodontics. The Glossary of Prosthodontic Terms. 10th ed. *J Prosthet Dent*. 2023.
-3. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion. A systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44(11):908-923.
-4. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812.
-5. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27.
-6. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320.
+2. The Academy of Prosthodontics. The Glossary of Prosthodontic Terms. 10th ed. *J Prosthet Dent*. 2023. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Glossary+of+Prosthodontic+Terms.+10th+ed+The+2023)
+3. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion. A systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44(11):908-923. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+and+dental+occlusion.+A+systematic+review+of+association+studies%3A+end+of+an+era+Manfredini+2017)
+4. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+adjustment+for+treating+and+preventing+temporomandibular+joint+disorders+Koh+2003)
+5. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for Clinical and Research Applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+Clinical+and+Research+Applications+Schiffman+2014)
+6. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
 7. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
-8. Davies S, Gray RM. What is occlusion? *Br Dent J*. 2001;191(5):235-245 (series *A clinical guide to occlusion*, BDJ 2001-2002).
+8. Davies S, Gray RM. What is occlusion? *Br Dent J*. 2001;191(5):235-245 (series *A clinical guide to occlusion*, BDJ 2001-2002). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=What+is+occlusion+Davies+2001)

@@ -102,12 +102,12 @@ Ether and chloroform are no longer used, but the principle proved by two dentist
 ## Sources
 
 1. Davy H. *Researches, Chemical and Philosophical; Chiefly Concerning Nitrous Oxide*. London: J. Johnson; 1800.
-2. Bigelow HJ. Insensibility during surgical operations produced by inhalation. *Boston Med Surg J*. 1846;35:309-317.
+2. Bigelow HJ. Insensibility during surgical operations produced by inhalation. *Boston Med Surg J*. 1846;35:309-317. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Insensibility+during+surgical+operations+produced+by+inhalation+Bigelow+1846)
 3. Fenster JM. *Ether Day: The Strange Tale of America's Greatest Medical Discovery and the Haunted Men Who Made It*. New York: HarperCollins; 2001.
 4. Wood Library-Museum of Anesthesiology (American Society of Anesthesiologists). Collections on Wells, Morton and the history of anaesthesia.
 5. Massachusetts General Hospital. *The Ether Dome*. Paul S. Russell, MD Museum of Medical History and Innovation.
-6. Koller C. On the use of cocaine for producing anaesthesia on the eye. *Lancet*. 1884 (English translation of his Heidelberg communication).
+6. Koller C. On the use of cocaine for producing anaesthesia on the eye. *Lancet*. 1884 (English translation of his Heidelberg communication). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=On+the+use+of+cocaine+for+producing+anaesthesia+on+the+eye+Koller+1884)
 7. Malamed SF. *Handbook of Local Anesthesia*. 7th ed. St Louis: Elsevier; 2020.
-8. López-Valverde A, de Vicente J, Cutando A. The surgeons Halsted and Hall, cocaine and the discovery of dental anaesthesia by nerve blocking. *Br Dent J*. 2011;211(10):485-487.
+8. López-Valverde A, de Vicente J, Cutando A. The surgeons Halsted and Hall, cocaine and the discovery of dental anaesthesia by nerve blocking. *Br Dent J*. 2011;211(10):485-487. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+surgeons+Halsted+and+Hall%2C+cocaine+and+the+discovery+of+dental+anaesthesia+by+nerve+blocking+L%C3%B3pez-Valverde+2011)
 9. Department of Health. *A Conscious Decision: A review of the use of general anaesthesia and conscious sedation in primary dental care*. London; 2000.
 10. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.

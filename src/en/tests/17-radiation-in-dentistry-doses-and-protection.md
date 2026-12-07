@@ -127,14 +127,14 @@ Effective doses are **estimates made with phantoms**, change with each unit and 
 
 ## Sources
 
-1. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation.
-2. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. BOE.
-3. European Commission. Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012.
+1. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation. [Document](https://eur-lex.europa.eu/eli/dir/2013/59/oj)
+2. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. BOE. [Document](https://www.boe.es/eli/es/rd/2019/10/18/601)
+3. European Commission. Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 4. National Council on Radiation Protection and Measurements. NCRP Report No. 177: Radiation Protection in Dentistry and Oral & Maxillofacial Imaging. Bethesda; 2019.
-5. Benavides E, Bhula A, Gohel A, et al. Patient shielding during dentomaxillofacial radiography: recommendations from the American Academy of Oral and Maxillofacial Radiology. *J Am Dent Assoc*. 2023;154(9):826-835.
-6. Ludlow JB, Timothy R, Walker C, et al. Effective dose of dental CBCT: a meta analysis of published data and additional data for nine CBCT units. *Dentomaxillofac Radiol*. 2015;44(1):20140197.
-7. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. London: FGDP(UK); current online edition.
-8. International Commission on Radiological Protection. The 2007 Recommendations of the ICRP. ICRP Publication 103. *Ann ICRP*. 2007;37(2-4).
-9. UNSCEAR. Sources and Effects of Ionizing Radiation. Report to the General Assembly, Annex B (exposures of the public). New York; 2008.
+5. Benavides E, Bhula A, Gohel A, et al. Patient shielding during dentomaxillofacial radiography: recommendations from the American Academy of Oral and Maxillofacial Radiology. *J Am Dent Assoc*. 2023;154(9):826-835. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Patient+shielding+during+dentomaxillofacial+radiography%3A+recommendations+from+the+American+Academy+of+Oral+and+Maxillofacial+Radiology+Benavides+2023)
+6. Ludlow JB, Timothy R, Walker C, et al. Effective dose of dental CBCT: a meta analysis of published data and additional data for nine CBCT units. *Dentomaxillofac Radiol*. 2015;44(1):20140197. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effective+dose+of+dental+CBCT%3A+a+meta+analysis+of+published+data+and+additional+data+for+nine+CBCT+units+Ludlow+2015)
+7. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. London: FGDP(UK); current online edition. [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+8. International Commission on Radiological Protection. The 2007 Recommendations of the ICRP. ICRP Publication 103. *Ann ICRP*. 2007;37(2-4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+2007+Recommendations+of+the+ICRP.+ICRP+Publication+103+International+2007)
+9. UNSCEAR. Sources and Effects of Ionizing Radiation. Report to the General Assembly, Annex B (exposures of the public). New York; 2008. [Document](https://digitallibrary.un.org/record/692851)
 10. American Dental Association, U.S. Food and Drug Administration. Dental radiographic examinations: recommendations for patient selection and limiting radiation exposure. 2012.
-11. Public Health England. Guidance notes for dental practitioners on the safe use of X-ray equipment. 2nd ed. London; 2020.
+11. Public Health England. Guidance notes for dental practitioners on the safe use of X-ray equipment. 2nd ed. London; 2020. [Document](https://www.rqia.org.uk/RQIA/files/44/449bdd1c-ccb0-4322-b0df-616a0de88fe4.pdf)

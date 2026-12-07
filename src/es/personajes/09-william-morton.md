@@ -68,7 +68,7 @@ La historia de Morton recuerda también algo vigente: el conocimiento que alivia
 
 ## Fuentes
 
-1. Bigelow HJ. Insensibility during surgical operations produced by inhalation. *Boston Med Surg J*. 1846;35:309-317.
+1. Bigelow HJ. Insensibility during surgical operations produced by inhalation. *Boston Med Surg J*. 1846;35:309-317. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Insensibility+during+surgical+operations+produced+by+inhalation+Bigelow+1846)
 2. Fenster JM. *Ether Day: The Strange Tale of America's Greatest Medical Discovery and the Haunted Men Who Made It*. Nueva York: HarperCollins; 2001.
 3. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 4. Wood Library-Museum of Anesthesiology. [Página principal](https://www.woodlibrarymuseum.org/).

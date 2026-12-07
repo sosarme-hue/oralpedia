@@ -14,7 +14,7 @@ rel: enfermedades/quiste-radicular, enfermedades/tumores-odontogenicos-ameloblas
 - **Cuánto afecta:** Son las lesiones más frecuentes del interior de los maxilares. En una serie del Reino Unido de 30 años (Jones y colaboradores, 2006), los quistes odontogénicos supusieron el **12,8 %** de todas las biopsias orales: el **52,3 %** eran radiculares, el **18,1 %** dentígeros y el **11,6 %** queratoquistes.
 - **Síntomas o cómo se detecta:** Casi siempre es un **hallazgo en una radiografía** dental. Si crecen, pueden abombar el hueso, mover dientes, infectarse y doler. El diagnóstico definitivo lo da el **estudio al microscopio** del quiste extirpado.
 - **Tratamiento y seguimiento:** Según el tipo: tratar el diente causante (endodoncia o extracción), **extirpar el quiste** (enucleación) o, si es muy grande, **descomprimirlo** primero. El queratoquiste tiende a **recidivar** y necesita controles durante años.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si te han visto una imagen en una radiografía, notas un abultamiento duro en la encía o el hueso, o un diente se mueve sin motivo. Ve a urgencias el mismo día si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, con fiebre o dificultad para tragar.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si te han visto una imagen en una radiografía, notas un abultamiento duro en la encía o el hueso, o un diente se mueve sin motivo. Ve a urgencias de inmediato si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, con fiebre o dificultad para tragar.
 
 ## Qué es
 
@@ -142,7 +142,7 @@ El **queratoquiste** necesita seguimiento **prolongado**, de al menos 5-10 años
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta pronto si notas **adormecimiento del labio o la barbilla**, un **abultamiento que crece** en semanas, **dientes que se mueven** sin enfermedad de las encías o **dolor persistente** en una zona donde te dijeron que había un quiste. Ve a **urgencias el mismo día** si la hinchazón se extiende hacia el **ojo, el cuello o el suelo de la boca**, tienes **fiebre alta**, te cuesta **tragar, respirar o abrir la boca**, o notas un **chasquido y dolor intenso** en la mandíbula tras un golpe leve.
+**Señales de alarma**: consulta pronto si notas **adormecimiento del labio o la barbilla**, un **abultamiento que crece** en semanas, **dientes que se mueven** sin enfermedad de las encías o **dolor persistente** en una zona donde te dijeron que había un quiste. Ve a **urgencias de inmediato** si la hinchazón se extiende hacia el **ojo, el cuello o el suelo de la boca**, tienes **fiebre alta**, te cuesta **tragar, respirar o abrir la boca**, o notas un **chasquido y dolor intenso** en la mandíbula tras un golpe leve.
 
 ## Mitos y realidades
 
@@ -164,13 +164,13 @@ El **queratoquiste** necesita seguimiento **prolongado**, de al menos 5-10 años
 ## Fuentes
 
 1. Organización Mundial de la Salud. *WHO Classification of Tumours: Head and Neck Tumours*. 5.ª ed. Lyon: IARC; 2024.
-2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75.
-3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84.
-4. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7.
-5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14.
-6. Bree AF, Shah MR; BCNS Colloquium Group. Consensus statement from the first international colloquium on basal cell nevus syndrome (BCNS). *Am J Med Genet A*. 2011;155A:2091-7.
-7. Al-Moraissi EA, Dahan AA, Alwadeai MS, et al. What surgical treatment has the lowest recurrence rate following the management of keratocystic odontogenic tumor?: a large systematic review and meta-analysis. *J Craniomaxillofac Surg*. 2017;45:131-44.
-8. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
+2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Update+from+the+5th+edition+of+the+World+Health+Organization+classification+of+head+and+neck+tumors%3A+odontogenic+and+maxillofacial+bone+tumours+Vered+2022)
+3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+World+Health+Organization+classification+of+odontogenic+lesions%3A+a+summary+of+the+changes+of+the+2022+%285th%29+edition+Soluk-Tekkesin+2022)
+4. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Range+and+demographics+of+odontogenic+cysts+diagnosed+in+a+UK+population+over+a+30-year+period+Jones+2006)
+5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+odontogenic+cysts+and+tumors%3A+a+systematic+review+Johnson+2014)
+6. Bree AF, Shah MR; BCNS Colloquium Group. Consensus statement from the first international colloquium on basal cell nevus syndrome (BCNS). *Am J Med Genet A*. 2011;155A:2091-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus+statement+from+the+first+international+colloquium+on+basal+cell+nevus+syndrome+%28BCNS%29+Bree+2011)
+7. Al-Moraissi EA, Dahan AA, Alwadeai MS, et al. What surgical treatment has the lowest recurrence rate following the management of keratocystic odontogenic tumor?: a large systematic review and meta-analysis. *J Craniomaxillofac Surg*. 2017;45:131-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=What+surgical+treatment+has+the+lowest+recurrence+rate+following+the+management+of+keratocystic+odontogenic+tumor%3F%3A+a+large+systematic+review+and+meta-analysis+Al-Moraissi+2017)
+8. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
 9. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 

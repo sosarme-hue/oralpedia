@@ -50,7 +50,7 @@ Tooth decay remains the most common disease in humans: in 2022 the WHO estimated
 
 ## Warning signs
 
-**Act immediately**: go to A&E the same day if the pain comes with **swelling** spreading to the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty opening the mouth, swallowing or breathing** (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)), or if it followed a **knock** and your bite no longer fits. If breathing is difficult, or jaw pain comes on with exertion together with chest tightness, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately**: go to A&E if the pain comes with **swelling** spreading to the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty opening the mouth, swallowing or breathing** (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)), or if it followed a **knock** and your bite no longer fits. If breathing is difficult, or jaw pain comes on with exertion together with chest tightness, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 **Warning signs**: get seen soon if:
 
@@ -128,15 +128,15 @@ Adjusting a high filling, treating decay, [root canal treatment](../../tratamien
 
 ## Sources
 
-1. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
+1. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
 2. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-3. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21.
-4. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30.
+3. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling%3A+a+report+from+the+American+Dental+Association+Lockhart+2019)
+4. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+of+the+European+Society+of+Endodontology+European+2006)
 5. American Association of Endodontists. [Cracking the cracked tooth code: detection and treatment of various longitudinal tooth fractures](https://www.aae.org/). *Endodontics: Colleagues for Excellence*; 2008.
-6. Scottish Dental Clinical Effectiveness Programme. [Management of acute dental problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
+6. Scottish Dental Clinical Effectiveness Programme. [Management of acute dental problems: guidance for healthcare professionals](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
 7. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2020.
-8. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-9. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23.
+8. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+9. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=British+Society+for+Rheumatology+guideline+on+diagnosis+and+treatment+of+giant+cell+arteritis+Mackie+2020)
 10. Palmer NOA (ed). *Antimicrobial prescribing in dentistry: good practice guidelines*. 3rd ed. London: Faculty of General Dental Practice (UK) and Faculty of Dental Surgery; 2020.
 
 *Sources reviewed in December 2026.*

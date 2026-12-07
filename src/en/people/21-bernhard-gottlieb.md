@@ -61,10 +61,10 @@ For primary care the practical message is simple: [bleeding gums](../../sintomas
 
 ## Sources
 
-1. Gottlieb B. Der Epithelansatz am Zahne. *Dtsch Monatsschr Zahnheilkd*. 1921;39:142-147.
+1. Gottlieb B. Der Epithelansatz am Zahne. *Dtsch Monatsschr Zahnheilkd*. 1921;39:142-147. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Der+Epithelansatz+am+Zahne+Gottlieb+1921)
 2. Gottlieb B, Orban B. *Biology and Pathology of the Tooth and its Supporting Mechanism*. New York: Macmillan; 1938.
 3. Gottlieb B. *Dental Caries: Its Etiology, Pathology, Clinical Aspects and Prophylaxis*. Philadelphia: Lea & Febiger; 1947.
-4. Gargiulo AW, Wentz FM, Orban B. Dimensions and relations of the dentogingival junction in humans. *J Periodontol*. 1961;32(3):261-267.
+4. Gargiulo AW, Wentz FM, Orban B. Dimensions and relations of the dentogingival junction in humans. *J Periodontol*. 1961;32(3):261-267. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dimensions+and+relations+of+the+dentogingival+junction+in+humans+Gargiulo+1961)
 5. Schroeder HE, Listgarten MA. *Fine Structure of the Developing Epithelial Attachment of Human Teeth*. Basel: Karger; 1971.
-6. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187.
+6. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
 7. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.

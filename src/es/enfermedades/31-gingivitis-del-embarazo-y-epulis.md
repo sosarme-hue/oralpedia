@@ -149,7 +149,7 @@ La **matrona**, el médico de familia, la enfermera y el obstetra ven a la embar
 | Épulis que sangra o dificulta comer | Dentista, **preferente** |
 | Dientes que se mueven, bolsas, pus | Dentista, **preferente** (periodontitis) |
 | Dolor dental intenso | Dentista, **urgente** (el embarazo no contraindica el tratamiento) |
-| Hinchazón facial que se extiende, fiebre, dificultad para tragar o respirar | **Urgencias hospitalarias** el mismo día |
+| Hinchazón facial que se extiende, fiebre, dificultad para tragar o respirar | **Urgencias hospitalarias** de inmediato |
 
 **La higienista dental** enseña la técnica de higiene adaptada, realiza la limpieza y refuerza la prevención para el bebé (dieta, flúor). **Enfermería y matronas** integran la salud oral en la educación maternal.
 
@@ -168,7 +168,7 @@ La gingivitis del embarazo **mejora tras el parto** si se controla la placa; si 
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta pronto si el bulto crece mucho o se ulcera, si los dientes se mueven, si hay pus o dolor intenso. **Acude a urgencias** el mismo día si hay **hinchazón de la cara** que se extiende al ojo, al cuello o al suelo de la boca, **fiebre alta**, **dificultad para tragar o respirar**, o una **hemorragia** de la encía que no cede tras 15-20 minutos de presión con una gasa. Llama al **112** si cuesta respirar.
+**Señales de alarma**: consulta pronto si el bulto crece mucho o se ulcera, si los dientes se mueven, si hay pus o dolor intenso. **Acude a urgencias** de inmediato si hay **hinchazón de la cara** que se extiende al ojo, al cuello o al suelo de la boca, **fiebre alta**, **dificultad para tragar o respirar**, o una **hemorragia** de la encía que no cede tras 15-20 minutos de presión con una gasa. Llama al **112** si cuesta respirar.
 
 ## Mitos y realidades
 
@@ -188,15 +188,15 @@ La gingivitis del embarazo **mejora tras el parto** si se controla la placa; si 
 
 ## Fuentes
 
-1. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-51.
-2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77.
-3. Michalowicz BS, Hodges JS, DiAngelis AJ, et al. Treatment of periodontal disease and the risk of preterm birth. *N Engl J Med*. 2006;355:1885-94.
-4. Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
-5. Sanz M, Kornman K; Working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report of the Joint EFP/AAP Workshop on Periodontitis and Systemic Diseases. *J Clin Periodontol*. 2013;40 Suppl 14:S164-9.
-6. American College of Obstetricians and Gynecologists. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. *Obstet Gynecol*. 2013;122:417-22.
-7. Jafarzadeh H, Sanatkhani M, Mohtasham N. Oral pyogenic granuloma: a review. *J Oral Sci*. 2006;48:167-75.
-8. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-9. Ministerio de Sanidad. [Salud bucodental: cartera común de servicios y Plan de Salud Bucodental](https://www.sanidad.gob.es/).
+1. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+in+pregnancy.+I.+Prevalence+and+severity+L%C3%B6e+1963)
+2. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+3. Michalowicz BS, Hodges JS, DiAngelis AJ, et al. Treatment of periodontal disease and the risk of preterm birth. *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+Michalowicz+2006)
+4. Iheozor-Ejiofor Z, Middleton P, Esposito M, Glenny AM. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
+5. Sanz M, Kornman K; Working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report of the Joint EFP/AAP Workshop on Periodontitis and Systemic Diseases. *J Clin Periodontol*. 2013;40 Suppl 14:S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+of+the+Joint+EFP%2FAAP+Workshop+on+Periodontitis+and+Systemic+Diseases+Sanz+2013)
+6. American College of Obstetricians and Gynecologists. Oral health care during pregnancy and through the lifespan. Committee Opinion No. 569. *Obstet Gynecol*. 2013;122:417-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+care+during+pregnancy+and+through+the+lifespan.+Committee+Opinion+No.+569+American+2013)
+7. Jafarzadeh H, Sanatkhani M, Mohtasham N. Oral pyogenic granuloma: a review. *J Oral Sci*. 2006;48:167-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+pyogenic+granuloma%3A+a+review+Jafarzadeh+2006)
+8. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+9. Ministerio de Sanidad. [Salud bucodental: cartera común de servicios y Plan de Salud Bucodental](https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/PlanSaludBucodental/pdf/Plan_ampliacion_cartera_bucodental_.pdf).
 10. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Embarazo y salud de las encías: información para pacientes](https://sepa.es/).
 11. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. Elsevier; 2023.
 

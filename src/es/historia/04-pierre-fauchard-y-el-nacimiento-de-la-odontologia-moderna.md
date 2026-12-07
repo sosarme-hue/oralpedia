@@ -109,7 +109,7 @@ Para los pacientes, la consecuencia práctica es que hoy existe una profesión c
 
 1. Fauchard P. *Le Chirurgien Dentiste, ou Traité des Dents*. 2 vols. París: Jean Mariette; 1728 (2.ª ed. 1746; 3.ª ed. 1786).
 2. Fauchard P. *The Surgeon Dentist, or Treatise on the Teeth*. Traducción de Lilian Lindsay. Londres: Butterworth; 1946.
-3. Lynch CD, O'Sullivan VR, McGillycuddy CT. Pierre Fauchard: the 'father of modern dentistry'. *British Dental Journal*. 2006;201(12):779-781.
+3. Lynch CD, O'Sullivan VR, McGillycuddy CT. Pierre Fauchard: the 'father of modern dentistry'. *British Dental Journal*. 2006;201(12):779-781. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pierre+Fauchard%3A+the+%27father+of+modern+dentistry%27+Lynch+2006)
 4. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 5. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
 6. Lindsay L. *A Short History of Dentistry*. Londres: John Bale, Sons and Danielsson; 1933.

@@ -103,15 +103,15 @@ La UE fue más allá del convenio. El **Reglamento (UE) 2017/852** prohibió des
 
 ## Fuentes
 
-1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
-2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Ginebra: OMS; 2024.
-3. Asamblea Mundial de la Salud. Resolución WHA74.5: Salud bucodental. Ginebra: OMS; 2021.
-4. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: OMS; 2015.
-5. World Health Organization. *WHO Model List of Essential Medicines, 22nd list*. Ginebra: OMS; 2021.
-6. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/). Texto y decisiones de la Conferencia de las Partes.
-7. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio.
-8. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido.
-9. GBD 2017 Oral Disorders Collaborators. Global, regional, and national levels and trends in burden of oral conditions from 1990 to 2017. *J Dent Res*. 2020;99:362-73.
-10. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/).
+1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
+2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
+3. Asamblea Mundial de la Salud. Resolución WHA74.5: Salud bucodental. Ginebra: OMS; 2021. [Documento](https://apps.who.int/gb/ebwha/pdf_files/WHA74/A74_R5-en.pdf)
+4. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: OMS; 2015. [Documento](https://www.who.int/publications/i/item/9789241549028)
+5. World Health Organization. *WHO Model List of Essential Medicines, 22nd list*. Ginebra: OMS; 2021. [Documento](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2021.02)
+6. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://mercuryconvention.org/en/documents/minamata-convention-mercury-text-and-annexes). Texto y decisiones de la Conferencia de las Partes.
+7. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio. [Documento](https://eur-lex.europa.eu/eli/reg/2017/852/oj)
+8. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
+9. GBD 2017 Oral Disorders Collaborators. Global, regional, and national levels and trends in burden of oral conditions from 1990 to 2017. *J Dent Res*. 2020;99:362-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global%2C+regional%2C+and+national+levels+and+trends+in+burden+of+oral+conditions+from+1990+to+2017+GBD+2020)
+10. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/node/1549).
 
 *Fuentes revisadas en diciembre de 2026.*

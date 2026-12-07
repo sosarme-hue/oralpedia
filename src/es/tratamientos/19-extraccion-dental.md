@@ -156,14 +156,14 @@ La **cartera común de servicios** de salud bucodental del Sistema Nacional de S
 ## Fuentes
 
 1. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
+2. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
 3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). 2.ª ed. Dundee: SDCEP; 2022.
-4. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-5. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
-6. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
+4. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws—2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%E2%80%942022+update+Ruggiero+2022)
+5. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+6. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
 7. National Institute for Health and Care Excellence (NICE). [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64).
-8. Moore PA, Hersh EV. Combining ibuprofen and acetaminophen for acute pain management after third-molar extractions. *J Am Dent Assoc*. 2013;144:898-908.
-9. Ministerio de Sanidad. [Cartera de servicios comunes del Sistema Nacional de Salud: atención a la salud bucodental](https://www.sanidad.gob.es/).
+8. Moore PA, Hersh EV. Combining ibuprofen and acetaminophen for acute pain management after third-molar extractions. *J Am Dent Assoc*. 2013;144:898-908. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Combining+ibuprofen+and+acetaminophen+for+acute+pain+management+after+third-molar+extractions+Moore+2013)
+9. Ministerio de Sanidad. [Cartera de servicios comunes del Sistema Nacional de Salud: atención a la salud bucodental](https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212).
 10. Consejo General de Dentistas de España. [Información para pacientes](https://consejodentistas.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

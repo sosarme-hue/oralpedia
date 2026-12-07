@@ -85,7 +85,7 @@ La dosis y la vía las decide siempre el profesional según la ficha técnica y 
 - Analgesia preferente con **paracetamol**: los AINE aumentan el riesgo de sangrado en pacientes anticoagulados (ver [paracetamol en odontología](../paracetamol-en-odontologia/) e [ibuprofeno y otros AINE](../ibuprofeno-y-otros-aine-en-odontologia/)).
 - Revisar las **interacciones**: algunos antibióticos (metronidazol, macrólidos) potencian el acenocumarol (ver [interacciones de fármacos en la consulta dental](../interacciones-de-farmacos-en-la-consulta-dental/)).
 
-**Acude a urgencias** el mismo día si el sangrado no cede tras dos periodos de 20-30 minutos de presión firme, si es abundante, si notas mareo o palidez, o si aparece un hematoma que crece en el suelo de la boca o el cuello. Si hay dificultad para respirar, llama al **112**.
+**Acude a urgencias** de inmediato si el sangrado no cede tras dos periodos de 20-30 minutos de presión firme, si es abundante, si notas mareo o palidez, o si aparece un hematoma que crece en el suelo de la boca o el cuello. Si hay dificultad para respirar, llama al **112**.
 
 ## Errores frecuentes
 
@@ -113,7 +113,7 @@ El médico y la enfermera de familia controlan a menudo el INR y conocen la medi
 | Acenocumarol o warfarina con INR inestable o >4 | Ajustar con el médico antes de la extracción |
 | Hemofilia, von Willebrand, trombocitopenia grave | Coordinación con hematología; a menudo, ámbito hospitalario |
 | Sangrado que cede con presión | Medidas locales y control |
-| Sangrado que no cede, mareo, hematoma en el suelo de la boca | Urgencias hospitalarias el mismo día |
+| Sangrado que no cede, mareo, hematoma en el suelo de la boca | Urgencias hospitalarias de inmediato |
 
 La enfermera de residencias y de atención domiciliaria puede enseñar a los cuidadores a aplicar presión correctamente y a reconocer cuándo pedir ayuda.
 
@@ -124,12 +124,12 @@ El ácido tranexámico está autorizado por la AEMPS en comprimidos y en soluci�
 ## Fuentes
 
 1. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). Dental clinical guidance. 2.ª ed. Dundee: SDCEP; 2022.
-2. Engelen ET, Schutgens RE, Mauser-Bunschoten EP, van Es RJ, van Galen KP. Antifibrinolytic agents for the prevention of bleeding in people taking anticoagulants undergoing dental extractions. *Cochrane Database Syst Rev*. 2018;(7):CD012293.
-3. van Galen KP, Engelen ET, Mauser-Bunschoten EP, van Es RJ, Schutgens RE. Antifibrinolytic therapy for preventing oral bleeding in people with a hereditary bleeding disorder undergoing oral or dental procedures. *Cochrane Database Syst Rev*. 2019;(4):CD011385.
-4. Ockerman A, Miclotte I, Vanhaverbeke M, et al. Tranexamic acid and bleeding in patients treated with non-vitamin K oral anticoagulants undergoing dental extraction: the EXTRACT-NOAC randomized clinical trial. *PLoS Med*. 2021;18(5):e1003601.
-5. Srivastava A, Santagostino E, Dougall A, et al. WFH guidelines for the management of hemophilia, 3rd edition. *Haemophilia*. 2020;26 Suppl 6:1-158.
-6. CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2). *Lancet*. 2010;376:23-32.
-7. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16.
+2. Engelen ET, Schutgens RE, Mauser-Bunschoten EP, van Es RJ, van Galen KP. Antifibrinolytic agents for the prevention of bleeding in people taking anticoagulants undergoing dental extractions. *Cochrane Database Syst Rev*. 2018;(7):CD012293. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antifibrinolytic+agents+for+the+prevention+of+bleeding+in+people+taking+anticoagulants+undergoing+dental+extractions+Engelen+2018)
+3. van Galen KP, Engelen ET, Mauser-Bunschoten EP, van Es RJ, Schutgens RE. Antifibrinolytic therapy for preventing oral bleeding in people with a hereditary bleeding disorder undergoing oral or dental procedures. *Cochrane Database Syst Rev*. 2019;(4):CD011385. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antifibrinolytic+therapy+for+preventing+oral+bleeding+in+people+with+a+hereditary+bleeding+disorder+undergoing+oral+or+dental+procedures+van+2019)
+4. Ockerman A, Miclotte I, Vanhaverbeke M, et al. Tranexamic acid and bleeding in patients treated with non-vitamin K oral anticoagulants undergoing dental extraction: the EXTRACT-NOAC randomized clinical trial. *PLoS Med*. 2021;18(5):e1003601. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tranexamic+acid+and+bleeding+in+patients+treated+with+non-vitamin+K+oral+anticoagulants+undergoing+dental+extraction%3A+the+EXTRACT-NOAC+randomized+clinical+trial+Ockerman+2021)
+5. Srivastava A, Santagostino E, Dougall A, et al. WFH guidelines for the management of hemophilia, 3rd edition. *Haemophilia*. 2020;26 Suppl 6:1-158. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=WFH+guidelines+for+the+management+of+hemophilia%2C+3rd+edition+Srivastava+2020)
+6. CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2). *Lancet*. 2010;376:23-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effects+of+tranexamic+acid+on+death%2C+vascular+occlusive+events%2C+and+blood+transfusion+in+trauma+patients+with+significant+haemorrhage+%28CRASH-2%29+CRASH-2+2010)
+7. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+early+tranexamic+acid+administration+on+mortality%2C+hysterectomy%2C+and+other+morbidities+in+women+with+post-partum+haemorrhage+%28WOMAN%29+WOMAN+2017)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de ácido tranexámico](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

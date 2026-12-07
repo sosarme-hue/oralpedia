@@ -14,7 +14,7 @@ rel: sintomas/bulto-en-la-boca-o-en-la-encia, boca-y-salud/la-saliva-y-las-gland
 - **Cuánto afecta:** El mucocele es la lesión más frecuente de las glándulas salivales menores y aparece sobre todo en **niños, adolescentes y adultos jóvenes**; en la mayor serie publicada (Chi y colaboradores, 2011; 1.824 casos) la gran mayoría estaban en el labio inferior. La ránula es mucho menos frecuente.
 - **Síntomas o cómo se detecta:** Bulto indoloro que **crece y se vacía**, a veces se rompe dejando salir un líquido viscoso y vuelve a formarse. La ránula levanta la lengua a un lado y puede molestar al hablar, comer o tragar. El diagnóstico es clínico; en la ránula se suele pedir **ecografía** y, si llega al cuello, resonancia o TC.
 - **Tratamiento y seguimiento:** Algunos mucoceles, sobre todo en niños, desaparecen solos en semanas. Si persisten, se **extirpan junto con las glándulas salivales menores** de alrededor (o se tratan con láser u otras técnicas) y se analiza la pieza. En la ránula, la **extirpación de la glándula sublingual** es la técnica con menos recidivas (en torno al 1 % frente a más de la mitad con técnicas que no la quitan, según la serie de Zhao y colaboradores, 2004).
-- **Cuándo consultar o ir a urgencias:** Consulta si un bulto en la boca **dura más de 3 semanas**, reaparece, es duro o crece. Ve a urgencias **el mismo día** si una hinchazón del suelo de la boca o del cuello crece rápido o se acompaña de **fiebre, dolor intenso, dificultad para tragar, hablar o respirar** (puede ser una infección grave como una [angina de Ludwig](../../urgencias/angina-de-ludwig/)).
+- **Cuándo consultar o ir a urgencias:** Consulta si un bulto en la boca **dura más de 3 semanas**, reaparece, es duro o crece. Ve a urgencias **de inmediato** si una hinchazón del suelo de la boca o del cuello crece rápido o se acompaña de **fiebre, dolor intenso, dificultad para tragar, hablar o respirar** (puede ser una infección grave como una [angina de Ludwig](../../urgencias/angina-de-ludwig/)).
 
 ## Qué es
 
@@ -144,7 +144,7 @@ El médico de familia y el pediatra suelen ver el mucocele en un niño o un adol
 | Ránula en el suelo de la boca | Cirugía oral y maxilofacial (normal o preferente según el tamaño) |
 | Hinchazón blanda del cuello bajo la mandíbula | Ecografía y cirugía oral y maxilofacial u otorrinolaringología |
 | Ránula en un recién nacido que dificulta comer o respirar | **Urgencias** pediátricas |
-| Hinchazón del suelo de la boca o del cuello con **fiebre, dolor, dureza, dificultad para tragar o respirar** | **Urgencias hospitalarias el mismo día / 112** |
+| Hinchazón del suelo de la boca o del cuello con **fiebre, dolor, dureza, dificultad para tragar o respirar** | **Urgencias hospitalarias de inmediato / 112** |
 
 ### El papel del higienista dental y de enfermería
 
@@ -174,7 +174,7 @@ El **higienista dental** detecta a menudo estas lesiones en las revisiones, iden
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta si un bulto de la boca **no desaparece en 3 semanas**, es **duro**, crece sin parar, sangra, está en el paladar o en el labio superior, o aparece un bulto en el cuello. **Acude a urgencias** el mismo día si la hinchazón del suelo de la boca o del cuello se acompaña de fiebre, dolor intenso, dificultad para abrir la boca, tragar, hablar o respirar, o si la lengua se eleva y se endurece; en caso de dificultad respiratoria, llama al **112**.
+**Señales de alarma**: consulta si un bulto de la boca **no desaparece en 3 semanas**, es **duro**, crece sin parar, sangra, está en el paladar o en el labio superior, o aparece un bulto en el cuello. **Acude a urgencias** de inmediato si la hinchazón del suelo de la boca o del cuello se acompaña de fiebre, dolor intenso, dificultad para abrir la boca, tragar, hablar o respirar, o si la lengua se eleva y se endurece; en caso de dificultad respiratoria, llama al **112**.
 
 ## Mitos y realidades
 
@@ -195,10 +195,10 @@ El **higienista dental** detecta a menudo estas lesiones en las revisiones, iden
 
 ## Fuentes
 
-1. Chi AC, Lambert PR 3rd, Richardson MS, Neville BW. Oral mucoceles: a clinicopathologic review of 1,824 cases, including unusual variants. *J Oral Maxillofac Surg*. 2011;69:1086-93.
-2. Zhao YF, Jia Y, Chen XM, Zhang WF. Clinical review of 580 ranulas. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:281-7.
-3. Zhao YF, Jia J, Jia Y. Complications associated with surgical management of ranulas. *J Oral Maxillofac Surg*. 2005;63:51-4.
-4. Harrison JD. Modern management and pathophysiology of ranula: literature review. *Head Neck*. 2010;32:1310-20.
+1. Chi AC, Lambert PR 3rd, Richardson MS, Neville BW. Oral mucoceles: a clinicopathologic review of 1,824 cases, including unusual variants. *J Oral Maxillofac Surg*. 2011;69:1086-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+mucoceles%3A+a+clinicopathologic+review+of+1%2C824+cases%2C+including+unusual+variants+Chi+2011)
+2. Zhao YF, Jia Y, Chen XM, Zhang WF. Clinical review of 580 ranulas. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:281-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+review+of+580+ranulas+Zhao+2004)
+3. Zhao YF, Jia J, Jia Y. Complications associated with surgical management of ranulas. *J Oral Maxillofac Surg*. 2005;63:51-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Complications+associated+with+surgical+management+of+ranulas+Zhao+2005)
+4. Harrison JD. Modern management and pathophysiology of ranula: literature review. *Head Neck*. 2010;32:1310-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Modern+management+and+pathophysiology+of+ranula%3A+literature+review+Harrison+2010)
 5. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 6. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 7. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.

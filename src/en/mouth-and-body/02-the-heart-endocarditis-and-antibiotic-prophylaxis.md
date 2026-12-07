@@ -1,6 +1,6 @@
 ---
 title: The heart, endocarditis and antibiotic prophylaxis
-desc: Who needs an antibiotic before dental treatment to prevent infective endocarditis, which procedures need it, what ESC 2023, AHA 2021 and NICE say, and why a healthy mouth protects the heart more than a tablet before an extraction.
+desc: Who needs an antibiotic before dental treatment to prevent infective endocarditis, which procedures need it, what ESC 2023, AHA 2021, NICE and SDCEP 2026 say, and why a healthy mouth protects the heart more than a tablet before an extraction.
 img: boca-y-corazon-endocarditis-y-prof
 img_alt: Illustration of a heart and a smile joined by a line
 img_pie: Keeping the mouth healthy is the best prevention of endocarditis of dental origin.
@@ -12,7 +12,7 @@ rel: guias/profilaxis-de-endocarditis-aha-esc-y-nice, farmacos/profilaxis-antibi
 
 - **How they are linked:** Mouth bacteria enter the bloodstream every day (when chewing or brushing) and in larger numbers during some dental procedures. In people with certain heart conditions they can settle on the valves and cause **infective endocarditis**, a serious heart infection.
 - **What the risks are:** Endocarditis is rare, but in-hospital mortality is around 15-20% and heart surgery is often needed. The highest risk is in people who have had endocarditis before or who have **prosthetic heart valves**.
-- **What to do before dental treatment:** If you have a high-risk heart condition, tell your dentist: before extractions, surgery, implants, deep scaling or procedures that manipulate the gum or the tip of the root, European and American guidelines recommend **a single dose of antibiotic** chosen by the clinician. For other heart conditions it is not routinely recommended. In the UK, NICE does not recommend it routinely.
+- **What to do before dental treatment:** If you have a high-risk heart condition, tell your dentist: before extractions, surgery, implants, deep scaling or procedures that manipulate the gum or the tip of the root, European and American guidelines recommend **a single dose of antibiotic** chosen by the clinician. For other heart conditions it is not routinely recommended. In the UK, the SDCEP advice (2026) recommends offering it before extractions and oral surgery.
 - **When to get help:** If you have a high-risk heart condition, seek prompt advice for unexplained fever, tiredness, night sweats or weight loss in the weeks after dental treatment, and say that you have a valve replacement or have had endocarditis.
 
 ## What infective endocarditis is
@@ -49,7 +49,7 @@ A detailed comparison is in [endocarditis prophylaxis: AHA, ESC and NICE](../../
 | **Intermediate risk** | Rheumatic heart disease, degenerative valve disease, bicuspid aortic valve and other congenital valve anomalies, pacemakers and defibrillators, hypertrophic cardiomyopathy | Not routinely recommended; individual assessment | Not recommended |
 | **No increased risk** | Innocent murmur, hypertension, coronary heart disease, coronary stent, mitral prolapse without regurgitation, coronary bypass | No | No |
 
-In the **UK**, NICE guideline CG64 (2008, updated 2016) states that prophylaxis is **not recommended routinely**; in 2018 the SDCEP published implementation advice accepting that, for people at high risk, the cardiologist and dentist may consider prophylaxis case by case after discussing risks and benefits.
+In the **UK**, NICE guideline CG64 (2008) states that prophylaxis is **not recommended routinely**, but since 2024 it points to SDCEP for dental procedures. The **second edition of the SDCEP implementation advice** (March 2026), which replaces the 2018 edition, recommends **offering** prophylaxis to everyone at high risk before extractions and oral surgery and **considering** it for other procedures that manipulate the gum or the tip of the root, after an informed, shared decision with the patient. For moderate risk it is not considered necessary unless the cardiology team advises it. The UK is therefore now aligned with ESC and AHA on who should receive it.
 
 In **Spain**, cardiologists follow the European Society of Cardiology (ESC) guideline, endorsed by the Spanish Society of Cardiology.
 
@@ -66,7 +66,7 @@ In high-risk people, prophylaxis is considered for procedures that **manipulate 
 | [Oral biopsy](../../pruebas/biopsia-oral/) | Fitting or adjusting removable dentures and orthodontic brackets |
 | Professional cleaning that makes the gums bleed | Shedding of baby teeth, injuries to lips or mucosa |
 
-The specific decision (whether it is needed, which antibiotic and when) belongs to the dentist or doctor, working together. As a general rule, **a single dose** of amoxicillin is given 30 to 60 minutes before the procedure, **not** a week-long course. For people with [penicillin allergy](../../farmacos/alergia-a-la-penicilina-en-el-dentista/) there are alternatives; the AHA **no longer recommends clindamycin** because of its link with *C. difficile* colitis (see clindamycin and its risks). The regimen and dose are tailored to each person using the product information; the general explanation is in [antibiotic prophylaxis in dentistry](../../farmacos/profilaxis-antibiotica-en-odontologia/).
+The specific decision (whether it is needed, which antibiotic and when) belongs to the dentist or doctor, working together. As a general rule, **a single dose** of amoxicillin is given 30 to 60 minutes before the procedure, **not** a week-long course. For people with [penicillin allergy](../../farmacos/alergia-a-la-penicilina-en-el-dentista/) there are alternatives; the AHA, the ESC and SDCEP **no longer recommend clindamycin** because of its link with *C. difficile* colitis (see clindamycin and its risks). The regimen and dose are tailored to each person using the product information; the general explanation is in [antibiotic prophylaxis in dentistry](../../farmacos/profilaxis-antibiotica-en-odontologia/).
 
 **Important**: if you are already taking an antibiotic for another reason, the dentist may choose one from a different class for prophylaxis. And if treatment is split into several sessions, spacing them out may reduce resistance, according to clinical judgement.
 
@@ -142,15 +142,16 @@ The **dental hygienist** plays a central role here: excellent oral hygiene reduc
 
 ## Sources
 
-1. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-2. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
-3. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis: antimicrobial prophylaxis against infective endocarditis in adults and children undergoing interventional procedures (CG64)](https://www.nice.org.uk/guidance/cg64). 2008, updated 2016.
-4. Scottish Dental Clinical Effectiveness Programme. [Antibiotic prophylaxis against infective endocarditis: implementation advice](https://www.sdcep.org.uk/). 2018.
-5. Lockhart PB, Brennan MT, Sasser HC, et al. Bacteremia associated with toothbrushing and dental extraction. *Circulation*. 2008;117:3118-25.
-6. Dayer MJ, Jones S, Prendergast B, et al. Incidence of infective endocarditis in England, 2000-13: a secular trend, interrupted time-series analysis. *Lancet*. 2015;385:1219-28.
-7. Thornhill MH, Gibson TB, Yoon F, et al. Antibiotic prophylaxis against infective endocarditis before invasive dental procedures. *J Am Coll Cardiol*. 2022;80:1029-41.
-8. Sollecito TP, Abt E, Lockhart PB, et al. The use of prophylactic antibiotics prior to dental procedures in patients with prosthetic joints: evidence-based clinical practice guideline for dental practitioners. *J Am Dent Assoc*. 2015;146:11-6.
-9. Wilson W, Taubert KA, Gewitz M, et al. Prevention of infective endocarditis: guidelines from the American Heart Association. *Circulation*. 2007;116:1736-54.
-10. Herrera D, Sanz M, Shapira L, et al. Association between periodontal diseases and cardiovascular diseases, diabetes and respiratory diseases: consensus report of the Joint Workshop by the EFP and WONCA Europe. *J Clin Periodontol*. 2023;50:819-41.
+1. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+2. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+3. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis: antimicrobial prophylaxis against infective endocarditis in adults and children undergoing interventional procedures (CG64)](https://www.nice.org.uk/guidance/cg64). 2008; wording changed in 2016 and dental recommendation clarified in 2024 after a [surveillance review](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
+4. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2nd ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 March 2026 (support tools, June 2026; adjustments, August 2026). Replaces the first edition of 2018.
+5. Lockhart PB, Brennan MT, Sasser HC, et al. Bacteremia associated with toothbrushing and dental extraction. *Circulation*. 2008;117:3118-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bacteremia+associated+with+toothbrushing+and+dental+extraction+Lockhart+2008)
+6. Dayer MJ, Jones S, Prendergast B, et al. Incidence of infective endocarditis in England, 2000-13: a secular trend, interrupted time-series analysis. *Lancet*. 2015;385:1219-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+of+infective+endocarditis+in+England%2C+2000-13%3A+a+secular+trend%2C+interrupted+time-series+analysis+Dayer+2015)
+7. Thornhill MH, Gibson TB, Yoon F, et al. Antibiotic prophylaxis against infective endocarditis before invasive dental procedures. *J Am Coll Cardiol*. 2022;80:1029-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+prophylaxis+against+infective+endocarditis+before+invasive+dental+procedures+Thornhill+2022)
+8. Sollecito TP, Abt E, Lockhart PB, et al. The use of prophylactic antibiotics prior to dental procedures in patients with prosthetic joints: evidence-based clinical practice guideline for dental practitioners. *J Am Dent Assoc*. 2015;146:11-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+use+of+prophylactic+antibiotics+prior+to+dental+procedures+in+patients+with+prosthetic+joints%3A+evidence-based+clinical+practice+guideline+for+dental+practitioners+Sollecito+2015)
+9. Wilson W, Taubert KA, Gewitz M, et al. Prevention of infective endocarditis: guidelines from the American Heart Association. *Circulation*. 2007;116:1736-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+infective+endocarditis%3A+guidelines+from+the+American+Heart+Association+Wilson+2007)
+10. Herrera D, Sanz M, Shapira L, et al. Association between periodontal diseases and cardiovascular diseases, diabetes and respiratory diseases: consensus report of the Joint Workshop by the EFP and WONCA Europe. *J Clin Periodontol*. 2023;50:819-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+between+periodontal+diseases+and+cardiovascular+diseases%2C+diabetes+and+respiratory+diseases%3A+consensus+report+of+the+Joint+Workshop+by+the+EFP+and+WONCA+Europe+Herrera+2023)
+11. Thornhill MH, et al. An important change in infective endocarditis prevention guidance. *Br Dent J*. 2026. [doi:10.1038/s41415-026-0005-0](https://doi.org/10.1038/s41415-026-0005-0)
 
 *Sources reviewed in December 2026.*

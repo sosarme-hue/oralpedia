@@ -89,14 +89,14 @@ Little more than a century after Walkhoff's glass plate, dental radiography is f
 
 ## Sources
 
-1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895.
-2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511.
+1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%C3%9Cber+eine+neue+Art+von+Strahlen+R%C3%B6ntgen+1895)
+2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+pioneers+of+oral+and+maxillofacial+radiology+Langland+1995)
 3. Mallya SM, Lam EWN, eds. *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8th ed. St Louis: Elsevier; 2019.
-4. Mozzo P, Procacci C, Tacconi A, et al. A new volumetric CT machine for dental imaging based on the cone-beam technique: preliminary results. *Eur Radiol*. 1998;8(9):1558-1564.
-5. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxembourg; 2012.
-6. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.
-7. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation.
-8. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. *BOE*. 2019.
-9. The Ionising Radiation (Medical Exposure) Regulations 2017. UK Statutory Instruments 2017 No. 1322.
+4. Mozzo P, Procacci C, Tacconi A, et al. A new volumetric CT machine for dental imaging based on the cone-beam technique: preliminary results. *Eur Radiol*. 1998;8(9):1558-1564. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+volumetric+CT+machine+for+dental+imaging+based+on+the+cone-beam+technique%3A+preliminary+results+Mozzo+1998)
+5. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+6. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Optimizing+radiation+safety+in+dentistry%3A+clinical+recommendations+and+regulatory+considerations+Benavides+2024)
+7. Council Directive 2013/59/Euratom of 5 December 2013 laying down basic safety standards for protection against the dangers arising from exposure to ionising radiation. [Document](https://eur-lex.europa.eu/eli/dir/2013/59/oj)
+8. Real Decreto 601/2019, de 18 de octubre, sobre justificación y optimización del uso de las radiaciones ionizantes para la protección radiológica de las personas con ocasión de exposiciones médicas. *BOE*. 2019. [Document](https://www.boe.es/eli/es/rd/2019/10/18/601)
+9. The Ionising Radiation (Medical Exposure) Regulations 2017. UK Statutory Instruments 2017 No. 1322. [Document](https://www.legislation.gov.uk/uksi/2017/1322/contents/made)
 10. UNSCEAR. *Sources and Effects of Ionizing Radiation*. Report to the General Assembly. New York: United Nations; 2008.
 11. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.

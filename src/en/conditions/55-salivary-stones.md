@@ -14,7 +14,7 @@ rel: enfermedades/sialoadenitis-y-parotiditis, pruebas/ecografia-de-glandulas-sa
 - **How common it is:** It is the commonest cause of salivary gland disease in middle-aged adults. Stones are found in about **1%** of post-mortem examinations, but those causing symptoms and needing treatment are estimated at around **30-60 cases per million people per year** (Escudier and McGurk, *British Dental Journal*, 1999). Between **80 and 90%** occur in the **submandibular** gland.
 - **Symptoms or how it is found:** Painful swelling under the jaw or in front of the ear that appears **as you start eating** and settles over hours ("salivary colic"); sometimes the stone can be felt under the tongue. It is confirmed with **ultrasound** and, if needed, CT or sialendoscopy.
 - **Treatment and follow-up:** Small stones may pass on their own with fluids, massage and saliva stimulants. Otherwise they are removed through the mouth, by **sialendoscopy** or by combined techniques that **preserve the gland**; removing the gland is now exceptional.
-- **When to get help:** See your dentist or GP if a gland repeatedly swells when you eat. Seek same-day emergency care if there is **fever, pus in the mouth, red skin**, or swelling spreading to the floor of the mouth or neck, or difficulty swallowing or breathing.
+- **When to get help:** See your dentist or GP if a gland repeatedly swells when you eat. Go to A&E immediately if there is **fever, pus in the mouth, red skin**, or swelling spreading to the floor of the mouth or neck, or difficulty swallowing or breathing.
 
 ## What it is
 
@@ -155,7 +155,7 @@ There is no proven prevention, but it is reasonable to **stay well hydrated**, r
 
 The outlook is **good**. After the stone is removed, most glands recover enough function. **Recurrence** (new stones or strictures) occurs in a minority, so it is worth seeking advice if symptoms return. Glands obstructed for many years may become fibrous with little saliva, although this rarely causes noticeable dry mouth if the other glands work.
 
-**Warning signs**: seek same-day emergency care if the swelling comes with **high fever**, **red, hot skin**, **pus** in the mouth, swelling of the **floor of the mouth** lifting the tongue, or **difficulty swallowing, speaking or breathing** (112 in Europe, 999 in the UK, or your local emergency number). See also [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
+**Warning signs**: seek emergency care immediately if the swelling comes with **high fever**, **red, hot skin**, **pus** in the mouth, swelling of the **floor of the mouth** lifting the tongue, or **difficulty swallowing, speaking or breathing** (112 in Europe, 999 in the UK, or your local emergency number). See also [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
 
 ## Myths and facts
 
@@ -174,13 +174,13 @@ The outlook is **good**. After the stone is removed, most glands recover enough 
 
 ## Sources
 
-1. Escudier MP, McGurk M. Symptomatic sialoadenitis and sialolithiasis in the English population, an estimate of the cost of hospital treatment. *Br Dent J*. 1999;186(9):463-6.
-2. Kraaij S, et al. Salivary stones: symptoms, aetiology, biochemical composition and treatment. *Br Dent J*. 2014;217(11):E23.
-3. Iro H, et al. Outcome of minimally invasive management of salivary calculi in 4,691 patients. *Laryngoscope*. 2009;119(2):263-8.
-4. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92.
-5. Marchal F, Dulguerov P. Sialolithiasis management: the state of the art. *Arch Otolaryngol Head Neck Surg*. 2003;129(9):951-6.
-6. Atienza G, López-Cedrún JL. Management of obstructive salivary disorders by sialendoscopy: a systematic review. *Br J Oral Maxillofac Surg*. 2015;53(6):507-19.
-7. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8.
+1. Escudier MP, McGurk M. Symptomatic sialoadenitis and sialolithiasis in the English population, an estimate of the cost of hospital treatment. *Br Dent J*. 1999;186(9):463-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Symptomatic+sialoadenitis+and+sialolithiasis+in+the+English+population%2C+an+estimate+of+the+cost+of+hospital+treatment+Escudier+1999)
+2. Kraaij S, et al. Salivary stones: symptoms, aetiology, biochemical composition and treatment. *Br Dent J*. 2014;217(11):E23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+stones%3A+symptoms%2C+aetiology%2C+biochemical+composition+and+treatment+Kraaij+2014)
+3. Iro H, et al. Outcome of minimally invasive management of salivary calculi in 4,691 patients. *Laryngoscope*. 2009;119(2):263-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+minimally+invasive+management+of+salivary+calculi+in+4%2C691+patients+Iro+2009)
+4. Koch M, Zenk J, Iro H. Algorithms for treatment of salivary gland obstructions. *Otolaryngol Clin North Am*. 2009;42(6):1173-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Algorithms+for+treatment+of+salivary+gland+obstructions+Koch+2009)
+5. Marchal F, Dulguerov P. Sialolithiasis management: the state of the art. *Arch Otolaryngol Head Neck Surg*. 2003;129(9):951-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sialolithiasis+management%3A+the+state+of+the+art+Marchal+2003)
+6. Atienza G, López-Cedrún JL. Management of obstructive salivary disorders by sialendoscopy: a systematic review. *Br J Oral Maxillofac Surg*. 2015;53(6):507-19. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+obstructive+salivary+disorders+by+sialendoscopy%3A+a+systematic+review+Atienza+2015)
+7. Wilson KF, Meier JD, Ward PD. Salivary gland disorders. *Am Fam Physician*. 2014;89(11):882-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+disorders+Wilson+2014)
 8. Neville BW, et al. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.
 
 *Sources reviewed in December 2026.*

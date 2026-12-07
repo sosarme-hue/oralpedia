@@ -62,7 +62,7 @@ Cancer of the lip and oral cavity accounted for about **390,000 new cases** worl
 
 **Warning signs**: see your dentist or GP **without delay** if you have an **ulcer that has not healed in 3 weeks**, even if it does not hurt; an ulcer that is **hard to the touch, has raised edges or bleeds**; ulcers with **white or red patches** (see [white or red patches](../manchas-blancas-o-rojas-en-la-boca/)), a **lump** (see [lump in the mouth](../bulto-en-la-boca-o-en-la-encia/)), **numbness** of the tongue or lip, a **tooth that becomes loose for no reason** or a **hard lump in the neck**. Also if aphthous ulcers start for the first time in adulthood, are very frequent or large, or come with genital, eye or skin lesions, diarrhoea or weight loss.
 
-**Act immediately**: go to A&E the same day if ulcers come with **high fever and blistering or peeling skin**, **red, painful eyes** (possible Stevens-Johnson syndrome, often from a new medicine), **difficulty swallowing or breathing**, a **child who will not drink or is not passing urine** (risk of dehydration), or ulcers with **fever during chemotherapy** (possible neutropenia). In an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately**: go to A&E if ulcers come with **high fever and blistering or peeling skin**, **red, painful eyes** (possible Stevens-Johnson syndrome, often from a new medicine), **difficulty swallowing or breathing**, a **child who will not drink or is not passing urine** (risk of dehydration), or ulcers with **fever during chemotherapy** (possible neutropenia). In an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## What the professional will ask and examine
 
@@ -110,13 +110,13 @@ In the UK, **NICE NG12** on suspected cancer advises considering an urgent refer
 
 ## Sources
 
-1. Scully C. Aphthous ulceration. *N Engl J Med*. 2006;355:165-72.
-2. Edgar NR, Saleh D, Miller RA. Recurrent aphthous stomatitis: a review. *J Clin Aesthet Dermatol*. 2017;10:26-36.
-3. Brocklehurst P, Tickle M, Glenny AM, et al. Systemic interventions for recurrent aphthous stomatitis (mouth ulcers). *Cochrane Database Syst Rev*. 2012;9:CD005411.
+1. Scully C. Aphthous ulceration. *N Engl J Med*. 2006;355:165-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Aphthous+ulceration+Scully+2006)
+2. Edgar NR, Saleh D, Miller RA. Recurrent aphthous stomatitis: a review. *J Clin Aesthet Dermatol*. 2017;10:26-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recurrent+aphthous+stomatitis%3A+a+review+Edgar+2017)
+3. Brocklehurst P, Tickle M, Glenny AM, et al. Systemic interventions for recurrent aphthous stomatitis (mouth ulcers). *Cochrane Database Syst Rev*. 2012;9:CD005411. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+interventions+for+recurrent+aphthous+stomatitis+%28mouth+ulcers%29+Brocklehurst+2012)
 4. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). 2015, with later updates.
-5. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
-6. Warnakulasuriya S, Kerr AR. Oral cancer screening: past, present, and future. *J Dent Res*. 2021;100:1313-20.
-7. International Team for the Revision of the International Criteria for Behçet's Disease (ITR-ICBD). The International Criteria for Behçet's Disease (ICBD): a collaborative study of 27 countries on the sensitivity and specificity of the new criteria. *J Eur Acad Dermatol Venereol*. 2014;28:338-47.
+5. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
+6. Warnakulasuriya S, Kerr AR. Oral cancer screening: past, present, and future. *J Dent Res*. 2021;100:1313-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+cancer+screening%3A+past%2C+present%2C+and+future+Warnakulasuriya+2021)
+7. International Team for the Revision of the International Criteria for Behçet's Disease (ITR-ICBD). The International Criteria for Behçet's Disease (ICBD): a collaborative study of 27 countries on the sensitivity and specificity of the new criteria. *J Eur Acad Dermatol Venereol*. 2014;28:338-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Criteria+for+Beh%C3%A7et%27s+Disease+%28ICBD%29%3A+a+collaborative+study+of+27+countries+on+the+sensitivity+and+specificity+of+the+new+criteria+International+2014)
 8. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 9. NHS. [Mouth ulcers](https://www.nhs.uk/conditions/mouth-ulcers/).
 

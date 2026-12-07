@@ -133,19 +133,19 @@ In Spain, the National Health System's **common portfolio of oral health service
 
 ## Sources
 
-1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14.
-2. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
-3. Urquhart O, Tampi MP, Pilcher L, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. *J Dent Res*. 2019;98:14-26.
-4. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67.
-5. Splieth CH, Banerjee A, Bottenberg P, et al. How to intervene in the caries process in children: a joint ORCA and EFCD expert Delphi consensus statement. *Caries Res*. 2020;54:297-305.
-6. Banerjee A, Splieth C, Breschi L, et al. When to intervene in the caries process? A Delphi consensus statement. *Br Dent J*. 2020;229:474-82.
-7. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-8. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-9. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS). *Community Dent Oral Epidemiol*. 2013;41:e41-52.
+1. Machiulskiene V, Campus G, Carvalho JC, et al. Terminology of dental caries and dental caries management: consensus report of a workshop organized by ORCA and Cariology Research Group of IADR. *Caries Res*. 2020;54:7-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+dental+caries+and+dental+caries+management%3A+consensus+report+of+a+workshop+organized+by+ORCA+and+Cariology+Research+Group+of+IADR+Machiulskiene+2020)
+2. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
+3. Urquhart O, Tampi MP, Pilcher L, et al. Nonrestorative treatments for caries: systematic review and network meta-analysis. *J Dent Res*. 2019;98:14-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nonrestorative+treatments+for+caries%3A+systematic+review+and+network+meta-analysis+Urquhart+2019)
+4. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+5. Splieth CH, Banerjee A, Bottenberg P, et al. How to intervene in the caries process in children: a joint ORCA and EFCD expert Delphi consensus statement. *Caries Res*. 2020;54:297-305. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+to+intervene+in+the+caries+process+in+children%3A+a+joint+ORCA+and+EFCD+expert+Delphi+consensus+statement+Splieth+2020)
+6. Banerjee A, Splieth C, Breschi L, et al. When to intervene in the caries process? A Delphi consensus statement. *Br Dent J*. 2020;229:474-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=When+to+intervene+in+the+caries+process%3F+A+Delphi+consensus+statement+Banerjee+2020)
+7. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+8. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+9. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS). *Community Dent Oral Epidemiol*. 2013;41:e41-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Caries+Detection+and+Assessment+System+%28ICDAS%29+and+its+International+Caries+Classification+and+Management+System+%28ICCMS%29+Pitts+2013)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
-11. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015.
+11. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015. [Document](https://www.who.int/publications/i/item/9789241549028)
 12. NICE. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19).
-13. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+13. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Document](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 14. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3rd ed. Oxford: Wiley Blackwell; 2015.
 
 *Sources reviewed in December 2026.*

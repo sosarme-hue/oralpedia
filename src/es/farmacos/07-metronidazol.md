@@ -97,7 +97,7 @@ En roedores, dosis altas y prolongadas se asociaron a tumores; no se ha demostra
 - Si notas hormigueo en manos o pies, confusión, inestabilidad o una erupción, suspéndelo y consulta.
 - Si a las 48-72 horas no mejoras o empeoras, vuelve a consultar.
 
-**Acude a urgencias** el mismo día si la hinchazón se extiende a ojo, cuello o suelo de la boca, si te cuesta tragar, respirar o abrir la boca, o si tienes fiebre alta con mal estado general ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si tomas acenocumarol y aparecen sangrados o hematomas, consulta enseguida.
+**Acude a urgencias** de inmediato si la hinchazón se extiende a ojo, cuello o suelo de la boca, si te cuesta tragar, respirar o abrir la boca, o si tienes fiebre alta con mal estado general ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si tomas acenocumarol y aparecen sangrados o hematomas, consulta enseguida.
 
 ## Errores frecuentes
 
@@ -122,7 +122,8 @@ El médico de familia puede encontrarse una **gingivitis necrosante** (encías m
 |---|---|
 | Gingivitis necrosante sin afectación general | **Dentista preferente** para desbridamiento; clorhexidina e higiene |
 | Gingivitis o periodontitis necrosante con fiebre o en inmunodepresión | Antibiótico, **dentista** en 24-48 h y estudio del factor de riesgo |
-| Pericoronaritis con trismo o hinchazón | **Dentista o cirugía oral y maxilofacial** en el día |
+| Pericoronaritis con trismo leve o hinchazón localizada | **Dentista o cirugía oral y maxilofacial** en el día |
+| Hinchazón que se extiende al cuello o al suelo de la boca, no poder abrir la boca, dificultad para tragar o respirar | **Urgencias hospitalarias de inmediato** (112) |
 | Hinchazón hacia cuello o suelo de boca, dificultad para tragar | **Urgencias hospitalarias** |
 
 ## Situación en España y en el Reino Unido
@@ -131,16 +132,16 @@ En España el metronidazol oral está autorizado por la **AEMPS** y financiado c
 
 ## Fuentes
 
-1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Periodontol*. 2018;89(Suppl 1):S85-S102.
-2. Sanz M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-3. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: a systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281.
-4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.
-5. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
+1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Periodontol*. 2018;89(Suppl 1):S85-S102. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+2. Sanz M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I%E2%80%93III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+3. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: a systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adjunctive+effect+of+systemic+antimicrobials+in+periodontitis+therapy%3A+a+systematic+review+and+meta-analysis+Teughels+2020)
+4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
 6. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/).
-7. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3.ª ed. 2020.
-8. Williams CS, Woodcock KR. Do ethanol and metronidazole interact to produce a disulfiram-like reaction? *Ann Pharmacother*. 2000;34(2):255-257.
-9. Visapää JP, Tillonen JS, Kaihovaara PS, Salaspuro MP. Lack of disulfiram-like reaction with metronidazole and ethanol. *Ann Pharmacother*. 2002;36(6):971-974.
-10. Shinn DLS. Metronidazole in acute ulcerative gingivitis. *Lancet*. 1962;1:1191.
+7. Faculty of General Dental Practice (UK). Antimicrobial Prescribing in Dentistry: Good Practice Guidelines. 3.ª ed. 2020. [Documento](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/Publications/FDS-AMP-2020.pdf)
+8. Williams CS, Woodcock KR. Do ethanol and metronidazole interact to produce a disulfiram-like reaction? *Ann Pharmacother*. 2000;34(2):255-257. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Do+ethanol+and+metronidazole+interact+to+produce+a+disulfiram-like+reaction+Williams+2000)
+9. Visapää JP, Tillonen JS, Kaihovaara PS, Salaspuro MP. Lack of disulfiram-like reaction with metronidazole and ethanol. *Ann Pharmacother*. 2002;36(6):971-974. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Lack+of+disulfiram-like+reaction+with+metronidazole+and+ethanol+Visap%C3%A4%C3%A4+2002)
+10. Shinn DLS. Metronidazole in acute ulcerative gingivitis. *Lancet*. 1962;1:1191. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Metronidazole+in+acute+ulcerative+gingivitis+Shinn+1962)
 11. AEMPS. [CIMA: ficha técnica de metronidazol](https://cima.aemps.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

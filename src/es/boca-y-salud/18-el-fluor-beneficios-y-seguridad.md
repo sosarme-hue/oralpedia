@@ -104,20 +104,20 @@ En 2025, varios estados de EE. UU. (Utah y Florida) prohibieron la fluoración d
 
 ## Fuentes
 
-1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278.
-2. Walsh T, Worthington HV, Glenny AM, Marinho VCC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-3. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-4. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280.
-5. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284.
-6. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856. doi:10.1002/14651858.CD010856.pub3.
-7. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
+1. Marinho VCC, Higgins JPT, Logan S, Sheiham A. Fluoride toothpastes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2003;(1):CD002278. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2003)
+2. Walsh T, Worthington HV, Glenny AM, Marinho VCC, Jeroncic A. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+3. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+4. Marinho VCC, Worthington HV, Walsh T, Chong LY. Fluoride gels for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2015;(6):CD002280. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+gels+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2015)
+5. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+6. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856. doi:10.1002/14651858.CD010856.pub3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2024)
+7. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021 (con actualizaciones).
-9. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review*. Research Triangle Park (NC): NTP; agosto de 2024.
-10. Taylor KW, et al. Fluoride exposure and children's IQ scores: a systematic review and meta-analysis. *JAMA Pediatr*. 2025;179(3):282-92.
+9. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review*. Research Triangle Park (NC): NTP; agosto de 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
+10. Taylor KW, et al. Fluoride exposure and children's IQ scores: a systematic review and meta-analysis. *JAMA Pediatr*. 2025;179(3):282-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+exposure+and+children%27s+IQ+scores%3A+a+systematic+review+and+meta-analysis+Taylor+2025)
 11. U.S. Food and Drug Administration. [Ingestible fluoride drug products](https://www.fda.gov/news-events/public-health-focus/ingestible-fluoride-drug-products). Actualizado en octubre de 2025.
-12. World Health Organization. *Guidelines for drinking-water quality*. 4.ª ed. con primer y segundo addendum. Ginebra: WHO; 2022.
-13. Whitford GM. Acute toxicity of ingested fluoride. *Monogr Oral Sci*. 2011;22:66-80.
-14. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos (anexo III).
-15. Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. *BOE*. 2023.
+12. World Health Organization. *Guidelines for drinking-water quality*. 4.ª ed. con primer y segundo addendum. Ginebra: WHO; 2022. [Documento](https://www.who.int/publications/i/item/9789240045064)
+13. Whitford GM. Acute toxicity of ingested fluoride. *Monogr Oral Sci*. 2011;22:66-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+toxicity+of+ingested+fluoride+Whitford+2011)
+14. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos (anexo III). [Documento](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)
+15. Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. *BOE*. 2023. [Documento](https://www.boe.es/eli/es/rd/2023/01/10/3)
 
 *Fuentes revisadas en diciembre de 2026.*

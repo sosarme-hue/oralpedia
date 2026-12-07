@@ -125,12 +125,12 @@ El **médico y la enfermera de familia** deben pedir que la persona **se quite l
 
 ## Fuentes
 
-1. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-12.
-2. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
-3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-4. De Souza RF, de Freitas Oliveira Paranhos H, Lovato da Silva CH, et al. Interventions for cleaning dentures in adults. *Cochrane Database Syst Rev*. 2009;(4):CD007395.
+1. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+2. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
+3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+4. De Souza RF, de Freitas Oliveira Paranhos H, Lovato da Silva CH, et al. Interventions for cleaning dentures in adults. *Cochrane Database Syst Rev*. 2009;(4):CD007395. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+cleaning+dentures+in+adults+De+2009)
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-6. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+6. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 7. Sociedad Española de Gerodontología (SEGER). [Información para pacientes](https://www.seger.es/).
 8. NHS. [Dentures (false teeth)](https://www.nhs.uk/conditions/dentures/).
 

@@ -70,10 +70,10 @@ Para el médico de familia, la idea práctica es saber que estas deformidades **
 
 ## Fuentes
 
-1. Trauner R, Obwegeser H. The surgical correction of mandibular prognathism and retrognathia with consideration of genioplasty. I. Surgical procedures to correct mandibular prognathism and reshaping of the chin. *Oral Surg Oral Med Oral Pathol*. 1957;10(7):677-689.
-2. Obwegeser HL. Surgical correction of small or retrodisplaced maxillae. The "dish-face" deformity. *Plast Reconstr Surg*. 1969;43(4):351-365.
-3. Dal Pont G. Retromolar osteotomy for the correction of prognathism. *J Oral Surg Anesth Hosp Dent Serv*. 1961;19:42-47.
+1. Trauner R, Obwegeser H. The surgical correction of mandibular prognathism and retrognathia with consideration of genioplasty. I. Surgical procedures to correct mandibular prognathism and reshaping of the chin. *Oral Surg Oral Med Oral Pathol*. 1957;10(7):677-689. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+surgical+correction+of+mandibular+prognathism+and+retrognathia+with+consideration+of+genioplasty.+I.+Surgical+procedures+to+correct+mandibular+prognathism+and+reshaping+of+the+chin+Trauner+1957)
+2. Obwegeser HL. Surgical correction of small or retrodisplaced maxillae. The "dish-face" deformity. *Plast Reconstr Surg*. 1969;43(4):351-365. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+correction+of+small+or+retrodisplaced+maxillae.+The+%22dish-face%22+deformity+Obwegeser+1969)
+3. Dal Pont G. Retromolar osteotomy for the correction of prognathism. *J Oral Surg Anesth Hosp Dent Serv*. 1961;19:42-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retromolar+osteotomy+for+the+correction+of+prognathism+Dal+1961)
 4. Obwegeser HL. *Mandibular Growth Anomalies: Terminology, Aetiology, Diagnosis, Treatment*. Berlín: Springer; 2001.
-5. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34(3):331-355.
+5. Obwegeser HL. Orthognathic surgery and a tale of how three procedures came to be: a letter to the next generations of surgeons. *Clin Plast Surg*. 2007;34(3):331-355. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthognathic+surgery+and+a+tale+of+how+three+procedures+came+to+be%3A+a+letter+to+the+next+generations+of+surgeons+Obwegeser+2007)
 6. Proffit WR, White RP, Sarver DM. *Contemporary Treatment of Dentofacial Deformity*. San Luis: Mosby; 2003.
 7. Royal College of Surgeons of England. [Obwegeser, Hugo Lorenz (1920 - 2017)](https://livesonline.rcseng.ac.uk/biogs/E009481b.htm). *Plarr's Lives of the Fellows*.

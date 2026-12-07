@@ -62,7 +62,7 @@ El **reflujo gastroesofágico** se cita a menudo, pero como causa aislada de hal
 
 **Señales de alarma**: consulta en pocos días si el mal aliento se acompaña de **encías muy dolorosas, con úlceras o que sangran espontáneamente**, **dolor de muelas con hinchazón**, una **llaga, mancha blanca o roja o bulto que no cura en 3 semanas**, **pérdida de peso** sin explicación, **dolor o dificultad al tragar**, ronquera persistente o un **ganglio duro en el cuello**. En un niño, la secreción nasal maloliente de **un solo lado** obliga a descartar un cuerpo extraño.
 
-**Acude a urgencias**: el mismo día si hay **hinchazón de la cara o del cuello que se extiende**, **dificultad para tragar, respirar o abrir la boca**, **fiebre alta con mal estado general**, o un **aliento afrutado con sed intensa, orina abundante, vómitos, respiración rápida o somnolencia** (posible cetoacidosis diabética). En caso de gravedad, llama al **112**.
+**Acude a urgencias** de inmediato si hay **hinchazón de la cara o del cuello que se extiende**, **dificultad para tragar, respirar o abrir la boca**, **fiebre alta con mal estado general**, o un **aliento afrutado con sed intensa, orina abundante, vómitos, respiración rápida o somnolencia** (posible cetoacidosis diabética). En caso de gravedad, llama al **112**.
 
 ## Qué preguntará y explorará el profesional
 
@@ -113,14 +113,14 @@ Antes de la prueba organoléptica suelen pedir evitar ajo, cebolla, perfumes, ta
 
 ## Fuentes
 
-1. Silva MF, Leite FRM, Ferreira LB, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22:47-55.
-2. Quirynen M, Dadamio J, Van den Velde S, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36:970-5.
-3. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis; clinical perspectives. *J Can Dent Assoc*. 2000;66:257-61.
-4. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213.
-5. Seemann R, Conceicao MD, Filippi A, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8:017101.
-6. Tangerman A, Winkel EG. Intra- and extra-oral halitosis: finding of a new form of extra-oral blood-borne halitosis caused by dimethyl sulphide. *J Clin Periodontol*. 2007;34:748-55.
-7. Rosenberg M. Clinical assessment of bad breath: current concepts. *J Am Dent Assoc*. 1996;127:475-82.
-8. Van der Sleen MI, Slot DE, Van Trijffel E, et al. Effectiveness of mechanical tongue cleaning on breath odour and tongue coating: a systematic review. *Int J Dent Hyg*. 2010;8:258-68.
+1. Silva MF, Leite FRM, Ferreira LB, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22:47-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+halitosis%3A+a+systematic+review+and+meta-regression+analysis+Silva+2018)
+2. Quirynen M, Dadamio J, Van den Velde S, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36:970-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Characteristics+of+2000+patients+who+visited+a+halitosis+clinic+Quirynen+2009)
+3. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis; clinical perspectives. *J Can Dent Assoc*. 2000;66:257-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Examination%2C+classification%2C+and+treatment+of+halitosis%3B+clinical+perspectives+Yaegaki+2000)
+4. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+halitosis+Kumbargere+2019)
+5. Seemann R, Conceicao MD, Filippi A, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8:017101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Halitosis+management+by+the+general+dental+practitioner%3A+results+of+an+international+consensus+workshop+Seemann+2014)
+6. Tangerman A, Winkel EG. Intra- and extra-oral halitosis: finding of a new form of extra-oral blood-borne halitosis caused by dimethyl sulphide. *J Clin Periodontol*. 2007;34:748-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Intra-+and+extra-oral+halitosis%3A+finding+of+a+new+form+of+extra-oral+blood-borne+halitosis+caused+by+dimethyl+sulphide+Tangerman+2007)
+7. Rosenberg M. Clinical assessment of bad breath: current concepts. *J Am Dent Assoc*. 1996;127:475-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+assessment+of+bad+breath%3A+current+concepts+Rosenberg+1996)
+8. Van der Sleen MI, Slot DE, Van Trijffel E, et al. Effectiveness of mechanical tongue cleaning on breath odour and tongue coating: a systematic review. *Int J Dent Hyg*. 2010;8:258-68. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+mechanical+tongue+cleaning+on+breath+odour+and+tongue+coating%3A+a+systematic+review+Van+2010)
 9. Organización Mundial de la Salud. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

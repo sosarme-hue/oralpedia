@@ -179,12 +179,12 @@ La IADT propone, para extrusión, luxación lateral e intrusión, revisiones cl�
 
 ## Fuentes
 
-1. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-30.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Andreasen FM, Pedersen BV. Prognosis of luxated permanent teeth: the development of pulp necrosis. *Endod Dent Traumatol*. 1985;1(6):207-20.
-4. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
-5. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11.
-6. Lam R. Epidemiology and outcomes of traumatic dental injuries: a review of the literature. *Aust Dent J*. 2016;61(Suppl 1):4-20.
+1. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Andreasen FM, Pedersen BV. Prognosis of luxated permanent teeth: the development of pulp necrosis. *Endod Dent Traumatol*. 1985;1(6):207-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prognosis+of+luxated+permanent+teeth%3A+the+development+of+pulp+necrosis+Andreasen+1985)
+4. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+5. Glendor U. Epidemiology of traumatic dental injuries: a 12 year review of the literature. *Dent Traumatol*. 2008;24(6):603-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+traumatic+dental+injuries%3A+a+12+year+review+of+the+literature+Glendor+2008)
+6. Lam R. Epidemiology and outcomes of traumatic dental injuries: a review of the literature. *Aust Dent J*. 2016;61(Suppl 1):4-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+outcomes+of+traumatic+dental+injuries%3A+a+review+of+the+literature+Lam+2016)
 7. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5.ª ed. Oxford: Wiley-Blackwell; 2019.
 8. American Academy of Pediatric Dentistry. Management of acute dental trauma. *The Reference Manual of Pediatric Dentistry*. Edición vigente.
 9. [International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). Guías 2020 y aplicación ToothSOS.

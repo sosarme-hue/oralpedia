@@ -131,7 +131,7 @@ Good local anaesthesia, behaviour management techniques, short appointments and,
 |---|---|
 | Marks on permanent molars or incisors without pain | Dentist or paediatric dentist, **routine** |
 | Sensitivity that stops brushing or eating, broken enamel or decay | Dentist, **urgent (soon)** |
-| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** the same day |
+| Facial swelling, fever, difficulty swallowing or opening the mouth | **A&E** immediately |
 
 **Dental hygienists and therapists** teach brushing despite sensitivity and apply varnish and sealants. **Nurses** reinforce these messages at child health reviews and in children's oral health programmes.
 
@@ -150,7 +150,7 @@ Mild forms may cause no problems if well protected. Severe forms need several tr
 
 ## Warning signs
 
-**Warning signs**: spontaneous pain or pain that wakes the child at night, a large piece of tooth broken off, a gumboil or sinus next to the molar, or refusing food because of pain. See the dentist within a few days. **Act immediately** and go to A&E the same day if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
+**Warning signs**: spontaneous pain or pain that wakes the child at night, a large piece of tooth broken off, a gumboil or sinus next to the molar, or refusing food because of pain. See the dentist within a few days. **Act immediately** and go to A&E if there is facial swelling spreading to the eye or neck, high fever, or difficulty swallowing, breathing or opening the mouth; call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
 
 ## Myths and facts
 
@@ -168,17 +168,17 @@ Mild forms may cause no problems if well protected. Severe forms need several tr
 
 ## Sources
 
-1. Weerheijm KL, Jälevik B, Alaluusua S. Molar-incisor hypomineralisation. *Caries Res*. 2001;35:390-1.
-2. Weerheijm KL, Duggal M, Mejàre I, et al. Judgement criteria for molar incisor hypomineralisation (MIH) in epidemiologic studies: a summary of the European meeting on MIH held in Athens, 2003. *Eur J Paediatr Dent*. 2003;4:110-3.
+1. Weerheijm KL, Jälevik B, Alaluusua S. Molar-incisor hypomineralisation. *Caries Res*. 2001;35:390-1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Molar-incisor+hypomineralisation+Weerheijm+2001)
+2. Weerheijm KL, Duggal M, Mejàre I, et al. Judgement criteria for molar incisor hypomineralisation (MIH) in epidemiologic studies: a summary of the European meeting on MIH held in Athens, 2003. *Eur J Paediatr Dent*. 2003;4:110-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Judgement+criteria+for+molar+incisor+hypomineralisation+%28MIH%29+in+epidemiologic+studies%3A+a+summary+of+the+European+meeting+on+MIH+held+in+Athens%2C+2003+Weerheijm+2003)
 3. Lygidakis NA, Garot E, Somani C, Taylor GD, Rouas P, Wong FSL. Best clinical practice guidance for clinicians dealing with children presenting with molar-incisor-hypomineralisation (MIH): an updated European Academy of Paediatric Dentistry policy document. *Eur Arch Paediatr Dent*. 2022;23:3-21. [doi:10.1007/s40368-021-00668-5](https://doi.org/10.1007/s40368-021-00668-5).
-4. Schwendicke F, Elhennawy K, Reda S, Bekes K, Manton DJ, Krois J. Global burden of molar incisor hypomineralization. *J Dent*. 2018;68:10-8.
+4. Schwendicke F, Elhennawy K, Reda S, Bekes K, Manton DJ, Krois J. Global burden of molar incisor hypomineralization. *J Dent*. 2018;68:10-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+molar+incisor+hypomineralization+Schwendicke+2018)
 5. Ammar N, et al. Epidemiological trends in enamel hypomineralisation and molar-incisor hypomineralisation: a systematic review and meta-analysis. *Clin Oral Investig*. 2025. [doi:10.1007/s00784-025-06411-4](https://doi.org/10.1007/s00784-025-06411-4).
-6. García-Margarit M, Catalá-Pizarro M, Montiel-Company JM, Almerich-Silla JM. Epidemiologic study of molar-incisor hypomineralization in 8-year-old Spanish children. *Int J Paediatr Dent*. 2014;24:14-22.
-7. Silva MJ, Scurrah KJ, Craig JM, Manton DJ, Kilpatrick N. Etiology of molar incisor hypomineralization: a systematic review. *Community Dent Oral Epidemiol*. 2016;44:342-53.
-8. Fatturi AL, Wambier LM, Chibinski AC, et al. A systematic review and meta-analysis of systemic exposure associated with molar incisor hypomineralization. *Community Dent Oral Epidemiol*. 2019;47:407-15.
-9. Steffen R, Krämer N, Bekes K. The Würzburg MIH concept: the MIH treatment need index (MIH TNI). *Eur Arch Paediatr Dent*. 2017;18:355-8.
-10. Elhennawy K, Schwendicke F. Managing molar-incisor hypomineralization: a systematic review. *J Dent*. 2016;55:16-24.
-11. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+6. García-Margarit M, Catalá-Pizarro M, Montiel-Company JM, Almerich-Silla JM. Epidemiologic study of molar-incisor hypomineralization in 8-year-old Spanish children. *Int J Paediatr Dent*. 2014;24:14-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiologic+study+of+molar-incisor+hypomineralization+in+8-year-old+Spanish+children+Garc%C3%ADa-Margarit+2014)
+7. Silva MJ, Scurrah KJ, Craig JM, Manton DJ, Kilpatrick N. Etiology of molar incisor hypomineralization: a systematic review. *Community Dent Oral Epidemiol*. 2016;44:342-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Etiology+of+molar+incisor+hypomineralization%3A+a+systematic+review+Silva+2016)
+8. Fatturi AL, Wambier LM, Chibinski AC, et al. A systematic review and meta-analysis of systemic exposure associated with molar incisor hypomineralization. *Community Dent Oral Epidemiol*. 2019;47:407-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+systemic+exposure+associated+with+molar+incisor+hypomineralization+Fatturi+2019)
+9. Steffen R, Krämer N, Bekes K. The Würzburg MIH concept: the MIH treatment need index (MIH TNI). *Eur Arch Paediatr Dent*. 2017;18:355-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+W%C3%BCrzburg+MIH+concept%3A+the+MIH+treatment+need+index+%28MIH+TNI%29+Steffen+2017)
+10. Elhennawy K, Schwendicke F. Managing molar-incisor hypomineralization: a systematic review. *J Dent*. 2016;55:16-24. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+molar-incisor+hypomineralization%3A+a+systematic+review+Elhennawy+2016)
+11. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 12. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with later updates.
 
 *Sources reviewed in December 2026.*

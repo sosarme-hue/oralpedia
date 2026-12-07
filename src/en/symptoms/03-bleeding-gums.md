@@ -72,7 +72,7 @@ See your dentist or GP **within a few days** if:
 
 **Act immediately**
 
-Go to A&E **the same day** if bleeding from the mouth **does not stop after 20-30 minutes of pressure** with gauze, if you bleed heavily after an extraction (see [bleeding after a tooth extraction](../../urgencias/hemorragia-tras-una-extraccion/)), or if bleeding comes with dizziness, high fever or feeling very unwell. Call **112 in Europe, 999 in the UK, or your local emergency number** if blood loss is heavy or there are signs of shock.
+Go to A&E **immediately** if bleeding from the mouth **does not stop after 20-30 minutes of pressure** with gauze, if you bleed heavily after an extraction (see [bleeding after a tooth extraction](../../urgencias/hemorragia-tras-una-extraccion/)), or if bleeding comes with dizziness, high fever or feeling very unwell. Call **112 in Europe, 999 in the UK, or your local emergency number** if blood loss is heavy or there are signs of shock.
 
 ## What the clinician will ask and examine
 
@@ -138,16 +138,16 @@ GPs and practice nurses often hear people mention in passing that "my gums bleed
 ## Sources
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87.
-4. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77.
-5. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S44-67.
-6. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94.
-7. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6.
-8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-9. Figuero E, Carrillo-de-Albornoz A, Martín C, et al. Effect of pregnancy on gingival inflammation in systemically healthy women: a systematic review. *J Clin Periodontol*. 2013;40:457-73.
-10. Kassebaum NJ, Bernabé E, Dahiya M, et al. Global burden of severe periodontitis in 1990-2010: a systematic review and meta-regression. *J Dent Res*. 2014;93:1045-53.
-11. NHS Information Centre. Adult Dental Health Survey 2009: summary report and thematic series. Leeds: Health and Social Care Information Centre; 2011.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+4. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+5. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S44-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Plaque-induced+gingivitis%3A+case+definition+and+diagnostic+considerations+Trombelli+2018)
+6. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+7. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Primary+prevention+of+periodontitis%3A+managing+gingivitis+Chapple+2015)
+8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+9. Figuero E, Carrillo-de-Albornoz A, Martín C, et al. Effect of pregnancy on gingival inflammation in systemically healthy women: a systematic review. *J Clin Periodontol*. 2013;40:457-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+pregnancy+on+gingival+inflammation+in+systemically+healthy+women%3A+a+systematic+review+Figuero+2013)
+10. Kassebaum NJ, Bernabé E, Dahiya M, et al. Global burden of severe periodontitis in 1990-2010: a systematic review and meta-regression. *J Dent Res*. 2014;93:1045-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+severe+periodontitis+in+1990-2010%3A+a+systematic+review+and+meta-regression+Kassebaum+2014)
+11. NHS Information Centre. Adult Dental Health Survey 2009: summary report and thematic series. Leeds: Health and Social Care Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 12. NHS. [Gum disease](https://www.nhs.uk/conditions/gum-disease/). Reviewed periodically.
 
 *Sources reviewed in December 2026.*

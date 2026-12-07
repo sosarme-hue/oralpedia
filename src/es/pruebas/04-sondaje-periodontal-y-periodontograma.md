@@ -54,7 +54,7 @@ Cuando el cribado sale alterado (códigos 3 o 4) o hay sospecha de periodontitis
 
 ## Cómo se prepara
 
-No requiere preparación. Avisa si tomas **anticoagulantes**: el sondaje puede sangrar algo más, pero **no hay que suspenderlos**. Avisa también si tienes una cardiopatía con **muy alto riesgo de endocarditis**: la American Heart Association (2021) contempla la profilaxis antibiótica en ese grupo concreto para procedimientos que manipulan la encía; en el Reino Unido, NICE no la recomienda de forma sistemática (ver [profilaxis antibiótica en odontología](../../farmacos/profilaxis-antibiotica-en-odontologia/)). Si la encía está muy inflamada y sensible, puede usarse anestesia tópica o local.
+No requiere preparación. Avisa si tomas **anticoagulantes**: el sondaje puede sangrar algo más, pero **no hay que suspenderlos**. Avisa también si tienes una cardiopatía con **muy alto riesgo de endocarditis**: la American Heart Association (2021) contempla la profilaxis antibiótica en ese grupo concreto para procedimientos que manipulan la encía; en el Reino Unido, NICE remite al SDCEP, que desde 2026 aconseja ofrecerla antes de extracciones y cirugía oral y valorarla en otros procedimientos que manipulan la encía (ver [profilaxis antibiótica en odontología](../../farmacos/profilaxis-antibiotica-en-odontologia/)). Si la encía está muy inflamada y sensible, puede usarse anestesia tópica o local.
 
 ## Cómo se hace
 
@@ -135,17 +135,17 @@ El sondaje es seguro. Produce una **bacteriemia transitoria**, similar a la del 
 
 ## Fuentes
 
-1. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161.
-3. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77.
-4. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-5. British Society of Periodontology and Implant Dentistry. *Basic Periodontal Examination (BPE)*. Actualización 2019.
-6. Lang NP, Adler R, Joss A, Nyman S. Absence of bleeding on probing: an indicator of periodontal stability. *J Clin Periodontol*. 1990;17(10):714-21.
-7. Hamp SE, Nyman S, Lindhe J. Periodontal treatment of multirooted teeth: results after 5 years. *J Clin Periodontol*. 1975;2(3):126-35.
-8. World Health Organization. *Oral Health Surveys: Basic Methods*. 5.ª ed. Ginebra: OMS; 2013.
+1. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+3. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+4. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+5. British Society of Periodontology and Implant Dentistry. *Basic Periodontal Examination (BPE)*. Actualización 2019. [Documento](https://www.bsperio.org.uk/assets/downloads/BSP_BPE_Guidelines_2019.pdf)
+6. Lang NP, Adler R, Joss A, Nyman S. Absence of bleeding on probing: an indicator of periodontal stability. *J Clin Periodontol*. 1990;17(10):714-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Absence+of+bleeding+on+probing%3A+an+indicator+of+periodontal+stability+Lang+1990)
+7. Hamp SE, Nyman S, Lindhe J. Periodontal treatment of multirooted teeth: results after 5 years. *J Clin Periodontol*. 1975;2(3):126-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+treatment+of+multirooted+teeth%3A+results+after+5+years+Hamp+1975)
+8. World Health Organization. *Oral Health Surveys: Basic Methods*. 5.ª ed. Ginebra: OMS; 2013. [Documento](https://www.who.int/publications/i/item/9789241548649)
 9. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-10. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S286-S291.
-11. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978.
+10. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S286-S291. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+diseases+and+conditions%3A+consensus+report+of+workgroup+4+of+the+2017+World+Workshop+Berglundh+2018)
+11. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
 12. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley Blackwell; 2021.
 13. Sociedad Española de Periodoncia (SEPA). [Información para pacientes](https://www.sepa.es/).
 

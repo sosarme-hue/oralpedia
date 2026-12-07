@@ -14,7 +14,7 @@ rel: enfermedades/muelas-del-juicio-incluidas, tratamientos/extraccion-de-las-mu
 - **Cuánto afecta:** Es típica de **adultos jóvenes**, sobre todo entre los 20 y los 30 años, y es una de las causas más frecuentes de extracción de muelas del juicio. No hay cifras poblacionales fiables de España ni de Europa; la frecuencia varía mucho entre estudios.
 - **Síntomas o cómo se detecta:** Dolor al fondo de la boca que puede irradiar al oído o la garganta, encía roja e hinchada detrás del último molar, mal sabor o mal aliento, dolor al tragar o al morder y dificultad para abrir la boca. El dentista lo diagnostica explorando; la radiografía muestra la posición de la muela.
 - **Tratamiento y seguimiento:** Limpiar e irrigar bajo el capuchón, aliviar el dolor, enjuagues y una higiene cuidadosa. El **antibiótico solo está indicado** si hay fiebre, afectación general, hinchazón que se extiende o trismo importante. Si se repite o es grave, se valora **quitar la muela**.
-- **Cuándo consultar o ir a urgencias:** Pide cita con el dentista en 24-48 horas si te duele y se inflama la encía del fondo. Ve a **urgencias el mismo día** si la hinchazón se extiende a la cara, al cuello o debajo de la lengua, si te cuesta tragar, respirar o abrir la boca, o si tienes fiebre alta.
+- **Cuándo consultar o ir a urgencias:** Pide cita con el dentista en 24-48 horas si te duele y se inflama la encía del fondo. Ve a **urgencias de inmediato** si la hinchazón se extiende a la cara, al cuello o debajo de la lengua, si te cuesta tragar, respirar o abrir la boca, o si tienes fiebre alta.
 
 ## Qué es
 
@@ -141,7 +141,7 @@ La pericoronaritis llega a menudo a la consulta del médico de familia o a urgen
 
 | Situación | Derivación |
 |---|---|
-| Hinchazón que se extiende al cuello, al ojo o al suelo de la boca; dificultad para tragar o respirar; trismo intenso; voz apagada; fiebre alta con mal estado general | **Urgencias hospitalarias el mismo día** (ver [infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)) |
+| Hinchazón que se extiende al cuello, al ojo o al suelo de la boca; dificultad para tragar o respirar; trismo intenso; voz apagada; fiebre alta con mal estado general | **Urgencias hospitalarias de inmediato** (ver [infección dental con dificultad para tragar o respirar](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)) |
 | Dolor intenso, pus o trismo moderado sin signos de gravedad | **Dentista, preferente** (24-48 horas) |
 | Episodios repetidos | **Dentista** para valorar extracción; **cirugía oral y maxilofacial** si es una inclusión compleja o hay relación íntima con el nervio |
 | Persona inmunodeprimida, con diabetes mal controlada o en quimioterapia | **Dentista preferente** y valoración médica conjunta |
@@ -161,7 +161,7 @@ Con limpieza y medidas locales, la mayoría de los episodios agudos mejora en **
 
 ## Señales de alarma
 
-**Acude a urgencias**: ve **el mismo día** a urgencias o llama al **112** si la hinchazón crece hacia la mejilla, el ojo, el cuello o debajo de la lengua; si te cuesta **tragar la saliva, respirar o hablar**; si **no puedes abrir la boca** más de un dedo; o si tienes **fiebre alta** y mal estado general. Son signos de que la infección se está extendiendo a los espacios del cuello.
+**Acude a urgencias**: ve **de inmediato** a urgencias o llama al **112** si la hinchazón crece hacia la mejilla, el ojo, el cuello o debajo de la lengua; si te cuesta **tragar la saliva, respirar o hablar**; si **no puedes abrir la boca** más de un dedo; o si tienes **fiebre alta** y mal estado general. Son signos de que la infección se está extendiendo a los espacios del cuello.
 
 ## Mitos y realidades
 
@@ -182,13 +182,13 @@ Con limpieza y medidas locales, la mayoría de los episodios agudos mejora en **
 
 ## Fuentes
 
-1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
-2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry: dental clinical guidance](https://www.sdcep.org.uk/). 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).
+1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems: guidance for healthcare professionals](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
+2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed. Dundee: SDCEP; 2016 (con actualizaciones posteriores).
 3. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). Londres: NICE; 2000.
-4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
+4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
 6. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Filadelfia: Elsevier; 2019 (capítulos de dientes incluidos e infecciones odontógenas).
-7. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. Londres: RCS England; 2020.
-8. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
+7. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. Londres: RCS England; 2020. [Documento](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/3rd-molar-guidelines--April-2021-v3.pdf)
+8. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

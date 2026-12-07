@@ -82,15 +82,15 @@ El **higienista dental** tiene un papel clave en la educación y el control del 
 
 ## Fuentes
 
-1. Kirkham J, Firth A, Vernals D, et al. Self-assembling peptide scaffolds promote enamel remineralization. *Journal of Dental Research*. 2007;86:426-30.
-2. Brunton PA, Davies RPW, Burke JL, et al. Treatment of early caries lesions using biomimetic self-assembling peptides – a clinical safety trial. *British Dental Journal*. 2013;215:E6.
-3. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. *Journal of Dental Research*. 2018;97:148-54.
-4. Doberdoli D, Bommer C, Begzati A, et al. Randomized clinical trial investigating self-assembling peptide P11-4 for treatment of early occlusal caries. *Scientific Reports*. 2020;10:4195.
-5. Sedlakova Kondelova P, Mannaa A, Bommer C, et al. Efficacy of P11-4 for the treatment of initial buccal caries: a randomized clinical trial. *Scientific Reports*. 2020;10:20211.
-6. Bröseler F, Tietmann C, Bommer C, et al. Randomised clinical trial investigating self-assembling peptide P11-4 in the treatment of early caries. *Clinical Oral Investigations*. 2020;24:123-32.
-7. Wierichs RJ, Carvalho TS, Wolf TG. Efficacy of a self-assembling peptide to remineralize initial caries lesions: a systematic review and meta-analysis. *Journal of Dentistry*. 2021;109:103652.
-8. Shao C, Jin B, Mu Z, et al. Repair of tooth enamel by a biomimetic mineralization frontier ensuring epitaxial growth. *Science Advances*. 2019;5:eaaw9569.
-9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *European Archives of Paediatric Dentistry*. 2019;20:507-16.
+1. Kirkham J, Firth A, Vernals D, et al. Self-assembling peptide scaffolds promote enamel remineralization. *Journal of Dental Research*. 2007;86:426-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Self-assembling+peptide+scaffolds+promote+enamel+remineralization+Kirkham+2007)
+2. Brunton PA, Davies RPW, Burke JL, et al. Treatment of early caries lesions using biomimetic self-assembling peptides – a clinical safety trial. *British Dental Journal*. 2013;215:E6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+early+caries+lesions+using+biomimetic+self-assembling+peptides+%E2%80%93+a+clinical+safety+trial+Brunton+2013)
+3. Alkilzy M, Tarabaih A, Santamaria RM, Splieth CH. Self-assembling peptide P11-4 and fluoride for regenerating enamel. *Journal of Dental Research*. 2018;97:148-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Self-assembling+peptide+P11-4+and+fluoride+for+regenerating+enamel+Alkilzy+2018)
+4. Doberdoli D, Bommer C, Begzati A, et al. Randomized clinical trial investigating self-assembling peptide P11-4 for treatment of early occlusal caries. *Scientific Reports*. 2020;10:4195. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+clinical+trial+investigating+self-assembling+peptide+P11-4+for+treatment+of+early+occlusal+caries+Doberdoli+2020)
+5. Sedlakova Kondelova P, Mannaa A, Bommer C, et al. Efficacy of P11-4 for the treatment of initial buccal caries: a randomized clinical trial. *Scientific Reports*. 2020;10:20211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+P11-4+for+the+treatment+of+initial+buccal+caries%3A+a+randomized+clinical+trial+Sedlakova+2020)
+6. Bröseler F, Tietmann C, Bommer C, et al. Randomised clinical trial investigating self-assembling peptide P11-4 in the treatment of early caries. *Clinical Oral Investigations*. 2020;24:123-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomised+clinical+trial+investigating+self-assembling+peptide+P11-4+in+the+treatment+of+early+caries+Br%C3%B6seler+2020)
+7. Wierichs RJ, Carvalho TS, Wolf TG. Efficacy of a self-assembling peptide to remineralize initial caries lesions: a systematic review and meta-analysis. *Journal of Dentistry*. 2021;109:103652. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+a+self-assembling+peptide+to+remineralize+initial+caries+lesions%3A+a+systematic+review+and+meta-analysis+Wierichs+2021)
+8. Shao C, Jin B, Mu Z, et al. Repair of tooth enamel by a biomimetic mineralization frontier ensuring epitaxial growth. *Science Advances*. 2019;5:eaaw9569. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Repair+of+tooth+enamel+by+a+biomimetic+mineralization+frontier+ensuring+epitaxial+growth+Shao+2019)
+9. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *European Archives of Paediatric Dentistry*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 10. Fejerskov O, Nyvad B, Kidd E (eds). *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

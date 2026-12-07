@@ -94,7 +94,7 @@ Los factores que más pesan en el pronóstico son: si **ya había lesión** en e
 - **Cambio de color** del diente con los años, sobre todo en dientes anteriores.
 - **Fracaso** con persistencia de la infección: opciones de [retratamiento](../retratamiento-endodontico/) o [cirugía apical](../cirugia-apical/). Ver [diente endodonciado que vuelve a doler](../../enfermedades/diente-endodonciado-que-vuelve-a-doler/).
 
-**Acude a urgencias** el mismo día si tras una endodoncia aparece hinchazón que se extiende hacia el ojo, el cuello o el suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con malestar general ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si hay dificultad para respirar, llama al **112**.
+**Acude a urgencias** de inmediato si tras una endodoncia aparece hinchazón que se extiende hacia el ojo, el cuello o el suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta con malestar general ([flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si hay dificultad para respirar, llama al **112**.
 
 ### Antibióticos
 
@@ -125,19 +125,19 @@ En la cartera común de servicios de salud bucodental del Sistema Nacional de Sa
 
 ## Fuentes
 
-1. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-2. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30.
-3. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81.
-4. Ng YL, Mann V, Rahbaran S, Lewsey J, Gulabivala K. Outcome of primary root canal treatment: systematic review of the literature. Part 1. *Int Endod J*. 2007;40:921-39; Part 2. *Int Endod J*. 2008;41:6-31.
-5. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89.
-6. Salehrabi R, Rotstein I. Endodontic treatment outcomes in a large patient population in the USA: an epidemiological study. *J Endod*. 2004;30:846-50.
-7. Gillen BM, Looney SW, Gu LS, et al. Impact of the quality of coronal restoration versus the quality of root canal fillings on success of root canal treatment: a systematic review and meta-analysis. *J Endod*. 2011;37:895-902.
-8. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-9. Manfredi M, Figini L, Gagliani M, Lodi G. Single versus multiple visits for endodontic treatment of permanent teeth. *Cochrane Database Syst Rev*. 2016;12:CD005296.
-10. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38.
-11. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-13. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
+1. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+2. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+of+the+European+Society+of+Endodontology+European+2006)
+3. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+the+restoration+of+root+filled+teeth+Mannocci+2021)
+4. Ng YL, Mann V, Rahbaran S, Lewsey J, Gulabivala K. Outcome of primary root canal treatment: systematic review of the literature. Part 1. *Int Endod J*. 2007;40:921-39; Part 2. *Int Endod J*. 2008;41:6-31. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+primary+root+canal+treatment%3A+systematic+review+of+the+literature.+Part+1+Ng+2007)
+5. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+survival+following+non-surgical+root+canal+treatment%3A+a+systematic+review+of+the+literature+Ng+2010)
+6. Salehrabi R, Rotstein I. Endodontic treatment outcomes in a large patient population in the USA: an epidemiological study. *J Endod*. 2004;30:846-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Endodontic+treatment+outcomes+in+a+large+patient+population+in+the+USA%3A+an+epidemiological+study+Salehrabi+2004)
+7. Gillen BM, Looney SW, Gu LS, et al. Impact of the quality of coronal restoration versus the quality of root canal fillings on success of root canal treatment: a systematic review and meta-analysis. *J Endod*. 2011;37:895-902. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Impact+of+the+quality+of+coronal+restoration+versus+the+quality+of+root+canal+fillings+on+success+of+root+canal+treatment%3A+a+systematic+review+and+meta-analysis+Gillen+2011)
+8. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+9. Manfredi M, Figini L, Gagliani M, Lodi G. Single versus multiple visits for endodontic treatment of permanent teeth. *Cochrane Database Syst Rev*. 2016;12:CD005296. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Single+versus+multiple+visits+for+endodontic+treatment+of+permanent+teeth+Manfredi+2016)
+10. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pain+prevalence+and+severity+before%2C+during%2C+and+after+root+canal+treatment%3A+a+systematic+review+Pak+2011)
+11. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+13. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
 14. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -13,7 +13,7 @@ rel: tratamientos/extraccion-de-las-muelas-del-juicio, enfermedades/muelas-del-j
 - **Short answer:** No. A healthy wisdom tooth with no symptoms and no disease on the X-ray **is not removed "just in case"**: it is monitored at check-ups.
 - **What the evidence says:** The 2020 **Cochrane** review (Ghaeminia and colleagues) found insufficient evidence either to recommend or to advise against preventive removal; **NICE TA1** (2000), still in force, advises against prophylactic removal.
 - **When removal makes sense:** Repeated infection of the gum over the tooth ([pericoronitis](../../enfermedades/pericoronaritis/)), decay that cannot be treated, damage or decay in the second molar, cysts or tumours, and other specific situations.
-- **When to get help:** If it hurts, the gum swells, it is hard to open your mouth or there is a persistent bad taste; **the same day** if swelling spreads to the neck or it is hard to swallow or breathe.
+- **When to get help:** If it hurts, the gum swells, it is hard to open your mouth or there is a persistent bad taste; go to A&E **immediately** if swelling spreads to the neck or it is hard to swallow or breathe.
 
 ## The short answer
 
@@ -57,7 +57,7 @@ If the root lies very close to the nerve, a **coronectomy** (removing the crown 
 - **Careful cleaning** of the area: a small-headed or single-tufted brush.
 - **Seek advice early** if the gum at the back swells, hurts or tastes bad.
 
-**Act immediately** and go to A&E the same day if swelling spreads to the cheek, eye, neck or floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell. Call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and go to A&E if swelling spreads to the cheek, eye, neck or floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell. Call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## What not to do
 
@@ -75,11 +75,11 @@ If the root lies very close to the nerve, a **coronectomy** (removing the crown 
 ## Sources
 
 1. National Institute for Health and Care Excellence (NICE). [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). London: NICE; 2000.
-2. Ghaeminia H, Nienhuijs ME, Toedtling V, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
-3. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
-4. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12.
-5. American Association of Oral and Maxillofacial Surgeons. [Management of third molar teeth: white paper](https://www.aaoms.org/). AAOMS.
-6. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-7. NHS. [Wisdom tooth removal](https://www.nhs.uk/).
+2. Ghaeminia H, Nienhuijs ME, Toedtling V, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
+3. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
+4. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomised+controlled+clinical+trial+to+compare+the+incidence+of+injury+to+the+inferior+alveolar+nerve+as+a+result+of+coronectomy+and+removal+of+mandibular+third+molars+Renton+2005)
+5. American Association of Oral and Maxillofacial Surgeons. [Management of third molar teeth: white paper](https://aaoms.org/wp-content/uploads/2022/06/management_third_molar_white_paper.pdf). AAOMS.
+6. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+7. NHS. [Wisdom tooth removal](https://www.nhs.uk/conditions/wisdom-tooth-removal/).
 
 *Sources reviewed in December 2026.*

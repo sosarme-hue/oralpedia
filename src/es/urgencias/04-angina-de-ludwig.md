@@ -185,13 +185,13 @@ La mayoría de los pacientes tratados a tiempo se recuperan por completo, con in
 
 ## Fuentes
 
-1. Ludwig WF. Über eine in neuerer Zeit wiederholt hier vorgekommene Form von Halsentzündung. *Medicinisches Correspondenz-Blatt des Württembergischen Ärztlichen Vereins*. 1836;6:21-5.
-2. Grodinsky M. Ludwig's angina: an anatomical and clinical study with review of the literature. *Surgery*. 1939;5:678-96.
-3. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103.
-4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
+1. Ludwig WF. Über eine in neuerer Zeit wiederholt hier vorgekommene Form von Halsentzündung. *Medicinisches Correspondenz-Blatt des Württembergischen Ärztlichen Vereins*. 1836;6:21-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%C3%9Cber+eine+in+neuerer+Zeit+wiederholt+hier+vorgekommene+Form+von+Halsentz%C3%BCndung+Ludwig+1836)
+2. Grodinsky M. Ludwig's angina: an anatomical and clinical study with review of the literature. *Surgery*. 1939;5:678-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ludwig%27s+angina%3A+an+anatomical+and+clinical+study+with+review+of+the+literature+Grodinsky+1939)
+3. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+odontogenic+infections%2C+part+1%3A+prospective+report+Flynn+2006)
+4. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 5. Organización Mundial de la Salud. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 6. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Elsevier; 2019.
-7. Estrera AS, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52.
+7. Estrera AS, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Descending+necrotizing+mediastinitis+Estrera+1983)
 8. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -63,10 +63,10 @@ Walkhoff died in **1934**. Dental radiography is now an everyday tool: the [bite
 
 ## Sources
 
-1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895.
-2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511.
+1. Röntgen WC. Über eine neue Art von Strahlen. *Sitzungsberichte der Physikalisch-Medizinischen Gesellschaft zu Würzburg*. 1895. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%C3%9Cber+eine+neue+Art+von+Strahlen+R%C3%B6ntgen+1895)
+2. Langland OE, Langlais RP. Early pioneers of oral and maxillofacial radiology. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1995;80(5):496-511. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+pioneers+of+oral+and+maxillofacial+radiology+Langland+1995)
 3. White SC, Pharoah MJ, eds. *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8th ed. St Louis: Elsevier; 2019.
-4. European Commission. *Radiation Protection No 172: Cone Beam CT for Dental and Maxillofacial Radiology. Evidence-based Guidelines* (SEDENTEXCT). Luxembourg; 2012.
-5. The Ionising Radiation (Medical Exposure) Regulations 2017. [legislation.gov.uk](https://www.legislation.gov.uk/).
+4. European Commission. *Radiation Protection No 172: Cone Beam CT for Dental and Maxillofacial Radiology. Evidence-based Guidelines* (SEDENTEXCT). Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+5. The Ionising Radiation (Medical Exposure) Regulations 2017. [legislation.gov.uk](https://www.legislation.gov.uk/uksi/2017/1322/contents/made).
 6. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
 7. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.

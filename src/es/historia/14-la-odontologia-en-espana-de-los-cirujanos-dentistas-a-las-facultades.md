@@ -98,12 +98,12 @@ La odontología española actual es fruto de esta historia tortuosa: un tronco m
 
 1. Sanz Serrulla J. *Historia general de la odontología española*. Barcelona: Masson; 1998.
 2. Martínez de Castrillo F. *Coloquio breve y compendioso sobre la materia de la dentadura y maravillosa obra de la boca*. Valladolid; 1557 (ediciones facsímiles posteriores).
-3. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *Boletín Oficial del Estado*. https://www.boe.es
-4. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *Boletín Oficial del Estado*.
-5. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *Boletín Oficial del Estado*.
-6. Orden CIN/2136/2008, de 3 de julio, por la que se establecen los requisitos para la verificación de los títulos que habiliten para el ejercicio de la profesión de Dentista. *Boletín Oficial del Estado*.
-7. Real Decreto 1030/2006, de 15 de septiembre, cartera de servicios comunes del Sistema Nacional de Salud. *Boletín Oficial del Estado*.
+3. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *Boletín Oficial del Estado*. https://www.boe.es [Documento](https://www.boe.es/eli/es/l/1986/03/17/10)
+4. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *Boletín Oficial del Estado*. [Documento](https://www.boe.es/eli/es/rd/1994/07/15/1594)
+5. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *Boletín Oficial del Estado*. [Documento](https://www.boe.es/eli/es/l/2003/11/21/44)
+6. Orden CIN/2136/2008, de 3 de julio, por la que se establecen los requisitos para la verificación de los títulos que habiliten para el ejercicio de la profesión de Dentista. *Boletín Oficial del Estado*. [Documento](https://www.boe.es/eli/es/o/2008/07/03/cin2136)
+7. Real Decreto 1030/2006, de 15 de septiembre, cartera de servicios comunes del Sistema Nacional de Salud. *Boletín Oficial del Estado*. [Documento](https://www.boe.es/eli/es/rd/2006/09/15/1030/con)
 8. Orden SND/606/2024, de 13 de junio, por la que se crea el Comité Asesor para la Cartera Común de Servicios en el Área de Genética, y por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. BOE núm. 147, de 18 de junio de 2024. https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290
-9. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+9. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 10. Instituto Nacional de Estadística (INE). Profesionales sanitarios colegiados. https://www.ine.es
-11. Consejo General de Dentistas de España. https://www.consejodentistas.es
+11. Consejo General de Dentistas de España. https://www.consejodentistas.es [Documento](https://www.consejodentistas.es/)

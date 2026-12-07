@@ -173,15 +173,15 @@ With a well-made denture, an adaptation period of a few weeks and regular review
 
 ## Sources
 
-1. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-2. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. *Gerodontology*. 2002;19:3-4.
-3. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients: the York Consensus Statement. *Br Dent J*. 2009;207:185-6.
-4. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
+1. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+2. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. *Gerodontology*. 2002;19:3-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+McGill+consensus+statement+on+overdentures+Feine+2002)
+3. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients: the York Consensus Statement. *Br Dent J*. 2009;207:185-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mandibular+two+implant-supported+overdentures+as+the+first+choice+standard+of+care+for+edentulous+patients%3A+the+York+Consensus+Statement+Thomason+2009)
+4. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-6. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-7. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011.
-8. Tan WL, Wong TLT, Wong MCM, Lang NP. A systematic review of post-extractional alveolar hard and soft tissue dimensional changes in humans. *Clin Oral Implants Res*. 2012;23(Suppl 5):1-21.
-9. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
+6. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+7. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009: summary report and thematic series. Leeds; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+8. Tan WL, Wong TLT, Wong MCM, Lang NP. A systematic review of post-extractional alveolar hard and soft tissue dimensional changes in humans. *Clin Oral Implants Res*. 2012;23(Suppl 5):1-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+post-extractional+alveolar+hard+and+soft+tissue+dimensional+changes+in+humans+Tan+2012)
+9. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
 10. US Food and Drug Administration. Communication on zinc-containing denture adhesive creams and the risk of copper deficiency, 2011. [fda.gov](https://www.fda.gov/).
 11. NHS. [Dentures (false teeth)](https://www.nhs.uk/tests-and-treatments/dentures/).
 

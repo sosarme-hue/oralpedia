@@ -115,18 +115,18 @@ Por eso, como orientación, se suele esperar **6-8 semanas** en zonas posteriore
 
 El alargamiento coronario **no forma parte de la cartera común de servicios** de salud bucodental del Sistema Nacional de Salud para adultos, que se centra en la prevención, los procesos agudos y las extracciones; se realiza en consultas privadas o, en algunos casos, en servicios universitarios. La **Sociedad Española de Periodoncia (SEPA)** y la **Sociedad Española de Prótesis Estomatológica y Estética (SEPES)** abordan el procedimiento en su formación profesional.
 
-**Señales de alarma** tras la cirugía: sangrado que no cede tras 30 minutos de presión con una gasa, fiebre, hinchazón que aumenta después del tercer día o pus. Consulta con tu dentista; ve a urgencias **el mismo día** si la hinchazón se extiende al ojo o al cuello o te cuesta tragar o respirar.
+**Señales de alarma** tras la cirugía: sangrado que no cede tras 30 minutos de presión con una gasa, fiebre, hinchazón que aumenta después del tercer día o pus. Consulta con tu dentista; ve a urgencias **de inmediato** si la hinchazón se extiende al ojo o al cuello o te cuesta tragar o respirar.
 
 ## Fuentes
 
-1. Gargiulo AW, Wentz FM, Orban B. Dimensions and relations of the dentogingival junction in humans. *J Periodontol*. 1961;32:261-7.
-2. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: Consensus report of workgroup 3 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S219-29.
-3. Sorensen JA, Engelman MJ. Ferrule design and fracture resistance of endodontically treated teeth. *J Prosthet Dent*. 1990;63:529-36.
-4. Pontoriero R, Carnevale G. Surgical crown lengthening: a 12-month clinical wound healing study. *J Periodontol*. 2001;72:841-8.
-5. Deas DE, Moritz AJ, McDonnell HT, Powell CA, Mealey BL. Osseous surgery for crown lengthening: a 6-month clinical study. *J Periodontol*. 2004;75:1288-94.
-6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43(12):1094-1108.
-7. Coslet JG, Vanarsdall R, Weisgold A. Diagnosis and classification of delayed passive eruption of the dentogingival junction in the adult. *Alpha Omegan*. 1977;70:24-8.
-8. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
+1. Gargiulo AW, Wentz FM, Orban B. Dimensions and relations of the dentogingival junction in humans. *J Periodontol*. 1961;32:261-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dimensions+and+relations+of+the+dentogingival+junction+in+humans+Gargiulo+1961)
+2. Jepsen S, Caton JG, Albandar JM, et al. Periodontal manifestations of systemic diseases and developmental and acquired conditions: Consensus report of workgroup 3 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S219-29. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+manifestations+of+systemic+diseases+and+developmental+and+acquired+conditions%3A+Consensus+report+of+workgroup+3+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Jepsen+2018)
+3. Sorensen JA, Engelman MJ. Ferrule design and fracture resistance of endodontically treated teeth. *J Prosthet Dent*. 1990;63:529-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ferrule+design+and+fracture+resistance+of+endodontically+treated+teeth+Sorensen+1990)
+4. Pontoriero R, Carnevale G. Surgical crown lengthening: a 12-month clinical wound healing study. *J Periodontol*. 2001;72:841-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+crown+lengthening%3A+a+12-month+clinical+wound+healing+study+Pontoriero+2001)
+5. Deas DE, Moritz AJ, McDonnell HT, Powell CA, Mealey BL. Osseous surgery for crown lengthening: a 6-month clinical study. *J Periodontol*. 2004;75:1288-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Osseous+surgery+for+crown+lengthening%3A+a+6-month+clinical+study+Deas+2004)
+6. Pilalas I, Tsalikis L, Tatakis DN. Pre-restorative crown lengthening surgery outcomes: a systematic review. *J Clin Periodontol*. 2016;43(12):1094-1108. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pre-restorative+crown+lengthening+surgery+outcomes%3A+a+systematic+review+Pilalas+2016)
+7. Coslet JG, Vanarsdall R, Weisgold A. Diagnosis and classification of delayed passive eruption of the dentogingival junction in the adult. *Alpha Omegan*. 1977;70:24-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+classification+of+delayed+passive+eruption+of+the+dentogingival+junction+in+the+adult+Coslet+1977)
+8. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: The EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+The+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
 9. American Academy of Periodontology. [Crown lengthening: patient information](https://www.perio.org/).
 10. Sociedad Española de Periodoncia (SEPA). [Información para pacientes](https://sepa.es/).
 11. Lindhe J, Lang NP, Berglundh T, et al. (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. Wiley-Blackwell.

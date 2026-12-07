@@ -116,19 +116,19 @@ El **dentista** diagnostica las lesiones y valora el [riesgo de caries](../../hi
 
 ## Fuentes
 
-1. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: WHO; 2015.
-2. Moynihan PJ, Kelly SAM. Effect on caries of restricting sugars intake: systematic review to inform WHO guidelines. *J Dent Res*. 2014;93(1):8-18.
+1. World Health Organization. *Guideline: sugars intake for adults and children*. Ginebra: WHO; 2015. [Documento](https://www.who.int/publications/i/item/9789241549028)
+2. Moynihan PJ, Kelly SAM. Effect on caries of restricting sugars intake: systematic review to inform WHO guidelines. *J Dent Res*. 2014;93(1):8-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+on+caries+of+restricting+sugars+intake%3A+systematic+review+to+inform+WHO+guidelines+Moynihan+2014)
 3. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: WHO; 2022.
-4. Sheiham A, James WPT. Diet and dental caries: the pivotal role of free sugars reemphasized. *J Dent Res*. 2015;94(10):1341-7.
-5. Bernabé E, Vehkalahti MM, Sheiham A, Lundqvist A, Suominen AL. The shape of the dose-response relationship between sugars and caries in adults. *J Dent Res*. 2016;95(2):167-72.
-6. Gustafsson BE, Quensel CE, Lanke LS, et al. The Vipeholm dental caries study. *Acta Odontol Scand*. 1954;11(3-4):232-364.
-7. Scientific Advisory Committee on Nutrition (SACN). *Carbohydrates and Health*. Londres: TSO; 2015.
-8. EFSA Panel on Nutrition, Novel Foods and Food Allergens. Tolerable upper intake level for dietary sugars. *EFSA Journal*. 2022;20(2):7074.
+4. Sheiham A, James WPT. Diet and dental caries: the pivotal role of free sugars reemphasized. *J Dent Res*. 2015;94(10):1341-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diet+and+dental+caries%3A+the+pivotal+role+of+free+sugars+reemphasized+Sheiham+2015)
+5. Bernabé E, Vehkalahti MM, Sheiham A, Lundqvist A, Suominen AL. The shape of the dose-response relationship between sugars and caries in adults. *J Dent Res*. 2016;95(2):167-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+shape+of+the+dose-response+relationship+between+sugars+and+caries+in+adults+Bernab%C3%A9+2016)
+6. Gustafsson BE, Quensel CE, Lanke LS, et al. The Vipeholm dental caries study. *Acta Odontol Scand*. 1954;11(3-4):232-364. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Vipeholm+dental+caries+study+Gustafsson+1954)
+7. Scientific Advisory Committee on Nutrition (SACN). *Carbohydrates and Health*. Londres: TSO; 2015. [Documento](https://www.gov.uk/government/publications/sacn-carbohydrates-and-health-report)
+8. EFSA Panel on Nutrition, Novel Foods and Food Allergens. Tolerable upper intake level for dietary sugars. *EFSA Journal*. 2022;20(2):7074. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tolerable+upper+intake+level+for+dietary+sugars+EFSA+2022)
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021 (con actualizaciones).
-10. Heyman MB, Abrams SA; AAP Section on Gastroenterology, Hepatology, and Nutrition; Committee on Nutrition. Fruit juice in infants, children, and adolescents: current recommendations. *Pediatrics*. 2017;139(6):e20170967.
-11. World Health Organization. *Use of non-sugar sweeteners: WHO guideline*. Ginebra: WHO; 2023.
-12. Sheiham A, Watt RG. The common risk factor approach: a rational basis for promoting oral health. *Community Dent Oral Epidemiol*. 2000;28(6):399-406.
-13. Rogers NT, et al. Estimated impact of the UK soft drinks industry levy on childhood hospital admissions for carious tooth extractions: interrupted time series analysis. *BMJ Nutr Prev Health*. 2023;6(2):243-52.
+10. Heyman MB, Abrams SA; AAP Section on Gastroenterology, Hepatology, and Nutrition; Committee on Nutrition. Fruit juice in infants, children, and adolescents: current recommendations. *Pediatrics*. 2017;139(6):e20170967. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fruit+juice+in+infants%2C+children%2C+and+adolescents%3A+current+recommendations+Heyman+2017)
+11. World Health Organization. *Use of non-sugar sweeteners: WHO guideline*. Ginebra: WHO; 2023. [Documento](https://www.who.int/publications/i/item/9789240073616)
+12. Sheiham A, Watt RG. The common risk factor approach: a rational basis for promoting oral health. *Community Dent Oral Epidemiol*. 2000;28(6):399-406. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+common+risk+factor+approach%3A+a+rational+basis+for+promoting+oral+health+Sheiham+2000)
+13. Rogers NT, et al. Estimated impact of the UK soft drinks industry levy on childhood hospital admissions for carious tooth extractions: interrupted time series analysis. *BMJ Nutr Prev Health*. 2023;6(2):243-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+impact+of+the+UK+soft+drinks+industry+levy+on+childhood+hospital+admissions+for+carious+tooth+extractions%3A+interrupted+time+series+analysis+Rogers+2023)
 14. Consejo General de Dentistas de España. *Encuesta de Salud Oral en España 2020*. Madrid; 2020.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -66,14 +66,14 @@ The UK **FiCTION** trial (Innes, Maguire and colleagues, published in 2020 in *H
 - Do not give antibiotics without treating the tooth (see [will an antibiotic cure toothache?](../un-antibiotico-quita-el-dolor-de-muelas/)).
 - Do not blame the child or use the dentist as a threat.
 
-**Act immediately** and go to A&E the same day if your child's face swells, especially towards the eye or neck, or if they have a high fever, are listless or struggle to swallow or open their mouth ([facial swelling and dental abscess](../../urgencias/flemon-e-hinchazon-facial/)).
+**Act immediately** and go to A&E if your child's face swells, especially towards the eye or neck, or if they have a high fever, are listless or struggle to swallow or open their mouth ([facial swelling and dental abscess](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ## Sources
 
-1. American Academy of Pediatric Dentistry. Pediatric restorative dentistry; Pulp therapy for primary and immature permanent teeth. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
-2. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice (FiCTION). *J Dent Res*. 2020;99(1):36-43.
-3. Maguire A, Clarkson JE, Douglas GV, et al. Best-practice prevention alone or with conventional or biological caries management for 3- to 7-year-olds: the FiCTION three-arm RCT. *Health Technol Assess*. 2020;24(1).
-4. Innes NPT, Evans DJP, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Prevention and Management of Dental Caries in Children. 2nd ed. 2018.
-6. World Health Organization. Global Oral Health Status Report. Geneva: WHO; 2022.
-7. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th ed. London; 2021.
+1. American Academy of Pediatric Dentistry. Pediatric restorative dentistry; Pulp therapy for primary and immature permanent teeth. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition. [Document](https://www.aapd.org/research/oral-health-policies--recommendations/pulp-therapy-for-primary-and-immature-permanent-teeth/)
+2. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice (FiCTION). *J Dent Res*. 2020;99(1):36-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Child+caries+management%3A+a+randomized+controlled+trial+in+dental+practice+%28FiCTION%29+Innes+2020)
+3. Maguire A, Clarkson JE, Douglas GV, et al. Best-practice prevention alone or with conventional or biological caries management for 3- to 7-year-olds: the FiCTION three-arm RCT. *Health Technol Assess*. 2020;24(1). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Best-practice+prevention+alone+or+with+conventional+or+biological+caries+management+for+3-+to+7-year-olds%3A+the+FiCTION+three-arm+RCT+Maguire+2020)
+4. Innes NPT, Evans DJP, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Hall+Technique%3B+a+randomized+controlled+clinical+trial+of+a+novel+method+of+managing+carious+primary+molars+in+general+dental+practice+Innes+2007)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Prevention and Management of Dental Caries in Children. 2nd ed. 2018. [Document](https://www.sdcep.org.uk/published-guidance/caries-in-children/)
+6. World Health Organization. Global Oral Health Status Report. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+7. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th ed. London; 2021. [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)

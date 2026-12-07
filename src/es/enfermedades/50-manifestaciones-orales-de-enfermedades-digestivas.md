@@ -171,7 +171,7 @@ En primaria se puede **conectar la boca con el intestino**:
 
 La mayoría de lesiones de la mucosa mejora con el control de la enfermedad digestiva, aunque pueden reaparecer en los brotes. Los defectos del esmalte y la erosión son **permanentes** y necesitan seguimiento dental para evitar caries, sensibilidad y fracturas. En la granulomatosis orofacial conviene vigilar la aparición de síntomas intestinales durante años. En los síndromes polipósicos, el seguimiento lo marcan digestivo y genética.
 
-**Señales de alarma**: ve a urgencias el mismo día si tienes **vómitos con sangre o heces negras**, **dolor abdominal intenso**, **ictericia con confusión o somnolencia**, **sangrado de encías que no cede** con presión o **hinchazón de labios o lengua con dificultad para respirar o tragar** (puede ser un angioedema: llama al **112**).
+**Señales de alarma**: ve a urgencias de inmediato si tienes **vómitos con sangre o heces negras**, **dolor abdominal intenso**, **ictericia con confusión o somnolencia**, **sangrado de encías que no cede** con presión o **hinchazón de labios o lengua con dificultad para respirar o tragar** (puede ser un angioedema: llama al **112**).
 
 ## Mitos y realidades
 
@@ -190,14 +190,14 @@ La mayoría de lesiones de la mucosa mejora con el control de la enfermedad dige
 
 ## Fuentes
 
-1. Singh P, et al. Global prevalence of celiac disease: systematic review and meta-analysis. *Clin Gastroenterol Hepatol*. 2018;16:823-36.
+1. Singh P, et al. Global prevalence of celiac disease: systematic review and meta-analysis. *Clin Gastroenterol Hepatol*. 2018;16:823-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+prevalence+of+celiac+disease%3A+systematic+review+and+meta-analysis+Singh+2018)
 2. Nieri M, et al. Enamel defects and aphthous stomatitis in celiac and healthy subjects: systematic review and meta-analysis of controlled studies. *J Dent*. 2017. [PubMed 28688949](https://pubmed.ncbi.nlm.nih.gov/28688949/).
-3. Pecci-Lloret MP, et al. Oral manifestations of Crohn's disease: a systematic review. *J Clin Med*. 2023;12(20):6450.
-4. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613.
-5. Husby S, et al. European Society Paediatric Gastroenterology, Hepatology and Nutrition guidelines for diagnosing coeliac disease 2020. *J Pediatr Gastroenterol Nutr*. 2020;70:141-56.
-6. Pace F, et al. Systematic review: gastro-oesophageal reflux disease and dental lesions. *Aliment Pharmacol Ther*. 2008;27:1179-86.
-7. Lodi G, et al. Hepatitis C virus infection and lichen planus: a systematic review with meta-analysis. *Oral Dis*. 2010;16:601-12.
-8. van Leerdam ME, et al. Endoscopic management of polyposis syndromes: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2019;51:877-95.
+3. Pecci-Lloret MP, et al. Oral manifestations of Crohn's disease: a systematic review. *J Clin Med*. 2023;12(20):6450. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+manifestations+of+Crohn%27s+disease%3A+a+systematic+review+Pecci-Lloret+2023)
+4. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+for+the+Study+of+Coeliac+Disease+%28ESsCD%29+guideline+for+coeliac+disease+and+other+gluten-related+disorders+Al-Toma+2019)
+5. Husby S, et al. European Society Paediatric Gastroenterology, Hepatology and Nutrition guidelines for diagnosing coeliac disease 2020. *J Pediatr Gastroenterol Nutr*. 2020;70:141-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+Paediatric+Gastroenterology%2C+Hepatology+and+Nutrition+guidelines+for+diagnosing+coeliac+disease+2020+Husby+2020)
+6. Pace F, et al. Systematic review: gastro-oesophageal reflux disease and dental lesions. *Aliment Pharmacol Ther*. 2008;27:1179-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review%3A+gastro-oesophageal+reflux+disease+and+dental+lesions+Pace+2008)
+7. Lodi G, et al. Hepatitis C virus infection and lichen planus: a systematic review with meta-analysis. *Oral Dis*. 2010;16:601-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Hepatitis+C+virus+infection+and+lichen+planus%3A+a+systematic+review+with+meta-analysis+Lodi+2010)
+8. van Leerdam ME, et al. Endoscopic management of polyposis syndromes: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2019;51:877-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Endoscopic+management+of+polyposis+syndromes%3A+European+Society+of+Gastrointestinal+Endoscopy+%28ESGE%29+Guideline+van+2019)
 9. National Institute for Health and Care Excellence. [Coeliac disease: recognition, assessment and management (NG20)](https://www.nice.org.uk/guidance/ng20).
 10. Glick M, ed. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 11. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.

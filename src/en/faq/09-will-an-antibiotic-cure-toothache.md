@@ -13,7 +13,7 @@ rel: farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no, sintomas/dolor-
 - **Short answer:** no. An antibiotic **does not take away toothache** or cure its cause. The pain goes when the tooth is treated (filling, root canal treatment, drainage or extraction) and, in the meantime, with painkillers.
 - **When it is needed:** when the infection spreads (swelling getting worse, fever, feeling generally unwell, difficulty opening the mouth) or in people with weakened immunity, and always **alongside** treatment of the source.
 - **Why it matters:** unnecessary antibiotics cause side effects and drive **antimicrobial resistance**.
-- **When to get help:** book a dental appointment as soon as the pain starts; go to A&E **the same day** if your face or neck swells, you have a high fever or you struggle to swallow, breathe or open your mouth.
+- **When to get help:** book a dental appointment as soon as the pain starts; go to A&E **immediately** if your face or neck swells, you have a high fever or you struggle to swallow, breathe or open your mouth.
 
 ## The short answer
 
@@ -67,14 +67,14 @@ The choice of drug and how long to take it is for the dentist or doctor; see [an
 
 Antibiotics have side effects (diarrhoea, allergies, *Clostridioides difficile* colitis, especially with [clindamycin](../../farmacos/clindamicina-y-sus-riesgos/)) and every unnecessary course encourages **resistant bacteria**, which the WHO regards as one of the major threats to public health. Dentistry accounts for a noticeable share of antibiotic prescriptions in primary care, and a substantial proportion of them are not justified.
 
-**Act immediately** and go to A&E the same day if swelling spreads towards the eye, the neck or the floor of the mouth, if you have a high fever and feel very unwell, or if you struggle to swallow, breathe or open your mouth ([dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). If you are struggling to breathe, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and go to A&E if swelling spreads towards the eye, the neck or the floor of the mouth, if you have a high fever and feel very unwell, or if you struggle to swallow, breathe or open your mouth ([dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/)). If you are struggling to breathe, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Sources
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
-2. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019.
-3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018.
-4. American Dental Association. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults and older adults. *J Am Dent Assoc*. 2024.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Drug Prescribing for Dentistry. Current edition.
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-921.e12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+4. American Dental Association. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults and older adults. *J Am Dent Assoc*. 2024. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults+and+older+adults+American+2024)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). Drug Prescribing for Dentistry. Current edition. [Document](https://www.sdcep.org.uk/published-guidance/drug-prescribing/)
 6. Plan Nacional frente a la Resistencia a los Antibióticos (PRAN). Antimicrobial therapy guidance in dentistry. Spanish Agency of Medicines and Medical Devices (AEMPS).
-7. World Health Organization. Global Oral Health Status Report. Geneva: WHO; 2022.
+7. World Health Organization. Global Oral Health Status Report. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)

@@ -92,7 +92,7 @@ The legacy of barbers and tooth-drawers is, above all, a lesson in what modern d
 
 In Spain, the path from barber to dentist ran through the bloodletters, the surgeon-dentists of 1875, the *odontólogos* of the early 20th century and the degree in Dentistry of 1986; we tell that story in [dentistry in Spain](../la-odontologia-en-espana-de-los-cirujanos-dentistas-a-las-facultades/). In the United Kingdom, the separation of surgeons from barbers in 1745 and the Dentists Act of 1878, which created the Dentists Register, were the equivalent milestones.
 
-**Important**: slight bleeding after an extraction is normal and stops with pressure on a gauze pad; if bleeding is not controlled after 20-30 minutes of firm pressure, or swelling spreads, or there is high fever or difficulty swallowing or opening the mouth, seek help the same day or go to A&E.
+**Important**: slight bleeding after an extraction is normal and stops with pressure on a gauze pad; if bleeding is not controlled after 20-30 minutes of firm pressure, or swelling spreads, or there is high fever or difficulty swallowing or opening the mouth, go to A&E immediately.
 
 ## Sources
 

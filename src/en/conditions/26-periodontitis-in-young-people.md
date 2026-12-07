@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis-estadios-y-grados, enfermedades/periodontitis, p
 - **How common it is:** It is uncommon in Europe: a 2020 meta-analysis in the *Journal of Clinical Periodontology* estimated a prevalence of about **0.1%** in Europe, compared with around **4%** in Africa and South America. It is more common in young people of African heritage and tends to run in families.
 - **Symptoms or how it is found:** It often **does not hurt** and there may be little visible plaque. A front tooth or first molar may feel loose, teeth may drift apart, or a gum boil may appear. It is frequently picked up on a **bitewing radiograph** or by **periodontal screening** at a check-up.
 - **Treatment and follow-up:** Very thorough oral hygiene, subgingival instrumentation (root surface debridement) and, in selected cases, **systemic antibiotics** as an adjunct; sometimes regenerative surgery. Then frequent, lifelong **maintenance** and screening of **siblings and relatives**.
-- **When to get help:** See a dentist soon if a teenager or young adult has a loose tooth, teeth drifting apart or gums that often bleed. Same day if a swelling spreads to the face or neck, there is a high fever, or difficulty swallowing or opening the mouth.
+- **When to get help:** See a dentist soon if a teenager or young adult has a loose tooth, teeth drifting apart or gums that often bleed. A&E immediately if a swelling spreads to the face or neck, there is a high fever, or difficulty swallowing or opening the mouth.
 
 ## What it is
 
@@ -124,7 +124,7 @@ Paediatricians, GPs and practice or school nurses see teenagers more often than 
 | Sibling or child of someone with periodontitis at a young age | Dentist for screening | Routine |
 | Early loss of baby teeth or periodontitis in a child | Paediatric dentist and paediatrician (look for systemic disease) | Soon |
 | Painful gum boil | Dentist | 24-48 hours |
-| Swelling spreading to face or neck, high fever, difficulty swallowing or opening the mouth | A&E | Same day |
+| Swelling spreading to face or neck, high fever, difficulty swallowing or opening the mouth | A&E | Immediately |
 
 The **dental hygienist or therapist** plays a key role in education, instrumentation and maintenance, and in screening relatives. **School and practice nurses** can reinforce messages on oral hygiene and stopping smoking.
 
@@ -147,7 +147,7 @@ The **dental hygienist or therapist** plays a key role in education, instrumenta
 
 ## Warning signs
 
-**Warning signs**: get seen soon if a permanent tooth moves or drifts, or a gum boil appears. Go to **A&E the same day** if a swelling **spreads to the face, eye, neck or floor of the mouth**, if there is a **high fever** and you feel unwell, or **difficulty swallowing, breathing or opening the mouth**. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
+**Warning signs**: get seen soon if a permanent tooth moves or drifts, or a gum boil appears. Go to **A&E immediately** if a swelling **spreads to the face, eye, neck or floor of the mouth**, if there is a **high fever** and you feel unwell, or **difficulty swallowing, breathing or opening the mouth**. Call 112 in Europe, 999 in the UK, or your local emergency number if breathing is difficult.
 
 ## Myths and facts
 
@@ -168,17 +168,17 @@ The **dental hygienist or therapist** plays a key role in education, instrumenta
 
 ## Sources
 
-1. Fine DH, Patil AG, Loos BG. Classification and diagnosis of aggressive periodontitis. *J Clin Periodontol*. 2018;45(Suppl 20):S95-S111.
-2. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-3. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161.
-4. Albandar JM, Susin C, Hughes FJ. Manifestations of systemic diseases and conditions that affect the periodontal attachment apparatus: case definitions and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S171-S189.
-5. Susin C, Haas AN, Albandar JM. Epidemiology and demographics of aggressive periodontitis. *Periodontol 2000*. 2014;65:27-45.
+1. Fine DH, Patil AG, Loos BG. Classification and diagnosis of aggressive periodontitis. *J Clin Periodontol*. 2018;45(Suppl 20):S95-S111. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+and+diagnosis+of+aggressive+periodontitis+Fine+2018)
+2. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+3. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+4. Albandar JM, Susin C, Hughes FJ. Manifestations of systemic diseases and conditions that affect the periodontal attachment apparatus: case definitions and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S171-S189. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Manifestations+of+systemic+diseases+and+conditions+that+affect+the+periodontal+attachment+apparatus%3A+case+definitions+and+diagnostic+considerations+Albandar+2018)
+5. Susin C, Haas AN, Albandar JM. Epidemiology and demographics of aggressive periodontitis. *Periodontol 2000*. 2014;65:27-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+demographics+of+aggressive+periodontitis+Susin+2014)
 6. Global prevalence of aggressive periodontitis: a systematic review and meta-analysis. *J Clin Periodontol*. 2020.
-7. Haubek D, Ennibi OK, Poulsen K, et al. Risk of aggressive periodontitis in adolescent carriers of the JP2 clone of *Aggregatibacter* (*Actinobacillus*) *actinomycetemcomitans* in Morocco: a prospective longitudinal cohort study. *Lancet*. 2008;371:237-242.
-8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-9. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: a systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281.
-10. Guerrero A, Griffiths GS, Nibali L, et al. Adjunctive benefits of systemic amoxicillin and metronidazole in non-surgical treatment of generalized aggressive periodontitis: a randomized placebo-controlled clinical trial. *J Clin Periodontol*. 2005;32:1096-1107.
-11. British Society of Periodontology and Implant Dentistry; British Society of Paediatric Dentistry. Periodontal screening and management of patients under the age of 18 years. 2021.
+7. Haubek D, Ennibi OK, Poulsen K, et al. Risk of aggressive periodontitis in adolescent carriers of the JP2 clone of *Aggregatibacter* (*Actinobacillus*) *actinomycetemcomitans* in Morocco: a prospective longitudinal cohort study. *Lancet*. 2008;371:237-242. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+of+aggressive+periodontitis+in+adolescent+carriers+of+the+JP2+clone+of+Aggregatibacter+%28Actinobacillus%29+actinomycetemcomitans+in+Morocco%3A+a+prospective+longitudinal+cohort+study+Haubek+2008)
+8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+9. Teughels W, Feres M, Oud V, et al. Adjunctive effect of systemic antimicrobials in periodontitis therapy: a systematic review and meta-analysis. *J Clin Periodontol*. 2020;47(Suppl 22):257-281. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adjunctive+effect+of+systemic+antimicrobials+in+periodontitis+therapy%3A+a+systematic+review+and+meta-analysis+Teughels+2020)
+10. Guerrero A, Griffiths GS, Nibali L, et al. Adjunctive benefits of systemic amoxicillin and metronidazole in non-surgical treatment of generalized aggressive periodontitis: a randomized placebo-controlled clinical trial. *J Clin Periodontol*. 2005;32:1096-1107. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adjunctive+benefits+of+systemic+amoxicillin+and+metronidazole+in+non-surgical+treatment+of+generalized+aggressive+periodontitis%3A+a+randomized+placebo-controlled+clinical+trial+Guerrero+2005)
+11. British Society of Periodontology and Implant Dentistry; British Society of Paediatric Dentistry. Periodontal screening and management of patients under the age of 18 years. 2021. [Document](https://www.bsperio.org.uk/assets/downloads/Updated_BSP_BSPD_Perio_Guidelines_for_the_Under_18s_2021_FINAL_270921_vc_PDF_version.pdf)
 12. European Federation of Periodontology (EFP). [Clinical practice guidelines](https://www.efp.org/).
 13. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Hoboken: Wiley Blackwell; 2021.
 

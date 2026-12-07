@@ -118,7 +118,7 @@ GPs and practice nurses record smoking status and offer treatment; the mouth is 
 | Loose teeth, marked recession, coexisting diabetes | Dentist or periodontist, **soon** |
 | Ulcer, white or red patch or lump not healing within 3 weeks | **Suspected oral cancer pathway** (in the UK, NICE NG12 urgent referral): dentist or oral and maxillofacial surgery to consider biopsy |
 | Severe gum pain with destroyed papillae and fever | Dentist **urgently** (24-48 h) |
-| Swelling spreading to neck or eye, difficulty swallowing or breathing | **A&E** the same day |
+| Swelling spreading to neck or eye, difficulty swallowing or breathing | **A&E** immediately |
 
 The **dental hygienist** spends time on motivation, interdental cleaning and stop-smoking advice at every maintenance visit; **nurses** reinforce it in smoking cessation and chronic disease programmes.
 
@@ -133,7 +133,7 @@ The **dental hygienist** spends time on motivation, interdental cleaning and sto
 
 Continuing to smoke is associated with **more tooth loss** during periodontal maintenance. Stopping **lowers the risk** of progression: in prospective studies (Leite and colleagues, 2019), the risk in former smokers tends to approach that of never-smokers over the years. The response to treatment improves within months of quitting.
 
-**Warning signs**: see a dentist promptly if a tooth becomes very loose or there is an abscess; get checked if you have an **ulcer, patch or lump that does not heal within 3 weeks**. Go to **A&E the same day** if an infection comes with swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, or high fever; call **112 (Europe), 999 (UK) or your local emergency number** if breathing is difficult.
+**Warning signs**: see a dentist promptly if a tooth becomes very loose or there is an abscess; get checked if you have an **ulcer, patch or lump that does not heal within 3 weeks**. Go to **A&E immediately** if an infection comes with swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, or high fever; call **112 (Europe), 999 (UK) or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -153,18 +153,18 @@ Continuing to smoke is associated with **more tooth loss** during periodontal ma
 
 ## Sources
 
-1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54:831-41. doi:10.1016/j.amepre.2018.02.014.
-2. Leite FRM, Nascimento GG, Baake S, et al. Impact of smoking cessation on periodontitis: a systematic review and meta-analysis of prospective longitudinal observational and interventional studies. *Nicotine Tob Res*. 2019;21:1600-8.
-3. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71:743-51.
-4. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Periodontol*. 2018;89(Suppl 1):S159-72.
-5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-6. Holliday R, Hong B, McColl E, et al. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084.
-7. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-98.
+1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54:831-41. doi:10.1016/j.amepre.2018.02.014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+smoking+on+periodontitis%3A+a+systematic+review+and+meta-regression+Leite+2018)
+2. Leite FRM, Nascimento GG, Baake S, et al. Impact of smoking cessation on periodontitis: a systematic review and meta-analysis of prospective longitudinal observational and interventional studies. *Nicotine Tob Res*. 2019;21:1600-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Impact+of+smoking+cessation+on+periodontitis%3A+a+systematic+review+and+meta-analysis+of+prospective+longitudinal+observational+and+interventional+studies+Leite+2019)
+3. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71:743-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking-attributable+periodontitis+in+the+United+States%3A+findings+from+NHANES+III+Tomar+2000)
+4. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Periodontol*. 2018;89(Suppl 1):S159-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+6. Holliday R, Hong B, McColl E, et al. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+tobacco+cessation+delivered+by+dental+professionals+Holliday+2021)
+7. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking+and+dental+implants%3A+a+systematic+review+and+meta-analysis+Chrcanovic+2015)
 8. Instituto Nacional de Estadística. [Encuesta de Salud de España 2023: press release](https://www.ine.es/dyngs/Prensa/ESdE2023.htm). 27 May 2025.
-9. Office for National Statistics. Adult smoking habits in the UK: 2023. 2024.
+9. Office for National Statistics. Adult smoking habits in the UK: 2023. 2024. [Document](https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2023)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021 (with updates).
 11. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-12. Holliday R, Chaffee BW, Jakubovics NS, et al. Electronic cigarettes and oral health. *J Dent Res*. 2021;100:906-13.
+12. Holliday R, Chaffee BW, Jakubovics NS, et al. Electronic cigarettes and oral health. *J Dent Res*. 2021;100:906-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Electronic+cigarettes+and+oral+health+Holliday+2021)
 13. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley Blackwell; 2021.
 
 *Sources reviewed in December 2026.*

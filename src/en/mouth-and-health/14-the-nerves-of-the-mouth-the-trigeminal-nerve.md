@@ -125,11 +125,11 @@ GPs and practice nurses test **sensation in all three branches** (cotton wool an
 ## Sources
 
 1. Standring S, ed. *Gray's Anatomy: The Anatomical Basis of Clinical Practice*. 42nd ed. Elsevier; 2020.
-2. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211.
-3. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-4. Bendtsen L, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26:831-49.
+2. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
+3. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+4. Bendtsen L, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26:831-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Academy+of+Neurology+guideline+on+trigeminal+neuralgia+Bendtsen+2019)
 5. Hargreaves KM, Berman LH, eds. *Cohen's Pathways of the Pulp*. 12th ed. Elsevier; 2021.
-6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7.
+6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+hydrodynamic+theory+of+dentinal+pain%3A+sensation+in+preparations%2C+caries%2C+and+the+dentinal+crack+syndrome+Br%C3%A4nnstr%C3%B6m+1986)
 7. Okeson JP. *Bell's Orofacial Pains*. 7th ed. Quintessence; 2014.
 8. National Institute of Neurological Disorders and Stroke (NIH). [Trigeminal neuralgia](https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia).
 

@@ -14,7 +14,7 @@ rel: sintomas/dientes-de-leche-que-no-se-caen-o-permanentes-que-no-salen, tratam
 - **Cuánto afecta:** La guía del **Royal College of Surgeons de Inglaterra** (revisión de 2022) sitúa la inclusión del canino superior en torno al **1,5 %** de la población; es aproximadamente el doble de frecuente en mujeres. Otros dientes que pueden quedar retenidos son los incisivos centrales superiores, los segundos premolares y los segundos molares.
 - **Síntomas o cómo se detecta:** Casi nunca duele. Se sospecha cuando el **canino de leche sigue firme a los 12-13 años**, cuando a los **10-11 años no se nota el abultamiento** del canino en la encía, por encima del canino de leche, o cuando un lado va muy por detrás del otro. Se confirma con [ortopantomografía](../../pruebas/ortopantomografia/) y, si hace falta, [tomografía de haz cónico](../../pruebas/tomografia-de-haz-conico/).
 - **Tratamiento y seguimiento:** Si se detecta pronto (10-13 años), la **extracción del canino de leche** puede ayudar a que el permanente se encamine, aunque la evidencia es de certeza baja. Si no, **exposición quirúrgica** y **tracción con ortodoncia**, que dura de 1,5 a 3 años; a veces se opta por extraerlo o por dejarlo y vigilarlo.
-- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si se dan las señales anteriores. Ve **el mismo día** si aparece **hinchazón** que se extiende, fiebre o dificultad para tragar o abrir la boca, o si un golpe arranca, rompe o desplaza un diente.
+- **Cuándo consultar o ir a urgencias:** Consulta con el dentista si se dan las señales anteriores. Ve **el mismo día** si un golpe rompe o desplaza un diente, y a urgencias **de inmediato** si lo arranca o si aparece **hinchazón** que se extiende, fiebre o dificultad para tragar o abrir la boca.
 
 ## Qué es
 
@@ -140,7 +140,7 @@ El pediatra, el médico y la enfermera de familia pueden detectar el problema en
 | Incisivo central superior que no sale a los 8 años o 6 meses después que el del otro lado | Dentista, **preferente** |
 | Retraso generalizado de la erupción con talla baja, rasgos sindrómicos o muchos dientes ausentes | Dentista y **pediatría** para estudio |
 | Diente incluido con quiste, reabsorción o en un adulto que precisa cirugía | **Cirugía bucal o maxilofacial** |
-| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca | **Urgencias el mismo día** |
+| Hinchazón que se extiende, fiebre, dificultad para tragar o abrir la boca | **Urgencias de inmediato** |
 
 **El papel del higienista dental**: higiene durante la tracción ortodóncica, control de la encía alrededor del diente expuesto. **Enfermería**: educación de las familias sobre el recambio dental y cuidados tras la cirugía (dieta blanda, higiene, frío local los primeros días).
 
@@ -162,7 +162,7 @@ No es posible prevenir la inclusión de origen genético, pero sí reducir sus c
 - Tras la ortodoncia se necesita **retención** prolongada (ver [retenedores](../../tratamientos/retenedores/)).
 - Un canino incluido que se deja en el hueso necesita **controles periódicos** por el riesgo, bajo pero real, de quiste o reabsorción.
 
-**Señales de alarma**: acude a **urgencias el mismo día** si hay **hinchazón** de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca** o **sangrado** que no cede con presión tras una cirugía (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si la dificultad para respirar es grave, llama al **112**.
+**Señales de alarma**: acude a **urgencias de inmediato** si hay **hinchazón** de la cara que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta** con mal estado general, **dificultad para tragar, respirar o abrir la boca** o **sangrado** que no cede con presión tras una cirugía (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)). Si la dificultad para respirar es grave, llama al **112**.
 
 ## Mitos y realidades
 
@@ -184,13 +184,13 @@ No es posible prevenir la inclusión de origen genético, pero sí reducir sus c
 ## Fuentes
 
 1. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of the palatally ectopic maxillary canine](https://rcseng.ac.uk/-/media/Files/RCS/FDS/Guidelines/2Management-of-the-Palatally-Ectopic-Maxillary-Canine--revised-with-edits-25-Jan-2023.pdf). Revisión de 2022 (con correcciones de 2023).
-2. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2.
-3. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95.
-4. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23.
-5. Becker A, Smith P, Behar R. The incidence of anomalous maxillary lateral incisors in relation to palatally-displaced cuspids. *Angle Orthod*. 1981;51:24-9.
-6. Peck S, Peck L, Kataja M. The palatally displaced canine as a dental anomaly of genetic origin. *Angle Orthod*. 1994;64:249-56.
-7. Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. *Cochrane Database Syst Rev*. 2017;(8):CD006966.
-8. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxemburgo; 2012.
+2. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+promoting+the+eruption+of+palatally+displaced+permanent+canine+teeth%2C+without+the+need+for+surgical+exposure%2C+in+children+aged+9+to+14+years+Benson+2021)
+3. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+treatment+of+palatally+erupting+maxillary+canines+by+extraction+of+the+primary+canines+Ericson+1988)
+4. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Resorption+of+incisors+after+ectopic+eruption+of+maxillary+canines%3A+a+CT+study+Ericson+2000)
+5. Becker A, Smith P, Behar R. The incidence of anomalous maxillary lateral incisors in relation to palatally-displaced cuspids. *Angle Orthod*. 1981;51:24-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+incidence+of+anomalous+maxillary+lateral+incisors+in+relation+to+palatally-displaced+cuspids+Becker+1981)
+6. Peck S, Peck L, Kataja M. The palatally displaced canine as a dental anomaly of genetic origin. *Angle Orthod*. 1994;64:249-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+palatally+displaced+canine+as+a+dental+anomaly+of+genetic+origin+Peck+1994)
+7. Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. *Cochrane Database Syst Rev*. 2017;(8):CD006966. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Open+versus+closed+surgical+exposure+of+canine+teeth+that+are+displaced+in+the+roof+of+the+mouth+Parkin+2017)
+8. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 9. Becker A. *Orthodontic Treatment of Impacted Teeth*. 3.ª ed. Wiley-Blackwell; 2012.
 10. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
 11. Sociedad Española de Ortodoncia (SEDO). [Información para pacientes](https://www.sedo.es/).

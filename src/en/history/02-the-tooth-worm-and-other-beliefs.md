@@ -93,18 +93,18 @@ The worm has gone, but its logic (a simple explanation and a miracle cure) lives
 | "Oil pulling or activated charcoal whitens and heals" | There is no evidence of benefit and charcoal can be abrasive ([oil pulling and charcoal](../../preguntas-frecuentes/sirve-el-oil-pulling-o-el-carbon-activado/)) |
 | "Amalgam is poisonous" | Studies show no harm in people with fillings; it is being phased out for environmental reasons (amalgam) |
 
-**Important**: there are no magic shortcuts for toothache. If a tooth hurts, see a dentist; if swelling spreads to the eye, neck or floor of the mouth, or there is high fever or difficulty swallowing or breathing, go to A&E the same day (112 in Europe, 999 in the UK, or your local emergency number).
+**Important**: there are no magic shortcuts for toothache. If a tooth hurts, see a dentist; if swelling spreads to the eye, neck or floor of the mouth, or there is high fever or difficulty swallowing or breathing, go to A&E immediately (112 in Europe, 999 in the UK, or your local emergency number).
 
 ## Sources
 
-1. Gerabek WE. The tooth-worm: historical aspects of a popular medical belief. *Clinical Oral Investigations*. 1999;3(1):1-6.
-2. Suddick RP, Harris NO. Historical perspectives of oral biology: a series. *Critical Reviews in Oral Biology and Medicine*. 1990;1(2):135-151.
+1. Gerabek WE. The tooth-worm: historical aspects of a popular medical belief. *Clinical Oral Investigations*. 1999;3(1):1-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+tooth-worm%3A+historical+aspects+of+a+popular+medical+belief+Gerabek+1999)
+2. Suddick RP, Harris NO. Historical perspectives of oral biology: a series. *Critical Reviews in Oral Biology and Medicine*. 1990;1(2):135-151. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Historical+perspectives+of+oral+biology%3A+a+series+Suddick+1990)
 3. Miller WD. *The Micro-organisms of the Human Mouth*. Philadelphia: S. S. White; 1890.
-4. Keyes PH. The infectious and transmissible nature of experimental dental caries. *Archives of Oral Biology*. 1960;1:304-320.
-5. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Advances in Dental Research*. 1994;8(2):263-271.
+4. Keyes PH. The infectious and transmissible nature of experimental dental caries. *Archives of Oral Biology*. 1960;1:304-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+infectious+and+transmissible+nature+of+experimental+dental+caries+Keyes+1960)
+5. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Advances in Dental Research*. 1994;8(2):263-271. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+ecology+of+dental+plaque+and+its+significance+in+health+and+disease+Marsh+1994)
 6. Fauchard P. *Le Chirurgien Dentiste, ou Traité des Dents*. Paris: Jean Mariette; 1728.
-7. Pallasch TJ, Wahl MJ. The focal infection theory: appraisal and reappraisal. *Journal of the California Dental Association*. 2000;28(3):194-200.
-8. Dally A. The lancet and the gum-lancet: 400 years of teething babies. *The Lancet*. 1996;348(9043):1710-1711.
+7. Pallasch TJ, Wahl MJ. The focal infection theory: appraisal and reappraisal. *Journal of the California Dental Association*. 2000;28(3):194-200. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+focal+infection+theory%3A+appraisal+and+reappraisal+Pallasch+2000)
+8. Dally A. The lancet and the gum-lancet: 400 years of teething babies. *The Lancet*. 1996;348(9043):1710-1711. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+lancet+and+the+gum-lancet%3A+400+years+of+teething+babies+Dally+1996)
 9. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.
 10. Science Museum Group. Wellcome collection of the history of medicine: ivory carving of the tooth worm (France, 18th century). London.
 11. Sanz Serrulla J. *Historia general de la odontología española*. Madrid: Masson; 1998.

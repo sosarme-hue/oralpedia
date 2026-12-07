@@ -91,7 +91,7 @@ No son motivos válidos el **precio** por sí solo ni la costumbre.
 
 - **Si ya tienes amalgamas**: no necesitas hacer nada especial; acude a tus revisiones, cepíllate con dentífrico fluorado y consulta si notas una fractura, dolor al morder o una mancha en la mucosa vecina.
 - **Si te proponen una amalgama nueva**: pregunta por qué es estrictamente necesaria en tu caso y qué alternativas hay.
-- **Si te la van a retirar**: tras el cambio puede haber sensibilidad unos días. **Acude a urgencias el mismo día** si aparece hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar, o fiebre alta con mal estado general.
+- **Si te la van a retirar**: tras el cambio puede haber sensibilidad unos días. **Acude a urgencias de inmediato** si aparece hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar, o fiebre alta con mal estado general.
 
 ## Errores frecuentes
 
@@ -117,15 +117,15 @@ En el **Reino Unido**, Gran Bretaña mantiene las restricciones de 2018 (menores
 
 ## Fuentes
 
-1. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://www.mercuryconvention.org/). Texto y decisiones de la Conferencia de las Partes (COP-4, 2022). Y: PNUMA. [Minamata Convention COP-6 agrees to end use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034). Nota de prensa, noviembre de 2025.
-2. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio.
-3. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido.
+1. Programa de las Naciones Unidas para el Medio Ambiente. [Convenio de Minamata sobre el Mercurio](https://mercuryconvention.org/en/documents/minamata-convention-mercury-text-and-annexes). Texto y decisiones de la Conferencia de las Partes (COP-4, 2022). Y: PNUMA. [Minamata Convention COP-6 agrees to end use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034). Nota de prensa, noviembre de 2025.
+2. Reglamento (UE) 2017/852 del Parlamento Europeo y del Consejo, de 17 de mayo de 2017, sobre el mercurio. [Documento](https://eur-lex.europa.eu/eli/reg/2017/852/oj)
+3. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se modifica el Reglamento (UE) 2017/852 en lo que respecta a la amalgama dental y otros productos con mercurio añadido. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 4. Scientific Committee on Emerging and Newly Identified Health Risks (SCENIHR). Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users. Comisión Europea, 2015.
-5. U.S. Food and Drug Administration. [Recommendations about the use of dental amalgam in certain high-risk populations](https://www.fda.gov/). Septiembre de 2020.
-6. Bellinger DC, Trachtenberg F, Barregard L, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83.
-7. DeRouen TA, Martin MD, Leroux BG, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1784-92.
-8. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021.
-9. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/).
+5. U.S. Food and Drug Administration. [Recommendations about the use of dental amalgam in certain high-risk populations](https://www.fda.gov/news-events/press-announcements/fda-issues-recommendations-certain-high-risk-groups-regarding-mercury-containing-dental-amalgam). Septiembre de 2020.
+6. Bellinger DC, Trachtenberg F, Barregard L, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neuropsychological+and+renal+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+Bellinger+2006)
+7. DeRouen TA, Martin MD, Leroux BG, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1784-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neurobehavioral+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+DeRouen+2006)
+8. Worthington HV, Khangura S, Seal K, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database of Systematic Reviews*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+composite+resin+fillings+versus+amalgam+fillings+for+permanent+posterior+teeth+Worthington+2021)
+9. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/node/1549).
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS, 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

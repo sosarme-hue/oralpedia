@@ -134,19 +134,19 @@ En España, la **cartera común de servicios** del Sistema Nacional de Salud no 
 
 En atención primaria es habitual ver a personas mayores con prótesis parciales mal ajustadas, rotas o que no se usan. Conviene **mirar la boca sin la prótesis**, buscar llagas, zonas rojas o lesiones bajo los ganchos o la base, y recordar que **toda úlcera o mancha que no cura en 3 semanas** tras retirar la causa debe valorarse para descartar un [cáncer oral](../../enfermedades/cancer-oral/). La enfermería tiene un papel clave en las [personas dependientes](../../higiene-bucodental/higiene-oral-en-personas-dependientes/) y en [residencias](../../boca-y-salud-general/atencion-dental-en-residencias-y-a-domicilio/): limpiar la prótesis, retirarla por la noche y marcarla con el nombre.
 
-**Importante:** si una persona con prótesis parcial tiene tos o atragantamiento brusco y la prótesis no aparece, sospecha que la ha tragado o aspirado y busca atención urgente el mismo día ([cuerpo extraño tragado o aspirado](../../urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista/)).
+**Importante:** si una persona con prótesis parcial tiene tos o atragantamiento brusco y la prótesis no aparece, sospecha que la ha tragado o aspirado y busca atención urgente de inmediato ([cuerpo extraño tragado o aspirado](../../urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista/)).
 
 ## Fuentes
 
 1. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 2. Carr AB, Brown DT. *McCracken's Removable Partial Prosthodontics*. 13.ª ed. St. Louis: Elsevier; 2016.
-3. Vermeulen AH, Keltjens HM, van't Hof MA, Kayser AF. Ten-year evaluation of removable partial dentures: survival rates based on retreatment, not wearing and replacement. *J Prosthet Dent*. 1996;76:267-72.
-4. Wöstmann B, Budtz-Jørgensen E, Jepson N, et al. Indications for removable partial dentures: a literature review. *Int J Prosthodont*. 2005;18:139-45.
-5. Preshaw PM, Walls AWG, Jakubovics NS, et al. Association of removable partial denture use with oral and systemic health. *J Dent*. 2011;39:711-9.
-6. Abt E, Carr AB, Worthington HV. Interventions for replacing missing teeth: partially absent dentition. *Cochrane Database Syst Rev*. 2012;(2):CD003814.
-7. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62.
-8. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12.
-9. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+3. Vermeulen AH, Keltjens HM, van't Hof MA, Kayser AF. Ten-year evaluation of removable partial dentures: survival rates based on retreatment, not wearing and replacement. *J Prosthet Dent*. 1996;76:267-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ten-year+evaluation+of+removable+partial+dentures%3A+survival+rates+based+on+retreatment%2C+not+wearing+and+replacement+Vermeulen+1996)
+4. Wöstmann B, Budtz-Jørgensen E, Jepson N, et al. Indications for removable partial dentures: a literature review. *Int J Prosthodont*. 2005;18:139-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Indications+for+removable+partial+dentures%3A+a+literature+review+W%C3%B6stmann+2005)
+5. Preshaw PM, Walls AWG, Jakubovics NS, et al. Association of removable partial denture use with oral and systemic health. *J Dent*. 2011;39:711-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+of+removable+partial+denture+use+with+oral+and+systemic+health+Preshaw+2011)
+6. Abt E, Carr AB, Worthington HV. Interventions for replacing missing teeth: partially absent dentition. *Cochrane Database Syst Rev*. 2012;(2):CD003814. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+partially+absent+dentition+Abt+2012)
+7. Käyser AF. Shortened dental arches and oral function. *J Oral Rehabil*. 1981;8:457-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Shortened+dental+arches+and+oral+function+K%C3%A4yser+1981)
+8. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+9. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.boe.es/eli/es/rd/2006/09/15/1030/con). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

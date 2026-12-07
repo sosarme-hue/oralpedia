@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis, pruebas/sondaje-periodontal-y-periodontograma, 
 - **How common it is:** According to the GBD 2021 study (*Lancet*, 2025), severe periodontitis — roughly equivalent to stages III and IV — affects just over **1 billion people**, an age-standardised global prevalence of about **12.5%**. In Spain, the 2020 Oral Health Survey of the General Council of Dentists found periodontal pockets in **25-34%** of adults and deep pockets in **8%** of 35-44-year-olds and **12%** of 65-74-year-olds.
 - **Symptoms or how it is found:** Bleeding gums, bad breath, receding gums, teeth that move or drift apart. Stage and grade are assigned by the dentist using **periodontal probing**, **radiographs** and the medical history (smoking, diabetes, teeth lost).
 - **Treatment and follow-up:** Treatment follows the **steps** of the EFP S3 guideline (2020) and, for stage IV, its specific guideline (2022). Stages III and IV and grade C usually need more complex, sometimes specialist, treatment and **more frequent maintenance**.
-- **When to get help:** See a dentist if your gums bleed regularly or a tooth feels loose. Same day if a painful swelling appears on the gum with fever or feeling unwell, or a swelling spreads to the face or neck.
+- **When to get help:** See a dentist if your gums bleed regularly or a tooth feels loose. Same day if a painful swelling appears on the gum with fever or feeling unwell; A&E immediately if a swelling spreads to the face or neck, or it is hard to swallow or breathe.
 
 ## What it is
 
@@ -159,7 +159,7 @@ GPs and practice nurses do not stage periodontitis, but they can **suspect** it,
 | Teeth that move, drift or are lost; poorly controlled diabetes or heavy smoker | Dentist | Soon |
 | Severe periodontitis under 30-35 years or in children; family history | Dentist or periodontist; exclude systemic disease | Soon |
 | Painful gum swelling with pus | Dentist | Within 24-48 hours |
-| Swelling spreading to the face, eye or neck; high fever; difficulty swallowing, breathing or opening the mouth | A&E | Same day |
+| Swelling spreading to the face, eye or neck; high fever; difficulty swallowing, breathing or opening the mouth | A&E | Immediately |
 | Very painful, ulcerated, bleeding gums, especially if unwell | Urgent dentist; consider immunosuppression | Within 24 hours |
 
 The **dental hygienist or therapist** explains the diagnosis, teaches interdental cleaning, carries out cleaning and, depending on each country's regulations, subgingival instrumentation and maintenance (see the dental hygienist). **Nurses** reinforce education in people with diabetes, pregnant women and dependent people.
@@ -182,7 +182,7 @@ The **dental hygienist or therapist** explains the diagnosis, teaches interdenta
 
 ## Warning signs
 
-**Warning signs**: see a dentist within 24-48 hours if you notice a **painful gum swelling** with pus or a tooth that has suddenly become very loose. Go to **A&E the same day** if the swelling **spreads to the face, eye, neck or floor of the mouth**, or if you have a **high fever** and feel unwell, or **difficulty swallowing, breathing or opening your mouth**. Call 112 in Europe, 999 in the UK, or your local emergency number if you are struggling to breathe.
+**Warning signs**: see a dentist within 24-48 hours if you notice a **painful gum swelling** with pus or a tooth that has suddenly become very loose. Go to **A&E immediately** if the swelling **spreads to the face, eye, neck or floor of the mouth**, or if you have a **high fever** and feel unwell, or **difficulty swallowing, breathing or opening your mouth**. Call 112 in Europe, 999 in the UK, or your local emergency number if you are struggling to breathe.
 
 ## Myths and facts
 
@@ -201,19 +201,19 @@ The **dental hygienist or therapist** explains the diagnosis, teaches interdenta
 
 ## Sources
 
-1. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8.
-2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161.
-3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-4. Tonetti MS, Sanz M. Implementation of the new classification of periodontal diseases: decision-making algorithms for clinical practice and education. *J Clin Periodontol*. 2019;46:398-405.
-5. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77.
-6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-7. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
-8. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis: a systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-175.
-9. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
+1. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions: introduction and key changes from the 1999 classification. *J Clin Periodontol*. 2018;45(Suppl 20):S1-S8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+classification+scheme+for+periodontal+and+peri-implant+diseases+and+conditions%3A+introduction+and+key+changes+from+the+1999+classification+Caton+2018)
+2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-S161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+3. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+4. Tonetti MS, Sanz M. Implementation of the new classification of periodontal diseases: decision-making algorithms for clinical practice and education. *J Clin Periodontol*. 2019;46:398-405. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Implementation+of+the+new+classification+of+periodontal+diseases%3A+decision-making+algorithms+for+clinical+practice+and+education+Tonetti+2019)
+5. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+7. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
+8. Suvan J, Leira Y, Moreno Sancho FM, et al. Subgingival instrumentation for treatment of periodontitis: a systematic review. *J Clin Periodontol*. 2020;47(Suppl 22):155-175. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Subgingival+instrumentation+for+treatment+of+periodontitis%3A+a+systematic+review+Suvan+2020)
+9. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
 10. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-12. Eke PI, Thornton-Evans GO, Wei L, et al. Periodontitis in US adults: National Health and Nutrition Examination Survey 2009-2014. *J Am Dent Assoc*. 2018;149:576-588.
-13. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. London; 2011.
+11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+12. Eke PI, Thornton-Evans GO, Wei L, et al. Periodontitis in US adults: National Health and Nutrition Examination Survey 2009-2014. *J Am Dent Assoc*. 2018;149:576-588. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+in+US+adults%3A+National+Health+and+Nutrition+Examination+Survey+2009-2014+Eke+2018)
+13. NHS Digital (Health and Social Care Information Centre). Adult Dental Health Survey 2009. London; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
 14. European Federation of Periodontology (EFP). [Clinical practice guidelines](https://www.efp.org/).
 15. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Hoboken: Wiley Blackwell; 2021.
 

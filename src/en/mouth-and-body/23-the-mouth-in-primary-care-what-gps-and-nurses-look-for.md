@@ -13,7 +13,7 @@ rel: pruebas/exploracion-de-la-mucosa-oral-y-autoexploracion, boca-y-salud/odont
 - **What the link is:** Many people see their GP before their dentist, and some never see a dentist at all. GPs and practice nurses see the mouths of patients of every age and can spot decay and gum disease, infections, side effects of medicines, oral signs of general diseases and lesions suspicious of cancer.
 - **What the risks are:** Not looking in the mouth means missed diagnoses (an early [oral cancer](../../enfermedades/cancer-oral/), diabetes, anaemia), antibiotics prescribed that do not cure toothache, and children at high risk of decay left without prevention.
 - **What to do before dental treatment:** Primary care can help prepare the patient: list of medicines, control of diabetes or blood pressure, information on anticoagulants and antiresorptive drugs, and a letter to the dentist when needed.
-- **When to get help:** Ask for your mouth to be checked if you have an ulcer, patch or lump that has not healed in **3 weeks**, toothache, bleeding gums or a dry mouth. Go to A&E **the same day** for swelling spreading to the eye, neck or floor of the mouth, fever, or difficulty swallowing, breathing or opening the mouth.
+- **When to get help:** Ask for your mouth to be checked if you have an ulcer, patch or lump that has not healed in **3 weeks**, toothache, bleeding gums or a dry mouth. Go to A&E **immediately** for swelling spreading to the eye, neck or floor of the mouth, fever, or difficulty swallowing, breathing or opening the mouth.
 
 ## Why it matters
 
@@ -94,7 +94,7 @@ The ADA guideline (Lockhart and colleagues, 2019) recommends **not giving antibi
 | Toothache, broken tooth, denture that hurts | Dentist | Urgent (days) |
 | Ulcer, white or red patch or lump not healed in **3 weeks**; hard, persistent neck node | Dentist or oral and maxillofacial surgery to consider biopsy | Suspected cancer pathway |
 | Exposed bone, numbness of the lip or chin with no cause | Oral and maxillofacial surgery | Urgent |
-| Swelling spreading to the eye, neck or floor of the mouth; trismus; difficulty swallowing or breathing; high fever | Hospital A&E | Same day |
+| Swelling spreading to the eye, neck or floor of the mouth; trismus; difficulty swallowing or breathing; high fever | Hospital A&E | Immediately |
 | Knocked-out permanent tooth; facial injury with a bite that does not fit | Emergency dentist or A&E | Immediate |
 
 In the UK, NICE guideline NG12 on suspected cancer sets similar criteria: unexplained oral ulceration lasting more than 3 weeks or a persistent neck lump for an urgent suspected cancer referral, and a lump on the lip or in the mouth or a red or red-and-white patch for urgent dental assessment.
@@ -113,7 +113,7 @@ The **practice nurse** teaches oral hygiene, checks the mouth during chronic dis
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day for facial swelling spreading towards the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever and feeling very unwell; bleeding that does not stop with pressure; a knocked-out permanent tooth; or a facial injury with a bite that does not fit or loss of consciousness. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately** and go to A&E for facial swelling spreading towards the eye, neck or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever and feeling very unwell; bleeding that does not stop with pressure; a knocked-out permanent tooth; or a facial injury with a bite that does not fit or loss of consciousness. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Myths and facts
 
@@ -124,15 +124,15 @@ The **practice nurse** teaches oral hygiene, checks the mouth during chronic dis
 ## Sources
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024.
-3. World Health Assembly. Resolution WHA74.5: Oral health. 2021.
-4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-5. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8.
+2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+3. World Health Assembly. Resolution WHA74.5: Oral health. 2021. [Document](https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main)
+4. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+5. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years+US+2021)
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, with updates.
 7. PrevInfad (AEPap). Prevención de la caries en la infancia y la adolescencia. Current recommendation.
 8. Ministerio de Sanidad. Plan de ampliación de la cartera común de servicios de salud bucodental. 2022.
-9. Glick M, Williams DM, Kleinman DV, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7.
-10. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+9. Glick M, Williams DM, Kleinman DV, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+definition+for+oral+health+developed+by+the+FDI+World+Dental+Federation+opens+the+door+to+a+universal+definition+of+oral+health+Glick+2016)
+10. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 11. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 
 *Sources reviewed in December 2026.*

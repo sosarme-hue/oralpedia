@@ -155,7 +155,7 @@ Es un trastorno **crónico**: en muchas personas dura años. Los estudios de seg
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta de forma preferente si aparece una **úlcera, mancha blanca o roja, bulto o zona endurecida** que no cura en 3 semanas, si el ardor es **solo de un lado** con entumecimiento, si pierdes peso sin motivo o te cuesta tragar. Acude a **urgencias el mismo día** si se hincha bruscamente la lengua, los labios o la garganta, o si te cuesta respirar (llama al **112**).
+**Señales de alarma**: consulta de forma preferente si aparece una **úlcera, mancha blanca o roja, bulto o zona endurecida** que no cura en 3 semanas, si el ardor es **solo de un lado** con entumecimiento, si pierdes peso sin motivo o te cuesta tragar. Acude a **urgencias de inmediato** si se hincha bruscamente la lengua, los labios o la garganta, o si te cuesta respirar (llama al **112**).
 
 ## Mitos y realidades
 
@@ -175,13 +175,13 @@ Es un trastorno **crónico**: en muchas personas dura años. Los estudios de seg
 
 ## Fuentes
 
-1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221.
-2. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211.
-3. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28(6):1431-40.
-4. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779.
-5. Gremeau-Richard C, Woda A, Navez ML, et al. Topical clonazepam in stomatodynia: a randomised placebo-controlled study. *Pain*. 2004;108(1-2):51-7.
-6. Lauria G, Majorana A, Borgna M, et al. Trigeminal small-fiber sensory neuropathy causes burning mouth syndrome. *Pain*. 2005;115(3):332-7.
-7. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37(7):627-47.
+1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221. [doi](https://doi.org/10.1177/0333102419893823)
+2. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
+3. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28(6):1431-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Worldwide+prevalence+estimates+of+burning+mouth+syndrome%3A+a+systematic+review+and+meta-analysis+Wu+2022)
+4. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+burning+mouth+syndrome+McMillan+2016)
+5. Gremeau-Richard C, Woda A, Navez ML, et al. Topical clonazepam in stomatodynia: a randomised placebo-controlled study. *Pain*. 2004;108(1-2):51-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+clonazepam+in+stomatodynia%3A+a+randomised+placebo-controlled+study+Gremeau-Richard+2004)
+6. Lauria G, Majorana A, Borgna M, et al. Trigeminal small-fiber sensory neuropathy causes burning mouth syndrome. *Pain*. 2005;115(3):332-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trigeminal+small-fiber+sensory+neuropathy+causes+burning+mouth+syndrome+Lauria+2005)
+7. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37(7):627-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Burning+mouth+syndrome+J%C3%A4%C3%A4skel%C3%A4inen+2017)
 8. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Wiley-Blackwell; 2021.
 9. NHS. [Burning mouth syndrome](https://www.nhs.uk/conditions/burning-mouth-syndrome/).
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de clonazepam y fármacos para el dolor neuropático](https://cima.aemps.es/).

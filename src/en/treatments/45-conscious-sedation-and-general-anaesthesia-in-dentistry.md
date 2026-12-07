@@ -134,15 +134,15 @@ In Spain, **general anaesthesia and deep sedation** are provided by an **anaesth
 ## Sources
 
 1. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Conscious Sedation in Dentistry. Dental Clinical Guidance, 3rd ed.](https://www.sdcep.org.uk/published-guidance/sedation/). 2017 (2022 surveillance review: no changes).
-2. Intercollegiate Advisory Committee for Sedation in Dentistry (IACSD). Standards for Conscious Sedation in the Provision of Dental Care. Royal College of Surgeons of England; 2015, updated 2020.
-3. American Society of Anesthesiologists. Continuum of Depth of Sedation: Definition of General Anesthesia and Levels of Sedation/Analgesia. Current amended version.
+2. Intercollegiate Advisory Committee for Sedation in Dentistry (IACSD). Standards for Conscious Sedation in the Provision of Dental Care. Royal College of Surgeons of England; 2015, updated 2020. [Document](https://www.rcseng.ac.uk/dental-faculties/fds/publications-guidelines/standards-for-conscious-sedation-in-the-provision-of-dental-care-and-accreditation/)
+3. American Society of Anesthesiologists. Continuum of Depth of Sedation: Definition of General Anesthesia and Levels of Sedation/Analgesia. Current amended version. [Document](https://www.asahq.org/standards-and-practice-parameters/statement-on-continuum-of-depth-of-sedation-definition-of-general-anesthesia-and-levels-of-sedation-analgesia)
 4. American Academy of Pediatric Dentistry. [Guideline for monitoring and management of pediatric patients before, during, and after sedation for diagnostic and therapeutic procedures](https://www.aapd.org/research/oral-health-policies--recommendations/) (AAPD/AAP). Current edition.
-5. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877.
-6. McCann ME, et al. Neurodevelopmental outcome at 5 years of age after general anaesthesia or awake-regional anaesthesia in infancy (GAS): an international, multicentre, randomised, controlled equivalence trial. *Lancet*. 2019;393:664-77.
+5. Ashley PF, Chaudhary M, Lourenço-Matharu L. Sedation of children undergoing dental treatment. *Cochrane Database Syst Rev*. 2018;(12):CD003877. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sedation+of+children+undergoing+dental+treatment+Ashley+2018)
+6. McCann ME, et al. Neurodevelopmental outcome at 5 years of age after general anaesthesia or awake-regional anaesthesia in infancy (GAS): an international, multicentre, randomised, controlled equivalence trial. *Lancet*. 2019;393:664-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neurodevelopmental+outcome+at+5+years+of+age+after+general+anaesthesia+or+awake-regional+anaesthesia+in+infancy+%28GAS%29%3A+an+international%2C+multicentre%2C+randomised%2C+controlled+equivalence+trial+McCann+2019)
 7. U.S. Food and Drug Administration. [Drug Safety Communication: anesthetic and sedation drugs in young children and pregnant women](https://www.fda.gov/drugs/drug-safety-and-availability). 2016 (updated 2017).
 8. Department of Health (UK). A Conscious Decision: a review of the use of general anaesthesia and conscious sedation in primary dental care. 2000.
-9. Office for Health Improvement and Disparities. Hospital tooth extractions in 0 to 19 year olds. Annual statistical reports, latest edition.
-10. Ministerio de Sanidad (Spain). [Common basket of NHS services: oral health care](https://www.sanidad.gob.es/). Royal Decree 1030/2006 and expansion from 2022.
+9. Office for Health Improvement and Disparities. Hospital tooth extractions in 0 to 19 year olds. Annual statistical reports, latest edition. [Document](https://www.gov.uk/government/collections/hospital-based-tooth-extractions-in-0-to-19-year-olds)
+10. Ministerio de Sanidad (Spain). [Common basket of NHS services: oral health care](https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/PlanSaludBucodental/pdf/Plan_ampliacion_cartera_bucodental_.pdf). Royal Decree 1030/2006 and expansion from 2022.
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for midazolam and medicinal nitrous oxide](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

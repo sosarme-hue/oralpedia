@@ -169,19 +169,19 @@ Treated promptly, the vast majority of anaphylactic reactions resolve without la
 
 ## Sources
 
-1. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
-2. Cardona V, et al. World Allergy Organization anaphylaxis guidance 2020. *World Allergy Organ J*. 2020;13:100472.
-3. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/). 2021.
+1. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EAACI+guidelines%3A+Anaphylaxis+%282021+update%29+Muraro+2022)
+2. Cardona V, et al. World Allergy Organization anaphylaxis guidance 2020. *World Allergy Organ J*. 2020;13:100472. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+Allergy+Organization+anaphylaxis+guidance+2020+Cardona+2020)
+3. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment). 2021.
 4. Spanish Society of Allergology and Clinical Immunology (SEAIC) and other societies. [GALAXIA 2022 anaphylaxis management guideline](https://www.guiagalaxia.com/) (1st ed. 2009; updated 2016 and 2022).
-5. Panesar SS, et al. The epidemiology of anaphylaxis in Europe: a systematic review. *Allergy*. 2013;68:1353-61.
-6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9.
-7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67.
-8. Müller MP, et al. A state-wide survey of medical emergency management in dental practices: incidence of emergencies and training experience. *Emerg Med J*. 2008;25:296-300.
-9. Bhole MV, et al. IgE-mediated allergy to local anaesthetics: separating fact from perception: a UK perspective. *Br J Anaesth*. 2012;108:903-11.
-10. Kvisselgaard AD, et al. Risk of immediate-type allergy to local anesthetics is overestimated: results from 5 years of provocation testing in a Danish allergy clinic. *J Allergy Clin Immunol Pract*. 2018;6:1217-23.
-11. Blumenthal KG, et al. Antibiotic allergy. *Lancet*. 2019;393:183-98.
-12. Harper NJN, et al. Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in the 6th National Audit Project (NAP6). *Br J Anaesth*. 2018;121:159-71.
-13. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58:138-44.
+5. Panesar SS, et al. The epidemiology of anaphylaxis in Europe: a systematic review. *Allergy*. 2013;68:1353-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+epidemiology+of+anaphylaxis+in+Europe%3A+a+systematic+review+Panesar+2013)
+6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medical+emergencies+in+general+dental+practice+in+Great+Britain.+Part+1%3A+their+prevalence+over+a+10-year+period+Atherton+1999)
+7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+emergency+events+in+British+dental+practice+and+emergency+management+skills+of+British+dentists+Girdler+1999)
+8. Müller MP, et al. A state-wide survey of medical emergency management in dental practices: incidence of emergencies and training experience. *Emerg Med J*. 2008;25:296-300. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+state-wide+survey+of+medical+emergency+management+in+dental+practices%3A+incidence+of+emergencies+and+training+experience+M%C3%BCller+2008)
+9. Bhole MV, et al. IgE-mediated allergy to local anaesthetics: separating fact from perception: a UK perspective. *Br J Anaesth*. 2012;108:903-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=IgE-mediated+allergy+to+local+anaesthetics%3A+separating+fact+from+perception%3A+a+UK+perspective+Bhole+2012)
+10. Kvisselgaard AD, et al. Risk of immediate-type allergy to local anesthetics is overestimated: results from 5 years of provocation testing in a Danish allergy clinic. *J Allergy Clin Immunol Pract*. 2018;6:1217-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+of+immediate-type+allergy+to+local+anesthetics+is+overestimated%3A+results+from+5+years+of+provocation+testing+in+a+Danish+allergy+clinic+Kvisselgaard+2018)
+11. Blumenthal KG, et al. Antibiotic allergy. *Lancet*. 2019;393:183-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+allergy+Blumenthal+2019)
+12. Harper NJN, et al. Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in the 6th National Audit Project (NAP6). *Br J Anaesth*. 2018;121:159-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Anaesthesia%2C+surgery%2C+and+life-threatening+allergic+reactions%3A+epidemiology+and+clinical+features+of+perioperative+anaphylaxis+in+the+6th+National+Audit+Project+%28NAP6%29+Harper+2018)
+13. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58:138-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Current+prevalence+rate+of+latex+allergy%3A+why+it+remains+a+problem+Wu+2016)
 14. Medicines and Healthcare products Regulatory Agency. [Yellow Card scheme](https://yellowcard.mhra.gov.uk/); Spanish Agency of Medicines and Medical Devices, [CIMA](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

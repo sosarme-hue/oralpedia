@@ -13,7 +13,7 @@ rel: enfermedades/enfermedad-de-sjogren, enfermedades/liquen-plano-oral, enferme
 - **Qué relación hay:** En las enfermedades autoinmunes el sistema inmunitario ataca tejidos propios. La boca puede ser diana directa (glándulas salivales en el Sjögren, mucosa en el pénfigo o el lupus, articulación temporomandibular en la artritis) o sufrir los efectos de los fármacos que se usan para tratarlas.
 - **Qué riesgos tiene:** Boca seca con caries rápida y hongos, úlceras recurrentes, encías inflamadas o descamadas, periodontitis más grave, dolor y rigidez mandibular, apertura limitada, y efectos de corticoides, inmunosupresores, biológicos y antirresortivos.
 - **Qué hacer antes del tratamiento dental:** Informar del diagnóstico y de toda la medicación (corticoides, metotrexato, biológicos, inhibidores de JAK, bifosfonatos, anticoagulantes); coordinarse con reumatología, digestivo o dermatología si se planea cirugía; adaptar las citas al dolor articular o a la apertura limitada.
-- **Cuándo consultar:** Ante llagas que se repiten o no curan en 3 semanas, sequedad persistente, encías que se descaman, ampollas, dolor mandibular o ganglios. Fiebre con úlceras extensas mientras se toman inmunosupresores, o hinchazón de la cara con dificultad para tragar, es una urgencia el mismo día.
+- **Cuándo consultar:** Ante llagas que se repiten o no curan en 3 semanas, sequedad persistente, encías que se descaman, ampollas, dolor mandibular o ganglios. Fiebre con úlceras extensas mientras se toman inmunosupresores, o hinchazón de la cara con dificultad para tragar, es una urgencia: acude de inmediato.
 
 ## Qué relación hay
 
@@ -91,11 +91,11 @@ El médico y la enfermera de familia preguntan por llagas, sequedad de boca y oj
 | Encía que se descama, ampollas o erosiones persistentes | Medicina oral, dermatología o cirugía oral y maxilofacial para biopsia: preferente |
 | Úlcera, mancha blanca o roja o bulto que no cura en 3 semanas | Dentista o cirugía oral y maxilofacial para valorar biopsia |
 | Periodontitis en persona con artritis reumatoide o diabetes | Dentista o periodoncista |
-| Úlceras extensas con fiebre en tratamiento inmunosupresor, flemón, dificultad para tragar o abrir la boca | Urgencias hospitalarias el mismo día |
+| Úlceras extensas con fiebre en tratamiento inmunosupresor, flemón, dificultad para tragar o abrir la boca | Urgencias hospitalarias de inmediato |
 
 El **higienista dental** adapta la higiene a manos con artritis o bocas pequeñas, aplica flúor y refuerza la prevención; la **enfermería** educa en el cuidado de la boca seca y en la toma correcta de fármacos como el metotrexato.
 
-**Acude a urgencias** el mismo día si tienes fiebre con llagas extensas mientras tomas inmunosupresores, ampollas que se extienden a la piel y los ojos, hinchazón de la cara o del cuello, o dificultad para tragar o respirar. En una emergencia, llama al **112**.
+**Acude a urgencias** de inmediato si tienes fiebre con llagas extensas mientras tomas inmunosupresores, ampollas que se extienden a la piel y los ojos, hinchazón de la cara o del cuello, o dificultad para tragar o respirar. En una emergencia, llama al **112**.
 
 ## Cuidados en casa
 
@@ -131,13 +131,13 @@ Las lesiones orales de estas enfermedades suelen seguir la actividad de la enfer
 
 ## Fuentes
 
-1. Conrad N, et al. Incidence, prevalence, and co-occurrence of autoimmune disorders over time and by age, sex, and socioeconomic status: a population-based cohort study of 22 million individuals in the UK. *Lancet*. 2023;401:1878-90.
-2. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16.
-3. Aringer M, et al. 2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus. *Ann Rheum Dis*. 2019;78:1151-9.
-4. International Study Group for Behçet's Disease. Criteria for diagnosis of Behçet's disease. *Lancet*. 1990;335:1078-80.
-5. de Pablo P, Chapple IL, Buckley CD, Dietrich T. Periodontitis in systemic rheumatic diseases. *Nat Rev Rheumatol*. 2009;5:218-24.
+1. Conrad N, et al. Incidence, prevalence, and co-occurrence of autoimmune disorders over time and by age, sex, and socioeconomic status: a population-based cohort study of 22 million individuals in the UK. *Lancet*. 2023;401:1878-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence%2C+prevalence%2C+and+co-occurrence+of+autoimmune+disorders+over+time+and+by+age%2C+sex%2C+and+socioeconomic+status%3A+a+population-based+cohort+study+of+22+million+individuals+in+the+UK+Conrad+2023)
+2. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
+3. Aringer M, et al. 2019 European League Against Rheumatism/American College of Rheumatology classification criteria for systemic lupus erythematosus. *Ann Rheum Dis*. 2019;78:1151-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2019+European+League+Against+Rheumatism%2FAmerican+College+of+Rheumatology+classification+criteria+for+systemic+lupus+erythematosus+Aringer+2019)
+4. International Study Group for Behçet's Disease. Criteria for diagnosis of Behçet's disease. *Lancet*. 1990;335:1078-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Criteria+for+diagnosis+of+Beh%C3%A7et%27s+disease+International+1990)
+5. de Pablo P, Chapple IL, Buckley CD, Dietrich T. Periodontitis in systemic rheumatic diseases. *Nat Rev Rheumatol*. 2009;5:218-24. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+in+systemic+rheumatic+diseases+de+2009)
 6. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13.ª ed. Wiley-Blackwell; 2021 (capítulos de enfermedades inmunitarias, digestivas y ampollosas).
-7. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613.
+7. Al-Toma A, et al. European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders. *United European Gastroenterol J*. 2019;7:583-613. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+for+the+Study+of+Coeliac+Disease+%28ESsCD%29+guideline+for+coeliac+disease+and+other+gluten-related+disorders+Al-Toma+2019)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. Elsevier; 2023.
 9. Sociedad Española de Reumatología. [Información para pacientes](https://www.ser.es/).
 10. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de metotrexato, hidroxicloroquina y otros](https://cima.aemps.es/).

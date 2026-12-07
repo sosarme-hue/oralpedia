@@ -137,15 +137,15 @@ La cartera común del Sistema Nacional de Salud **no cubre, con carácter genera
 ## Fuentes
 
 1. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Steele JG, Treasure ET, O'Sullivan I, et al. Adult Dental Health Survey 2009: transformations in British oral health 1968-2009. *Br Dent J*. 2012;213:523-7.
-4. Tallgren A. The continuing reduction of the residual alveolar ridges in complete denture wearers: a mixed-longitudinal study covering 25 years. *J Prosthet Dent*. 1972;27:120-32.
-5. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. Mandibular two-implant overdentures as first choice standard of care for edentulous patients. *Gerodontology*. 2002;19:3-4.
-6. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients – the York Consensus Statement. *Br Dent J*. 2009;207:185-6.
-7. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12.
-8. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
-9. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Steele JG, Treasure ET, O'Sullivan I, et al. Adult Dental Health Survey 2009: transformations in British oral health 1968-2009. *Br Dent J*. 2012;213:523-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Adult+Dental+Health+Survey+2009%3A+transformations+in+British+oral+health+1968-2009+Steele+2012)
+4. Tallgren A. The continuing reduction of the residual alveolar ridges in complete denture wearers: a mixed-longitudinal study covering 25 years. *J Prosthet Dent*. 1972;27:120-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+continuing+reduction+of+the+residual+alveolar+ridges+in+complete+denture+wearers%3A+a+mixed-longitudinal+study+covering+25+years+Tallgren+1972)
+5. Feine JS, Carlsson GE, Awad MA, et al. The McGill consensus statement on overdentures. Mandibular two-implant overdentures as first choice standard of care for edentulous patients. *Gerodontology*. 2002;19:3-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+McGill+consensus+statement+on+overdentures.+Mandibular+two-implant+overdentures+as+first+choice+standard+of+care+for+edentulous+patients+Feine+2002)
+6. Thomason JM, Feine J, Exley C, et al. Mandibular two implant-supported overdentures as the first choice standard of care for edentulous patients – the York Consensus Statement. *Br Dent J*. 2009;207:185-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mandibular+two+implant-supported+overdentures+as+the+first+choice+standard+of+care+for+edentulous+patients+%E2%80%93+the+York+Consensus+Statement+Thomason+2009)
+7. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Prosthodont*. 2011;20 Suppl 1:S1-S12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+8. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
+9. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
 10. Zarb GA, Hobkirk JA, Eckert SE, Jacob RF, eds. *Prosthodontic Treatment for Edentulous Patients*. 13.ª ed. St. Louis: Elsevier Mosby; 2013.
-11. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.sanidad.gob.es/). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
+11. Ministerio de Sanidad. [Cartera de servicios comunes de salud bucodental del Sistema Nacional de Salud](https://www.boe.es/eli/es/rd/2006/09/15/1030/con). Real Decreto 1030/2006, actualizado por la Orden SND/606/2024.
 
 *Fuentes revisadas en diciembre de 2026.*

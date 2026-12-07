@@ -128,7 +128,7 @@ The **paediatrician, GP, health visitor and practice nurse** are essential: they
 | Nasal voice, nasal air escape or poorly intelligible speech at 3-4 years | **Speech and language therapy** and the cleft team |
 | Persistent glue ear or suspected hearing loss | **ENT** (soon) |
 | First tooth or first birthday | **Dentist or paediatric dentist** (routine), with frequent check-ups |
-| After surgery: persistent bleeding, high temperature, refusing fluids, breathing difficulty | **A&E** the same day |
+| After surgery: persistent bleeding, high temperature, refusing fluids, breathing difficulty | **A&E** immediately |
 
 ### The role of the dental hygienist and of nursing
 
@@ -154,7 +154,7 @@ The **paediatrician, GP, health visitor and practice nurse** are essential: they
 
 With coordinated treatment, the great majority of children with a cleft grow up with intelligible speech, good hearing, a functional dentition and a full social, school and working life. Follow-up by the cleft team usually continues until 18-20 years, with standardised assessments at key ages (5, 10, 15 and 20 years in the UK model). Children with associated syndromes may need additional support (see [children with special needs and oral health](../ninos-con-necesidades-especiales-y-salud-oral/) and disability and adapted dental care).
 
-**Warning signs**: go to **A&E the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if the baby has **difficulty breathing**, turns **blue or pale** during feeds, has **breathing pauses**, stops feeding or drinking, or if after surgery there is **bleeding that will not stop**, a **high temperature** with drowsiness, or the wound opens.
+**Warning signs**: go to **A&E immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if the baby has **difficulty breathing**, turns **blue or pale** during feeds, has **breathing pauses**, stops feeding or drinking, or if after surgery there is **bleeding that will not stop**, a **high temperature** with drowsiness, or the wound opens.
 
 ## Myths and facts
 
@@ -176,12 +176,12 @@ With coordinated treatment, the great majority of children with a cleft grow up 
 
 ## Sources
 
-1. Mossey PA, Little J, Munger RG, Dixon MJ, Shaw WC. Cleft lip and palate. *Lancet*. 2009;374:1773-85.
-2. Dixon MJ, Marazita ML, Beaty TH, Murray JC. Cleft lip and palate: understanding genetic and environmental influences. *Nat Rev Genet*. 2011;12:167-78.
-3. Shaw W, Semb G, Lohmander A, et al. Timing of primary surgery for cleft palate. *N Engl J Med*. 2023;389:795-807.
-4. Little J, Cardy A, Munger RG. Tobacco smoking and oral clefts: a meta-analysis. *Bull World Health Organ*. 2004;82:213-8.
-5. Wilcox AJ, Lie RT, Solvoll K, et al. Folic acid supplements and risk of facial clefts: national population based case-control study. *BMJ*. 2007;334:464.
-6. American Cleft Palate-Craniofacial Association. Parameters for evaluation and treatment of patients with cleft lip/palate or other craniofacial differences. *Cleft Palate Craniofac J*. 2018;55:137-56.
+1. Mossey PA, Little J, Munger RG, Dixon MJ, Shaw WC. Cleft lip and palate. *Lancet*. 2009;374:1773-85. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cleft+lip+and+palate+Mossey+2009)
+2. Dixon MJ, Marazita ML, Beaty TH, Murray JC. Cleft lip and palate: understanding genetic and environmental influences. *Nat Rev Genet*. 2011;12:167-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cleft+lip+and+palate%3A+understanding+genetic+and+environmental+influences+Dixon+2011)
+3. Shaw W, Semb G, Lohmander A, et al. Timing of primary surgery for cleft palate. *N Engl J Med*. 2023;389:795-807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Timing+of+primary+surgery+for+cleft+palate+Shaw+2023)
+4. Little J, Cardy A, Munger RG. Tobacco smoking and oral clefts: a meta-analysis. *Bull World Health Organ*. 2004;82:213-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tobacco+smoking+and+oral+clefts%3A+a+meta-analysis+Little+2004)
+5. Wilcox AJ, Lie RT, Solvoll K, et al. Folic acid supplements and risk of facial clefts: national population based case-control study. *BMJ*. 2007;334:464. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Folic+acid+supplements+and+risk+of+facial+clefts%3A+national+population+based+case-control+study+Wilcox+2007)
+6. American Cleft Palate-Craniofacial Association. Parameters for evaluation and treatment of patients with cleft lip/palate or other craniofacial differences. *Cleft Palate Craniofac J*. 2018;55:137-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parameters+for+evaluation+and+treatment+of+patients+with+cleft+lip%2Fpalate+or+other+craniofacial+differences+American+2018)
 7. Cleft Registry and Audit Network (CRANE). [Annual reports](https://www.crane-database.org.uk/).
 8. World Health Organization. [Congenital disorders: fact sheet](https://www.who.int/news-room/fact-sheets/detail/birth-defects).
 9. Spanish Collaborative Study of Congenital Malformations (ECEMC). Periodic epidemiological surveillance reports.

@@ -87,7 +87,7 @@ Herramientas como **AGREE II** permiten valorar la calidad de una guía. Un «av
 
 Las sociedades no siempre coinciden, y conocer las diferencias ayuda a interpretar mensajes aparentemente contradictorios:
 
-- **Profilaxis de endocarditis:** la AHA (2021) y la ESC (2023) la recomiendan antes de procedimientos dentales de riesgo en pacientes de alto riesgo, mientras que NICE no la recomienda de forma sistemática. Ver [profilaxis de endocarditis](../profilaxis-de-endocarditis-aha-esc-y-nice/).
+- **Profilaxis de endocarditis:** la AHA (2021) y la ESC (2023) la recomiendan antes de procedimientos dentales de riesgo en pacientes de alto riesgo, y en el Reino Unido, donde NICE la sigue calificando de no rutinaria, el SDCEP (2.ª ed., 2026) aconseja ofrecerla en el mismo grupo antes de extracciones y cirugía oral; las diferencias que quedan son sobre todo de antibióticos alternativos. Ver [profilaxis de endocarditis](../profilaxis-de-endocarditis-aha-esc-y-nice/).
 - **Intervalo entre revisiones:** NICE propone intervalos individualizados de 3 a 24 meses según el riesgo, en lugar de la revisión fija cada seis meses.
 - **Flúor en niños pequeños:** las recomendaciones sobre la cantidad y la concentración del dentífrico por edad varían algo entre países; ver la [guía de flúor](../guia-de-fluor-y-prevencion-de-la-caries/).
 - **Antibióticos:** la ADA (2019) desaconseja los antibióticos para el dolor dental sin signos de afectación general, en línea con las guías europeas, aunque los detalles cambian.
@@ -108,14 +108,14 @@ Las sociedades no siempre coinciden, y conocer las diferencias ayuda a interpret
 
 1. Consejo General de Dentistas de España. [Web oficial](https://consejodentistas.es/).
 2. FDI World Dental Federation. [About FDI](https://www.fdiworlddental.org/).
-3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S1-S8.
-5. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
-6. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-7. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws — 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
+3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I–III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I%E2%80%93III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+4. Caton JG, Armitage G, Berglundh T, et al. A new classification scheme for periodontal and peri-implant diseases and conditions. *J Clin Periodontol*. 2018;45 Suppl 20:S1-S8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+classification+scheme+for+periodontal+and+peri-implant+diseases+and+conditions+Caton+2018)
+5. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+6. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+7. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws — 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws+%E2%80%94+2022+update+Ruggiero+2022)
 8. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-9. Guyatt GH, Oxman AD, Vist GE, et al. GRADE: an emerging consensus on rating quality of evidence and strength of recommendations. *BMJ*. 2008;336:924-6.
-10. Brouwers MC, Kho ME, Browman GP, et al. AGREE II: advancing guideline development, reporting and evaluation in health care. *CMAJ*. 2010;182:E839-42.
-11. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Ginebra: OMS; 2024.
+9. Guyatt GH, Oxman AD, Vist GE, et al. GRADE: an emerging consensus on rating quality of evidence and strength of recommendations. *BMJ*. 2008;336:924-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=GRADE%3A+an+emerging+consensus+on+rating+quality+of+evidence+and+strength+of+recommendations+Guyatt+2008)
+10. Brouwers MC, Kho ME, Browman GP, et al. AGREE II: advancing guideline development, reporting and evaluation in health care. *CMAJ*. 2010;182:E839-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AGREE+II%3A+advancing+guideline+development%2C+reporting+and+evaluation+in+health+care+Brouwers+2010)
+11. World Health Organization. *Global strategy and action plan on oral health 2023–2030*. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
 
 *Fuentes revisadas en diciembre de 2026.*

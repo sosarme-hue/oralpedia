@@ -150,7 +150,7 @@ The outlook is **favourable**. Most clicks remain stable for years or disappear 
 
 ## Warning signs
 
-**Warning signs**: go to **A&E the same day** if you **cannot close your mouth**, if after a **blow** your bite does not fit or you cannot open, or if you have **fever with swelling** of the face or difficulty swallowing or breathing. Seek prompt advice if opening **gradually decreases** without pain, or if you notice facial **numbness** or an increasing **asymmetry**.
+**Warning signs**: go to **A&E immediately** if you **cannot close your mouth**, if after a **blow** your bite does not fit or you cannot open, or if you have **fever with swelling** of the face or difficulty swallowing or breathing. Seek prompt advice if opening **gradually decreases** without pain, or if you notice facial **numbness** or an increasing **asymmetry**.
 
 ## Myths and facts
 
@@ -169,16 +169,16 @@ The outlook is **favourable**. Most clicks remain stable for years or disappear 
 
 ## Sources
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53.
-3. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62.
-4. Katzberg RW, Westesson PL, Tallents RH, Drake CM. Anatomic disorders of the temporomandibular joint disc in asymptomatic subjects. *J Oral Maxillofac Surg*. 1996;54:147-53.
-5. Schiffman EL, Look JO, Hodges JS, et al. Randomized effectiveness study of four therapeutic strategies for TMJ closed lock. *J Dent Res*. 2007;86:58-63.
-6. Nitzan DW, Dolwick MF, Martinez GA. Temporomandibular joint arthrocentesis: a simplified treatment for severe, limited mouth opening. *J Oral Maxillofac Surg*. 1991;49:1163-7.
-7. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
-8. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
+3. Manfredini D, Guarda-Nardini L, Winocur E, et al. Research diagnostic criteria for temporomandibular disorders: a systematic review of axis I epidemiologic findings. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2011;112:453-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Research+diagnostic+criteria+for+temporomandibular+disorders%3A+a+systematic+review+of+axis+I+epidemiologic+findings+Manfredini+2011)
+4. Katzberg RW, Westesson PL, Tallents RH, Drake CM. Anatomic disorders of the temporomandibular joint disc in asymptomatic subjects. *J Oral Maxillofac Surg*. 1996;54:147-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Anatomic+disorders+of+the+temporomandibular+joint+disc+in+asymptomatic+subjects+Katzberg+1996)
+5. Schiffman EL, Look JO, Hodges JS, et al. Randomized effectiveness study of four therapeutic strategies for TMJ closed lock. *J Dent Res*. 2007;86:58-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+effectiveness+study+of+four+therapeutic+strategies+for+TMJ+closed+lock+Schiffman+2007)
+6. Nitzan DW, Dolwick MF, Martinez GA. Temporomandibular joint arthrocentesis: a simplified treatment for severe, limited mouth opening. *J Oral Maxillofac Surg*. 1991;49:1163-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+joint+arthrocentesis%3A+a+simplified+treatment+for+severe%2C+limited+mouth+opening+Nitzan+1991)
+7. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
+8. Durham J, Newton-John TR, Zakrzewska JM. Temporomandibular disorders. *BMJ*. 2015;350:h1154. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+Durham+2015)
 9. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St. Louis: Elsevier; 2019.
-10. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
+10. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
 11. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
 
 *Sources reviewed in December 2026.*

@@ -14,7 +14,7 @@ rel: boca-y-salud/calendario-de-erupcion-dental, boca-y-salud/desarrollo-y-erupc
 - **How common it is:** Every child goes through it: 20 baby teeth between about 6 months and 2½-3 years. A meta-analysis (Massignan and colleagues, *Pediatrics*, 2016) estimated that around **70%** of babies show some sign or symptom, almost always mild: irritated gums, irritability, drooling and the urge to bite.
 - **Symptoms or how it is found:** Red or swollen gums, more saliva, chewing on objects, slightly worse sleep and, at most, a **slight** rise in temperature. A **high temperature (38 °C or more)**, heavy diarrhoea, vomiting, cough or a floppy, unwell baby are **not** caused by teeth, and another cause must be looked for.
 - **Treatment and follow-up:** Chilled (not frozen) teething rings, gentle gum massage with a clean finger, patience and, if the baby is clearly in pain, the children's painkiller advised by the GP, health visitor or pharmacist. **Avoid** benzocaine or lidocaine gels, homeopathic products and amber necklaces.
-- **When to get help:** See a GP if your baby has a temperature of 38 °C or more, refuses food or drink, is very drowsy or the discomfort lasts more than a few days. Go to A&E **the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if they have difficulty breathing, a fever under 3 months of age, a seizure, a rash that does not fade when pressed, or signs of dehydration.
+- **When to get help:** See a GP if your baby has a temperature of 38 °C or more, refuses food or drink, is very drowsy or the discomfort lasts more than a few days. Go to A&E **immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if they have difficulty breathing, a fever under 3 months of age, a seizure, a rash that does not fade when pressed, or signs of dehydration.
 
 ## What it is
 
@@ -170,15 +170,15 @@ Discomfort from each tooth lasts **a few days** and settles by itself. By 2½-3 
 
 ## Sources
 
-1. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501.
-2. Macknin ML, Piedmonte M, Jacobs J, Skibinski C. Symptoms associated with infant teething: a prospective study. *Pediatrics*. 2000;105(4):747-52.
-3. Wake M, Hesketh K, Lucas J. Teething and tooth eruption in infants: a cohort study. *Pediatrics*. 2000;106(6):1374-9.
+1. Massignan C, Cardoso M, Porporatti AL, et al. Signs and symptoms of primary tooth eruption: a meta-analysis. *Pediatrics*. 2016;137(3):e20153501. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Signs+and+symptoms+of+primary+tooth+eruption%3A+a+meta-analysis+Massignan+2016)
+2. Macknin ML, Piedmonte M, Jacobs J, Skibinski C. Symptoms associated with infant teething: a prospective study. *Pediatrics*. 2000;105(4):747-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Symptoms+associated+with+infant+teething%3A+a+prospective+study+Macknin+2000)
+3. Wake M, Hesketh K, Lucas J. Teething and tooth eruption in infants: a cohort study. *Pediatrics*. 2000;106(6):1374-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Teething+and+tooth+eruption+in+infants%3A+a+cohort+study+Wake+2000)
 4. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
-5. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. Drug Safety Communication. 2018.
+5. U.S. Food and Drug Administration. Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain. Drug Safety Communication. 2018. [Document](https://www.fda.gov/drugs/drugsafety/ucm608265.htm)
 6. U.S. Food and Drug Administration. FDA warns against the use of teething necklaces, bracelets, and other jewelry marketed for relieving teething pain or providing sensory stimulation. December 2018.
 7. U.S. Food and Drug Administration. FDA recommends not using lidocaine to treat teething pain and requires new boxed warning. 2014.
 8. NHS. [Baby teething symptoms](https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/).
-9. Office for Health Improvement and Disparities. *Delivering Better Oral Health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates).
+9. Office for Health Improvement and Disparities. *Delivering Better Oral Health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
 10. McDonald RE, Avery DR, Dean JA. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022.
 
 *Sources reviewed in December 2026.*

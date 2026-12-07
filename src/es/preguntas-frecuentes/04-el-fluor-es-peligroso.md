@@ -59,14 +59,14 @@ El dentista, el higienista y el pediatra o la enfermera de pediatría adaptan es
 
 ## Fuentes
 
-1. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-2. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693.
-3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
-4. Whitford GM. Acute toxicity of ingested fluoride. *Monogr Oral Sci*. 2011;22:66-80.
-5. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review*. Research Triangle Park (NC): NTP; agosto de 2024.
-6. Taylor KW, et al. Fluoride exposure and children's IQ scores: a systematic review and meta-analysis. *JAMA Pediatr*. 2025;179(3):282-92.
-7. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856.
+1. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+2. Wong MCM, Glenny AM, Tsang BWK, et al. Topical fluoride as a cause of dental fluorosis in children. *Cochrane Database Syst Rev*. 2010;(1):CD007693. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Topical+fluoride+as+a+cause+of+dental+fluorosis+in+children+Wong+2010)
+3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+4. Whitford GM. Acute toxicity of ingested fluoride. *Monogr Oral Sci*. 2011;22:66-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+toxicity+of+ingested+fluoride+Whitford+2011)
+5. National Toxicology Program. *NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review*. Research Triangle Park (NC): NTP; agosto de 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
+6. Taylor KW, et al. Fluoride exposure and children's IQ scores: a systematic review and meta-analysis. *JAMA Pediatr*. 2025;179(3):282-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+exposure+and+children%27s+IQ+scores%3A+a+systematic+review+and+meta-analysis+Taylor+2025)
+7. Iheozor-Ejiofor Z, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2024;10:CD010856. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2024)
 8. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 9. U.S. Food and Drug Administration. [Ingestible fluoride drug products](https://www.fda.gov/news-events/public-health-focus/ingestible-fluoride-drug-products). Actualizado en octubre de 2025.
-10. Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. *BOE*. 2023.
+10. Real Decreto 3/2023, de 10 de enero, por el que se establecen los criterios técnico-sanitarios de la calidad del agua de consumo, su control y suministro. *BOE*. 2023. [Documento](https://www.boe.es/eli/es/rd/2023/01/10/3)
 11. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. Londres; 2021 (con actualizaciones).

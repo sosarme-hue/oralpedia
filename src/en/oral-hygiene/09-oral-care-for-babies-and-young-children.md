@@ -1,6 +1,6 @@
 ---
 title: Oral care for babies and young children
-desc: How to look after the mouth from birth to age 6: when to start brushing, how much fluoride toothpaste to use, bottles, breastfeeding, sugar, dummies, the first dental visit and the early signs of tooth decay. Based on SEOP, EAPD and Delivering Better Oral Health.
+desc: How to look after the mouth from birth to age 6: when to start brushing, how much fluoride toothpaste to use, bottles, breastfeeding, sugar, dummies, the first dental visit and the early signs of tooth decay. Based on the Spanish SEOP, the European EAPD and the UK's Delivering Better Oral Health.
 img: higien-higiene-oral-en-bebes-y-nin
 img_alt: Adult brushing a young child's teeth
 img_pie: Until about 7 or 8 years of age, adults brush or check children's teeth.
@@ -12,7 +12,7 @@ rel: enfermedades/caries-de-la-primera-infancia, higiene-bucodental/dentifricos-
 
 - **What it is:** Looking after the mouth from birth to age 6: **brushing with fluoride toothpaste from the first tooth**, limiting free sugars, using bottles and dummies sensibly and seeing a dentist early.
 - **Why it matters:** Decay in baby teeth is the most common chronic disease of childhood: the WHO estimated in 2022 that **514 million children** worldwide have it. In Spain, the **2020 Oral Health Survey** found decay in **one in three children aged 5-6**, with most decayed baby teeth untreated; in England, **22.4%** of 5-year-olds had decay into dentine in 2024.
-- **What the guidelines recommend:** Brush **twice a day**, last thing at night, with **1,000 ppm fluoride** toothpaste: a **smear** (rice-grain size) up to age 3 and a **pea-sized** amount from 3 to 6; **spit, don't rinse**; an adult brushes or checks; **first dental visit when the first tooth appears and before the first birthday** (SEOP, EAPD 2019, AAPD, *Delivering Better Oral Health* 2021).
+- **What the guidelines recommend:** Brush **twice a day**, last thing at night, with **1,000 ppm fluoride** toothpaste: a **smear** (rice-grain size) up to age 3 and a **pea-sized** amount from 3 to 6; **spit, don't rinse**; an adult brushes or checks; **first dental visit when the first tooth appears and before the first birthday** (SEOP in Spain, EAPD 2019, AAPD in the US, *Delivering Better Oral Health* 2021).
 - **When to get help:** If you see **chalky white spots** along the gum line, brown patches or crumbling teeth, if there is pain, swelling or fever with a sore mouth, or after a knock to a tooth.
 
 ## Why baby teeth deserve so much care
@@ -32,7 +32,7 @@ Their enamel is **thinner and less mineralised**, so decay reaches the pulp quic
 | **Age 3 to 6** | The same; the child "practises", but **an adult brushes or checks** | **1,000 ppm** (UK: 1,000-1,500 ppm), **pea-sized** |
 | **From age 6** | Supervision until 7-8; interdental cleaning once teeth touch | **1,450 ppm**, pea-sized |
 
-Sources: SEOP, the European Academy of Paediatric Dentistry fluoride policy (EAPD, 2019) and *Delivering Better Oral Health* (4th edition, 2021). More detail in [toothpastes: how much fluoride and which to choose](../dentifricos-cuanto-fluor-y-cual-elegir/).
+Sources: the Spanish Society of Paediatric Dentistry (SEOP), the European Academy of Paediatric Dentistry fluoride policy (EAPD, 2019) and *Delivering Better Oral Health* (4th edition, 2021). More detail in [toothpastes: how much fluoride and which to choose](../dentifricos-cuanto-fluor-y-cual-elegir/).
 
 **Important**: "children's" toothpastes with **500 ppm** protect less and are no longer recommended. Look for "1,000 ppm F" on the label. Spitting out the excess **without rinsing with water** leaves more fluoride in the mouth: the Cochrane review by Walsh and colleagues (2019) confirmed that protection depends on concentration.
 
@@ -83,10 +83,10 @@ The **GP, health visitor and practice nurse** see a child many times before the 
 |---|---|
 | Chalky white spots, brown patches or holes | Dentist, soon |
 | Toothache or a "spot" on the gum (sinus) | Dentist within days; same day if fever or swelling |
-| Swelling towards the eye or neck, high fever, not swallowing or unwell | **A&E the same day** |
+| Swelling towards the eye or neck, high fever, not swallowing or unwell | **A&E immediately** |
 | Knock to a baby tooth | Dentist; see [knocks to baby teeth](../../urgencias/golpes-en-los-dientes-de-leche/) |
 
-**Warning signs**: go to A&E **the same day** if your child has **facial swelling** towards the eye or neck, a **high fever** and is unwell, **difficulty swallowing, breathing or opening the mouth**, or bleeding after a knock that will not stop. If a large amount of toothpaste or fluoride tablets has been swallowed, contact a poisons service (Spain: **91 562 04 20**; UK: **NHS 111**); in an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: go to A&E **immediately** if your child has **facial swelling** towards the eye or neck, a **high fever** and is unwell, **difficulty swallowing, breathing or opening the mouth**, or bleeding after a knock that will not stop. If a large amount of toothpaste or fluoride tablets has been swallowed, contact a poisons service (Spain: **91 562 04 20**; UK: **NHS 111**); in an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## What not to do
 
@@ -111,15 +111,15 @@ The **GP, health visitor and practice nurse** see a child many times before the 
 ## Sources
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 3. Office for Health Improvement and Disparities. [Oral health survey of 5 year old schoolchildren 2024](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024). London; 2025.
-4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+4. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 5. Office for Health Improvement and Disparities. [Delivering better oral health](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021 (updated).
-6. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *Reference Manual of Pediatric Dentistry*. Current edition.
-7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279.
-8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
-9. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84.
-10. Fidler Mis N, Braegger C, Bronsky J, et al. Sugar in infants, children and adolescents: a position paper of the ESPGHAN Committee on Nutrition. *J Pediatr Gastroenterol Nutr*. 2017;65:681-96.
+6. American Academy of Pediatric Dentistry. Perinatal and infant oral health care. *Reference Manual of Pediatric Dentistry*. Current edition. [Document](https://www.aapd.org/research/oral-health-policies--recommendations/perinatal-and-infant-oral-health-care/)
+7. Marinho VCC, Worthington HV, Walsh T, Clarkson JE. Fluoride varnishes for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2013;(7):CD002279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+varnishes+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2013)
+8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
+9. Tham R, Bowatte G, Dharmage SC, et al. Breastfeeding and the risk of dental caries: a systematic review and meta-analysis. *Acta Paediatr*. 2015;104(467):62-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Breastfeeding+and+the+risk+of+dental+caries%3A+a+systematic+review+and+meta-analysis+Tham+2015)
+10. Fidler Mis N, Braegger C, Bronsky J, et al. Sugar in infants, children and adolescents: a position paper of the ESPGHAN Committee on Nutrition. *J Pediatr Gastroenterol Nutr*. 2017;65:681-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sugar+in+infants%2C+children+and+adolescents%3A+a+position+paper+of+the+ESPGHAN+Committee+on+Nutrition+Fidler+2017)
 11. PrevInfad (AEPap). [Prevention of dental caries in childhood and adolescence](https://previnfad.aepap.org/).
 
 *Sources reviewed in December 2026.*

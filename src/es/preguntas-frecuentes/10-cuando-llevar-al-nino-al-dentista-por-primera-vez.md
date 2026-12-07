@@ -61,7 +61,7 @@ Según el riesgo, se puede aplicar [barniz de flúor](../../higiene-bucodental/b
 - Golpe en la boca con diente movido, desplazado, roto o perdido.
 - Si al año no ha salido ningún diente o el orden es muy distinto al habitual.
 
-**Señales de alarma**: si la cara se hincha, hay fiebre alta o el niño no puede tragar o está decaído, acude a urgencias el mismo día. Si un diente de leche se sale de un golpe, **no** se reimplanta, pero conviene que lo vea el dentista para revisar la boca.
+**Señales de alarma**: si la cara se hincha, hay fiebre alta o el niño no puede tragar o está decaído, acude a urgencias de inmediato. Si un diente de leche se sale de un golpe, **no** se reimplanta, pero conviene que lo vea el dentista para revisar la boca.
 
 ## Mitos frecuentes
 
@@ -72,9 +72,9 @@ Según el riesgo, se puede aplicar [barniz de flúor](../../higiene-bucodental/b
 ## Fuentes
 
 1. Sociedad Española de Odontopediatría (SEOP). Recomendaciones sobre la primera visita al odontopediatra y la prevención de la caries en la infancia.
-2. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente.
-3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-516.
-4. Organización Mundial de la Salud. Global Oral Health Status Report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022.
-5. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4.ª ed. Londres; 2021 (actualizaciones posteriores).
-6. PrevInfad (AEPap). Prevención de la caries dental en la infancia.
-7. Ministerio de Sanidad. Cartera común de servicios de salud bucodental del Sistema Nacional de Salud y su ampliación.
+2. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente. [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/)
+3. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-516. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+4. Organización Mundial de la Salud. Global Oral Health Status Report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
+5. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4.ª ed. Londres; 2021 (actualizaciones posteriores). [Documento](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+6. PrevInfad (AEPap). Prevención de la caries dental en la infancia. [Documento](https://previnfad.aepap.org/monografia/bucodental)
+7. Ministerio de Sanidad. Cartera común de servicios de salud bucodental del Sistema Nacional de Salud y su ampliación. [Documento](https://www.boe.es/eli/es/rd/2006/09/15/1030/con)

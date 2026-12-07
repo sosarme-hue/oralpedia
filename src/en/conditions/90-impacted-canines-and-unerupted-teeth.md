@@ -14,7 +14,7 @@ rel: sintomas/dientes-de-leche-que-no-se-caen-o-permanentes-que-no-salen, tratam
 - **How common it is:** The **Royal College of Surgeons of England** guideline (2022 revision) puts impaction of the upper canine at around **1.5%** of the population; it is roughly twice as common in females. Other teeth that may fail to erupt are the upper central incisors, the second premolars and the second molars.
 - **Symptoms or how it is found:** It is rarely painful. It is suspected when the **baby canine is still firm at 12 to 13 years**, when the **canine bulge cannot be felt** in the gum above the baby canine at 10 to 11 years, or when one side lags well behind the other. It is confirmed with a [panoramic radiograph](../../pruebas/ortopantomografia/) and, if needed, [cone beam CT](../../pruebas/tomografia-de-haz-conico/).
 - **Treatment and follow-up:** If found early (10 to 13 years), **extracting the baby canine** may help the adult tooth find its way, although the certainty of the evidence is low. Otherwise, **surgical exposure** and **orthodontic traction**, which takes 1.5 to 3 years; sometimes the tooth is removed or left and monitored.
-- **When to get help:** See a dentist if any of the signs above appear. Seek care **the same day** if there is **spreading swelling**, fever or difficulty swallowing or opening the mouth, or if a blow knocks out, breaks or displaces a tooth.
+- **When to get help:** See a dentist if any of the signs above appear. Seek care **the same day** if a blow breaks or displaces a tooth, and go to A&E **immediately** if it knocks a tooth out or there is **spreading swelling**, fever or difficulty swallowing or opening the mouth.
 
 ## What it is
 
@@ -140,7 +140,7 @@ GPs, practice nurses, health visitors and paediatricians can pick up the problem
 | Upper central incisor not through by 8 years or 6 months after the other side | Dentist, **soon** |
 | Generalised delay in eruption with short stature, syndromic features or many missing teeth | Dentist and **paediatrics** for investigation |
 | Impacted tooth with a cyst, resorption, or in an adult needing surgery | **Oral or maxillofacial surgery** |
-| Spreading swelling, fever, difficulty swallowing or opening the mouth | **A&E the same day** |
+| Spreading swelling, fever, difficulty swallowing or opening the mouth | **A&E immediately** |
 
 **The role of the dental hygienist and therapist**: hygiene during orthodontic traction and care of the gum around the exposed tooth. **Nursing**: educating families about tooth replacement and care after surgery (soft diet, hygiene, cold packs in the first days).
 
@@ -162,7 +162,7 @@ Impaction of genetic origin cannot be prevented, but its consequences can be red
 - After orthodontics, long-term **retention** is needed (see [retainers](../../tratamientos/retenedores/)).
 - An impacted canine left in the bone needs **periodic checks** because of the small but real risk of a cyst or resorption.
 
-**Warning signs**: go to **A&E the same day** if there is facial **swelling** spreading towards the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** that does not stop with pressure after surgery (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)). If breathing is seriously affected, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: go to **A&E immediately** if there is facial **swelling** spreading towards the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** that does not stop with pressure after surgery (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)). If breathing is seriously affected, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Myths and facts
 
@@ -184,13 +184,13 @@ Impaction of genetic origin cannot be prevented, but its consequences can be red
 ## Sources
 
 1. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of the palatally ectopic maxillary canine](https://rcseng.ac.uk/-/media/Files/RCS/FDS/Guidelines/2Management-of-the-Palatally-Ectopic-Maxillary-Canine--revised-with-edits-25-Jan-2023.pdf). 2022 revision (with 2023 corrections).
-2. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2.
-3. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95.
-4. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23.
-5. Becker A, Smith P, Behar R. The incidence of anomalous maxillary lateral incisors in relation to palatally-displaced cuspids. *Angle Orthod*. 1981;51:24-9.
-6. Peck S, Peck L, Kataja M. The palatally displaced canine as a dental anomaly of genetic origin. *Angle Orthod*. 1994;64:249-56.
-7. Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. *Cochrane Database Syst Rev*. 2017;(8):CD006966.
-8. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012.
+2. Benson PE, Atwal A, Bazargani F, Parkin N, Thind B. Interventions for promoting the eruption of palatally displaced permanent canine teeth, without the need for surgical exposure, in children aged 9 to 14 years. *Cochrane Database Syst Rev*. 2021;12:CD012851. doi:10.1002/14651858.CD012851.pub2. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+promoting+the+eruption+of+palatally+displaced+permanent+canine+teeth%2C+without+the+need+for+surgical+exposure%2C+in+children+aged+9+to+14+years+Benson+2021)
+3. Ericson S, Kurol J. Early treatment of palatally erupting maxillary canines by extraction of the primary canines. *Eur J Orthod*. 1988;10:283-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+treatment+of+palatally+erupting+maxillary+canines+by+extraction+of+the+primary+canines+Ericson+1988)
+4. Ericson S, Kurol J. Resorption of incisors after ectopic eruption of maxillary canines: a CT study. *Angle Orthod*. 2000;70:415-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Resorption+of+incisors+after+ectopic+eruption+of+maxillary+canines%3A+a+CT+study+Ericson+2000)
+5. Becker A, Smith P, Behar R. The incidence of anomalous maxillary lateral incisors in relation to palatally-displaced cuspids. *Angle Orthod*. 1981;51:24-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+incidence+of+anomalous+maxillary+lateral+incisors+in+relation+to+palatally-displaced+cuspids+Becker+1981)
+6. Peck S, Peck L, Kataja M. The palatally displaced canine as a dental anomaly of genetic origin. *Angle Orthod*. 1994;64:249-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+palatally+displaced+canine+as+a+dental+anomaly+of+genetic+origin+Peck+1994)
+7. Parkin N, Benson PE, Thind B, Shah A, Khalil I, Ghafoor S. Open versus closed surgical exposure of canine teeth that are displaced in the roof of the mouth. *Cochrane Database Syst Rev*. 2017;(8):CD006966. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Open+versus+closed+surgical+exposure+of+canine+teeth+that+are+displaced+in+the+roof+of+the+mouth+Parkin+2017)
+8. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 9. Becker A. *Orthodontic Treatment of Impacted Teeth*. 3rd ed. Wiley-Blackwell; 2012.
 10. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 11. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).

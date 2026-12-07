@@ -126,12 +126,12 @@ Cementum resists resorption better than bone, which allows teeth to be moved ort
 
 1. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. 9th ed. St Louis: Elsevier; 2018.
 2. Berkovitz BKB, Holland GR, Moxham BJ. *Oral Anatomy, Histology and Embryology*. 5th ed. Edinburgh: Elsevier; 2018.
-3. Featherstone JDB. Dental caries: a dynamic disease process. *Aust Dent J*. 2008;53:286-91.
-4. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030.
-5. Garberoglio R, Brännström M. Scanning electron microscopic investigation of human dentinal tubules. *Arch Oral Biol*. 1976;21:355-62.
-6. Brännström M, Åström A. The hydrodynamics of the dentine; its possible relationship to dentinal pain. *Int Dent J*. 1972;22:219-27.
-7. Bosshardt DD, Selvig KA. Dental cementum: the dynamic tissue covering of the root. *Periodontol 2000*. 1997;13:41-75.
-8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
+3. Featherstone JDB. Dental caries: a dynamic disease process. *Aust Dent J*. 2008;53:286-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries%3A+a+dynamic+disease+process+Featherstone+2008)
+4. Pitts NB, et al. Dental caries. *Nat Rev Dis Primers*. 2017;3:17030. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+Pitts+2017)
+5. Garberoglio R, Brännström M. Scanning electron microscopic investigation of human dentinal tubules. *Arch Oral Biol*. 1976;21:355-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Scanning+electron+microscopic+investigation+of+human+dentinal+tubules+Garberoglio+1976)
+6. Brännström M, Åström A. The hydrodynamics of the dentine; its possible relationship to dentinal pain. *Int Dent J*. 1972;22:219-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+hydrodynamics+of+the+dentine%3B+its+possible+relationship+to+dentinal+pain+Br%C3%A4nnstr%C3%B6m+1972)
+7. Bosshardt DD, Selvig KA. Dental cementum: the dynamic tissue covering of the root. *Periodontol 2000*. 1997;13:41-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+cementum%3A+the+dynamic+tissue+covering+of+the+root+Bosshardt+1997)
+8. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
 9. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021 (with updates).
 11. Fejerskov O, Nyvad B, Kidd E (eds). *Dental Caries: The Disease and its Clinical Management*. 3rd ed. Oxford: Wiley-Blackwell; 2015.

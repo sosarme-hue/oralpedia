@@ -177,13 +177,13 @@ Treatment usually gives **good results**; a typical course of fixed braces takes
 ## Sources
 
 1. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
-2. Proffit WR, Fields HW Jr, Moray LJ. Prevalence of malocclusion and orthodontic treatment need in the United States: estimates from the NHANES III survey. *Int J Adult Orthodon Orthognath Surg*. 1998;13(2):97-106.
-3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68(5):554-563.
-4. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80(4):349-365.
-5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5(5):CD002283.
-6. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25(2):117-122.
+2. Proffit WR, Fields HW Jr, Moray LJ. Prevalence of malocclusion and orthodontic treatment need in the United States: estimates from the NHANES III survey. *Int J Adult Orthodon Orthognath Surg*. 1998;13(2):97-106. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+malocclusion+and+orthodontic+treatment+need+in+the+United+States%3A+estimates+from+the+NHANES+III+survey+Proffit+1998)
+3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68(5):554-563. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+irregularity+index%3A+a+quantitative+score+of+mandibular+anterior+alignment+Little+1975)
+4. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80(4):349-365. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Stability+and+relapse+of+mandibular+anterior+alignment%3A+first+premolar+extraction+cases+treated+by+traditional+edgewise+orthodontics+Little+1981)
+5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5(5):CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Martin+2023)
+6. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25(2):117-122. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effect+of+extraction+of+third+molars+on+late+lower+incisor+crowding%3A+a+randomized+controlled+trial+Harradine+1998)
 7. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
-8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320.
+8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
 9. General Council of Dentists of Spain. [Oral Health Survey of Spain 2020](https://www.consejodentistas.es/).
 10. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).
 11. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

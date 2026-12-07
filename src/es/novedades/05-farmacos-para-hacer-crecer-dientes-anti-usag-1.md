@@ -114,10 +114,11 @@ Hasta que haya respuestas, la mejor estrategia sigue siendo **conservar los dien
 
 ## Fuentes
 
-1. Murashima-Suginami A, Kiso H, Tokita Y, et al. Anti-USAG-1 therapy for tooth regeneration through enhanced BMP signaling. *Science Advances*. 2021;7(7):eabf1798.
-2. Kassai Y, Munne P, Hotta Y, et al. Regulation of mammalian tooth cusp patterning by ectodin. *Science*. 2005;309:2067-2070.
-3. Murashima-Suginami A, Takahashi K, Kawabata T, et al. Rudiment incisors survive and erupt as supernumerary teeth as a result of USAG-1 abrogation. *Biochemical and Biophysical Research Communications*. 2007;359:549-555.
-4. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dentistry and Oral Epidemiology*. 2004;32:217-226.
-5. Ikeda E, Morita R, Nakao K, et al. Fully functional bioengineered tooth replacement as an organ replacement therapy. *Proceedings of the National Academy of Sciences USA*. 2009;106:13475-13480.
-6. Hospital Universitario de Kioto y Toregem BioPharma. Información pública sobre el ensayo de fase 1 de TRG-035 (inicio en otoño de 2024). Registro japonés de ensayos clínicos (jRCT).
-7. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. Elsevier, ediciones vigentes.
+1. Murashima-Suginami A, Kiso H, Tokita Y, et al. Anti-USAG-1 therapy for tooth regeneration through enhanced BMP signaling. *Science Advances*. 2021;7(7):eabf1798. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Anti-USAG-1+therapy+for+tooth+regeneration+through+enhanced+BMP+signaling+Murashima-Suginami+2021)
+2. Kassai Y, Munne P, Hotta Y, et al. Regulation of mammalian tooth cusp patterning by ectodin. *Science*. 2005;309:2067-2070. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Regulation+of+mammalian+tooth+cusp+patterning+by+ectodin+Kassai+2005)
+3. Murashima-Suginami A, Takahashi K, Kawabata T, et al. Rudiment incisors survive and erupt as supernumerary teeth as a result of USAG-1 abrogation. *Biochemical and Biophysical Research Communications*. 2007;359:549-555. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Rudiment+incisors+survive+and+erupt+as+supernumerary+teeth+as+a+result+of+USAG-1+abrogation+Murashima-Suginami+2007)
+4. Polder BJ, Van't Hof MA, Van der Linden FP, Kuijpers-Jagtman AM. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dentistry and Oral Epidemiology*. 2004;32:217-226. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+prevalence+of+dental+agenesis+of+permanent+teeth+Polder+2004)
+5. Ikeda E, Morita R, Nakao K, et al. Fully functional bioengineered tooth replacement as an organ replacement therapy. *Proceedings of the National Academy of Sciences USA*. 2009;106:13475-13480. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fully+functional+bioengineered+tooth+replacement+as+an+organ+replacement+therapy+Ikeda+2009)
+6. Hospital Universitario de Kioto y Toregem BioPharma. Ensayo de fase 1 de dosis única de TRG035 en adultos sanos (doble ciego, controlado con placebo; 30 participantes; estado: completado). Registro japonés de ensayos clínicos: [jRCT2051240154](https://jrct.mhlw.go.jp/en-latest-detail/jRCT2051240154).
+7. Agencia Japonesa de Investigación y Desarrollo Médico (AMED). Comunicados sobre TRG035: [designación de medicamento huérfano (septiembre de 2025)](https://www.amed.go.jp/news/seika/files/000149388.pdf) y [fin de la fase 1 y reunión previa con la FDA (noviembre de 2025)](https://www.amed.go.jp/news/seika/files/000152491.pdf). En japonés.
+8. Nanci A. *Ten Cate's Oral Histology: Development, Structure, and Function*. Elsevier, ediciones vigentes.

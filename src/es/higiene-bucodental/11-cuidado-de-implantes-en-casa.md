@@ -106,9 +106,9 @@ El **médico y la enfermera de familia** no tratan los implantes, pero pueden de
 | Sangrado al cepillar, encía roja alrededor del implante | Dentista, cita normal-preferente |
 | Supuración, mal sabor, encía retraída, rosca del implante visible | Dentista o periodoncista, **preferente** |
 | Corona o prótesis que se mueve, tornillo flojo, prótesis rota | Dentista pronto; no la fuerces (ver [complicaciones mecánicas](../../enfermedades/complicaciones-mecanicas-de-las-protesis-sobre-implantes/)) |
-| Hinchazón de la cara, fiebre, dificultad para tragar o abrir la boca | **Urgencias el mismo día** |
+| Hinchazón de la cara, fiebre, dificultad para tragar o abrir la boca | **Urgencias de inmediato** |
 
-**Señales de alarma**: consulta pronto si la encía alrededor de un implante **sangra, supura o duele**, si notas que el implante o la corona **se mueve**, o si ves la rosca metálica. Acude a urgencias **el mismo día** si hay **hinchazón** que se extiende a la cara o al cuello, **fiebre** con mal estado general o **dificultad para tragar, respirar o abrir la boca** (llama al **112** si hay dificultad para respirar).
+**Señales de alarma**: consulta pronto si la encía alrededor de un implante **sangra, supura o duele**, si notas que el implante o la corona **se mueve**, o si ves la rosca metálica. Acude a urgencias **de inmediato** si hay **hinchazón** que se extiende a la cara o al cuello, **fiebre** con mal estado general o **dificultad para tragar, respirar o abrir la boca** (llama al **112** si hay dificultad para respirar).
 
 ## Qué no hacer
 
@@ -133,11 +133,11 @@ El **médico y la enfermera de familia** no tratan los implantes, pero pueden de
 
 ## Fuentes
 
-1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76. doi:10.1111/jcpe.13823.
-2. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71.
-3. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S286-91.
-4. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45 Suppl 20:S246-66.
-5. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81.
+1. Herrera D, Berglundh T, Schwarz F, et al. Prevention and treatment of peri-implant diseases: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2023;50 Suppl 26:4-76. doi:10.1111/jcpe.13823. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+and+treatment+of+peri-implant+diseases%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2023)
+2. Derks J, Tomasi C. Peri-implant health and disease: a systematic review of current epidemiology. *J Clin Periodontol*. 2015;42 Suppl 16:S158-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+health+and+disease%3A+a+systematic+review+of+current+epidemiology+Derks+2015)
+3. Berglundh T, Armitage G, Araujo MG, et al. Peri-implant diseases and conditions: consensus report of workgroup 4 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S286-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+diseases+and+conditions%3A+consensus+report+of+workgroup+4+of+the+2017+World+Workshop+Berglundh+2018)
+4. Schwarz F, Derks J, Monje A, Wang HL. Peri-implantitis. *J Clin Periodontol*. 2018;45 Suppl 20:S246-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implantitis+Schwarz+2018)
+5. Costa FO, Takenaka-Martinez S, Cota LO, et al. Peri-implant disease in subjects with and without preventive maintenance: a 5-year follow-up. *J Clin Periodontol*. 2012;39:173-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Peri-implant+disease+in+subjects+with+and+without+preventive+maintenance%3A+a+5-year+follow-up+Costa+2012)
 6. Sociedad Española de Periodoncia y Osteointegración (SEPA). [Información para pacientes sobre implantes](https://sepa.es/).
 7. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley-Blackwell; 2021.
 

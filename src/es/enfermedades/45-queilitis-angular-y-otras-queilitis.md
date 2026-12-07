@@ -198,14 +198,14 @@ El **higienista dental** revisa las comisuras y el labio en cada visita, enseña
 ## Fuentes
 
 1. Federico JR, Basehore BM, Zito PM. Angular cheilitis. En: *StatPearls*. Treasure Island (FL): StatPearls Publishing; actualizado en 2023. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK536929/).
-2. Öhman SC, Dahlén G, Möller A, Öhman A. Angular cheilitis: a clinical and microbial study. *J Oral Pathol*. 1986;15:213-7.
+2. Öhman SC, Dahlén G, Möller A, Öhman A. Angular cheilitis: a clinical and microbial study. *J Oral Pathol*. 1986;15:213-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Angular+cheilitis%3A+a+clinical+and+microbial+study+%C3%96hman+1986)
 3. National Institute for Health and Care Excellence. [Angular cheilitis. Clinical Knowledge Summaries](https://cks.nice.org.uk/topics/angular-cheilitis/). NICE CKS.
-4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-5. Dancyger A, Heard V, Huang B, Suley C, Tang D, Ariyawardana A. Malignant transformation of actinic cheilitis: a systematic review of observational studies. *J Investig Clin Dent*. 2018;9:e12343.
-6. Carneiro MC, et al. Clinicopathological analysis of actinic cheilitis: a systematic review with meta-analyses. *Head Neck Pathol*. 2023 (PMID 36892803).
-7. Bakirtzi K, Papadimitriou I, Andreadis D, Sotiriou E. Treatment options and post-treatment malignant transformation rate of actinic cheilitis: a systematic review. *Cancers (Basel)*. 2021.
+4. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+5. Dancyger A, Heard V, Huang B, Suley C, Tang D, Ariyawardana A. Malignant transformation of actinic cheilitis: a systematic review of observational studies. *J Investig Clin Dent*. 2018;9:e12343. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Malignant+transformation+of+actinic+cheilitis%3A+a+systematic+review+of+observational+studies+Dancyger+2018)
+6. Carneiro MC, et al. Clinicopathological analysis of actinic cheilitis: a systematic review with meta-analyses. *Head Neck Pathol*. 2023 (PMID 36892803). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinicopathological+analysis+of+actinic+cheilitis%3A+a+systematic+review+with+meta-analyses+Carneiro+2023)
+7. Bakirtzi K, Papadimitriou I, Andreadis D, Sotiriou E. Treatment options and post-treatment malignant transformation rate of actinic cheilitis: a systematic review. *Cancers (Basel)*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+options+and+post-treatment+malignant+transformation+rate+of+actinic+cheilitis%3A+a+systematic+review+Bakirtzi+2021)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
-10. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+10. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

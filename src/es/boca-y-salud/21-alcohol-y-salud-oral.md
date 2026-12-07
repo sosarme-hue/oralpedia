@@ -94,10 +94,10 @@ El **dentista** y el **higienista dental** ven a muchas personas sanas cada año
 | Bulto en el cuello persistente, disfagia, ronquera > 3 semanas | Derivación preferente para estudio |
 | Erosión, caries, encías que sangran | Dentista (normal) e higienista |
 | Consumo de riesgo o trastorno por consumo | Médico de familia; unidad de conductas adictivas si procede |
-| Hinchazón de cara o cuello con fiebre, dificultad para tragar o respirar | Urgencias el mismo día |
+| Hinchazón de cara o cuello con fiebre, dificultad para tragar o respirar | Urgencias de inmediato |
 | Traumatismo facial con mordida que no encaja o pérdida de conocimiento | Urgencias hospitalarias |
 
-**Señales de alarma**: consulta sin esperar a la revisión si tienes una **llaga, mancha blanca o roja o un bulto en la boca que no se cura en 3 semanas**, **dolor o dificultad para tragar** que persiste, sensación de cuerpo extraño en la garganta, **ronquera** de más de 3 semanas, **sangrado** sin causa o un **bulto en el cuello**. Acude a urgencias el mismo día si tras un golpe la **mordida no encaja**, perdiste el conocimiento, o si tienes una **hinchazón** que se extiende al ojo, al cuello o al suelo de la boca con fiebre o dificultad para tragar o respirar (ver [traumatismo facial](../../urgencias/traumatismo-facial-fracturas/)).
+**Señales de alarma**: consulta sin esperar a la revisión si tienes una **llaga, mancha blanca o roja o un bulto en la boca que no se cura en 3 semanas**, **dolor o dificultad para tragar** que persiste, sensación de cuerpo extraño en la garganta, **ronquera** de más de 3 semanas, **sangrado** sin causa o un **bulto en el cuello**. Acude a urgencias de inmediato si tras un golpe la **mordida no encaja**, perdiste el conocimiento, o si tienes una **hinchazón** que se extiende al ojo, al cuello o al suelo de la boca con fiebre o dificultad para tragar o respirar (ver [traumatismo facial](../../urgencias/traumatismo-facial-fracturas/)).
 
 ## Cómo proteger la boca si bebes
 
@@ -124,18 +124,18 @@ El **dentista** y el **higienista dental** ven a muchas personas sanas cada año
 
 ## Fuentes
 
-1. International Agency for Research on Cancer. *IARC Monographs Volume 100E: Personal habits and indoor combustions* (consumo de alcohol y acetaldehído asociado). Lyon: IARC; 2012.
-2. Rumgay H, et al. Global burden of cancer in 2020 attributable to alcohol consumption: a population-based study. *Lancet Oncol*. 2021;22:1071-80.
-3. Bagnardi V, et al. Alcohol consumption and site-specific cancer risk: a comprehensive dose-response meta-analysis. *Br J Cancer*. 2015;112:580-93.
-4. Hashibe M, et al. Interaction between tobacco and alcohol use and the risk of head and neck cancer: pooled analysis in the INHANCE consortium. *Cancer Epidemiol Biomarkers Prev*. 2009;18:541-50.
-5. World Health Organization. *Global status report on alcohol and health and treatment of substance use disorders*. Ginebra: OMS; 2024.
+1. International Agency for Research on Cancer. *IARC Monographs Volume 100E: Personal habits and indoor combustions* (consumo de alcohol y acetaldehído asociado). Lyon: IARC; 2012. [Documento](https://publications.iarc.who.int/122)
+2. Rumgay H, et al. Global burden of cancer in 2020 attributable to alcohol consumption: a population-based study. *Lancet Oncol*. 2021;22:1071-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+cancer+in+2020+attributable+to+alcohol+consumption%3A+a+population-based+study+Rumgay+2021)
+3. Bagnardi V, et al. Alcohol consumption and site-specific cancer risk: a comprehensive dose-response meta-analysis. *Br J Cancer*. 2015;112:580-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alcohol+consumption+and+site-specific+cancer+risk%3A+a+comprehensive+dose-response+meta-analysis+Bagnardi+2015)
+4. Hashibe M, et al. Interaction between tobacco and alcohol use and the risk of head and neck cancer: pooled analysis in the INHANCE consortium. *Cancer Epidemiol Biomarkers Prev*. 2009;18:541-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interaction+between+tobacco+and+alcohol+use+and+the+risk+of+head+and+neck+cancer%3A+pooled+analysis+in+the+INHANCE+consortium+Hashibe+2009)
+5. World Health Organization. *Global status report on alcohol and health and treatment of substance use disorders*. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240096745)
 6. Delegación del Gobierno para el Plan Nacional sobre Drogas. [Encuesta sobre Alcohol y otras Drogas en España (EDADES) 2024: informe ejecutivo](https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_Ejecutivo_EDADES_es.pdf). Ministerio de Sanidad; 2024.
-7. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol. Actualización del riesgo relacionado con los niveles de consumo de alcohol, el patrón de consumo y el tipo de bebida*. Madrid; 2020.
-8. Anderson BO, et al. Health and cancer risks associated with low levels of alcohol consumption. *Lancet Public Health*. 2023;8:e6-7.
-9. Wang J, et al. Alcohol consumption and risk of periodontitis: a meta-analysis. *J Clin Periodontol*. 2016;43:572-83.
-10. Gandini S, et al. Mouthwash and oral cancer risk: quantitative meta-analysis of epidemiologic studies. *Ann Agric Environ Med*. 2012;19:173-80.
-11. Kaner EFS, et al. Effectiveness of brief alcohol interventions in primary care populations. *Cochrane Database Syst Rev*. 2018;(2):CD004148.
-12. UK Chief Medical Officers. *UK Chief Medical Officers' Low Risk Drinking Guidelines*. Department of Health; 2016.
-13. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
+7. Ministerio de Sanidad. *Límites de consumo de bajo riesgo de alcohol. Actualización del riesgo relacionado con los niveles de consumo de alcohol, el patrón de consumo y el tipo de bebida*. Madrid; 2020. [Documento](https://www.sanidad.gob.es/areas/promocionPrevencion/alcohol/jornadas/webinarLimitesConsumo.htm)
+8. Anderson BO, et al. Health and cancer risks associated with low levels of alcohol consumption. *Lancet Public Health*. 2023;8:e6-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Health+and+cancer+risks+associated+with+low+levels+of+alcohol+consumption+Anderson+2023)
+9. Wang J, et al. Alcohol consumption and risk of periodontitis: a meta-analysis. *J Clin Periodontol*. 2016;43:572-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alcohol+consumption+and+risk+of+periodontitis%3A+a+meta-analysis+Wang+2016)
+10. Gandini S, et al. Mouthwash and oral cancer risk: quantitative meta-analysis of epidemiologic studies. *Ann Agric Environ Med*. 2012;19:173-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mouthwash+and+oral+cancer+risk%3A+quantitative+meta-analysis+of+epidemiologic+studies+Gandini+2012)
+11. Kaner EFS, et al. Effectiveness of brief alcohol interventions in primary care populations. *Cochrane Database Syst Rev*. 2018;(2):CD004148. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+brief+alcohol+interventions+in+primary+care+populations+Kaner+2018)
+12. UK Chief Medical Officers. *UK Chief Medical Officers' Low Risk Drinking Guidelines*. Department of Health; 2016. [Documento](https://www.gov.uk/government/publications/alcohol-consumption-advice-on-low-risk-drinking)
+13. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 
 *Fuentes revisadas en diciembre de 2026.*

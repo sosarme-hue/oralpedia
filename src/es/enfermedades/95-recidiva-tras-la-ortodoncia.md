@@ -14,7 +14,7 @@ rel: tratamientos/retenedores, enfermedades/apinamiento-dental, tratamientos/ort
 - **Cuánto afecta:** Es frecuente. En los estudios clásicos de la Universidad de Washington (Little y colaboradores, 1981 y 1988), **menos del 30 %** de los pacientes mantenía una alineación satisfactoria de los incisivos inferiores **10 años después** de retirar la retención, y el apiñamiento seguía aumentando entre los 10 y los 20 años.
 - **Síntomas o cómo se detecta:** Dientes que vuelven a torcerse o a apiñarse (sobre todo los incisivos inferiores), espacios que se reabren, giros que vuelven, mordida que se abre o se hace más profunda, retenedor que ya «no entra» o retenedor fijo despegado.
 - **Tratamiento y seguimiento:** La prevención es la **retención**: retenedores fijos, removibles o ambos, a menudo **durante muchos años o de forma indefinida**. Si ya hay recidiva, desde aceptarla o recolocar el retenedor hasta un **retratamiento** corto con alineadores o brackets.
-- **Cuándo consultar o ir a urgencias:** Consulta con tu ortodoncista **pronto** (días o pocas semanas) si el retenedor fijo se despega o se rompe, o si el removible deja de ajustar. Es raro necesitar urgencias; acude el mismo día si un alambre suelto te hiere y no puedes protegerlo, o si has tragado o aspirado un fragmento y tienes tos o dificultad para respirar.
+- **Cuándo consultar o ir a urgencias:** Consulta con tu ortodoncista **pronto** (días o pocas semanas) si el retenedor fijo se despega o se rompe, o si el removible deja de ajustar. Es raro necesitar urgencias; acude el mismo día si un alambre suelto te hiere y no puedes protegerlo, y a urgencias de inmediato si has tragado o aspirado un fragmento y tienes tos o dificultad para respirar.
 
 ## Qué es
 
@@ -148,7 +148,7 @@ El **higienista dental** tiene un papel central: retira el sarro alrededor de lo
 
 Con un retenedor bien llevado y revisado, la mayoría de los resultados se mantienen **estables durante muchos años**. Aun así, la boca cambia con la edad y pequeños cambios son normales. Tras un retratamiento, la retención debe ser al menos tan estricta como la primera vez. El pronóstico es peor en los casos con periodontitis o con discrepancias esqueléticas en crecimiento, que necesitan revisiones más frecuentes.
 
-**Señales de alarma**: consulta pronto si el retenedor se despega o se rompe, si notas que un diente se mueve o cambia de posición en poco tiempo, o si las encías sangran y los dientes se separan. Ve a **urgencias el mismo día** si has aspirado un fragmento y tienes tos persistente o dificultad para respirar, o si un golpe afloja o desplaza los dientes (ver diente desplazado o hundido).
+**Señales de alarma**: consulta pronto si el retenedor se despega o se rompe, si notas que un diente se mueve o cambia de posición en poco tiempo, o si las encías sangran y los dientes se separan. Ve a **urgencias de inmediato** si has aspirado un fragmento y tienes tos persistente o dificultad para respirar, o si un golpe afloja o desplaza los dientes (ver diente desplazado o hundido).
 
 ## Mitos y realidades
 
@@ -167,15 +167,15 @@ Con un retenedor bien llevado y revisado, la mayoría de los resultados se manti
 
 ## Fuentes
 
-1. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-365.
-2. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *Am J Orthod Dentofacial Orthop*. 1988;93:423-428.
-3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68:554-563.
-4. Reitan K. Clinical and histologic observations on tooth movement during and after orthodontic treatment. *Am J Orthod*. 1967;53:721-745.
-5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283.
-6. Rowland H, Hichens L, Williams A, et al. The effectiveness of Hawley and vacuum-formed retainers: a single-center randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2007;132:730-737.
-7. Edwards JG. A long-term prospective evaluation of the circumferential supracrestal fiberotomy in alleviating orthodontic relapse. *Am J Orthod Dentofacial Orthop*. 1988;93:380-387.
-8. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25:117-122.
-9. Zawawi KH, Melis M. The role of mandibular third molars on lower anterior teeth crowding and relapse after orthodontic treatment: a systematic review. *ScientificWorldJournal*. 2014;2014:615429.
+1. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-365. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Stability+and+relapse+of+mandibular+anterior+alignment%3A+first+premolar+extraction+cases+treated+by+traditional+edgewise+orthodontics+Little+1981)
+2. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *Am J Orthod Dentofacial Orthop*. 1988;93:423-428. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+evaluation+of+changes+in+mandibular+anterior+alignment+from+10+to+20+years+postretention+Little+1988)
+3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68:554-563. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+irregularity+index%3A+a+quantitative+score+of+mandibular+anterior+alignment+Little+1975)
+4. Reitan K. Clinical and histologic observations on tooth movement during and after orthodontic treatment. *Am J Orthod*. 1967;53:721-745. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+and+histologic+observations+on+tooth+movement+during+and+after+orthodontic+treatment+Reitan+1967)
+5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Martin+2023)
+6. Rowland H, Hichens L, Williams A, et al. The effectiveness of Hawley and vacuum-formed retainers: a single-center randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2007;132:730-737. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effectiveness+of+Hawley+and+vacuum-formed+retainers%3A+a+single-center+randomized+controlled+trial+Rowland+2007)
+7. Edwards JG. A long-term prospective evaluation of the circumferential supracrestal fiberotomy in alleviating orthodontic relapse. *Am J Orthod Dentofacial Orthop*. 1988;93:380-387. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+long-term+prospective+evaluation+of+the+circumferential+supracrestal+fiberotomy+in+alleviating+orthodontic+relapse+Edwards+1988)
+8. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25:117-122. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effect+of+extraction+of+third+molars+on+late+lower+incisor+crowding%3A+a+randomized+controlled+trial+Harradine+1998)
+9. Zawawi KH, Melis M. The role of mandibular third molars on lower anterior teeth crowding and relapse after orthodontic treatment: a systematic review. *ScientificWorldJournal*. 2014;2014:615429. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+role+of+mandibular+third+molars+on+lower+anterior+teeth+crowding+and+relapse+after+orthodontic+treatment%3A+a+systematic+review+Zawawi+2014)
 10. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019. Capítulo sobre retención.
 11. Sociedad Española de Ortodoncia (SEDO). [Información para pacientes](https://www.sedo.es/).
 12. British Orthodontic Society. [Información para pacientes](https://www.bos.org.uk/).

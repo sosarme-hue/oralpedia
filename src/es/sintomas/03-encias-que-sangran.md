@@ -72,7 +72,7 @@ Consulta **en pocos días** con el dentista o con el médico de familia si:
 
 **Acude a urgencias**
 
-Ve a urgencias **el mismo día** si una hemorragia de la boca **no cede tras 20-30 minutos de presión** con una gasa, si sangras mucho tras una extracción (ver [hemorragia tras una extracción](../../urgencias/hemorragia-tras-una-extraccion/)), o si el sangrado se acompaña de mareo, fiebre alta o mal estado general. Llama al **112** si la pérdida de sangre es abundante o hay signos de shock.
+Ve a urgencias **de inmediato** si una hemorragia de la boca **no cede tras 20-30 minutos de presión** con una gasa, si sangras mucho tras una extracción (ver [hemorragia tras una extracción](../../urgencias/hemorragia-tras-una-extraccion/)), o si el sangrado se acompaña de mareo, fiebre alta o mal estado general. Llama al **112** si la pérdida de sangre es abundante o hay signos de shock.
 
 ## Qué preguntará y explorará el profesional
 
@@ -138,15 +138,15 @@ El médico y la enfermera de familia ven a menudo a personas que comentan de pas
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87.
-4. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77.
-5. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S44-67.
-6. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94.
-7. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6.
-8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60.
-9. Figuero E, Carrillo-de-Albornoz A, Martín C, et al. Effect of pregnancy on gingival inflammation in systemically healthy women: a systematic review. *J Clin Periodontol*. 2013;40:457-73.
-10. Kassebaum NJ, Bernabé E, Dahiya M, et al. Global burden of severe periodontitis in 1990-2010: a systematic review and meta-regression. *J Dent Res*. 2014;93:1045-53.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+4. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45 Suppl 20:S68-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+5. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45 Suppl 20:S44-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Plaque-induced+gingivitis%3A+case+definition+and+diagnostic+considerations+Trombelli+2018)
+6. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45 Suppl 20:S78-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+7. Chapple ILC, Van der Weijden F, Doerfer C, et al. Primary prevention of periodontitis: managing gingivitis. *J Clin Periodontol*. 2015;42 Suppl 16:S71-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Primary+prevention+of+periodontitis%3A+managing+gingivitis+Chapple+2015)
+8. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47 Suppl 22:4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+9. Figuero E, Carrillo-de-Albornoz A, Martín C, et al. Effect of pregnancy on gingival inflammation in systemically healthy women: a systematic review. *J Clin Periodontol*. 2013;40:457-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+pregnancy+on+gingival+inflammation+in+systemically+healthy+women%3A+a+systematic+review+Figuero+2013)
+10. Kassebaum NJ, Bernabé E, Dahiya M, et al. Global burden of severe periodontitis in 1990-2010: a systematic review and meta-regression. *J Dent Res*. 2014;93:1045-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+severe+periodontitis+in+1990-2010%3A+a+systematic+review+and+meta-regression+Kassebaum+2014)
 11. Sociedad Española de Periodoncia (SEPA). [Información para pacientes](https://www.sepa.es/). Consultado en diciembre de 2026.
 12. NHS. [Gum disease](https://www.nhs.uk/conditions/gum-disease/). Revisado periódicamente.
 

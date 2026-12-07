@@ -108,12 +108,12 @@ La **AAPD** (Estados Unidos) remite a las guías de la IADT para el traumatismo 
 
 ## Fuentes
 
-1. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: General introduction. *Dent Traumatol*. 2020;36:309-313.
-2. Bourguignon C, Cohenca N, Lauridsen E, et al. IADT guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-330.
-3. Fouad AF, Abbott PV, Tsilingaridis G, et al. IADT guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-342.
-4. Day PF, Flores MT, O'Connell AC, et al. IADT guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-359.
-5. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis – One billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86.
-6. Kenny KP, Day PF, Sharif MO, et al. What are the important outcomes in traumatic dental injuries? An international approach to the development of a core outcome set. *Dent Traumatol*. 2018;34:4-11.
+1. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: General introduction. *Dent Traumatol*. 2020;36:309-313. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+General+introduction+Levin+2020)
+2. Bourguignon C, Cohenca N, Lauridsen E, et al. IADT guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-330. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=IADT+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+3. Fouad AF, Abbott PV, Tsilingaridis G, et al. IADT guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-342. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=IADT+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+4. Day PF, Flores MT, O'Connell AC, et al. IADT guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36:343-359. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=IADT+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+5. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis – One billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34:71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis+%E2%80%93+One+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
+6. Kenny KP, Day PF, Sharif MO, et al. What are the important outcomes in traumatic dental injuries? An international approach to the development of a core outcome set. *Dent Traumatol*. 2018;34:4-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=What+are+the+important+outcomes+in+traumatic+dental+injuries%3F+An+international+approach+to+the+development+of+a+core+outcome+set+Kenny+2018)
 7. International Association of Dental Traumatology. [Guías y aplicación ToothSOS](https://www.iadt-dentaltrauma.org/).
 8. [Dental Trauma Guide](https://dentaltraumaguide.org/).
 9. Sociedad Española de Odontopediatría (SEOP). Información para familias sobre traumatismos dentales.

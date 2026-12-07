@@ -14,7 +14,7 @@ rel: enfermedades/necrosis-pulpar, tratamientos/endodoncia-o-tratamiento-de-cond
 - **Cuánto afecta:** Un metaanálisis de 114 estudios (Tibúrcio-Machado y colaboradores, *International Endodontic Journal*, 2021) estimó que el **52 %** de las personas tiene al menos un diente con periodontitis apical (5 % de los dientes). En Sevilla, un estudio de 2004 la encontró en el **61 %** de los adultos examinados.
 - **Síntomas o cómo se detecta:** Puede doler al morder o al tocar el diente (forma sintomática) o no dar ningún síntoma y aparecer como una mancha oscura en la radiografía (forma asintomática). El dentista la diagnostica con la exploración, las pruebas de sensibilidad pulpar y la radiografía periapical.
 - **Tratamiento y seguimiento:** Eliminar las bacterias del conducto con una **endodoncia** (o retratamiento, cirugía apical o extracción). Los antibióticos **no** son el tratamiento. El hueso tarda meses en curar: control radiográfico al año y, si no ha curado, hasta 4 años.
-- **Cuándo consultar o ir a urgencias:** Al dentista si un diente duele al morder, ha cambiado de color o tiene un granito en la encía. A urgencias el mismo día si hay hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Al dentista si un diente duele al morder, ha cambiado de color o tiene un granito en la encía. A urgencias de inmediato si hay hinchazón que se extiende a la cara, el ojo o el cuello, dificultad para tragar, respirar o abrir la boca, o fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -160,7 +160,7 @@ El pronóstico es **bueno** en la mayoría de los casos. Si la infección no se 
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si notas **hinchazón que se extiende** a la mejilla, el ojo, el cuello o el suelo de la boca; **dificultad para tragar, respirar, hablar o abrir la boca**; **fiebre alta con mal estado general**; o si eres una persona inmunodeprimida y aparece hinchazón. Llama al **112** si te falta el aire. Ver flemón e hinchazón facial.
+**Acude a urgencias** de inmediato si notas **hinchazón que se extiende** a la mejilla, el ojo, el cuello o el suelo de la boca; **dificultad para tragar, respirar, hablar o abrir la boca**; **fiebre alta con mal estado general**; o si eres una persona inmunodeprimida y aparece hinchazón. Llama al **112** si te falta el aire. Ver flemón e hinchazón facial.
 
 ## Mitos y realidades
 
@@ -178,20 +178,20 @@ El pronóstico es **bueno** en la mayoría de los casos. Si la infección no se 
 
 ## Fuentes
 
-1. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-2. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73.
-3. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-4. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20.
-5. Nair PNR. Pathogenesis of apical periodontitis and the causes of endodontic failures. *Crit Rev Oral Biol Med*. 2004;15:348-81.
-6. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102.
-7. Kakehashi S, Stanley HR, Fitzgerald RJ. The effects of surgical exposures of dental pulps in germ-free and conventional laboratory rats. *Oral Surg Oral Med Oral Pathol*. 1965;20:340-9.
-8. Ørstavik D, Kerekes K, Eriksen HM. The periapical index: a scoring system for radiographic assessment of apical periodontitis. *Endod Dent Traumatol*. 1986;2:20-34.
-9. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609.
-10. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8.
-11. Segura-Egea JJ, Gould K, Şen BH, et al. European Society of Endodontology position statement: the use of antibiotics in endodontics. *Int Endod J*. 2018;51:20-5.
-12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-13. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136).
-14. Segura-Egea JJ, Martín-González J, Castellanos-Cosano L. Endodontic medicine: connections between apical periodontitis and systemic diseases. *Int Endod J*. 2015;48:933-51.
+1. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+2. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+apical+periodontitis+and+frequency+of+root-filled+teeth+in+an+adult+Spanish+population+Jim%C3%A9nez-Pinz%C3%B3n+2004)
+3. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+4. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+on+Diagnostic+Terminology%3A+background+and+perspectives+Glickman+2009)
+5. Nair PNR. Pathogenesis of apical periodontitis and the causes of endodontic failures. *Crit Rev Oral Biol Med*. 2004;15:348-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pathogenesis+of+apical+periodontitis+and+the+causes+of+endodontic+failures+Nair+2004)
+6. Nair PNR, Pajarola G, Schroeder HE. Types and incidence of human periapical lesions obtained with extracted teeth. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 1996;81:93-102. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Types+and+incidence+of+human+periapical+lesions+obtained+with+extracted+teeth+Nair+1996)
+7. Kakehashi S, Stanley HR, Fitzgerald RJ. The effects of surgical exposures of dental pulps in germ-free and conventional laboratory rats. *Oral Surg Oral Med Oral Pathol*. 1965;20:340-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effects+of+surgical+exposures+of+dental+pulps+in+germ-free+and+conventional+laboratory+rats+Kakehashi+1965)
+8. Ørstavik D, Kerekes K, Eriksen HM. The periapical index: a scoring system for radiographic assessment of apical periodontitis. *Endod Dent Traumatol*. 1986;2:20-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+periapical+index%3A+a+scoring+system+for+radiographic+assessment+of+apical+periodontitis+%C3%98rstavik+1986)
+9. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+prospective+study+of+the+factors+affecting+outcomes+of+nonsurgical+root+canal+treatment%3A+part+1%3A+periapical+health+Ng+2011)
+10. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+Endodontics+Patel+2019)
+11. Segura-Egea JJ, Gould K, Şen BH, et al. European Society of Endodontology position statement: the use of antibiotics in endodontics. *Int Endod J*. 2018;51:20-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+the+use+of+antibiotics+in+endodontics+Segura-Egea+2018)
+12. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+13. Cope AL, Francis N, Wood F, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2024 (CD010136). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2024)
+14. Segura-Egea JJ, Martín-González J, Castellanos-Cosano L. Endodontic medicine: connections between apical periodontitis and systemic diseases. *Int Endod J*. 2015;48:933-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Endodontic+medicine%3A+connections+between+apical+periodontitis+and+systemic+diseases+Segura-Egea+2015)
 15. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

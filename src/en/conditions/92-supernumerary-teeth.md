@@ -14,7 +14,7 @@ rel: enfermedades/caninos-incluidos-y-dientes-retenidos, sintomas/dientes-de-lec
 - **How common it is:** Reviews put its prevalence at between **0.1% and 3.8%** in the permanent dentition and below **1%** in the primary dentition. It is roughly **twice as common in males**, and the great majority (around 90%) occur in the **upper jaw**.
 - **Symptoms or how it is found:** An **upper central incisor that does not come through** or comes through crooked, a **gap between the incisors** that does not close, a visible extra tooth, crowding or, rarely, a cyst or infection. It is confirmed with radiographs ([panoramic](../../pruebas/ortopantomografia/), [periapical](../../pruebas/radiografia-periapical/) and, in selected cases, [cone beam CT](../../pruebas/tomografia-de-haz-conico/)).
 - **Treatment and follow-up:** If it causes problems (delays eruption, displaces teeth, gets in the way of orthodontics, forms a cyst), it is **removed**, often with orthodontics to create space. If it causes none, it can be **monitored**. After removal of a supernumerary blocking an incisor, the incisor **erupts on its own** in many cases over the following months.
-- **When to get help:** See a dentist if an upper central incisor **has not come through by 8 years** or **6 months after** the one on the other side, or if an extra tooth is visible. Seek care **the same day** for **spreading swelling**, fever or a blow that knocks out, breaks or displaces a tooth.
+- **When to get help:** See a dentist if an upper central incisor **has not come through by 8 years** or **6 months after** the one on the other side, or if an extra tooth is visible. Seek care **the same day** if a blow breaks or displaces a tooth, and go to A&E **immediately** if it knocks a tooth out or there is **spreading swelling** with fever or difficulty swallowing or opening the mouth.
 
 ## What it is
 
@@ -140,7 +140,7 @@ GPs, practice nurses, health visitors and paediatricians can pick up delayed eru
 | Visible extra tooth, gap that does not close | Dentist or orthodontist, **routine** |
 | Supernumerary blocking or displacing teeth | **Oral or maxillofacial surgery** coordinated with orthodontics |
 | Several supernumeraries or osteomas on the radiograph | **GP or paediatrics** for investigation (genetics, gastroenterology) |
-| Spreading swelling, fever, difficulty swallowing or opening the mouth, knocked-out tooth | **A&E or urgent dental care the same day** |
+| Spreading swelling, fever, difficulty swallowing or opening the mouth, knocked-out tooth | **A&E immediately** |
 
 **The role of the dental hygienist and therapist**: cleaning around displaced teeth and orthodontic appliances, fluoride, detection at school check-ups. **Nursing**: educating families about normal eruption timing and care after surgery (soft diet, gentle brushing, cold packs).
 
@@ -161,7 +161,7 @@ Supernumerary teeth **cannot be prevented**. What matters is **early detection**
 - Supernumeraries left in place need periodic **radiographic review**, at intervals decided by the dentist.
 - **Supernumerary premolars** may appear late, even after orthodontic treatment.
 
-**Warning signs**: go to **A&E the same day** if there is facial **swelling** spreading towards the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** that does not stop with pressure after surgery (see [bleeding after an extraction](../../urgencias/hemorragia-tras-una-extraccion/)). If breathing is seriously affected, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: go to **A&E immediately** if there is facial **swelling** spreading towards the eye, neck or floor of the mouth, **high fever** with feeling very unwell, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** that does not stop with pressure after surgery (see [bleeding after an extraction](../../urgencias/hemorragia-tras-una-extraccion/)). If breathing is seriously affected, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Myths and facts
 
@@ -182,12 +182,12 @@ Supernumerary teeth **cannot be prevented**. What matters is **early detection**
 
 ## Sources
 
-1. Rajab LD, Hamdan MA. Supernumerary teeth: review of the literature and a survey of 152 cases. *Int J Paediatr Dent*. 2002;12:244-54.
-2. Anthonappa RP, King NM, Rabie AB. Aetiology of supernumerary teeth: a literature review. *Eur Arch Paediatr Dent*. 2013;14:279-88.
-3. Garvey MT, Barry HJ, Blake M. Supernumerary teeth: an overview of classification, diagnosis and management. *J Can Dent Assoc*. 1999;65:612-6.
+1. Rajab LD, Hamdan MA. Supernumerary teeth: review of the literature and a survey of 152 cases. *Int J Paediatr Dent*. 2002;12:244-54. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Supernumerary+teeth%3A+review+of+the+literature+and+a+survey+of+152+cases+Rajab+2002)
+2. Anthonappa RP, King NM, Rabie AB. Aetiology of supernumerary teeth: a literature review. *Eur Arch Paediatr Dent*. 2013;14:279-88. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Aetiology+of+supernumerary+teeth%3A+a+literature+review+Anthonappa+2013)
+3. Garvey MT, Barry HJ, Blake M. Supernumerary teeth: an overview of classification, diagnosis and management. *J Can Dent Assoc*. 1999;65:612-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Supernumerary+teeth%3A+an+overview+of+classification%2C+diagnosis+and+management+Garvey+1999)
 4. Royal College of Surgeons of England, Faculty of Dental Surgery. [Management of unerupted maxillary incisors](https://www.rcseng.ac.uk/-/media/files/rcs/fds/publications/incisor-guideline-2016.pdf). Yaqoob O, O'Neill J, Patel S, et al. 2010; revised 2016-2017 (summary: Seehra J, Yaqoob O, Patel S, et al. *Br Dent J*. 2018;224(10):779-85).
-5. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023.
-6. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012.
+5. International Organization for Standardization. ISO 10394:2023. *Dentistry: Designation system for supernumerary teeth*. Geneva: ISO; 2023. [Document](https://www.iso.org/standard/83669.html)
+6. European Commission. *Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines* (SEDENTEXCT). Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 7. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 8. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2021.
 9. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.

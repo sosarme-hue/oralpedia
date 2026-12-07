@@ -59,7 +59,7 @@ Many of these changes are **normal or benign**: fissured tongue and geographic t
 
 On the **suspected oral cancer** pathway, any ulcer, white or red patch or lump that has not healed within 3 weeks is referred for assessment and possible [biopsy](../../pruebas/biopsia-oral/). The classification of [oral potentially malignant disorders](../../enfermedades/trastornos-orales-potencialmente-malignos/) was updated in a consensus from the WHO Collaborating Centre for Oral Cancer (Warnakulasuriya and colleagues, *Oral Diseases*, 2021).
 
-Changes in tongue colour are **not an emergency**. Go to A&E the same day only if a child has a "strawberry" tongue with high fever, a rash and red eyes, or if the tongue swells with difficulty swallowing or breathing (**999 in the UK, 112 in Europe, or your local emergency number**).
+Changes in tongue colour are **not an emergency**. Go to A&E immediately only if a child has a "strawberry" tongue with high fever, a rash and red eyes, or if the tongue swells with difficulty swallowing or breathing (**999 in the UK, 112 in Europe, or your local emergency number**).
 
 ## What the clinician will ask and examine
 
@@ -81,7 +81,7 @@ Changes in tongue colour are **not an emergency**. Go to A&E the same day only i
 | Plaques that wipe off, burning, after an antibiotic or inhaler | **GP**, paediatrician or **dentist** | Routine or soon |
 | Smooth red tongue with tiredness or pallor | **GP** (blood tests) | Soon |
 | Patch that does not wipe off or ulcer for more than 3 weeks | **Dentist** or doctor → **oral and maxillofacial surgery** or oral medicine (biopsy) | Urgent (suspected cancer pathway) |
-| Child with high fever, strawberry tongue and rash | **GP**, paediatrician or **A&E** | Same day |
+| Child with high fever, strawberry tongue and rash | **GP**, paediatrician or **A&E** | Immediately |
 
 In **primary care** most causes are identified with an examination and simple blood tests, medicines and habits are reviewed, and thrush is treated with [antifungals](../../farmacos/antifungicos-orales-y-topicos/) when indicated. The **dental hygienist or therapist** teaches [tongue cleaning](../../higiene-bucodental/limpieza-de-la-lengua/) and denture care and spots changes at check-ups. **Nurses** look after the oral hygiene of bedbound or dependent people, in whom coated tongue and thrush are very common, and teach people to rinse after using a **steroid inhaler**.
 
@@ -104,12 +104,12 @@ In **primary care** most causes are identified with an examination and simple bl
 
 ## Sources
 
-1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50. doi:10.3748/wjg.v20.i31.10845.
-2. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34.
-3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-4. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50.
+1. Gurvits GE, Tan A. Black hairy tongue syndrome. *World J Gastroenterol*. 2014;20:10845-50. doi:10.3748/wjg.v20.i31.10845. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+hairy+tongue+syndrome+Gurvits+2014)
+2. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Common+tongue+conditions+in+primary+care+Reamy+2010)
+3. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+4. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+for+the+management+of+candidiasis%3A+2016+update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
 5. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, with later updates.
-6. World Health Organization. Global oral health status report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022.
+6. World Health Organization. Global oral health status report: towards universal health coverage for oral health by 2030. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St Louis: Elsevier (current edition).
 

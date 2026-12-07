@@ -175,7 +175,7 @@ The disease itself cannot be prevented, but most of its **oral and eye complicat
 
 Most people have a **glandular** form which, although chronic and troublesome, **does not shorten life**. Survival is reduced mainly in those with high systemic activity, cryoglobulinaemia or lymphoma, which is why regular rheumatology follow-up (with blood tests and examination of glands and lymph nodes) matters. On the dental side, the outlook depends on prevention: with fluoride and check-ups, many people keep their teeth.
 
-**Warning signs**: go to A&E the same day if a gland swells with **fever, severe pain or pus**, if you have **severe eye pain or lose vision**, **difficulty breathing** or **weakness** in the legs (112 in Europe, 999 in the UK, or your local emergency number). See someone soon if a gland stays **enlarged and hard** for weeks, if lymph nodes grow, if purple spots appear on the legs, or if you have unexplained fever or weight loss.
+**Warning signs**: go to A&E immediately if a gland swells with **fever, severe pain or pus**, if you have **severe eye pain or lose vision**, **difficulty breathing** or **weakness** in the legs (112 in Europe, 999 in the UK, or your local emergency number). See someone soon if a gland stays **enlarged and hard** for weeks, if lymph nodes grow, if purple spots appear on the legs, or if you have unexplained fever or weight loss.
 
 ## Myths and facts
 
@@ -196,15 +196,15 @@ Most people have a **glandular** form which, although chronic and troublesome, *
 
 ## Sources
 
-1. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76(1):9-16.
-2. Ramos-Casals M, et al. EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies. *Ann Rheum Dis*. 2020;79(1):3-18.
-3. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z.
-4. Qin B, et al. Epidemiology of primary Sjögren's syndrome: a systematic review and meta-analysis. *Ann Rheum Dis*. 2015;74(11):1983-9.
-5. Brito-Zerón P, et al. Sjögren syndrome. *Nat Rev Dis Primers*. 2016;2:16047.
-6. Mariette X, Criswell LA. Primary Sjögren's syndrome. *N Engl J Med*. 2018;378(10):931-9.
-7. Zintzaras E, Voulgarelis M, Moutsopoulos HM. The risk of lymphoma development in autoimmune diseases: a meta-analysis. *Arch Intern Med*. 2005;165(20):2337-44.
-8. Seror R, et al. EULAR Sjögren's syndrome disease activity index: development of a consensus systemic disease activity index for primary Sjögren's syndrome. *Ann Rheum Dis*. 2010;69(6):1103-9.
-9. Zero DT, et al. Clinical practice guidelines for oral management of Sjögren disease: dental caries prevention. *J Am Dent Assoc*. 2016;147(4):295-305.
+1. Shiboski CH, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76(1):9-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+American+College+of+Rheumatology%2FEuropean+League+Against+Rheumatism+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
+2. Ramos-Casals M, et al. EULAR recommendations for the management of Sjögren's syndrome with topical and systemic therapies. *Ann Rheum Dis*. 2020;79(1):3-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EULAR+recommendations+for+the+management+of+Sj%C3%B6gren%27s+syndrome+with+topical+and+systemic+therapies+Ramos-Casals+2020)
+3. Narváez J, et al. Prevalence of Sjögren's syndrome in the general adult population in Spain: estimating the proportion of undiagnosed cases. *Sci Rep*. 2020;10. doi:10.1038/s41598-020-67462-z. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+Sj%C3%B6gren%27s+syndrome+in+the+general+adult+population+in+Spain%3A+estimating+the+proportion+of+undiagnosed+cases+Narv%C3%A1ez+2020)
+4. Qin B, et al. Epidemiology of primary Sjögren's syndrome: a systematic review and meta-analysis. *Ann Rheum Dis*. 2015;74(11):1983-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+of+primary+Sj%C3%B6gren%27s+syndrome%3A+a+systematic+review+and+meta-analysis+Qin+2015)
+5. Brito-Zerón P, et al. Sjögren syndrome. *Nat Rev Dis Primers*. 2016;2:16047. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sj%C3%B6gren+syndrome+Brito-Zer%C3%B3n+2016)
+6. Mariette X, Criswell LA. Primary Sjögren's syndrome. *N Engl J Med*. 2018;378(10):931-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Primary+Sj%C3%B6gren%27s+syndrome+Mariette+2018)
+7. Zintzaras E, Voulgarelis M, Moutsopoulos HM. The risk of lymphoma development in autoimmune diseases: a meta-analysis. *Arch Intern Med*. 2005;165(20):2337-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+risk+of+lymphoma+development+in+autoimmune+diseases%3A+a+meta-analysis+Zintzaras+2005)
+8. Seror R, et al. EULAR Sjögren's syndrome disease activity index: development of a consensus systemic disease activity index for primary Sjögren's syndrome. *Ann Rheum Dis*. 2010;69(6):1103-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EULAR+Sj%C3%B6gren%27s+syndrome+disease+activity+index%3A+development+of+a+consensus+systemic+disease+activity+index+for+primary+Sj%C3%B6gren%27s+syndrome+Seror+2010)
+9. Zero DT, et al. Clinical practice guidelines for oral management of Sjögren disease: dental caries prevention. *J Am Dent Assoc*. 2016;147(4):295-305. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guidelines+for+oral+management+of+Sj%C3%B6gren+disease%3A+dental+caries+prevention+Zero+2016)
 10. Novartis. [Novartis ianalumab receives FDA Breakthrough Therapy designation for Sjögren's disease](https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease). Press release, 16 January 2026.
 11. Glick M, et al. *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021.
 

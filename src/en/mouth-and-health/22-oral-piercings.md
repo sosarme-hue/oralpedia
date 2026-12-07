@@ -13,7 +13,7 @@ rel: enfermedades/recesion-gingival, enfermedades/diente-fisurado, urgencias/her
 - **What it is:** An oral piercing is a hole made through the tongue, lips, cheeks, frenum or uvula to wear jewellery (a barbell, ring or labret). It is a cosmetic practice with no health benefit.
 - **Why it matters:** A systematic review (Hennequin-Hoenderdos and colleagues, 2012) estimated that about **5% of young adults** have or have had an oral piercing. A second review by the same authors (2016) found **gum recession** in about **50%** of people with lip piercings and **44%** of those with tongue piercings, and **damaged teeth** (chipped or cracked) in **26%** and up to **37%**, respectively.
 - **What the guidelines recommend:** Dental organisations such as the ADA and the AAPD advise against intraoral piercings. If you go ahead, use a licensed or registered practitioner, sterile equipment, be up to date with hepatitis B and tetanus vaccination, choose biocompatible jewellery of the right size and have regular dental check-ups to catch damage early.
-- **When to get help:** See a dentist if you notice a chipped or sensitive tooth, gum "shrinking" behind the lower front teeth or a wound that does not heal. **Go to A&E the same day** if the tongue or floor of the mouth swells a lot, or there is fever, difficulty swallowing, speaking or breathing, or bleeding that does not stop with pressure.
+- **When to get help:** See a dentist if you notice a chipped or sensitive tooth, gum "shrinking" behind the lower front teeth or a wound that does not heal. **Go to A&E immediately** if the tongue or floor of the mouth swells a lot, or there is fever, difficulty swallowing, speaking or breathing, or bleeding that does not stop with pressure.
 
 ## What it is
 
@@ -123,12 +123,12 @@ The **dentist** examines the teeth near the jewellery, the gums (with probing an
 
 ## Sources
 
-1. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The prevalence of oral and peri-oral piercings in young adults: a systematic review. *Int J Dent Hyg*. 2012;10:223-8.
-2. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The incidence of complications associated with lip and/or tongue piercings: a systematic review. *Int J Dent Hyg*. 2016;14:62-73.
-3. American Academy of Pediatric Dentistry. Policy on intraoral and perioral piercing and oral jewelry/accessories. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition).
+1. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The prevalence of oral and peri-oral piercings in young adults: a systematic review. *Int J Dent Hyg*. 2012;10:223-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+prevalence+of+oral+and+peri-oral+piercings+in+young+adults%3A+a+systematic+review+Hennequin-Hoenderdos+2012)
+2. Hennequin-Hoenderdos NL, Slot DE, Van der Weijden GA. The incidence of complications associated with lip and/or tongue piercings: a systematic review. *Int J Dent Hyg*. 2016;14:62-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+incidence+of+complications+associated+with+lip+and%2For+tongue+piercings%3A+a+systematic+review+Hennequin-Hoenderdos+2016)
+3. American Academy of Pediatric Dentistry. Policy on intraoral and perioral piercing and oral jewelry/accessories. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition). [Document](https://www.aapd.org/research/oral-health-policies--recommendations/intraoral-perioral-piercing-and-oral-jewelry-accessories/)
 4. American Dental Association. Oral piercing: policy and patient information. [ADA](https://www.ada.org/).
-5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-6. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
+5. Delgado V, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+6. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
 7. Consejo General de Dentistas de España. [Patient information](https://consejodentistas.es/).
 
 *Sources reviewed in December 2026.*

@@ -14,7 +14,7 @@ rel: enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos, enfermedades/
 - **Cuánto afecta:** Es **rara** en los países con acceso a dentista y antibióticos; no hay cifras poblacionales fiables en España ni en Europa. Las series hospitalarias (Zúrich, 2004 y 2009) la ven sobre todo en adultos con diabetes, inmunodepresión, tabaco o alcohol, o tras extracciones y fracturas.
 - **Síntomas o cómo se detecta:** Dolor profundo y persistente en el hueso, hinchazón, pus o fístulas, dientes que se mueven, mal sabor, fiebre en la fase aguda y, de forma muy típica, **hormigueo o acorchamiento del labio inferior** (signo de Vincent). Se confirma con imagen (ortopantomografía, TC o tomografía de haz cónico, resonancia) y con biopsia y cultivo del hueso.
 - **Tratamiento y seguimiento:** Quitar el foco (diente, raíz o secuestro), drenar y desbridar el hueso afectado, y antibiótico dirigido por cultivo durante **semanas**, no días. Los casos crónicos pueden requerir decorticación o resección y reconstrucción. Seguimiento clínico y radiológico durante meses.
-- **Cuándo consultar o ir a urgencias:** Ve al dentista pronto si un dolor de hueso dura más de dos semanas tras una extracción o si notas el labio dormido. Ve a **urgencias el mismo día** si la hinchazón se extiende al cuello, al ojo o al suelo de la boca, si te cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Ve al dentista pronto si un dolor de hueso dura más de dos semanas tras una extracción o si notas el labio dormido. Ve a **urgencias de inmediato** si la hinchazón se extiende al cuello, al ojo o al suelo de la boca, si te cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -164,7 +164,7 @@ El médico o la enfermera de familia suelen ver a la persona por **dolor e hinch
 
 | Situación | A quién y con qué prisa |
 |---|---|
-| Hinchazón que se extiende al cuello, al ojo o al suelo de la boca; dificultad para tragar, respirar o abrir la boca; fiebre alta con mal estado general | **Urgencias hospitalarias el mismo día** (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)) |
+| Hinchazón que se extiende al cuello, al ojo o al suelo de la boca; dificultad para tragar, respirar o abrir la boca; fiebre alta con mal estado general | **Urgencias hospitalarias de inmediato** (ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/)) |
 | Dolor óseo, pus o fístula persistente tras una extracción o una fractura; dientes que se aflojan sin causa periodontal | **Cirugía oral y maxilofacial, preferente** |
 | Acorchamiento del labio o la barbilla sin causa clara, hueso que se destruye, úlcera que no cura en 3 semanas | **Cirugía oral y maxilofacial, vía rápida** (descartar cáncer) |
 | Hueso expuesto en quien toma antirresortivos o recibió radioterapia | **Cirugía oral y maxilofacial** o servicio que lleva el tratamiento oncológico |
@@ -187,7 +187,7 @@ Tras el tratamiento se hacen revisiones clínicas y de laboratorio (la proteína
 
 ## Señales de alarma
 
-**Señales de alarma**: acude a **urgencias el mismo día** o llama al **112** si la hinchazón crece hacia el ojo, el cuello o debajo de la lengua, si te cuesta **tragar, respirar o abrir la boca**, si tienes **fiebre alta con escalofríos** o mal estado general, o si la mandíbula se mueve de forma anormal tras un golpe. Consulta pronto si notas el **labio inferior dormido**, si un alveolo supura o duele más a los 10-14 días de una extracción, o si aparece **hueso al descubierto** en la boca.
+**Señales de alarma**: acude a **urgencias de inmediato** o llama al **112** si la hinchazón crece hacia el ojo, el cuello o debajo de la lengua, si te cuesta **tragar, respirar o abrir la boca**, si tienes **fiebre alta con escalofríos** o mal estado general, o si la mandíbula se mueve de forma anormal tras un golpe. Consulta pronto si notas el **labio inferior dormido**, si un alveolo supura o duele más a los 10-14 días de una extracción, o si aparece **hueso al descubierto** en la boca.
 
 ## Mitos y realidades
 
@@ -208,13 +208,13 @@ Tras el tratamiento se hacen revisiones clínicas y de laboratorio (la proteína
 ## Fuentes
 
 1. Baltensperger M, Eyrich G, eds. *Osteomyelitis of the Jaws*. Berlín: Springer; 2009.
-2. Baltensperger M, et al. Is primary chronic osteomyelitis a uniform disease? Proposal of a classification based on a retrospective analysis of patients treated in the past 30 years. *J Craniomaxillofac Surg*. 2004;32:43-50.
+2. Baltensperger M, et al. Is primary chronic osteomyelitis a uniform disease? Proposal of a classification based on a retrospective analysis of patients treated in the past 30 years. *J Craniomaxillofac Surg*. 2004;32:43-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Is+primary+chronic+osteomyelitis+a+uniform+disease%3F+Proposal+of+a+classification+based+on+a+retrospective+analysis+of+patients+treated+in+the+past+30+years+Baltensperger+2004)
 3. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023 (capítulo de enfermedades pulpares y periapicales: osteomielitis).
 4. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Filadelfia: Elsevier; 2019.
-5. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13.
-6. Lew DP, Waldvogel FA. Osteomyelitis. *Lancet*. 2004;364:369-79.
-7. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-8. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+5. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alveolar+osteitis+and+osteomyelitis+of+the+jaws+Krakowiak+2011)
+6. Lew DP, Waldvogel FA. Osteomyelitis. *Lancet*. 2004;364:369-79. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Osteomyelitis+Lew+2004)
+7. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws+%E2%80%93+2022+update+Ruggiero+2022)
+8. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 9. Organización Mundial de la Salud. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 10. Organización Mundial de la Salud. [Noma (cancrum oris): nota descriptiva](https://www.who.int/news-room/fact-sheets/detail/noma). 2024.
 

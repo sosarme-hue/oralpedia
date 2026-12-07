@@ -103,7 +103,7 @@ El médico o la enfermera de familia no tienen sillón dental ni radiografía in
 | Dolor provocado, breve, sin hinchazón ni fiebre | Dentista ordinario (días) |
 | Dolor espontáneo intenso, nocturno, o al morder | Dentista preferente (24-48 h) |
 | Hinchazón localizada en la encía, sin fiebre ni trismo | Dentista el mismo día o al siguiente, para drenar y tratar el foco |
-| Hinchazón facial que progresa, fiebre, trismo marcado | Cirugía oral y maxilofacial o urgencias hospitalarias el mismo día |
+| Hinchazón facial que progresa, fiebre, trismo marcado | Cirugía oral y maxilofacial o urgencias hospitalarias de inmediato |
 | Dificultad para tragar o respirar, suelo de la boca elevado | **112** o urgencias hospitalarias inmediatamente |
 | Dolor dental con síntomas cardiacos | **112** |
 | Dolor persistente sin causa dental tras valoración del dentista | Unidad de dolor orofacial, neurología |
@@ -148,15 +148,15 @@ Mientras consigues cita (consulta también [dolor de muelas intenso: qué hacer]
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. NHS Information Centre. Adult Dental Health Survey 2009: summary report and thematic series. Leeds: Health and Social Care Information Centre; 2011.
-4. American Association of Endodontists. AAE Consensus Conference recommended diagnostic terminology. *J Endod*. 2009;35:1634.
-5. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-6. Carrasco-Labra A, Polk DE, Urquhart O, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155:102-17.
-7. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65.
-8. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;(5):CD004969.
-9. Kreiner M, Okeson JP, Michelis V, et al. Craniofacial pain as the sole symptom of cardiac ischemia: a prospective multicenter study. *J Am Dent Assoc*. 2007;138:74-9.
-10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. NHS Information Centre. Adult Dental Health Survey 2009: summary report and thematic series. Leeds: Health and Social Care Information Centre; 2011. [Documento](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+4. American Association of Endodontists. AAE Consensus Conference recommended diagnostic terminology. *J Endod*. 2009;35:1634. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+recommended+diagnostic+terminology+American+2009)
+5. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+6. Carrasco-Labra A, Polk DE, Urquhart O, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155:102-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults%2C+and+older+adults+Carrasco-Labra+2024)
+7. Moore PA, Ziegler KM, Lipman RD, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+8. Agnihotry A, Thompson W, Fedorowicz Z, et al. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;(5):CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+9. Kreiner M, Okeson JP, Michelis V, et al. Craniofacial pain as the sole symptom of cardiac ischemia: a prospective multicenter study. *J Am Dent Assoc*. 2007;138:74-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Craniofacial+pain+as+the+sole+symptom+of+cardiac+ischemia%3A+a+prospective+multicenter+study+Kreiner+2007)
+10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
 11. Hargreaves KM, Berman LH, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
 12. NHS. [Toothache](https://www.nhs.uk/conditions/toothache/). Revisado periódicamente.
 

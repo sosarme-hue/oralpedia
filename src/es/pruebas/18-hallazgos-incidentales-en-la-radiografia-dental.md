@@ -123,12 +123,12 @@ Ni lo uno ni lo otro. La radiografía dental se hace para responder una **pregun
 
 ## Fuentes
 
-1. European Commission. Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxemburgo; 2012.
+1. European Commission. Radiation Protection No 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines (SEDENTEXCT). Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
 2. White SC, Pharoah MJ (eds.). *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8.ª ed. St. Louis: Elsevier; 2019 (o edición posterior).
-3. US Preventive Services Task Force. Screening for asymptomatic carotid artery stenosis: US Preventive Services Task Force recommendation statement. *JAMA*. 2021;325(5):476-481.
-4. Visseren FLJ, Mach F, Smulders YM, et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *Eur Heart J*. 2021;42(34):3227-3337.
-5. Klemetti E, Kolmakov S, Kröger H. Pantomography in assessment of the osteoporosis risk group. *Scand J Dent Res*. 1994;102(1):68-72.
-6. Taguchi A. Triage screening for osteoporosis in dental clinics using panoramic radiographs. *Oral Dis*. 2010;16(4):316-327.
-7. Friedlander AH, Lande A. Panoramic radiographic identification of carotid arterial plaques. *Oral Surg Oral Med Oral Pathol*. 1981;52(1):102-104.
+3. US Preventive Services Task Force. Screening for asymptomatic carotid artery stenosis: US Preventive Services Task Force recommendation statement. *JAMA*. 2021;325(5):476-481. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+for+asymptomatic+carotid+artery+stenosis%3A+US+Preventive+Services+Task+Force+recommendation+statement+US+2021)
+4. Visseren FLJ, Mach F, Smulders YM, et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *Eur Heart J*. 2021;42(34):3227-3337. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2021+ESC+Guidelines+on+cardiovascular+disease+prevention+in+clinical+practice+Visseren+2021)
+5. Klemetti E, Kolmakov S, Kröger H. Pantomography in assessment of the osteoporosis risk group. *Scand J Dent Res*. 1994;102(1):68-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pantomography+in+assessment+of+the+osteoporosis+risk+group+Klemetti+1994)
+6. Taguchi A. Triage screening for osteoporosis in dental clinics using panoramic radiographs. *Oral Dis*. 2010;16(4):316-327. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Triage+screening+for+osteoporosis+in+dental+clinics+using+panoramic+radiographs+Taguchi+2010)
+7. Friedlander AH, Lande A. Panoramic radiographic identification of carotid arterial plaques. *Oral Surg Oral Med Oral Pathol*. 1981;52(1):102-104. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Panoramic+radiographic+identification+of+carotid+arterial+plaques+Friedlander+1981)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
-9. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. Londres: FGDP(UK); edición vigente en línea.
+9. Faculty of General Dental Practice (UK). Selection Criteria for Dental Radiography. Londres: FGDP(UK); edición vigente en línea. [Documento](https://cgdent.uk/selection-criteria-for-dental-radiography/)

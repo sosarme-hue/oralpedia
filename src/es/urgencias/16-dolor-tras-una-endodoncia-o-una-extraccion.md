@@ -17,7 +17,7 @@ rel: enfermedades/alveolitis-seca, enfermedades/diente-endodonciado-que-vuelve-a
 
 ## Qué hacer ya
 
-**Acude a urgencias** el mismo día si aparece hinchazón que avanza hacia el ojo o el cuello, dificultad para tragar o respirar, imposibilidad de abrir la boca o fiebre alta con malestar general: pueden ser signos de una infección que se extiende (ver [infección dental con dificultad para tragar o respirar](../infeccion-dental-con-dificultad-para-tragar-o-respirar/)).
+**Acude a urgencias** de inmediato si aparece hinchazón que avanza hacia el ojo o el cuello, dificultad para tragar o respirar, imposibilidad de abrir la boca o fiebre alta con malestar general: pueden ser signos de una infección que se extiende (ver [infección dental con dificultad para tragar o respirar](../infeccion-dental-con-dificultad-para-tragar-o-respirar/)).
 
 Si no hay signos de alarma:
 
@@ -169,19 +169,19 @@ El dolor normal tras una endodoncia suele desaparecer en **una semana**. Tras un
 
 ## Fuentes
 
-1. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155:102-17.
-2. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65.
-3. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-4. Duncan HF, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56 Suppl 3:238-95.
-5. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-6. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38.
-7. Sathorn C, Parashos P, Messer H. The prevalence of postoperative pain and flare-up in single- and multiple-visit endodontic treatment: a systematic review. *Int Endod J*. 2008;41:91-9.
-8. Nixdorf DR, et al. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:224-30.
-9. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management. *Int J Oral Maxillofac Surg*. 2002;31:309-17.
-10. Cardoso CL, et al. Clinical concepts of dry socket. *J Oral Maxillofac Surg*. 2010;68:1922-32.
-11. Daly BJM, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968.
-12. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (versión anterior, que incluía la prevención).
-13. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
-14. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of acute dental problems](https://www.sdcep.org.uk/) y [Drug prescribing for dentistry](https://www.sdcep.org.uk/) (ediciones vigentes).
+1. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155:102-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults%2C+and+older+adults+Carrasco-Labra+2024)
+2. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149:256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+3. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+4. Duncan HF, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56 Suppl 3:238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+5. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+6. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pain+prevalence+and+severity+before%2C+during%2C+and+after+root+canal+treatment%3A+a+systematic+review+Pak+2011)
+7. Sathorn C, Parashos P, Messer H. The prevalence of postoperative pain and flare-up in single- and multiple-visit endodontic treatment: a systematic review. *Int Endod J*. 2008;41:91-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+prevalence+of+postoperative+pain+and+flare-up+in+single-+and+multiple-visit+endodontic+treatment%3A+a+systematic+review+Sathorn+2008)
+8. Nixdorf DR, et al. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:224-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+persistent+tooth+pain+after+root+canal+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+9. Blum IR. Contemporary views on dry socket (alveolar osteitis): a clinical appraisal of standardization, aetiopathogenesis and management. *Int J Oral Maxillofac Surg*. 2002;31:309-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Contemporary+views+on+dry+socket+%28alveolar+osteitis%29%3A+a+clinical+appraisal+of+standardization%2C+aetiopathogenesis+and+management+Blum+2002)
+10. Cardoso CL, et al. Clinical concepts of dry socket. *J Oral Maxillofac Surg*. 2010;68:1922-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+concepts+of+dry+socket+Cardoso+2010)
+11. Daly BJM, Sharif MO, Jones K, Worthington HV, Beattie A. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2022;9:CD006968. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2022)
+12. Daly B, Sharif MO, Newton T, Jones K, Worthington HV. Local interventions for the management of alveolar osteitis (dry socket). *Cochrane Database Syst Rev*. 2012;12:CD006968 (versión anterior, que incluía la prevención). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Local+interventions+for+the+management+of+alveolar+osteitis+%28dry+socket%29+Daly+2012)
+13. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
+14. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of acute dental problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/) y [Drug prescribing for dentistry](https://www.sdcep.org.uk/) (ediciones vigentes).
 
 *Fuentes revisadas en diciembre de 2026.*

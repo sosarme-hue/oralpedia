@@ -164,7 +164,7 @@ El médico, el pediatra y la enfermera de familia ven muchas candidiasis: en lac
 | Recurrencias frecuentes sin causa clara | Médico de familia (análisis) y dentista o medicina oral | Preferente |
 | Placa blanca que **no se desprende** o lesión roja que persiste **más de 3 semanas** | Dentista o cirugía oral y maxilofacial para valorar biopsia | Preferente (vía de sospecha de cáncer oral) |
 | Fallo de dos tratamientos o sospecha de resistencia | Medicina oral, medicina interna o enfermedades infecciosas | Preferente |
-| Dolor al tragar con fiebre, inmunodepresión grave, no puede beber | Urgencias hospitalarias | Mismo día |
+| Dolor al tragar con fiebre, inmunodepresión grave, no puede beber | Urgencias hospitalarias | De inmediato |
 | Bebé que rechaza las tomas, poco pañal mojado, decaído | Pediatría o urgencias | Mismo día |
 
 **El papel del higienista dental y de enfermería** es esencial en la prevención: enseñar a limpiar y guardar la prótesis, revisar la técnica inhalatoria, cuidar la boca de las personas dependientes y de las que reciben tratamiento oncológico, y detectar a tiempo las lesiones en residencias (ver [higiene oral en personas dependientes](../../higiene-bucodental/higiene-oral-en-personas-dependientes/)).
@@ -185,7 +185,7 @@ En la mayoría de las personas sanas la candidiasis **se cura en una o dos seman
 
 ## Señales de alarma
 
-**Señales de alarma**: acude a urgencias **el mismo día** si hay **dolor intenso al tragar** o imposibilidad de comer o beber, **fiebre alta** o mal estado general (sobre todo si recibes quimioterapia, tomas inmunosupresores o tienes VIH), o si un bebé rechaza las tomas, está decaído o moja pocos pañales. Ve también a urgencias si la hinchazón se extiende a la cara, el cuello o el suelo de la boca, o si cuesta respirar o abrir la boca. Consulta al dentista o al médico si una placa blanca no se desprende o una mancha roja dura más de tres semanas.
+**Señales de alarma**: acude a urgencias **de inmediato** si hay **dolor intenso al tragar** o imposibilidad de comer o beber, **fiebre alta** o mal estado general (sobre todo si recibes quimioterapia, tomas inmunosupresores o tienes VIH), o si un bebé rechaza las tomas, está decaído o moja pocos pañales. Ve también a urgencias si la hinchazón se extiende a la cara, el cuello o el suelo de la boca, o si cuesta respirar o abrir la boca. Consulta al dentista o al médico si una placa blanca no se desprende o una mancha roja dura más de tres semanas.
 
 ## Mitos y realidades
 
@@ -204,17 +204,17 @@ En la mayoría de las personas sanas la candidiasis **se cura en una o dos seman
 
 ## Fuentes
 
-1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50.
-2. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9.
-3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-4. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-5. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972.
-6. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807.
+1. Pappas PG, Kauffman CA, Andes DR, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. *Clin Infect Dis*. 2016;62:e1-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+practice+guideline+for+the+management+of+candidiasis%3A+2016+update+by+the+Infectious+Diseases+Society+of+America+Pappas+2016)
+2. Akpan A, Morgan R. Oral candidiasis. *Postgrad Med J*. 2002;78:455-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+candidiasis+Akpan+2002)
+3. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+4. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures+Felton+2011)
+5. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for treating oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD001972. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
+6. Worthington HV, Clarkson JE, Khalid T, Meyer S, McCabe M. Interventions for preventing oral candidiasis for patients with cancer receiving treatment. *Cochrane Database Syst Rev*. 2010;(7):CD003807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+preventing+oral+candidiasis+for+patients+with+cancer+receiving+treatment+Worthington+2010)
 7. Medicines and Healthcare products Regulatory Agency (MHRA). [Topical miconazole, including oral gel: reminder of potential for serious interactions with warfarin](https://www.gov.uk/drug-safety-update/topical-miconazole-including-oral-gel-reminder-of-potential-for-serious-interactions-with-warfarin). Drug Safety Update, 2016.
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/) (fichas técnicas de nistatina, miconazol y fluconazol).
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
-11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+11. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 12. NHS. [Oral thrush in adults](https://www.nhs.uk/conditions/oral-thrush-mouth-thrush/).
 
 *Fuentes revisadas en diciembre de 2026.*

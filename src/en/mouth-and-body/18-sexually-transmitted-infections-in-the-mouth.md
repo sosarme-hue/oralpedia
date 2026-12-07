@@ -89,10 +89,10 @@ GPs and practice nurses can do much of the work: ask about sexual health matter-
 | Ulcer, patch or lump not healed in 3 weeks | Urgent referral to oral and maxillofacial surgery for biopsy |
 | Possible exposure to HIV | **A&E or sexual health clinic within 72 hours** (ideally 24) for post-exposure prophylaxis |
 | Rash on palms and soles, fever and mouth lesions | GP or sexual health clinic, urgently |
-| Sore throat with inability to swallow saliva, drooling, muffled voice or difficulty breathing | **Hospital A&E the same day** |
+| Sore throat with inability to swallow saliva, drooling, muffled voice or difficulty breathing | **Hospital A&E immediately** |
 | Loss of vision or hearing, severe headache or neurological symptoms with known or suspected syphilis | **A&E the same day** (neurosyphilis or ocular syphilis) |
 
-**Warning signs**: go to A&E the same day if you have **difficulty swallowing or breathing**, swelling spreading to the neck or floor of the mouth, a **high fever** and feel very unwell, or eye, ear or neurological symptoms. After a possible HIV exposure, do not wait: post-exposure prophylaxis becomes less effective with every hour.
+**Warning signs**: go to A&E immediately if you have **difficulty swallowing or breathing**, swelling spreading to the neck or floor of the mouth, a **high fever** and feel very unwell, or eye, ear or neurological symptoms. After a possible HIV exposure, do not wait: post-exposure prophylaxis becomes less effective with every hour.
 
 ## Prevention
 
@@ -127,15 +127,15 @@ GPs and practice nurses can do much of the work: ask about sexual health matter-
 
 ## Sources
 
-1. World Health Organization. *Implementing the global health sector strategies on HIV, viral hepatitis and sexually transmitted infections, 2022-2030: report on progress and gaps 2024*. Geneva: WHO; 2024.
-2. World Health Organization. Herpes simplex virus. Fact sheet (current update).
+1. World Health Organization. *Implementing the global health sector strategies on HIV, viral hepatitis and sexually transmitted infections, 2022-2030: report on progress and gaps 2024*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240094925)
+2. World Health Organization. Herpes simplex virus. Fact sheet (current update). [Document](https://www.who.int/news-room/fact-sheets/detail/herpes-simplex-virus)
 3. European Centre for Disease Prevention and Control. *Gonorrhoea* and *Syphilis*. Annual epidemiological reports for 2023. Stockholm: ECDC; 2025.
 4. Centro Nacional de Epidemiología. *Vigilancia epidemiológica de las infecciones de transmisión sexual en España*. Instituto de Salud Carlos III; latest annual report.
-5. UK Health Security Agency. *Sexually transmitted infections (STIs): annual data*. Latest release.
-6. Workowski KA, Bachmann LH, Chan PA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187.
-7. Gillison ML, Broutian T, Pickard RK, et al. Prevalence of oral HPV infection in the United States, 2009-2010. *JAMA*. 2012;307:693-703.
-8. Chow EPF, Williamson DA, Hocking JS, et al. Antiseptic mouthwash for gonorrhoea prevention (OMEGA): a randomised, double-blind, parallel-group, multicentre trial. *Lancet Infect Dis*. 2021;21:647-56.
-9. Leuci S, Martina S, Adamo D, et al. Oral syphilis: a retrospective analysis of 12 cases and a review of the literature. *Oral Dis*. 2013;19:738-46.
+5. UK Health Security Agency. *Sexually transmitted infections (STIs): annual data*. Latest release. [Document](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables)
+6. Workowski KA, Bachmann LH, Chan PA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sexually+transmitted+infections+treatment+guidelines%2C+2021+Workowski+2021)
+7. Gillison ML, Broutian T, Pickard RK, et al. Prevalence of oral HPV infection in the United States, 2009-2010. *JAMA*. 2012;307:693-703. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oral+HPV+infection+in+the+United+States%2C+2009-2010+Gillison+2012)
+8. Chow EPF, Williamson DA, Hocking JS, et al. Antiseptic mouthwash for gonorrhoea prevention (OMEGA): a randomised, double-blind, parallel-group, multicentre trial. *Lancet Infect Dis*. 2021;21:647-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antiseptic+mouthwash+for+gonorrhoea+prevention+%28OMEGA%29%3A+a+randomised%2C+double-blind%2C+parallel-group%2C+multicentre+trial+Chow+2021)
+9. Leuci S, Martina S, Adamo D, et al. Oral syphilis: a retrospective analysis of 12 cases and a review of the literature. *Oral Dis*. 2013;19:738-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+syphilis%3A+a+retrospective+analysis+of+12+cases+and+a+review+of+the+literature+Leuci+2013)
 10. Ministerio de Sanidad. *Calendario común de vacunación a lo largo de toda la vida*. Consejo Interterritorial del SNS; current edition.
 11. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.
 

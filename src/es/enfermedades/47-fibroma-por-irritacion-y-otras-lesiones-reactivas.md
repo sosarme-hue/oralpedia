@@ -189,13 +189,13 @@ El **higienista dental** elimina la placa y el sarro que alimentan las lesiones 
 ## Fuentes
 
 1. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
-2. Buchner A, Shnaiderman-Shapiro A, Vered M. Relative frequency of localized reactive hyperplastic lesions of the gingiva: a retrospective study of 1675 cases from Israel. *J Oral Pathol Med*. 2010;39:631-8.
-3. Kfir Y, Buchner A, Hansen LS. Reactive lesions of the gingiva: a clinicopathological study of 741 cases. *J Periodontol*. 1980;51:655-61.
-4. Gordón-Núñez MA, de Vasconcelos Carvalho M, Benevenuto TG, et al. Oral pyogenic granuloma: a retrospective analysis of 293 cases in a Brazilian population. *J Oral Maxillofac Surg*. 2010;68:2185-8.
-5. Bouquot JE. Common oral lesions found during a mass screening examination. *J Am Dent Assoc*. 1986;112:50-7.
-6. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
+2. Buchner A, Shnaiderman-Shapiro A, Vered M. Relative frequency of localized reactive hyperplastic lesions of the gingiva: a retrospective study of 1675 cases from Israel. *J Oral Pathol Med*. 2010;39:631-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Relative+frequency+of+localized+reactive+hyperplastic+lesions+of+the+gingiva%3A+a+retrospective+study+of+1675+cases+from+Israel+Buchner+2010)
+3. Kfir Y, Buchner A, Hansen LS. Reactive lesions of the gingiva: a clinicopathological study of 741 cases. *J Periodontol*. 1980;51:655-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Reactive+lesions+of+the+gingiva%3A+a+clinicopathological+study+of+741+cases+Kfir+1980)
+4. Gordón-Núñez MA, de Vasconcelos Carvalho M, Benevenuto TG, et al. Oral pyogenic granuloma: a retrospective analysis of 293 cases in a Brazilian population. *J Oral Maxillofac Surg*. 2010;68:2185-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+pyogenic+granuloma%3A+a+retrospective+analysis+of+293+cases+in+a+Brazilian+population+Gord%C3%B3n-N%C3%BA%C3%B1ez+2010)
+5. Bouquot JE. Common oral lesions found during a mass screening examination. *J Am Dent Assoc*. 1986;112:50-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Common+oral+lesions+found+during+a+mass+screening+examination+Bouquot+1986)
+6. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 8. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
-9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

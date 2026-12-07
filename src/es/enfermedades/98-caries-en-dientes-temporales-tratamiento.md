@@ -128,7 +128,7 @@ El pediatra, el médico de familia y la enfermera ven muchas bocas infantiles. S
 | Manchas blancas o caries sin dolor | Dentista (normal); reforzar flúor y dieta |
 | Caries extensas, varios dientes, dolor provocado | Dentista u odontopediatra (preferente) |
 | Dolor nocturno, fístula o pequeño flemón sin afectación general | Dentista en 24-48 horas |
-| Hinchazón facial, fiebre, decaimiento, trismo o dificultad para tragar | **Urgencias hospitalarias el mismo día** |
+| Hinchazón facial, fiebre, decaimiento, trismo o dificultad para tragar | **Urgencias hospitalarias de inmediato** |
 | Caries extensa con ansiedad grave o necesidades especiales | Odontopediatría hospitalaria |
 | Sospecha de negligencia (caries no tratadas pese a dolor y avisos) | Trabajo social y protocolos de protección infantil |
 
@@ -147,7 +147,7 @@ En **España**, el Plan de ampliación de la cartera común de servicios de salu
 
 Tras tratar la caries, el niño sigue teniendo **riesgo alto** hasta que cambian los hábitos: revisiones cada **3-6 meses**. Las lesiones detenidas con flúor o FDP deben comprobarse en cada visita. Un diente con pulpotomía o corona puede durar hasta el recambio.
 
-**Señales de alarma**: acude a urgencias el mismo día si el niño tiene **hinchazón de la cara** que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta con mal estado general**, **dificultad para tragar, respirar o abrir la boca**. Llama al **112** si hay dificultad respiratoria.
+**Señales de alarma**: acude a urgencias de inmediato si el niño tiene **hinchazón de la cara** que se extiende hacia el ojo, el cuello o el suelo de la boca, **fiebre alta con mal estado general**, **dificultad para tragar, respirar o abrir la boca**. Llama al **112** si hay dificultad respiratoria.
 
 ## Mitos y realidades
 
@@ -168,17 +168,17 @@ Tras tratar la caries, el niño sigue teniendo **riesgo alto** hasta que cambian
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-3. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28(2):58-67.
-4. Crystal YO, Marghalani AA, Ureles SD, et al. Use of silver diamine fluoride for dental caries management in children and adolescents, including those with special health care needs. *Pediatr Dent*. 2017;39(5):135-45.
-5. Fung MHT, Duangthip D, Wong MCM, Lo ECM, Chu CH. Randomized clinical trial of 12% and 38% silver diamine fluoride treatment. *J Dent Res*. 2018;97(2):171-8.
-6. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90(12):1405-10.
-7. Santamaría RM, Innes NPT, Machiulskiene V, Evans DJP, Splieth CH. Caries management strategies for primary molars: 1-yr randomized control trial results. *J Dent Res*. 2014;93(11):1062-9.
-8. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice. *J Dent Res*. 2020;99(1):36-43.
-9. Innes NP, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512.
-10. Smaïl-Faugeron V, Glenny AM, Courson F, et al. Pulp treatment for extensive decay in primary teeth. *Cochrane Database Syst Rev*. 2018;(5):CD003220.
+2. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+3. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Adv Dent Res*. 2016;28(2):58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+4. Crystal YO, Marghalani AA, Ureles SD, et al. Use of silver diamine fluoride for dental caries management in children and adolescents, including those with special health care needs. *Pediatr Dent*. 2017;39(5):135-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Use+of+silver+diamine+fluoride+for+dental+caries+management+in+children+and+adolescents%2C+including+those+with+special+health+care+needs+Crystal+2017)
+5. Fung MHT, Duangthip D, Wong MCM, Lo ECM, Chu CH. Randomized clinical trial of 12% and 38% silver diamine fluoride treatment. *J Dent Res*. 2018;97(2):171-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+clinical+trial+of+12%25+and+38%25+silver+diamine+fluoride+treatment+Fung+2018)
+6. Innes NP, Evans DJ, Stirrups DR. Sealing caries in primary molars: randomized control trial, 5-year results. *J Dent Res*. 2011;90(12):1405-10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Sealing+caries+in+primary+molars%3A+randomized+control+trial%2C+5-year+results+Innes+2011)
+7. Santamaría RM, Innes NPT, Machiulskiene V, Evans DJP, Splieth CH. Caries management strategies for primary molars: 1-yr randomized control trial results. *J Dent Res*. 2014;93(11):1062-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Caries+management+strategies+for+primary+molars%3A+1-yr+randomized+control+trial+results+Santamar%C3%ADa+2014)
+8. Innes NPT, Clarkson JE, Douglas GVA, et al. Child caries management: a randomized controlled trial in dental practice. *J Dent Res*. 2020;99(1):36-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Child+caries+management%3A+a+randomized+controlled+trial+in+dental+practice+Innes+2020)
+9. Innes NP, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database Syst Rev*. 2015;(12):CD005512. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Preformed+crowns+for+decayed+primary+molar+teeth+Innes+2015)
+10. Smaïl-Faugeron V, Glenny AM, Courson F, et al. Pulp treatment for extensive decay in primary teeth. *Cochrane Database Syst Rev*. 2018;(5):CD003220. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pulp+treatment+for+extensive+decay+in+primary+teeth+Sma%C3%AFl-Faugeron+2018)
 11. American Academy of Pediatric Dentistry. Pulp therapy for primary and immature permanent teeth. *The Reference Manual of Pediatric Dentistry*. Edición vigente.
-12. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, sobre el mercurio (modifica el Reglamento (UE) 2017/852).
+12. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, sobre el mercurio (modifica el Reglamento (UE) 2017/852). [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 13. Ministerio de Sanidad. Plan de ampliación de la cartera común de servicios de salud bucodental del SNS. 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

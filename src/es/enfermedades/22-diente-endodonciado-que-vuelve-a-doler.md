@@ -14,7 +14,7 @@ rel: tratamientos/retratamiento-endodontico, tratamientos/cirugia-apical, enferm
 - **Cuánto afecta:** Tras la endodoncia, alrededor del **40 %** de las personas tiene algo de dolor el primer día y en torno al **11 %** a la semana (revisión sistemática de Pak y White, 2011). Un **5,3 %** de los dientes sigue doliendo **6 meses o más** después (metaanálisis de Nixdorf y colaboradores, 2010).
 - **Síntomas o cómo se detecta:** Dolor al morder, diente «alto», hinchazón o fístula en la encía, sensación de presión; a veces solo una imagen en la radiografía sin síntomas. Se estudia con exploración, sondaje, pruebas de percusión y mordida, radiografía periapical y, si hace falta, tomografía de haz cónico.
 - **Tratamiento y seguimiento:** Depende de la causa: **ajuste de la mordida**, **retratamiento** de conductos, **cirugía apical**, nueva restauración o **extracción** si el diente está fracturado. Si el dolor no es dental, tratamiento del dolor orofacial.
-- **Cuándo consultar o ir a urgencias:** Al dentista si el dolor dura más de una semana, va a más o aparece meses después; a urgencias **el mismo día** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Al dentista si el dolor dura más de una semana, va a más o aparece meses después; a urgencias **de inmediato** si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -132,7 +132,7 @@ Si tras un estudio completo no hay patología dental, el tratamiento pasa a ser 
 | Molestia leve al morder en la primera semana | Esperar; dentista si no mejora |
 | Dolor que dura más de 1-2 semanas, empeora o aparece meses después; fístula | Dentista o endodoncista, **preferente** |
 | Flemón localizado sin afectación general | Dentista **urgente** (24-48 h) |
-| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia; fiebre alta | **Urgencias hospitalarias** el mismo día; ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/) |
+| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia; fiebre alta | **Urgencias hospitalarias** de inmediato; ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/) |
 | Dolor crónico sin causa dental tras estudio | Unidad de dolor orofacial, medicina oral o neurología |
 
 **El papel del higienista dental** es mantener la salud periodontal del diente y del resto de la boca y detectar a tiempo caries en los márgenes de las coronas. **Enfermería** ayuda a reconocer el dolor crónico y a evitar el uso repetido de antibióticos.
@@ -169,18 +169,18 @@ La Sociedad Europea de Endodoncia recomienda una **radiografía de control al a�
 
 ## Fuentes
 
-1. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38.
-2. Nixdorf DR, Moana-Filho EJ, Law AS, et al. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:224-30.
-3. Nixdorf DR, Moana-Filho EJ, Law AS, et al. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:1494-8.
-4. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89.
-5. Ng YL, Mann V, Gulabivala K. Outcome of secondary root canal treatment: a systematic review of the literature. *Int Endod J*. 2008;41:1026-46.
-6. Setzer FC, Shah SB, Kohli MR, et al. Outcome of endodontic surgery: a meta-analysis of the literature, part 1: comparison of traditional root-end surgery and endodontic microsurgery. *J Endod*. 2010;36:1757-65.
-7. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-8. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39:921-30.
-9. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8.
-10. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+1. Pak JG, White SN. Pain prevalence and severity before, during, and after root canal treatment: a systematic review. *J Endod*. 2011;37:429-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pain+prevalence+and+severity+before%2C+during%2C+and+after+root+canal+treatment%3A+a+systematic+review+Pak+2011)
+2. Nixdorf DR, Moana-Filho EJ, Law AS, et al. Frequency of persistent tooth pain after root canal therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:224-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+persistent+tooth+pain+after+root+canal+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+3. Nixdorf DR, Moana-Filho EJ, Law AS, et al. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36:1494-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+nonodontogenic+pain+after+endodontic+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+4. Ng YL, Mann V, Gulabivala K. Tooth survival following non-surgical root canal treatment: a systematic review of the literature. *Int Endod J*. 2010;43:171-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+survival+following+non-surgical+root+canal+treatment%3A+a+systematic+review+of+the+literature+Ng+2010)
+5. Ng YL, Mann V, Gulabivala K. Outcome of secondary root canal treatment: a systematic review of the literature. *Int Endod J*. 2008;41:1026-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+secondary+root+canal+treatment%3A+a+systematic+review+of+the+literature+Ng+2008)
+6. Setzer FC, Shah SB, Kohli MR, et al. Outcome of endodontic surgery: a meta-analysis of the literature, part 1: comparison of traditional root-end surgery and endodontic microsurgery. *J Endod*. 2010;36:1757-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+endodontic+surgery%3A+a+meta-analysis+of+the+literature%2C+part+1%3A+comparison+of+traditional+root-end+surgery+and+endodontic+microsurgery+Setzer+2010)
+7. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+8. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+European+2006)
+9. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+endodontics+Patel+2019)
+10. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 12. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2021.
-13. Nair PNR. On the causes of persistent apical periodontitis: a review. *Int Endod J*. 2006;39:249-81.
+13. Nair PNR. On the causes of persistent apical periodontitis: a review. *Int Endod J*. 2006;39:249-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=On+the+causes+of+persistent+apical+periodontitis%3A+a+review+Nair+2006)
 
 *Fuentes revisadas en diciembre de 2026.*

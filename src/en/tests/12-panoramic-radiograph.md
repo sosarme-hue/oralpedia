@@ -125,12 +125,12 @@ The **dentist** prescribes and interprets it. The **oral and maxillofacial surge
 
 ## Sources
 
-1. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018).
-2. American Dental Association, U.S. Food and Drug Administration. *Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure*. 2012.
-3. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020.
+1. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018). [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+2. American Dental Association, U.S. Food and Drug Administration. *Dental Radiographic Examinations: Recommendations for Patient Selection and Limiting Radiation Exposure*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Food+and+Drug+Administration+American+2012)
+3. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020. [Document](https://www.rqia.org.uk/RQIA/files/44/449bdd1c-ccb0-4322-b0df-616a0de88fe4.pdf)
 4. European Commission. *Radiation Protection 136: European Guidelines on Radiation Protection in Dental Radiology*. Luxembourg; 2004.
-5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28(1):20-25.
-6. Estrela C, Bueno MR, Leles CR, Azevedo B, Azevedo JR. Accuracy of cone beam computed tomography and panoramic and periapical radiography for detection of apical periodontitis. *J Endod*. 2008;34(3):273-279.
+5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28(1):20-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+radiological+prediction+of+inferior+alveolar+nerve+injury+during+third+molar+surgery+Rood+1990)
+6. Estrela C, Bueno MR, Leles CR, Azevedo B, Azevedo JR. Accuracy of cone beam computed tomography and panoramic and periapical radiography for detection of apical periodontitis. *J Endod*. 2008;34(3):273-279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Accuracy+of+cone+beam+computed+tomography+and+panoramic+and+periapical+radiography+for+detection+of+apical+periodontitis+Estrela+2008)
 7. White SC, Pharoah MJ, eds. *White and Pharoah's Oral Radiology: Principles and Interpretation*. 8th ed. St Louis: Elsevier; 2019.
-8. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4.
-9. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK Statutory Instruments 2017 No. 1322.
+8. Benavides E, Krecioch JR, Connolly RT, et al. Optimizing radiation safety in dentistry: Clinical recommendations and regulatory considerations. *J Am Dent Assoc*. 2024;155(4):280-293.e4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Optimizing+radiation+safety+in+dentistry%3A+Clinical+recommendations+and+regulatory+considerations+Benavides+2024)
+9. The Ionising Radiation (Medical Exposure) Regulations 2017 (IR(ME)R). UK Statutory Instruments 2017 No. 1322. [Document](https://www.legislation.gov.uk/uksi/2017/1322/contents/made)

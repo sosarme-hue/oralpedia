@@ -14,7 +14,7 @@ rel: enfermedades/quiste-radicular, enfermedades/tumores-odontogenicos-ameloblas
 - **How common it is:** They are the most common lesions inside the jaws. In a 30-year UK series (Jones and colleagues, 2006), odontogenic cysts made up **12.8%** of all oral biopsy specimens: **52.3%** were radicular, **18.1%** dentigerous and **11.6%** keratocysts.
 - **Symptoms or how it is found:** Almost always an **incidental finding on a dental X-ray**. As they grow they can expand the bone, move teeth, become infected and hurt. The definitive diagnosis comes from **microscopic examination** of the removed cyst.
 - **Treatment and follow-up:** Depending on the type: treating the causative tooth (root canal treatment or extraction), **removing the cyst** (enucleation) or, if very large, **decompressing** it first. Keratocysts tend to **recur** and need checks for years.
-- **When to get help:** See your dentist if something has been seen on an X-ray, you notice a hard swelling of the gum or bone, or a tooth becomes loose for no reason. Go to A&E the same day if swelling spreads to the eye, neck or floor of the mouth, with fever or difficulty swallowing.
+- **When to get help:** See your dentist if something has been seen on an X-ray, you notice a hard swelling of the gum or bone, or a tooth becomes loose for no reason. Go to A&E immediately if swelling spreads to the eye, neck or floor of the mouth, with fever or difficulty swallowing.
 
 ## What it is
 
@@ -142,7 +142,7 @@ The outlook is **excellent**: most cysts are cured with a single treatment and t
 
 ## Warning signs
 
-**Warning signs**: seek advice soon if you notice **numbness of the lip or chin**, a **swelling that grows** over weeks, **loose teeth** without gum disease, or **persistent pain** in an area where you were told there was a cyst. Go to **A&E the same day** if swelling spreads towards the **eye, neck or floor of the mouth**, you have a **high fever**, you have difficulty **swallowing, breathing or opening your mouth**, or you feel a **crack and severe pain** in the jaw after a minor knock.
+**Warning signs**: seek advice soon if you notice **numbness of the lip or chin**, a **swelling that grows** over weeks, **loose teeth** without gum disease, or **persistent pain** in an area where you were told there was a cyst. Go to **A&E immediately** if swelling spreads towards the **eye, neck or floor of the mouth**, you have a **high fever**, you have difficulty **swallowing, breathing or opening your mouth**, or you feel a **crack and severe pain** in the jaw after a minor knock.
 
 ## Myths and facts
 
@@ -164,13 +164,13 @@ The outlook is **excellent**: most cysts are cured with a single treatment and t
 ## Sources
 
 1. World Health Organization. *WHO Classification of Tumours: Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024.
-2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75.
-3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84.
-4. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7.
-5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14.
-6. Bree AF, Shah MR; BCNS Colloquium Group. Consensus statement from the first international colloquium on basal cell nevus syndrome (BCNS). *Am J Med Genet A*. 2011;155A:2091-7.
-7. Al-Moraissi EA, Dahan AA, Alwadeai MS, et al. What surgical treatment has the lowest recurrence rate following the management of keratocystic odontogenic tumor?: a large systematic review and meta-analysis. *J Craniomaxillofac Surg*. 2017;45:131-44.
-8. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
+2. Vered M, Wright JM. Update from the 5th edition of the World Health Organization classification of head and neck tumors: odontogenic and maxillofacial bone tumours. *Head Neck Pathol*. 2022;16:63-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Update+from+the+5th+edition+of+the+World+Health+Organization+classification+of+head+and+neck+tumors%3A+odontogenic+and+maxillofacial+bone+tumours+Vered+2022)
+3. Soluk-Tekkesin M, Wright JM. The World Health Organization classification of odontogenic lesions: a summary of the changes of the 2022 (5th) edition. *Turk Patoloji Derg*. 2022;38:168-84. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+World+Health+Organization+classification+of+odontogenic+lesions%3A+a+summary+of+the+changes+of+the+2022+%285th%29+edition+Soluk-Tekkesin+2022)
+4. Jones AV, Craig GT, Franklin CD. Range and demographics of odontogenic cysts diagnosed in a UK population over a 30-year period. *J Oral Pathol Med*. 2006;35:500-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Range+and+demographics+of+odontogenic+cysts+diagnosed+in+a+UK+population+over+a+30-year+period+Jones+2006)
+5. Johnson NR, Gannon OM, Savage NW, Batstone MD. Frequency of odontogenic cysts and tumors: a systematic review. *J Investig Clin Dent*. 2014;5:9-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+odontogenic+cysts+and+tumors%3A+a+systematic+review+Johnson+2014)
+6. Bree AF, Shah MR; BCNS Colloquium Group. Consensus statement from the first international colloquium on basal cell nevus syndrome (BCNS). *Am J Med Genet A*. 2011;155A:2091-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus+statement+from+the+first+international+colloquium+on+basal+cell+nevus+syndrome+%28BCNS%29+Bree+2011)
+7. Al-Moraissi EA, Dahan AA, Alwadeai MS, et al. What surgical treatment has the lowest recurrence rate following the management of keratocystic odontogenic tumor?: a large systematic review and meta-analysis. *J Craniomaxillofac Surg*. 2017;45:131-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=What+surgical+treatment+has+the+lowest+recurrence+rate+following+the+management+of+keratocystic+odontogenic+tumor%3F%3A+a+large+systematic+review+and+meta-analysis+Al-Moraissi+2017)
+8. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
 9. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 

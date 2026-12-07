@@ -117,13 +117,13 @@ Las coronas, puentes y prótesis fijas **no forman parte, con carácter general,
 
 ## Fuentes
 
-1. Gracis S, Thompson VP, Ferencz JL, Silva NR, Bonfante EA. A new classification system for all-ceramic and ceramic-like restorative materials. *Int J Prosthodont*. 2015;28(3):227-35.
-2. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31(6):603-23.
-3. Pjetursson BE, Sailer I, Makarov NA, Zwahlen M, Thoma DS. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part II: Multiple-unit FDPs. *Dent Mater*. 2015;31(6):624-39.
-4. Kelly JR, Benetti P. Ceramic materials in dentistry: historical evolution and current practice. *Aust Dent J*. 2011;56 Suppl 1:84-96.
-5. Zhang Y, Kelly JR. Dental ceramics for restoration and metal veneering. *Dent Clin North Am*. 2017;61(4):797-819.
+1. Gracis S, Thompson VP, Ferencz JL, Silva NR, Bonfante EA. A new classification system for all-ceramic and ceramic-like restorative materials. *Int J Prosthodont*. 2015;28(3):227-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+classification+system+for+all-ceramic+and+ceramic-like+restorative+materials+Gracis+2015)
+2. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dent Mater*. 2015;31(6):603-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+I%3A+Single+crowns+%28SCs%29+Sailer+2015)
+3. Pjetursson BE, Sailer I, Makarov NA, Zwahlen M, Thoma DS. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part II: Multiple-unit FDPs. *Dent Mater*. 2015;31(6):624-39. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+II%3A+Multiple-unit+FDPs+Pjetursson+2015)
+4. Kelly JR, Benetti P. Ceramic materials in dentistry: historical evolution and current practice. *Aust Dent J*. 2011;56 Suppl 1:84-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ceramic+materials+in+dentistry%3A+historical+evolution+and+current+practice+Kelly+2011)
+5. Zhang Y, Kelly JR. Dental ceramics for restoration and metal veneering. *Dent Clin North Am*. 2017;61(4):797-819. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+ceramics+for+restoration+and+metal+veneering+Zhang+2017)
 6. International Organization for Standardization. ISO 6872: Dentistry — Ceramic materials (edición vigente).
-7. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, sobre los productos sanitarios; y Real Decreto 192/2023, de 21 de marzo, por el que se regulan los productos sanitarios (España).
-8. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, que modifica el Reglamento (UE) 2017/852 sobre el mercurio (amalgama dental).
+7. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, sobre los productos sanitarios; y Real Decreto 192/2023, de 21 de marzo, por el que se regulan los productos sanitarios (España). [Documento](https://eur-lex.europa.eu/eli/reg/2017/745/oj)
+8. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, que modifica el Reglamento (UE) 2017/852 sobre el mercurio (amalgama dental). [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 
 *Fuentes revisadas en diciembre de 2026.*

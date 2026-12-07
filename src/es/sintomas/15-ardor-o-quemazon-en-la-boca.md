@@ -61,7 +61,7 @@ La revisión de **Wu y colaboradores (2022)**, que reunió estudios de distintos
 - Ampollas o zonas en carne viva en la boca y en la piel o los ojos.
 - Tristeza intensa, desesperanza o ideas de hacerse daño ligadas al dolor crónico: coméntalo con tu médico de familia sin esperar.
 
-El ardor bucal en sí **no es una urgencia**. Solo se acude a urgencias el mismo día si se acompaña de hinchazón de labios o lengua con dificultad para respirar (reacción alérgica, **112**) o de fiebre alta con mal estado general.
+El ardor bucal en sí **no es una urgencia**. Solo se acude a urgencias de inmediato si se acompaña de hinchazón de labios o lengua con dificultad para respirar (reacción alérgica, **112**) o de fiebre alta con mal estado general.
 
 ## Qué preguntará y explorará el profesional
 
@@ -115,12 +115,12 @@ Si todo es normal y el ardor cumple los criterios de tiempo, se llega al diagnó
 
 ## Fuentes
 
-1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-2. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28:1431-40.
-3. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779.
-4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211.
-5. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37:627-47.
-6. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34.
+1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+2. Wu S, Zhang W, Yan J, Noma N, Young A, Yan Z. Worldwide prevalence estimates of burning mouth syndrome: a systematic review and meta-analysis. *Oral Dis*. 2022;28:1431-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Worldwide+prevalence+estimates+of+burning+mouth+syndrome%3A+a+systematic+review+and+meta-analysis+Wu+2022)
+3. McMillan R, Forssell H, Buchanan JA, Glenny AM, Weldon JC, Zakrzewska JM. Interventions for treating burning mouth syndrome. *Cochrane Database Syst Rev*. 2016;11:CD002779. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+burning+mouth+syndrome+McMillan+2016)
+4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
+5. Jääskeläinen SK, Woda A. Burning mouth syndrome. *Cephalalgia*. 2017;37:627-47. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Burning+mouth+syndrome+J%C3%A4%C3%A4skel%C3%A4inen+2017)
+6. Reamy BV, Derby R, Bunt CW. Common tongue conditions in primary care. *Am Fam Physician*. 2010;81:627-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Common+tongue+conditions+in+primary+care+Reamy+2010)
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones posteriores.
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/) (fichas técnicas).

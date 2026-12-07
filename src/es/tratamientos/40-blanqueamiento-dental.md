@@ -123,16 +123,16 @@ El blanqueamiento por motivos estéticos **no está incluido** en la cartera com
 
 ## Fuentes
 
-1. Directiva 2011/84/UE del Consejo, de 20 de septiembre de 2011, que modifica la Directiva 76/768/CEE relativa a los productos cosméticos, para adaptar su anexo III al progreso técnico. *DOUE*. 2011;L283:36-8.
-2. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos (anexo III, peróxido de hidrógeno).
-3. Hasson H, Ismail AI, Neiva G. Home-based chemically-induced whitening of teeth in adults. *Cochrane Database Syst Rev*. 2006;(4):CD006202.
-4. Haywood VB, Heymann HO. Nightguard vital bleaching. *Quintessence Int*. 1989;20:173-6.
-5. Joiner A. The bleaching of teeth: a review of the literature. *J Dent*. 2006;34:412-9.
-6. He LB, Shao MY, Tan K, Xu X, Li JY. The effects of light on bleaching and tooth sensitivity during in-office vital bleaching: a systematic review and meta-analysis. *J Dent*. 2012;40:644-53.
-7. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70.
-8. Plotino G, Buono L, Grande NM, Pameijer CH, Somma F. Nonvital tooth bleaching: a review of the literature and clinical procedures. *J Endod*. 2008;34:394-407.
+1. Directiva 2011/84/UE del Consejo, de 20 de septiembre de 2011, que modifica la Directiva 76/768/CEE relativa a los productos cosméticos, para adaptar su anexo III al progreso técnico. *DOUE*. 2011;L283:36-8. [Documento](https://eur-lex.europa.eu/eli/dir/2011/84/oj)
+2. Reglamento (CE) n.º 1223/2009 del Parlamento Europeo y del Consejo, sobre los productos cosméticos (anexo III, peróxido de hidrógeno). [Documento](https://eur-lex.europa.eu/eli/reg/2009/1223/oj)
+3. Hasson H, Ismail AI, Neiva G. Home-based chemically-induced whitening of teeth in adults. *Cochrane Database Syst Rev*. 2006;(4):CD006202. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Home-based+chemically-induced+whitening+of+teeth+in+adults+Hasson+2006)
+4. Haywood VB, Heymann HO. Nightguard vital bleaching. *Quintessence Int*. 1989;20:173-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nightguard+vital+bleaching+Haywood+1989)
+5. Joiner A. The bleaching of teeth: a review of the literature. *J Dent*. 2006;34:412-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+bleaching+of+teeth%3A+a+review+of+the+literature+Joiner+2006)
+6. He LB, Shao MY, Tan K, Xu X, Li JY. The effects of light on bleaching and tooth sensitivity during in-office vital bleaching: a systematic review and meta-analysis. *J Dent*. 2012;40:644-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effects+of+light+on+bleaching+and+tooth+sensitivity+during+in-office+vital+bleaching%3A+a+systematic+review+and+meta-analysis+He+2012)
+7. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
+8. Plotino G, Buono L, Grande NM, Pameijer CH, Somma F. Nonvital tooth bleaching: a review of the literature and clinical procedures. *J Endod*. 2008;34:394-407. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Nonvital+tooth+bleaching%3A+a+review+of+the+literature+and+clinical+procedures+Plotino+2008)
 9. Scientific Committee on Consumer Products (SCCP). Opinion on hydrogen peroxide, in its free form or when released, in oral hygiene products and tooth whitening products. Comisión Europea; 2007.
-10. American Dental Association. Tooth whitening: Oral Health Topics. [ada.org](https://www.ada.org/).
+10. American Dental Association. Tooth whitening: Oral Health Topics. [ada.org](https://www.ada.org/resources/ada-library/oral-health-topics/whitening).
 11. Consejo General de Dentistas de España. [Información para pacientes](https://www.consejodentistas.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

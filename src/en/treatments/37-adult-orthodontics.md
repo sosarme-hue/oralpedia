@@ -149,15 +149,15 @@ In Spain, adult orthodontics is **not included** in the National Health System's
 ## Sources
 
 1. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
-2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71.
-3. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42:331-43.
-4. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing fixed orthodontic treatment. *Cochrane Database Syst Rev*. 2015;(11):CD010887.
-5. Weltman B, Vig KW, Fields HW, Shanker S, Kaizar EE. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137:462-76.
-6. Michelotti A, Iodice G. The role of orthodontics in temporomandibular disorders. *J Oral Rehabil*. 2010;37:411-29.
+2. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
+3. Papageorgiou SN, Koletsi D, Iliadi A, Peltomaki T, Eliades T. Treatment outcome with orthodontic aligners and fixed appliances: a systematic review with meta-analyses. *Eur J Orthod*. 2020;42:331-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+outcome+with+orthodontic+aligners+and+fixed+appliances%3A+a+systematic+review+with+meta-analyses+Papageorgiou+2020)
+4. El-Angbawi A, McIntyre GT, Fleming PS, Bearn DR. Non-surgical adjunctive interventions for accelerating tooth movement in patients undergoing fixed orthodontic treatment. *Cochrane Database Syst Rev*. 2015;(11):CD010887. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Non-surgical+adjunctive+interventions+for+accelerating+tooth+movement+in+patients+undergoing+fixed+orthodontic+treatment+El-Angbawi+2015)
+5. Weltman B, Vig KW, Fields HW, Shanker S, Kaizar EE. Root resorption associated with orthodontic tooth movement: a systematic review. *Am J Orthod Dentofacial Orthop*. 2010;137:462-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Root+resorption+associated+with+orthodontic+tooth+movement%3A+a+systematic+review+Weltman+2010)
+6. Michelotti A, Iodice G. The role of orthodontics in temporomandibular disorders. *J Oral Rehabil*. 2010;37:411-29. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+role+of+orthodontics+in+temporomandibular+disorders+Michelotti+2010)
 7. Littlewood SJ, Mitchell L. *An Introduction to Orthodontics*. 5th ed. Oxford: Oxford University Press; 2019.
 8. British Orthodontic Society. [Patient information: adult orthodontics](https://www.bos.org.uk/).
 9. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).
 10. Sociedad Española de Ortodoncia (SEDO). [Patient information](https://www.sedo.es/).
-11. Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices.
+11. Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices. [Document](https://eur-lex.europa.eu/eli/reg/2017/745/oj)
 
 *Sources reviewed in December 2026.*

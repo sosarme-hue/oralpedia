@@ -142,15 +142,15 @@ The **dental hygienist or therapist** uses each stage to teach how to clean newl
 
 ## Sources
 
-1. American Dental Association. Tooth eruption: the primary teeth. *J Am Dent Assoc*. 2005;136(11):1619.
-2. American Dental Association. Tooth eruption: the permanent teeth. *J Am Dent Assoc*. 2006;137(1):127.
-3. Logan WHG, Kronfeld R. Development of the human jaws and surrounding structures from birth to the age of fifteen years. *J Am Dent Assoc*. 1933;20(3):379-427.
-4. Lunt RC, Law DB. A review of the chronology of calcification of deciduous teeth. *J Am Dent Assoc*. 1974;89(3):599-606.
-5. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90.
+1. American Dental Association. Tooth eruption: the primary teeth. *J Am Dent Assoc*. 2005;136(11):1619. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+eruption%3A+the+primary+teeth+American+2005)
+2. American Dental Association. Tooth eruption: the permanent teeth. *J Am Dent Assoc*. 2006;137(1):127. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+eruption%3A+the+permanent+teeth+American+2006)
+3. Logan WHG, Kronfeld R. Development of the human jaws and surrounding structures from birth to the age of fifteen years. *J Am Dent Assoc*. 1933;20(3):379-427. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Development+of+the+human+jaws+and+surrounding+structures+from+birth+to+the+age+of+fifteen+years+Logan+1933)
+4. Lunt RC, Law DB. A review of the chronology of calcification of deciduous teeth. *J Am Dent Assoc*. 1974;89(3):599-606. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+review+of+the+chronology+of+calcification+of+deciduous+teeth+Lunt+1974)
+5. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+London+atlas+of+human+tooth+development+and+eruption+AlQahtani+2010)
 6. Nanci A. *Ten Cate's Oral Histology*. 9th ed. Elsevier; 2018.
 7. Dean JA, editor. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2021.
 8. Proffit WR, et al. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
-9. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126(4):432-45.
-10. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (current edition).
+9. Suri L, Gagari E, Vastardis H. Delayed tooth eruption: pathogenesis, diagnosis, and treatment. A literature review. *Am J Orthod Dentofacial Orthop*. 2004;126(4):432-45. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Delayed+tooth+eruption%3A+pathogenesis%2C+diagnosis%2C+and+treatment.+A+literature+review+Suri+2004)
+10. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (current edition). [Document](https://www.aapd.org/research/oral-health-policies--recommendations/)
 
 *Sources reviewed in December 2026.*

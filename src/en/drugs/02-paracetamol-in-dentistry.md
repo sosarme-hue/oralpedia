@@ -123,15 +123,15 @@ In Spain paracetamol is sold **without prescription** in the usual presentations
 
 ## Sources
 
-1. Toms L, McQuay HJ, Derry S, Moore RA. Single dose oral paracetamol (acetaminophen) for postoperative pain in adults. *Cochrane Database Syst Rev*. 2008;(4):CD004602.
-2. Derry CJ, Derry S, Moore RA. Single dose oral ibuprofen plus paracetamol (acetaminophen) for acute postoperative pain. *Cochrane Database Syst Rev*. 2013;(6):CD010210.
-3. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659.
-4. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65.
-5. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155(2):102-17.
-6. Hawton K, et al. Long term effect of reduced pack sizes of paracetamol on poisoning deaths and liver transplant activity in England and Wales: interrupted time series analyses. *BMJ*. 2013;346:f403.
-7. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14.
+1. Toms L, McQuay HJ, Derry S, Moore RA. Single dose oral paracetamol (acetaminophen) for postoperative pain in adults. *Cochrane Database Syst Rev*. 2008;(4):CD004602. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Single+dose+oral+paracetamol+%28acetaminophen%29+for+postoperative+pain+in+adults+Toms+2008)
+2. Derry CJ, Derry S, Moore RA. Single dose oral ibuprofen plus paracetamol (acetaminophen) for acute postoperative pain. *Cochrane Database Syst Rev*. 2013;(6):CD010210. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Single+dose+oral+ibuprofen+plus+paracetamol+%28acetaminophen%29+for+acute+postoperative+pain+Derry+2013)
+3. Moore RA, Derry S, Aldington D, Wiffen PJ. Single dose oral analgesics for acute postoperative pain in adults: an overview of Cochrane reviews. *Cochrane Database Syst Rev*. 2015;(9):CD008659. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Single+dose+oral+analgesics+for+acute+postoperative+pain+in+adults%3A+an+overview+of+Cochrane+reviews+Moore+2015)
+4. Moore PA, et al. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+5. Carrasco-Labra A, et al. Evidence-based clinical practice guideline for the pharmacologic management of acute dental pain in adolescents, adults, and older adults. *J Am Dent Assoc*. 2024;155(2):102-17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+for+the+pharmacologic+management+of+acute+dental+pain+in+adolescents%2C+adults%2C+and+older+adults+Carrasco-Labra+2024)
+6. Hawton K, et al. Long term effect of reduced pack sizes of paracetamol on poisoning deaths and liver transplant activity in England and Wales: interrupted time series analyses. *BMJ*. 2013;346:f403. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long+term+effect+of+reduced+pack+sizes+of+paracetamol+on+poisoning+deaths+and+liver+transplant+activity+in+England+and+Wales%3A+interrupted+time+series+analyses+Hawton+2013)
+7. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331(14):1205-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acetaminophen+use+during+pregnancy+and+children%27s+risk+of+autism%2C+ADHD%2C+and+intellectual+disability+Ahlqvist+2024)
 8. European Medicines Agency. Statement on the use of paracetamol during pregnancy (September 2025).
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for paracetamol](https://cima.aemps.es/).
-10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
+10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. Dundee: SDCEP; 2016 (with later updates).
 
 *Sources reviewed in December 2026.*

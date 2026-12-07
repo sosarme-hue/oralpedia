@@ -13,7 +13,7 @@ rel: enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos, farmacos/anti
 - **How they are linked:** **Antiresorptive** medicines (bisphosphonates such as alendronate, risedronate, ibandronate or zoledronic acid, and the antibody **denosumab**) slow bone breakdown. They are used for **osteoporosis** and, at much higher doses, for **bone metastases and myeloma**. In a minority of people they are associated with **medication-related osteonecrosis of the jaw (MRONJ)**: exposed bone in the mouth that does not heal.
 - **What the risks are:** In osteoporosis the risk is **very low** (in the order of 1 case per several thousand people treated); in cancer, with high monthly doses, it is **much higher** (in the order of 1-5%). The most common trigger is a **tooth extraction** or a dental infection.
 - **What to do before dental treatment:** Tell your dentist that you take or have taken these medicines, which one, since when and why. Ideally have a **dental check-up before starting** treatment, especially for cancer. **Do not stop the medicine yourself**: stopping denosumab abruptly can cause spinal fractures.
-- **When to get help:** If you notice a piece of white or yellowish bone in the gum, a socket that does not heal after an extraction, pain or swelling in the jaw, a tooth that loosens for no reason, pus or numbness of the lip, see your dentist within a few days; if there is fever, spreading swelling or difficulty swallowing, the same day.
+- **When to get help:** If you notice a piece of white or yellowish bone in the gum, a socket that does not heal after an extraction, pain or swelling in the jaw, a tooth that loosens for no reason, pus or numbness of the lip, see your dentist within a few days; if there is fever, spreading swelling or difficulty swallowing, go to A&E immediately.
 
 ## What these medicines are and why they affect the jaws
 
@@ -99,7 +99,7 @@ GPs often prescribe oral bisphosphonates and denosumab for osteoporosis, and pra
 | About to start an antiresorptive for osteoporosis | Dentist, routine check | Routine |
 | Exposed bone, fistula, socket not healed more than 8 weeks after an extraction | Dentist or **oral and maxillofacial surgery** | Urgent (within days to weeks) |
 | Exposed bone with pain, pus or swelling | Oral and maxillofacial surgery | Urgent or same day |
-| Numbness of the lower lip, jaw fracture, swelling with fever or difficulty swallowing | **A&E** | Same day |
+| Numbness of the lower lip, jaw fracture, swelling with fever or difficulty swallowing | **A&E** | Immediately |
 | Ulcer or lesion not healed in 3 weeks without a clear cause | Consider biopsy (to rule out cancer or metastasis) | Urgent suspected cancer pathway |
 
 ## The role of the dental hygienist and nursing
@@ -123,7 +123,7 @@ The **dental hygienist** carries out check-ups and [professional cleaning](../..
 
 ## Warning signs
 
-**Warning signs**: see a dentist within a few days if you have **bone visible in your mouth**, a socket that will not heal after an extraction, jaw pain without a clear dental cause, a tooth that suddenly loosens, pus or a persistent bad taste. **Act immediately** and seek same-day care if you develop **numbness of the lip or chin**, swelling of the face or neck with fever, **difficulty swallowing or opening the mouth**, or sudden pain with movement of the jaw (possible fracture).
+**Warning signs**: see a dentist within a few days if you have **bone visible in your mouth**, a socket that will not heal after an extraction, jaw pain without a clear dental cause, a tooth that suddenly loosens, pus or a persistent bad taste. **Act immediately** and seek emergency care if you develop **numbness of the lip or chin**, swelling of the face or neck with fever, **difficulty swallowing or opening the mouth**, or sudden pain with movement of the jaw (possible fracture).
 
 ## Myths and facts
 
@@ -142,14 +142,14 @@ The **dental hygienist** carries out check-ups and [professional cleaning](../..
 
 ## Sources
 
-1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90.
-3. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw: dental clinical guidance](https://www.sdcep.org.uk/). 2017.
-4. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the phase 3 randomised FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23.
-5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22.
-6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65.
-7. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81.
-8. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23.
+1. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws: 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%3A+2022+update+Ruggiero+2022)
+2. Yarom N, Shapiro CL, Peterson DE, et al. Medication-related osteonecrosis of the jaw: MASCC/ISOO/ASCO clinical practice guideline. *J Clin Oncol*. 2019;37:2270-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medication-related+osteonecrosis+of+the+jaw%3A+MASCC%2FISOO%2FASCO+clinical+practice+guideline+Yarom+2019)
+3. Scottish Dental Clinical Effectiveness Programme. [Oral health management of patients at risk of medication-related osteonecrosis of the jaw: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/medication-related-osteonecrosis-of-the-jaw/). 2017.
+4. Bone HG, Wagman RB, Brandi ML, et al. 10 years of denosumab treatment in postmenopausal women with osteoporosis: results from the phase 3 randomised FREEDOM trial and open-label extension. *Lancet Diabetes Endocrinol*. 2017;5:513-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=10+years+of+denosumab+treatment+in+postmenopausal+women+with+osteoporosis%3A+results+from+the+phase+3+randomised+FREEDOM+trial+and+open-label+extension+Bone+2017)
+5. Black DM, Delmas PD, Eastell R, et al. Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis (HORIZON). *N Engl J Med*. 2007;356:1809-22. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Once-yearly+zoledronic+acid+for+treatment+of+postmenopausal+osteoporosis+%28HORIZON%29+Black+2007)
+6. Cummings SR, San Martin J, McClung MR, et al. Denosumab for prevention of fractures in postmenopausal women with osteoporosis (FREEDOM). *N Engl J Med*. 2009;361:756-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denosumab+for+prevention+of+fractures+in+postmenopausal+women+with+osteoporosis+%28FREEDOM%29+Cummings+2009)
+7. Tsourdi E, Zillikens MC, Meier C, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. *J Clin Endocrinol Metab*. 2021;106:264-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fracture+risk+and+management+of+discontinuation+of+denosumab+therapy%3A+a+systematic+review+and+position+statement+by+ECTS+Tsourdi+2021)
+8. Khan AA, Morrison A, Hanley DA, et al. Diagnosis and management of osteonecrosis of the jaw: a systematic review and international consensus. *J Bone Miner Res*. 2015;30:3-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+management+of+osteonecrosis+of+the+jaw%3A+a+systematic+review+and+international+consensus+Khan+2015)
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

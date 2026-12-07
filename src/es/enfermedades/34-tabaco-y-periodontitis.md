@@ -117,7 +117,7 @@ El médico y la enfermera de familia registran el tabaquismo en la historia y of
 | Dientes que se mueven, retracción importante, diabetes asociada | Dentista o periodoncista, **preferente** |
 | Úlcera, mancha blanca o roja o bulto que no cura en 3 semanas | **Vía de sospecha de cáncer oral**: dentista o cirugía oral y maxilofacial para valorar biopsia |
 | Dolor intenso de encías con papilas destruidas y fiebre | Dentista **urgente** (24-48 h) |
-| Hinchazón que se extiende a cuello u ojo, disfagia, disnea | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende a cuello u ojo, disfagia, disnea | **Urgencias hospitalarias** de inmediato |
 
 El **higienista dental** dedica tiempo a la motivación, la higiene interdental y el consejo antitabaco en cada mantenimiento; **enfermería** lo refuerza en los programas de deshabituación y de crónicos.
 
@@ -132,7 +132,7 @@ El **higienista dental** dedica tiempo a la motivación, la higiene interdental 
 
 Seguir fumando se asocia a **más pérdida de dientes** durante el mantenimiento periodontal. Dejarlo **reduce el riesgo** de progresión: en los estudios prospectivos (Leite y colaboradores, 2019), el riesgo de los exfumadores tiende a acercarse con los años al de quienes nunca fumaron. La respuesta al tratamiento mejora en pocos meses tras dejarlo.
 
-**Señales de alarma**: acude al dentista sin demora si un diente se mueve mucho o hay un absceso; consulta si tienes una **llaga, mancha o bulto que no cura en 3 semanas**. Ve a **urgencias el mismo día** si una infección se acompaña de hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta; llama al **112** si hay dificultad respiratoria.
+**Señales de alarma**: acude al dentista sin demora si un diente se mueve mucho o hay un absceso; consulta si tienes una **llaga, mancha o bulto que no cura en 3 semanas**. Ve a **urgencias de inmediato** si una infección se acompaña de hinchazón que se extiende al ojo, al cuello o al suelo de la boca, dificultad para tragar, respirar o abrir la boca, o fiebre alta; llama al **112** si hay dificultad respiratoria.
 
 ## Mitos y realidades
 
@@ -152,16 +152,16 @@ Seguir fumando se asocia a **más pérdida de dientes** durante el mantenimiento
 
 ## Fuentes
 
-1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54:831-41. doi:10.1016/j.amepre.2018.02.014.
-2. Leite FRM, Nascimento GG, Baake S, et al. Impact of smoking cessation on periodontitis: a systematic review and meta-analysis of prospective longitudinal observational and interventional studies. *Nicotine Tob Res*. 2019;21:1600-8.
-3. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71:743-51.
-4. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Periodontol*. 2018;89(Suppl 1):S159-72.
-5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-6. Holliday R, Hong B, McColl E, et al. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084.
-7. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-98.
+1. Leite FRM, Nascimento GG, Scheutz F, López R. Effect of smoking on periodontitis: a systematic review and meta-regression. *Am J Prev Med*. 2018;54:831-41. doi:10.1016/j.amepre.2018.02.014. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+smoking+on+periodontitis%3A+a+systematic+review+and+meta-regression+Leite+2018)
+2. Leite FRM, Nascimento GG, Baake S, et al. Impact of smoking cessation on periodontitis: a systematic review and meta-analysis of prospective longitudinal observational and interventional studies. *Nicotine Tob Res*. 2019;21:1600-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Impact+of+smoking+cessation+on+periodontitis%3A+a+systematic+review+and+meta-analysis+of+prospective+longitudinal+observational+and+interventional+studies+Leite+2019)
+3. Tomar SL, Asma S. Smoking-attributable periodontitis in the United States: findings from NHANES III. *J Periodontol*. 2000;71:743-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking-attributable+periodontitis+in+the+United+States%3A+findings+from+NHANES+III+Tomar+2000)
+4. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Periodontol*. 2018;89(Suppl 1):S159-72. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+6. Holliday R, Hong B, McColl E, et al. Interventions for tobacco cessation delivered by dental professionals. *Cochrane Database Syst Rev*. 2021;2:CD005084. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+tobacco+cessation+delivered+by+dental+professionals+Holliday+2021)
+7. Chrcanovic BR, Albrektsson T, Wennerberg A. Smoking and dental implants: a systematic review and meta-analysis. *J Dent*. 2015;43:487-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Smoking+and+dental+implants%3A+a+systematic+review+and+meta-analysis+Chrcanovic+2015)
 8. Instituto Nacional de Estadística. [Encuesta de Salud de España 2023: nota de prensa](https://www.ine.es/dyngs/Prensa/ESdE2023.htm). 27 de mayo de 2025.
 9. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-10. Holliday R, Chaffee BW, Jakubovics NS, et al. Electronic cigarettes and oral health. *J Dent Res*. 2021;100:906-13.
+10. Holliday R, Chaffee BW, Jakubovics NS, et al. Electronic cigarettes and oral health. *J Dent Res*. 2021;100:906-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Electronic+cigarettes+and+oral+health+Holliday+2021)
 11. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley Blackwell; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

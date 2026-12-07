@@ -74,7 +74,7 @@ Today most of those problems are prevented with [brushing with fluoride toothpas
 ## Sources
 
 1. Quibell JE. *Excavations at Saqqara (1911-12): The Tomb of Hesy*. Cairo: Institut Français d'Archéologie Orientale; 1913.
-2. Forshaw RJ. The practice of dentistry in ancient Egypt. *Br Dent J*. 2009;206(9):481-486.
-3. Leek FF. The practice of dentistry in ancient Egypt. *J Egypt Archaeol*. 1967;53:51-58.
+2. Forshaw RJ. The practice of dentistry in ancient Egypt. *Br Dent J*. 2009;206(9):481-486. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+practice+of+dentistry+in+ancient+Egypt+Forshaw+2009)
+3. Leek FF. The practice of dentistry in ancient Egypt. *J Egypt Archaeol*. 1967;53:51-58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+practice+of+dentistry+in+ancient+Egypt+Leek+1967)
 4. Ring ME. *Dentistry: An Illustrated History*. New York: Abrams; 1985.
 5. Nunn JF. *Ancient Egyptian Medicine*. London: British Museum Press; 1996.

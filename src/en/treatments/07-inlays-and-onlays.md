@@ -127,12 +127,12 @@ In Spain, inlays and onlays are **not included** in the National Health System's
 
 ## Sources
 
-1. Morimoto S, Rebello de Sampaio FBW, Braga MM, Sesma N, Özcan M. Survival rate of resin and ceramic inlays, onlays, and overlays: a systematic review and meta-analysis. *J Dent Res*. 2016;95:985-94.
-2. Vagropoulou GI, Klifopoulou GL, Vlahou SG, Hirayama H, Michalakis K. Complications and survival rates of inlays and onlays vs complete coverage restorations: a systematic review and analysis of studies. *J Oral Rehabil*. 2018;45:903-20.
-3. Angeletaki F, Gkogkos A, Papazoglou E, Kloukos D. Direct versus indirect inlay/onlay composite restorations in posterior teeth: a systematic review and meta-analysis. *J Dent*. 2016;53:12-21.
-4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for posterior teeth. *Int J Periodontics Restorative Dent*. 2002;22:241-9.
-5. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81.
-6. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. *OJEU*. 2024.
-7. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+1. Morimoto S, Rebello de Sampaio FBW, Braga MM, Sesma N, Özcan M. Survival rate of resin and ceramic inlays, onlays, and overlays: a systematic review and meta-analysis. *J Dent Res*. 2016;95:985-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Survival+rate+of+resin+and+ceramic+inlays%2C+onlays%2C+and+overlays%3A+a+systematic+review+and+meta-analysis+Morimoto+2016)
+2. Vagropoulou GI, Klifopoulou GL, Vlahou SG, Hirayama H, Michalakis K. Complications and survival rates of inlays and onlays vs complete coverage restorations: a systematic review and analysis of studies. *J Oral Rehabil*. 2018;45:903-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Complications+and+survival+rates+of+inlays+and+onlays+vs+complete+coverage+restorations%3A+a+systematic+review+and+analysis+of+studies+Vagropoulou+2018)
+3. Angeletaki F, Gkogkos A, Papazoglou E, Kloukos D. Direct versus indirect inlay/onlay composite restorations in posterior teeth: a systematic review and meta-analysis. *J Dent*. 2016;53:12-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+versus+indirect+inlay%2Fonlay+composite+restorations+in+posterior+teeth%3A+a+systematic+review+and+meta-analysis+Angeletaki+2016)
+4. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for posterior teeth. *Int J Periodontics Restorative Dent*. 2002;22:241-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+structure+removal+associated+with+various+preparation+designs+for+posterior+teeth+Edelhoff+2002)
+5. Mannocci F, Bhuva B, Roig M, Zarow M, Bitter K. European Society of Endodontology position statement: the restoration of root filled teeth. *Int Endod J*. 2021;54:1974-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+the+restoration+of+root+filled+teeth+Mannocci+2021)
+6. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. *OJEU*. 2024. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
+7. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Document](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Sources reviewed in December 2026.*

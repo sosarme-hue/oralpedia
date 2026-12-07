@@ -123,11 +123,11 @@ En España los anestésicos dentales son **medicamentos autorizados** que se sum
 ## Fuentes
 
 1. Malamed SF. *Handbook of Local Anesthesia*. 7.ª ed. Elsevier; 2019.
-2. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database Syst Rev*. 2018;(7):CD006487.
-3. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *J Can Dent Assoc*. 1995;61:319-30.
-4. Garisto GA, Gaffen AS, Lawrence HP, Tenenbaum HC, Haas DA. Occurrence of paresthesia after dental local anesthetic administration in the United States. *J Am Dent Assoc*. 2010;141:836-44.
+2. St George G, Morgan A, Meechan J, et al. Injectable local anaesthetic agents for dental anaesthesia. *Cochrane Database Syst Rev*. 2018;(7):CD006487. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Injectable+local+anaesthetic+agents+for+dental+anaesthesia+St+2018)
+3. Haas DA, Lennon D. A 21 year retrospective study of reports of paresthesia following local anesthetic administration. *J Can Dent Assoc*. 1995;61:319-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+21+year+retrospective+study+of+reports+of+paresthesia+following+local+anesthetic+administration+Haas+1995)
+4. Garisto GA, Gaffen AS, Lawrence HP, Tenenbaum HC, Haas DA. Occurrence of paresthesia after dental local anesthetic administration in the United States. *J Am Dent Assoc*. 2010;141:836-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occurrence+of+paresthesia+after+dental+local+anesthetic+administration+in+the+United+States+Garisto+2010)
 5. U.S. Food and Drug Administration. [Risk of serious and potentially fatal blood disorder prompts FDA action on oral over-the-counter benzocaine products used for teething and mouth pain](https://www.fda.gov/drugs/drug-safety-and-availability). 2018.
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de articaína, lidocaína, mepivacaína, prilocaína y bupivacaína](https://cima.aemps.es/).
-7. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3.ª ed., 2016, con actualizaciones.
+7. Scottish Dental Clinical Effectiveness Programme. [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed., 2016, con actualizaciones.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -164,18 +164,18 @@ Most emergencies at the dentist are **mild and resolve within minutes**, like th
 
 ## Sources
 
-1. Resuscitation Council UK. [Quality standards: primary dental care](https://www.resus.org.uk/) (current edition).
-2. Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. 2021.
-3. European Resuscitation Council. [Guidelines 2025](https://www.erc.edu/): basic life support, defibrillation and first aid.
-4. Perkins GD, et al. European Resuscitation Council Guidelines 2021: executive summary. *Resuscitation*. 2021;161:1-60.
-5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug prescribing for dentistry: dental clinical guidance](https://www.sdcep.org.uk/) (3rd edition and updates), medical emergencies section.
-6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9.
-7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67.
-8. Müller MP, et al. A state-wide survey of medical emergency management in dental practices: incidence of emergencies and training experience. *Emerg Med J*. 2008;25:296-300.
-9. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
-10. Royal Decree 365/2009 of 20 March on minimum safety and quality requirements for the use of automated external defibrillators outside healthcare settings. *BOE* (Spain).
-11. Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. *Eur Heart J*. 2023;44:3720-826.
-12. Global Initiative for Asthma (GINA). [Global strategy for asthma management and prevention](https://ginasthma.org/) (current report).
-13. General Dental Council. [Standards and CPD guidance](https://www.gdc-uk.org/) (current edition).
+1. Resuscitation Council UK. [Quality standards: primary dental care](https://www.resus.org.uk/quality-standards/primary-dental-care-quality-standards-for-cpr/) (current edition).
+2. Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. 2021. [Document](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment)
+3. European Resuscitation Council. [Guidelines 2025](https://doi.org/10.1016/j.resuscitation.2025.110770): basic life support, defibrillation and first aid.
+4. Perkins GD, et al. European Resuscitation Council Guidelines 2021: executive summary. *Resuscitation*. 2021;161:1-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Resuscitation+Council+Guidelines+2021%3A+executive+summary+Perkins+2021)
+5. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug prescribing for dentistry: dental clinical guidance](https://www.sdcep.org.uk/published-guidance/drug-prescribing/) (3rd edition and updates), medical emergencies section.
+6. Atherton GJ, McCaul JA, Williams SA. Medical emergencies in general dental practice in Great Britain. Part 1: their prevalence over a 10-year period. *Br Dent J*. 1999;186:72-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Medical+emergencies+in+general+dental+practice+in+Great+Britain.+Part+1%3A+their+prevalence+over+a+10-year+period+Atherton+1999)
+7. Girdler NM, Smith DG. Prevalence of emergency events in British dental practice and emergency management skills of British dentists. *Resuscitation*. 1999;41:159-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+emergency+events+in+British+dental+practice+and+emergency+management+skills+of+British+dentists+Girdler+1999)
+8. Müller MP, et al. A state-wide survey of medical emergency management in dental practices: incidence of emergencies and training experience. *Emerg Med J*. 2008;25:296-300. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+state-wide+survey+of+medical+emergency+management+in+dental+practices%3A+incidence+of+emergencies+and+training+experience+M%C3%BCller+2008)
+9. Muraro A, et al. EAACI guidelines: Anaphylaxis (2021 update). *Allergy*. 2022;77:357-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EAACI+guidelines%3A+Anaphylaxis+%282021+update%29+Muraro+2022)
+10. Royal Decree 365/2009 of 20 March on minimum safety and quality requirements for the use of automated external defibrillators outside healthcare settings. *BOE* (Spain). [Document](https://www.boe.es/eli/es/rd/2009/03/20/365)
+11. Byrne RA, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. *Eur Heart J*. 2023;44:3720-826. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+acute+coronary+syndromes+Byrne+2023)
+12. Global Initiative for Asthma (GINA). [Global strategy for asthma management and prevention](https://ginasthma.org/reports/) (current report).
+13. General Dental Council. [Standards and CPD guidance](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/standards-for-the-dental-team) (current edition).
 
 *Sources reviewed in December 2026.*

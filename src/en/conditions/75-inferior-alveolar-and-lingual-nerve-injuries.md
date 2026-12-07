@@ -175,14 +175,14 @@ Most **inferior alveolar nerve** injuries after extractions recover fully or par
 
 ## Sources
 
-1. Sarikov R, Juodzbalys G. Inferior alveolar nerve injury after mandibular third molar extraction: a literature review. *J Oral Maxillofac Res*. 2014;5(4):e1.
-2. Renton T, Yilmaz Z. Managing iatrogenic trigeminal nerve injury: a case series and review of the literature. *Int J Oral Maxillofac Surg*. 2012;41:629-37.
-3. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12.
-4. Leung YY, Cheung LK. Safety of coronectomy versus excision of wisdom teeth: a randomized controlled trial. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2009;108:821-7.
-5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28:20-5.
-6. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-7. Kang F, Sah MK, Fei G. Determining the risk relationship associated with inferior alveolar nerve injury following removal of mandibular third molar teeth: a systematic review. *J Stomatol Oral Maxillofac Surg*. 2020;121(1):63-9.
-8. Royal College of Surgeons of England, Faculty of Dental Surgery. *Parameters of care for patients undergoing mandibular third molar surgery*. 2020.
+1. Sarikov R, Juodzbalys G. Inferior alveolar nerve injury after mandibular third molar extraction: a literature review. *J Oral Maxillofac Res*. 2014;5(4):e1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Inferior+alveolar+nerve+injury+after+mandibular+third+molar+extraction%3A+a+literature+review+Sarikov+2014)
+2. Renton T, Yilmaz Z. Managing iatrogenic trigeminal nerve injury: a case series and review of the literature. *Int J Oral Maxillofac Surg*. 2012;41:629-37. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+iatrogenic+trigeminal+nerve+injury%3A+a+case+series+and+review+of+the+literature+Renton+2012)
+3. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomised+controlled+clinical+trial+to+compare+the+incidence+of+injury+to+the+inferior+alveolar+nerve+as+a+result+of+coronectomy+and+removal+of+mandibular+third+molars+Renton+2005)
+4. Leung YY, Cheung LK. Safety of coronectomy versus excision of wisdom teeth: a randomized controlled trial. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2009;108:821-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Safety+of+coronectomy+versus+excision+of+wisdom+teeth%3A+a+randomized+controlled+trial+Leung+2009)
+5. Rood JP, Shehab BA. The radiological prediction of inferior alveolar nerve injury during third molar surgery. *Br J Oral Maxillofac Surg*. 1990;28:20-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+radiological+prediction+of+inferior+alveolar+nerve+injury+during+third+molar+surgery+Rood+1990)
+6. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+7. Kang F, Sah MK, Fei G. Determining the risk relationship associated with inferior alveolar nerve injury following removal of mandibular third molar teeth: a systematic review. *J Stomatol Oral Maxillofac Surg*. 2020;121(1):63-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Determining+the+risk+relationship+associated+with+inferior+alveolar+nerve+injury+following+removal+of+mandibular+third+molar+teeth%3A+a+systematic+review+Kang+2020)
+8. Royal College of Surgeons of England, Faculty of Dental Surgery. *Parameters of care for patients undergoing mandibular third molar surgery*. 2020. [Document](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/3rd-molar-guidelines--April-2021-v3.pdf)
 9. NICE. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). 2000.
 10. NICE. [Neuropathic pain in adults: pharmacological management in non-specialist settings (CG173)](https://www.nice.org.uk/guidance/cg173).
 

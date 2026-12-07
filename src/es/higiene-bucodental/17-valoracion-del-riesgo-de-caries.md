@@ -137,17 +137,17 @@ El médico, el pediatra y la enfermera de familia no clasifican formalmente el r
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. Tellez M, Gomez J, Pretty I, Ellwood R, Ismail AI. Evidence on existing caries risk assessment systems: are they predictive of future caries? *Community Dent Oral Epidemiol*. 2013;41:67-78.
-3. Mejàre I, Axelsson S, Dahlén G, et al. Caries risk assessment. A systematic review. *Acta Odontol Scand*. 2014;72:81-91.
-4. Featherstone JDB, Chaffee BW. The evidence for Caries Management by Risk Assessment (CAMBRA). *Adv Dent Res*. 2018;29:9-14.
-5. Bratthall D, Hänsel Petersson G. Cariogram: a multifactorial risk assessment model for a multifactorial disease. *Community Dent Oral Epidemiol*. 2005;33:256-64.
-6. Martignon S, Pitts NB, Goffin G, et al. CariesCare practice guide: consensus on evidence into practice. *Br Dent J*. 2019;227:353-62.
-7. American Academy of Pediatric Dentistry. Caries-risk assessment and management for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry* (edición vigente).
-8. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
+2. Tellez M, Gomez J, Pretty I, Ellwood R, Ismail AI. Evidence on existing caries risk assessment systems: are they predictive of future caries? *Community Dent Oral Epidemiol*. 2013;41:67-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+on+existing+caries+risk+assessment+systems%3A+are+they+predictive+of+future+caries+Tellez+2013)
+3. Mejàre I, Axelsson S, Dahlén G, et al. Caries risk assessment. A systematic review. *Acta Odontol Scand*. 2014;72:81-91. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Caries+risk+assessment.+A+systematic+review+Mej%C3%A0re+2014)
+4. Featherstone JDB, Chaffee BW. The evidence for Caries Management by Risk Assessment (CAMBRA). *Adv Dent Res*. 2018;29:9-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+evidence+for+Caries+Management+by+Risk+Assessment+%28CAMBRA%29+Featherstone+2018)
+5. Bratthall D, Hänsel Petersson G. Cariogram: a multifactorial risk assessment model for a multifactorial disease. *Community Dent Oral Epidemiol*. 2005;33:256-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cariogram%3A+a+multifactorial+risk+assessment+model+for+a+multifactorial+disease+Bratthall+2005)
+6. Martignon S, Pitts NB, Goffin G, et al. CariesCare practice guide: consensus on evidence into practice. *Br Dent J*. 2019;227:353-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=CariesCare+practice+guide%3A+consensus+on+evidence+into+practice+Martignon+2019)
+7. American Academy of Pediatric Dentistry. Caries-risk assessment and management for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry* (edición vigente). [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/caries-risk-assessment-and-management-for-infants-children-and-adolescents/)
+8. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
 9. NICE. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones).
-11. Scottish Dental Clinical Effectiveness Programme. [Prevention and management of dental caries in children](https://www.sdcep.org.uk/). 2.ª ed. 2018.
-12. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-13. PrevInfad (AEPap). Prevención de la caries en la infancia (recomendaciones vigentes).
+11. Scottish Dental Clinical Effectiveness Programme. [Prevention and management of dental caries in children](https://www.sdcep.org.uk/published-guidance/caries-in-children/). 2.ª ed. 2018.
+12. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+13. PrevInfad (AEPap). Prevención de la caries en la infancia (recomendaciones vigentes). [Documento](https://previnfad.aepap.org/monografia/bucodental)
 
 *Fuentes revisadas en diciembre de 2026.*

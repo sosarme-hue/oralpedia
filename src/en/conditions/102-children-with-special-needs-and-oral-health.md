@@ -14,7 +14,7 @@ rel: boca-y-salud-general/discapacidad-y-atencion-dental-adaptada, tratamientos/
 - **How common it is:** UNICEF (2021) estimates nearly **240 million children with disabilities** worldwide, about **one in ten**. Many have poorer oral health and more untreated needs than their peers, largely because of barriers to access.
 - **Symptoms or how it is found:** The same as in any child (spots, holes, bleeding gums, bad breath), but often **without a verbal complaint**: pain may show as irritability, refusing food, self-injury, poor sleep or changes in behaviour.
 - **Treatment and follow-up:** Intensive prevention (fluoride, sealants, diet, help with brushing), early and frequent visits, adapted appointments with behaviour management techniques and, when needed, sedation or general anaesthesia. Coordination between family, paediatrics, dentist and carers.
-- **When to get help:** First dental visit when the first tooth appears or by the first birthday; seek advice soon for any change in behaviour that could be pain; go to A&E **the same day** for swelling of the face or neck, fever, difficulty swallowing or breathing, or an injury with a knocked-out or displaced tooth.
+- **When to get help:** First dental visit when the first tooth appears or by the first birthday; seek advice soon for any change in behaviour that could be pain; go to A&E **immediately** for swelling of the face or neck, fever, difficulty swallowing or breathing, or an injury with a knocked-out or displaced tooth.
 
 ## What it is
 
@@ -151,7 +151,7 @@ The **GP**, **paediatrician**, **health visitor** and **practice nurse** know th
 
 With early prevention and adapted care, most children with special needs can have **a healthy mouth** and receive treatment in a normal surgery. Risk changes with age, medicines and family circumstances, so the plan is reviewed regularly. The move to **adult services** is a delicate moment: it should be planned, and the dental summary should travel with the rest of the medical record.
 
-**Warning signs**: seek advice soon for **changes in behaviour** that could be pain, **refusing food**, gums that bleed a lot or loose teeth. Go to **A&E the same day** for **facial swelling spreading to the eye or neck**, **difficulty swallowing or breathing**, high fever with feeling very unwell, **bleeding that does not stop** with pressure (especially in children with bleeding disorders) or an injury in which an adult tooth is knocked out. In an emergency, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Warning signs**: seek advice soon for **changes in behaviour** that could be pain, **refusing food**, gums that bleed a lot or loose teeth. Go to **A&E immediately** for **facial swelling spreading to the eye or neck**, **difficulty swallowing or breathing**, high fever with feeling very unwell, **bleeding that does not stop** with pressure (especially in children with bleeding disorders) or an injury in which an adult tooth is knocked out. In an emergency, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Myths and facts
 
@@ -180,7 +180,7 @@ With early prevention and adapted care, most children with special needs can hav
 5. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos I, II, III, VI y VII del Real Decreto 1030/2006. [BOE-A-2024-12290](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-12290).
 6. Orden SND/454/2025, de 9 de mayo, por la que se modifican los anexos I, II, III y VI del Real Decreto 1030/2006. [BOE no. 115, 13 May 2025](https://www.boe.es/boe/dias/2025/05/13/pdfs/BOE-A-2025-9277.pdf).
 7. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021 (with updates).
-8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+8. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 9. Dean JA, ed. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. St. Louis: Elsevier; 2022.
 10. Sociedad Española de Odontopediatría (SEOP). [Information for parents and professionals](https://www.odontologiapediatrica.com/).
 

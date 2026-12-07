@@ -115,14 +115,14 @@ The **dental hygienist** teaches tailored plaque control, uses disclosing agents
 ## Sources
 
 1. Forsyth Institute. [Expanded Human Oral Microbiome Database (eHOMD)](https://www.homd.org/). Version 4, 2025.
-2. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8:263-71.
-3. Sanz M, et al. Role of microbial biofilms in the maintenance of oral health and in the development of dental caries and periodontal diseases. Consensus report of group 1 of the Joint EFP/ORCA workshop. *J Clin Periodontol*. 2017;44 Suppl 18:S5-S11.
-4. Lamont RJ, Koo H, Hajishengallis G. The oral microbiota: dynamic communities and host interactions. *Nat Rev Microbiol*. 2018;16:745-59.
-5. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87.
-6. Socransky SS, et al. Microbial complexes in subgingival plaque. *J Clin Periodontol*. 1998;25:134-44.
-7. Hajishengallis G, Darveau RP, Curtis MA. The keystone-pathogen hypothesis. *Nat Rev Microbiol*. 2012;10:717-25.
-8. Kapil V, et al. Physiological role for nitrate-reducing oral bacteria in blood pressure control. *Free Radic Biol Med*. 2013;55:93-100.
-9. Kilian M, et al. The oral microbiome: an update for oral healthcare professionals. *Br Dent J*. 2016;221:657-66.
-10. Human Microbiome Project Consortium. Structure, function and diversity of the healthy human microbiome. *Nature*. 2012;486:207-14.
+2. Marsh PD. Microbial ecology of dental plaque and its significance in health and disease. *Adv Dent Res*. 1994;8:263-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+ecology+of+dental+plaque+and+its+significance+in+health+and+disease+Marsh+1994)
+3. Sanz M, et al. Role of microbial biofilms in the maintenance of oral health and in the development of dental caries and periodontal diseases. Consensus report of group 1 of the Joint EFP/ORCA workshop. *J Clin Periodontol*. 2017;44 Suppl 18:S5-S11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Role+of+microbial+biofilms+in+the+maintenance+of+oral+health+and+in+the+development+of+dental+caries+and+periodontal+diseases.+Consensus+report+of+group+1+of+the+Joint+EFP%2FORCA+workshop+Sanz+2017)
+4. Lamont RJ, Koo H, Hajishengallis G. The oral microbiota: dynamic communities and host interactions. *Nat Rev Microbiol*. 2018;16:745-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+oral+microbiota%3A+dynamic+communities+and+host+interactions+Lamont+2018)
+5. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-87. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+6. Socransky SS, et al. Microbial complexes in subgingival plaque. *J Clin Periodontol*. 1998;25:134-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Microbial+complexes+in+subgingival+plaque+Socransky+1998)
+7. Hajishengallis G, Darveau RP, Curtis MA. The keystone-pathogen hypothesis. *Nat Rev Microbiol*. 2012;10:717-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+keystone-pathogen+hypothesis+Hajishengallis+2012)
+8. Kapil V, et al. Physiological role for nitrate-reducing oral bacteria in blood pressure control. *Free Radic Biol Med*. 2013;55:93-100. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Physiological+role+for+nitrate-reducing+oral+bacteria+in+blood+pressure+control+Kapil+2013)
+9. Kilian M, et al. The oral microbiome: an update for oral healthcare professionals. *Br Dent J*. 2016;221:657-66. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+oral+microbiome%3A+an+update+for+oral+healthcare+professionals+Kilian+2016)
+10. Human Microbiome Project Consortium. Structure, function and diversity of the healthy human microbiome. *Nature*. 2012;486:207-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Structure%2C+function+and+diversity+of+the+healthy+human+microbiome+Human+2012)
 
 *Sources reviewed in December 2026.*

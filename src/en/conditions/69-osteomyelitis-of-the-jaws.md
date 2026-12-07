@@ -14,7 +14,7 @@ rel: enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos, enfermedades/
 - **How common it is:** It is **rare** in countries with access to dentists and antibiotics; there are no reliable population figures for Spain, the UK or Europe. Hospital series (Zurich, 2004 and 2009) see it mainly in adults with diabetes, immunosuppression, smoking or heavy drinking, or after extractions and fractures.
 - **Symptoms or how it is found:** Deep, persistent bone pain, swelling, pus or discharging sinuses, loosening teeth, a bad taste, fever in the acute phase and, very typically, **tingling or numbness of the lower lip** (Vincent's sign). It is confirmed with imaging (panoramic radiograph, CT or cone beam CT, MRI) and with bone biopsy and culture.
 - **Treatment and follow-up:** Removing the source (tooth, root or sequestrum), draining and debriding the affected bone, and culture-guided antibiotics for **weeks**, not days. Chronic cases may need decortication or resection and reconstruction. Clinical and radiological follow-up for months.
-- **When to get help:** See a dentist promptly if bone pain lasts more than two weeks after an extraction or if your lip feels numb. Go to **A&E the same day** if swelling spreads to the neck, the eye or the floor of the mouth, if you find it hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell.
+- **When to get help:** See a dentist promptly if bone pain lasts more than two weeks after an extraction or if your lip feels numb. Go to **A&E immediately** if swelling spreads to the neck, the eye or the floor of the mouth, if you find it hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell.
 
 ## What it is
 
@@ -164,7 +164,7 @@ GPs and practice nurses usually see the person because of **pain and swelling** 
 
 | Situation | Who to refer to and how urgently |
 |---|---|
-| Swelling spreading to the neck, eye or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever with systemic upset | **A&E the same day** (see [facial swelling](../../urgencias/flemon-e-hinchazon-facial/)) |
+| Swelling spreading to the neck, eye or floor of the mouth; difficulty swallowing, breathing or opening the mouth; high fever with systemic upset | **A&E immediately** (see [facial swelling](../../urgencias/flemon-e-hinchazon-facial/)) |
 | Persistent bone pain, pus or sinus after an extraction or fracture; teeth loosening without a periodontal cause | **Oral and maxillofacial surgery, urgent** |
 | Numbness of the lip or chin with no clear cause, destructive bone lesion, ulcer not healing within 3 weeks | **Oral and maxillofacial surgery, suspected cancer pathway** |
 | Exposed bone in someone on antiresorptives or after radiotherapy | **Oral and maxillofacial surgery** or the team managing the cancer treatment |
@@ -187,7 +187,7 @@ After treatment there are clinical and laboratory reviews (C-reactive protein he
 
 ## Warning signs
 
-**Warning signs**: go to **A&E the same day** or call **112 in Europe, 999 in the UK, or your local emergency number** if swelling spreads towards the eye, the neck or under the tongue, if you find it hard to **swallow, breathe or open your mouth**, if you have a **high fever with shivering** or feel very unwell, or if the jaw moves abnormally after a blow. Seek prompt advice if your **lower lip goes numb**, if a socket discharges pus or hurts more 10-14 days after an extraction, or if **bare bone** appears in your mouth.
+**Warning signs**: go to **A&E immediately** or call **112 in Europe, 999 in the UK, or your local emergency number** if swelling spreads towards the eye, the neck or under the tongue, if you find it hard to **swallow, breathe or open your mouth**, if you have a **high fever with shivering** or feel very unwell, or if the jaw moves abnormally after a blow. Seek prompt advice if your **lower lip goes numb**, if a socket discharges pus or hurts more 10-14 days after an extraction, or if **bare bone** appears in your mouth.
 
 ## Myths and facts
 
@@ -208,13 +208,13 @@ After treatment there are clinical and laboratory reviews (C-reactive protein he
 ## Sources
 
 1. Baltensperger M, Eyrich G, eds. *Osteomyelitis of the Jaws*. Berlin: Springer; 2009.
-2. Baltensperger M, et al. Is primary chronic osteomyelitis a uniform disease? Proposal of a classification based on a retrospective analysis of patients treated in the past 30 years. *J Craniomaxillofac Surg*. 2004;32:43-50.
+2. Baltensperger M, et al. Is primary chronic osteomyelitis a uniform disease? Proposal of a classification based on a retrospective analysis of patients treated in the past 30 years. *J Craniomaxillofac Surg*. 2004;32:43-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Is+primary+chronic+osteomyelitis+a+uniform+disease%3F+Proposal+of+a+classification+based+on+a+retrospective+analysis+of+patients+treated+in+the+past+30+years+Baltensperger+2004)
 3. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St Louis: Elsevier; 2023 (chapter on pulpal and periapical disease: osteomyelitis).
 4. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Philadelphia: Elsevier; 2019.
-5. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13.
-6. Lew DP, Waldvogel FA. Osteomyelitis. *Lancet*. 2004;364:369-79.
-7. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
-8. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+5. Krakowiak PA. Alveolar osteitis and osteomyelitis of the jaws. *Oral Maxillofac Surg Clin North Am*. 2011;23:401-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Alveolar+osteitis+and+osteomyelitis+of+the+jaws+Krakowiak+2011)
+6. Lew DP, Waldvogel FA. Osteomyelitis. *Lancet*. 2004;364:369-79. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Osteomyelitis+Lew+2004)
+7. Ruggiero SL, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws – 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws+%E2%80%93+2022+update+Ruggiero+2022)
+8. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 9. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 10. World Health Organization. [Noma (cancrum oris): fact sheet](https://www.who.int/news-room/fact-sheets/detail/noma). 2024.
 

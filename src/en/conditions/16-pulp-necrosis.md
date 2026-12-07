@@ -14,7 +14,7 @@ rel: enfermedades/pulpitis-reversible-e-irreversible, enfermedades/periodontitis
 - **How common it is:** Its most visible consequence, apical periodontitis, affects about **half of all adults worldwide** in at least one tooth, and 39% of root-filled teeth compared with 3% of untreated teeth (meta-analysis by Tibúrcio-Machado and colleagues, *International Endodontic Journal*, 2021).
 - **Symptoms or how it is found:** It often causes no pain. There may be a tooth that darkens, no longer feels cold, hurts on biting, a sinus tract ("gumboil") or a swelling. It is diagnosed with pulp sensibility tests and an X-ray.
 - **Treatment and follow-up:** **Root canal treatment** to keep the tooth; in young teeth, techniques that close or complete the root; **extraction** if the tooth cannot be restored. Antibiotics are only indicated if the infection is spreading or there is systemic upset.
-- **When to get help:** Go to A&E **the same day** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
+- **When to get help:** Go to A&E **immediately** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
 
 ## What it is
 
@@ -134,7 +134,7 @@ The **IADT** guidelines (2020) advise **not to start root canal treatment just b
 | Darkened tooth without symptoms, incidental X-ray finding | Dentist, **routine** (weeks) |
 | Sinus tract, pain on biting | Dentist, **soon** (days) |
 | Localised swelling without fever or systemic upset | Dentist **urgently** (24-48 h) to drain and treat |
-| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever and unwell | **Hospital A&E** the same day (oral and maxillofacial surgery) |
+| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever and unwell | **Hospital A&E** immediately (oral and maxillofacial surgery) |
 | Chronic skin sinus on the face or neck | Dentist to rule out a dental cause before other tests |
 
 **The dental hygienist or therapist** spots darkened teeth, sinus tracts and deep decay at check-ups and reinforces prevention; **nurses** teach caries and injury prevention (mouthguards) and help recognise infection in dependent people or in care homes.
@@ -156,7 +156,7 @@ Without treatment, necrosis does not heal: the lesion may stay silent for years 
 
 **Warning signs**: see a dentist within a few days if a tooth **changes colour**, if you notice **pain on biting**, a **spot on the gum that discharges**, or if severe pain **suddenly stopped**.
 
-**Act immediately**: go to A&E **the same day** if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. Do not apply heat to the swelling. See abscess and facial swelling and [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
+**Act immediately**: go to A&E if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. Do not apply heat to the swelling. See abscess and facial swelling and [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/).
 
 ## Myths and facts
 
@@ -177,19 +177,19 @@ Without treatment, necrosis does not heal: the lesion may stay silent for years 
 
 ## Sources
 
-1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20.
-2. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35.
-3. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73.
-4. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702.
-5. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-6. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8.
-7. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609.
-8. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival. *Int Endod J*. 2011;44:610-25.
-9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
-10. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42.
-11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-12. Siqueira JF Jr, Rôças IN. Present status and future directions: microbiology of endodontic infections. *Int Endod J*. 2022;55(Suppl 3):512-30.
+1. Glickman GN. AAE Consensus Conference on Diagnostic Terminology: background and perspectives. *J Endod*. 2009;35:1619-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=AAE+Consensus+Conference+on+Diagnostic+Terminology%3A+background+and+perspectives+Glickman+2009)
+2. Tibúrcio-Machado CS, Michelon C, Zanatta FB, et al. The global prevalence of apical periodontitis: a systematic review and meta-analysis. *Int Endod J*. 2021;54:712-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+global+prevalence+of+apical+periodontitis%3A+a+systematic+review+and+meta-analysis+Tib%C3%BArcio-Machado+2021)
+3. Jiménez-Pinzón A, Segura-Egea JJ, Poyato-Ferrera M, et al. Prevalence of apical periodontitis and frequency of root-filled teeth in an adult Spanish population. *Int Endod J*. 2004;37:167-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+apical+periodontitis+and+frequency+of+root-filled+teeth+in+an+adult+Spanish+population+Jim%C3%A9nez-Pinz%C3%B3n+2004)
+4. Mainkar A, Kim SG. Diagnostic accuracy of 5 dental pulp tests: a systematic review and meta-analysis. *J Endod*. 2018;44:694-702. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+accuracy+of+5+dental+pulp+tests%3A+a+systematic+review+and+meta-analysis+Mainkar+2018)
+5. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+6. Patel S, Brown J, Semper M, et al. European Society of Endodontology position statement: use of cone beam computed tomography in endodontics. *Int Endod J*. 2019;52:1675-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+use+of+cone+beam+computed+tomography+in+endodontics+Patel+2019)
+7. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of nonsurgical root canal treatment: part 1: periapical health. *Int Endod J*. 2011;44:583-609. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+prospective+study+of+the+factors+affecting+outcomes+of+nonsurgical+root+canal+treatment%3A+part+1%3A+periapical+health+Ng+2011)
+8. Ng YL, Mann V, Gulabivala K. A prospective study of the factors affecting outcomes of non-surgical root canal treatment: part 2: tooth survival. *Int Endod J*. 2011;44:610-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+prospective+study+of+the+factors+affecting+outcomes+of+non-surgical+root+canal+treatment%3A+part+2%3A+tooth+survival+Ng+2011)
+9. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+10. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+11. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+12. Siqueira JF Jr, Rôças IN. Present status and future directions: microbiology of endodontic infections. *Int Endod J*. 2022;55(Suppl 3):512-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Present+status+and+future+directions%3A+microbiology+of+endodontic+infections+Siqueira+2022)
 13. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2020.
-14. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30.
+14. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report of the European Society of Endodontology. *Int Endod J*. 2006;39:921-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+of+the+European+Society+of+Endodontology+European+2006)
 
 *Sources reviewed in December 2026.*

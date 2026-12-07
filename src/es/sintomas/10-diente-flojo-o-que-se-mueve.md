@@ -61,7 +61,7 @@ Algunos factores aceleran la pérdida de soporte: el **tabaco** (ver [tabaco y p
 
 ## Signos de alarma
 
-**Acude a urgencias**: el mismo día si un **diente permanente** se ha movido, desplazado o hundido tras un **golpe**, si se ha salido del todo (ver [diente arrancado de un golpe](../../urgencias/diente-arrancado-de-un-golpe/)), si hay un traumatismo facial con la **mordida que no encaja** o pérdida de conocimiento, o si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, con fiebre, dificultad para tragar, respirar o abrir la boca.
+**Acude a urgencias**: si un **diente permanente** se ha salido del todo, cada minuto cuenta (ver [diente arrancado de un golpe](../../urgencias/diente-arrancado-de-un-golpe/)). Acude al dentista el mismo día si se ha movido, desplazado o hundido tras un **golpe**, y a urgencias de inmediato si hay un traumatismo facial con la **mordida que no encaja** o pérdida de conocimiento, o si la hinchazón se extiende al ojo, al cuello o al suelo de la boca, con fiebre, dificultad para tragar, respirar o abrir la boca.
 
 **Señales de alarma**: pide cita en pocos días si:
 
@@ -128,15 +128,15 @@ Depende de la causa. En la periodontitis, la guía S3 de la Federación Europea 
 
 ## Fuentes
 
-1. Papapanou PN, Sanz M, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70.
-2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-61.
-3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-4. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. doi:10.1111/jcpe.13639.
+1. Papapanou PN, Sanz M, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+2. Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. *J Clin Periodontol*. 2018;45(Suppl 20):S149-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Staging+and+grading+of+periodontitis%3A+framework+and+proposal+of+a+new+classification+and+case+definition+Tonetti+2018)
+3. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+4. Herrera D, Sanz M, Kebschull M, et al. Treatment of stage IV periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2022;49(Suppl 24):4-71. doi:10.1111/jcpe.13639. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+IV+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Herrera+2022)
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-6. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-7. Sanz M, Ceriello A, Buysschaert M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49.
-8. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. General introduction. *Dent Traumatol*. 2020;36:309-13.
-9. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws, 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43.
+6. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+7. Sanz M, Ceriello A, Buysschaert M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Scientific+evidence+on+the+links+between+periodontal+diseases+and+diabetes%3A+consensus+report+and+guidelines+of+the+joint+workshop+on+periodontal+diseases+and+diabetes+by+the+IDF+and+the+EFP+Sanz+2018)
+8. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. General introduction. *Dent Traumatol*. 2020;36:309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+General+introduction+Bourguignon+2020)
+9. Ruggiero SL, Dodson TB, Aghaloo T, et al. American Association of Oral and Maxillofacial Surgeons' position paper on medication-related osteonecrosis of the jaws, 2022 update. *J Oral Maxillofac Surg*. 2022;80:920-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=American+Association+of+Oral+and+Maxillofacial+Surgeons%27+position+paper+on+medication-related+osteonecrosis+of+the+jaws%2C+2022+update+Ruggiero+2022)
 10. Berglundh T, Giannobile WV, Lang NP, Sanz M (eds). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Hoboken: Wiley-Blackwell; 2021.
 11. [Sociedad Española de Periodoncia y Osteointegración (SEPA)](https://www.sepa.es/).
 

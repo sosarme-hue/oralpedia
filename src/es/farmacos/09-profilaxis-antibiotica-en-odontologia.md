@@ -1,6 +1,6 @@
 ---
 title: Profilaxis antibiótica en odontología
-desc: Cuándo está indicado tomar un antibiótico antes del dentista y cuándo no: endocarditis de alto riesgo según la ESC 2023 y la AHA 2021, prótesis articulares, implantes, muelas del juicio, inmunodepresión, alergia a la penicilina y por qué el exceso de antibióticos hace daño.
+desc: Cuándo está indicado tomar un antibiótico antes del dentista y cuándo no: endocarditis de alto riesgo según la ESC 2023, la AHA 2021 y el SDCEP 2026, prótesis articulares, implantes, muelas del juicio, inmunodepresión, alergia a la penicilina y por qué el exceso de antibióticos hace daño.
 img: farmac-profilaxis-antibiotica-en-o
 img_alt: Blíster de cápsulas junto a un espejo dental sobre una bandeja clínica
 img_pie: La profilaxis antibiótica en odontología se reserva para situaciones concretas y bien definidas.
@@ -35,11 +35,11 @@ Durante décadas se recetaba antibiótico antes del dentista a casi cualquier pe
 - **No hay ensayos que demuestren su eficacia**, y por lo rara que es la endocarditis probablemente nunca los habrá.
 - **El antibiótico tiene costes reales**: alergias, infección por *C. difficile* y resistencias. Un análisis británico de reacciones notificadas (Thornhill y colaboradores, *J Antimicrob Chemother*, 2015) encontró reacciones graves bastante más frecuentes con la dosis única de **clindamicina** que con la de **amoxicilina**.
 
-Por eso la AHA (2007) y la ESC (2009) limitaron la profilaxis a las personas de **alto riesgo**, y NICE (2008) dejó de recomendarla de forma sistemática.
+Por eso la AHA (2007) y la ESC (2009) limitaron la profilaxis a las personas de **alto riesgo**, y NICE (2008) dejó de recomendarla de forma sistemática (en el Reino Unido, el SDCEP volvió a recomendar ofrecerla en el alto riesgo en 2026; ver más abajo).
 
 ## Indicaciones: endocarditis infecciosa
 
-La indicación mejor definida es la prevención de la [endocarditis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/) en personas con mayor riesgo de padecerla o de que sea grave. Las guías vigentes son la **ESC 2023** (Delgado y colaboradores, *European Heart Journal*), la **declaración científica de la AHA 2021** (Wilson y colaboradores, *Circulation*) y, en el Reino Unido, **NICE CG64** con el consejo de aplicación del **SDCEP (2018)**. Se comparan en [profilaxis de endocarditis: AHA, ESC y NICE](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/).
+La indicación mejor definida es la prevención de la [endocarditis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/) en personas con mayor riesgo de padecerla o de que sea grave. Las guías vigentes son la **ESC 2023** (Delgado y colaboradores, *European Heart Journal*), la **declaración científica de la AHA 2021** (Wilson y colaboradores, *Circulation*) y, en el Reino Unido, **NICE CG64**, que desde 2024 remite al **documento de aplicación del SDCEP (2.ª edición, 2026)**. Se comparan en [profilaxis de endocarditis: AHA, ESC y NICE](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/).
 
 ### Quién se considera de alto riesgo (ESC 2023)
 
@@ -70,7 +70,8 @@ En personas con **alergia a la penicilina**:
 
 - La **ESC 2023** propone **cefalexina** por vía oral o **cefazolina o ceftriaxona** por vía parenteral, siempre que la alergia no haya sido grave (anafilaxia, angioedema o urticaria inmediata), en cuyo caso se evitan las cefalosporinas.
 - La **AHA 2021** propone además **azitromicina, claritromicina o doxiciclina**.
-- **Ambas retiraron la clindamicina** por su riesgo de diarrea por *C. difficile* y de reacciones adversas graves. Ver [clindamicina y sus riesgos](../clindamicina-y-sus-riesgos/).
+- El **SDCEP 2026** (Reino Unido) admite solo **claritromicina o azitromicina**, y advierte que la claritromicina intravenosa no es adecuada en menores de 12 años; para la amoxicilina propone en adultos una dosis menor que el sobre tradicional británico, que sigue siendo aceptable.
+- **Las tres retiraron la clindamicina** por su riesgo de diarrea por *C. difficile* y de reacciones adversas graves. Ver [clindamicina y sus riesgos](../clindamicina-y-sus-riesgos/).
 
 Se estima que **más del 90 %** de quienes dicen ser alérgicos a la penicilina la toleran tras un estudio alergológico; ver [alergia a la penicilina en el dentista](../alergia-a-la-penicilina-en-el-dentista/).
 
@@ -79,7 +80,7 @@ Se estima que **más del 90 %** de quienes dicen ser alérgicos a la penicilina 
 - En **Inglaterra**, tras la guía NICE de 2008 la profilaxis cayó de forma drástica y la endocarditis aumentó por encima de la tendencia esperada (Dayer y colaboradores, *Lancet*, 2015): una asociación, no una prueba de causa.
 - En **Estados Unidos**, en personas de alto riesgo, las extracciones y la cirugía oral se asociaron a endocarditis en el mes siguiente, con menor riesgo si habían recibido profilaxis (Thornhill y colaboradores, *J Am Coll Cardiol*, 2022).
 
-NICE sigue sin recomendarla «de forma rutinaria», pero el SDCEP aconseja valorarla de forma individual en las personas de alto riesgo, en general manteniéndola.
+NICE sigue sin recomendarla «de forma rutinaria», pero en 2024, tras la muerte de un paciente por endocarditis después de una extracción, aclaró su recomendación remitiendo al SDCEP. La **2.ª edición del SDCEP (marzo de 2026)** recomienda **ofrecer** la profilaxis a todas las personas de alto riesgo antes de extracciones y cirugía oral y **valorarla** en otros procedimientos que manipulan la encía o el periápice, con una decisión informada y compartida; en el riesgo moderado no es necesaria, salvo que la indique el equipo de cardiología.
 
 ## Otras situaciones
 
@@ -170,17 +171,18 @@ Las pautas generales sobre antibióticos se recogen en [guías de antibióticos 
 
 ## Fuentes
 
-1. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042.
-2. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
-3. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008, actualizada en 2016.
-4. Scottish Dental Clinical Effectiveness Programme. [Antibiotic prophylaxis against infective endocarditis: implementation advice](https://www.sdcep.org.uk/). 2018.
-5. Lockhart PB, Brennan MT, Sasser HC, et al. Bacteremia associated with toothbrushing and dental extraction. *Circulation*. 2008;117:3118-25.
-6. Dayer MJ, Jones S, Prendergast B, et al. Incidence of infective endocarditis in England, 2000-13: a secular trend, interrupted time-series analysis. *Lancet*. 2015;385:1219-28.
-7. Thornhill MH, Gibson TB, Yoon F, et al. Antibiotic prophylaxis against infective endocarditis before invasive dental procedures. *J Am Coll Cardiol*. 2022;80:1029-41.
-8. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70:2382-8.
-9. Sollecito TP, Abt E, Lockhart PB, et al. The use of prophylactic antibiotics prior to dental procedures in patients with prosthetic joints. *J Am Dent Assoc*. 2015;146:11-6.
-10. Esposito M, Grusovin MG, Worthington HV. Interventions for replacing missing teeth: antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;(7):CD004152.
-11. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;(2):CD003811.
+1. Delgado V, Ajmone Marsan N, de Waha S, et al. 2023 ESC Guidelines for the management of endocarditis. *Eur Heart J*. 2023;44:3948-4042. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2023+ESC+Guidelines+for+the+management+of+endocarditis+Delgado+2023)
+2. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+3. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). 2008; redacción cambiada en 2016 y recomendación sobre odontología aclarada en 2024 tras una [revisión de vigilancia](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
+4. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2.ª ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 de marzo de 2026 (herramientas de apoyo, junio de 2026; ajustes, agosto de 2026). Sustituye a la 1.ª edición de 2018.
+5. Lockhart PB, Brennan MT, Sasser HC, et al. Bacteremia associated with toothbrushing and dental extraction. *Circulation*. 2008;117:3118-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bacteremia+associated+with+toothbrushing+and+dental+extraction+Lockhart+2008)
+6. Dayer MJ, Jones S, Prendergast B, et al. Incidence of infective endocarditis in England, 2000-13: a secular trend, interrupted time-series analysis. *Lancet*. 2015;385:1219-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+of+infective+endocarditis+in+England%2C+2000-13%3A+a+secular+trend%2C+interrupted+time-series+analysis+Dayer+2015)
+7. Thornhill MH, Gibson TB, Yoon F, et al. Antibiotic prophylaxis against infective endocarditis before invasive dental procedures. *J Am Coll Cardiol*. 2022;80:1029-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+prophylaxis+against+infective+endocarditis+before+invasive+dental+procedures+Thornhill+2022)
+8. Thornhill MH, Dayer MJ, Prendergast B, et al. Incidence and nature of adverse reactions to antibiotics used as endocarditis prophylaxis. *J Antimicrob Chemother*. 2015;70:2382-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Incidence+and+nature+of+adverse+reactions+to+antibiotics+used+as+endocarditis+prophylaxis+Thornhill+2015)
+9. Sollecito TP, Abt E, Lockhart PB, et al. The use of prophylactic antibiotics prior to dental procedures in patients with prosthetic joints. *J Am Dent Assoc*. 2015;146:11-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+use+of+prophylactic+antibiotics+prior+to+dental+procedures+in+patients+with+prosthetic+joints+Sollecito+2015)
+10. Esposito M, Grusovin MG, Worthington HV. Interventions for replacing missing teeth: antibiotics at dental implant placement to prevent complications. *Cochrane Database Syst Rev*. 2013;(7):CD004152. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+antibiotics+at+dental+implant+placement+to+prevent+complications+Esposito+2013)
+11. Lodi G, Azzi L, Varoni EM, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;(2):CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
 12. Agencia Española de Medicamentos y Productos Sanitarios. [Plan Nacional frente a la Resistencia a los Antibióticos (PRAN)](https://resistenciaantibioticos.es/) y [CIMA](https://cima.aemps.es/).
+13. Thornhill MH, et al. An important change in infective endocarditis prevention guidance. *Br Dent J*. 2026. [doi:10.1038/s41415-026-0005-0](https://doi.org/10.1038/s41415-026-0005-0)
 
 *Fuentes revisadas en diciembre de 2026.*

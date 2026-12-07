@@ -95,14 +95,14 @@ Las restauraciones y aparatos hechos a medida, digitales o no, son **productos s
 
 ## Fuentes
 
-1. Mangano F, Gandolfi A, Luongo G, Logozzo S. Intraoral scanners in dentistry: a review of the current literature. *BMC Oral Health*. 2017;17:149.
-2. Joda T, Zarone F, Ferrari M. The complete digital workflow in fixed prosthodontics: a systematic review. *BMC Oral Health*. 2017;17:124.
-3. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dental Materials*. 2015;31:603-23.
-4. Otto T, Schneider D. Long-term clinical results of chairside Cerec CAD/CAM inlays and onlays: a case series. *International Journal of Prosthodontics*. 2008;21:53-9.
-5. Kattadiyil MT, AlHelal A. An update on computer-engineered complete dentures: a systematic review on clinical outcomes. *Journal of Prosthetic Dentistry*. 2017;117:478-85.
-6. Mörmann WH. The evolution of the CEREC system. *Journal of the American Dental Association*. 2006;137(Suppl):7S-13S.
-7. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo sobre los productos sanitarios. *Diario Oficial de la Unión Europea*. 2017.
-8. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *Boletín Oficial del Estado*.
+1. Mangano F, Gandolfi A, Luongo G, Logozzo S. Intraoral scanners in dentistry: a review of the current literature. *BMC Oral Health*. 2017;17:149. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Intraoral+scanners+in+dentistry%3A+a+review+of+the+current+literature+Mangano+2017)
+2. Joda T, Zarone F, Ferrari M. The complete digital workflow in fixed prosthodontics: a systematic review. *BMC Oral Health*. 2017;17:124. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+complete+digital+workflow+in+fixed+prosthodontics%3A+a+systematic+review+Joda+2017)
+3. Sailer I, Makarov NA, Thoma DS, Zwahlen M, Pjetursson BE. All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs). *Dental Materials*. 2015;31:603-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=All-ceramic+or+metal-ceramic+tooth-supported+fixed+dental+prostheses+%28FDPs%29%3F+A+systematic+review+of+the+survival+and+complication+rates.+Part+I%3A+Single+crowns+%28SCs%29+Sailer+2015)
+4. Otto T, Schneider D. Long-term clinical results of chairside Cerec CAD/CAM inlays and onlays: a case series. *International Journal of Prosthodontics*. 2008;21:53-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Long-term+clinical+results+of+chairside+Cerec+CAD%2FCAM+inlays+and+onlays%3A+a+case+series+Otto+2008)
+5. Kattadiyil MT, AlHelal A. An update on computer-engineered complete dentures: a systematic review on clinical outcomes. *Journal of Prosthetic Dentistry*. 2017;117:478-85. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+update+on+computer-engineered+complete+dentures%3A+a+systematic+review+on+clinical+outcomes+Kattadiyil+2017)
+6. Mörmann WH. The evolution of the CEREC system. *Journal of the American Dental Association*. 2006;137(Suppl):7S-13S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+evolution+of+the+CEREC+system+M%C3%B6rmann+2006)
+7. Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo sobre los productos sanitarios. *Diario Oficial de la Unión Europea*. 2017. [Documento](https://eur-lex.europa.eu/eli/reg/2017/745/oj)
+8. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *Boletín Oficial del Estado*. [Documento](https://www.boe.es/eli/es/l/1986/03/17/10)
 9. Consejo General de Dentistas de España. [Información para pacientes](https://www.consejodentistas.es/).
 10. FDI World Dental Federation. [Policy statements on digital dentistry](https://www.fdiworlddental.org/).
 

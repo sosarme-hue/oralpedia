@@ -57,7 +57,7 @@ Lack of saliva is not just uncomfortable. It increases **[decay](../../enfermeda
 
 **Warning signs**: book a GP appointment if dry mouth lasts **more than a few weeks** or comes with **dry eyes**, **painful or swollen joints**, **severe tiredness**, persistently **swollen salivary glands**, a **growing lump** in front of the ear or under the jaw, **intense thirst and passing a lot of urine**, or unexplained **weight loss**. See your dentist if **new cavities appear quickly**, white patches or sore red areas develop, or your denture stops staying in.
 
-**Act immediately**: go to A&E the same day if there is **painful swelling of a gland with fever and pus** in the mouth, **swelling of the face or neck that is spreading**, **difficulty swallowing or breathing**, or signs of **significant dehydration** (confusion, dizziness on standing, not passing urine), especially in older people or children. In an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately**: go to A&E if there is **painful swelling of a gland with fever and pus** in the mouth, **swelling of the face or neck that is spreading**, **difficulty swallowing or breathing**, or signs of **significant dehydration** (confusion, dizziness on standing, not passing urine), especially in older people or children. In an emergency call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## What the professional will ask and examine
 
@@ -108,15 +108,15 @@ Parotid-sparing intensity-modulated radiotherapy reduced severe xerostomia compa
 
 ## Sources
 
-1. Agostini BA, Cericato GO, Silveira ERD, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29:606-18.
-2. Villa A, Wolff A, Narayana N, et al. World Workshop on Oral Medicine VI: a systematic review of medication-induced salivary gland dysfunction. *Oral Dis*. 2016;22:365-82.
-3. Pedersen AML, Sørensen CE, Proctor GB, et al. Salivary secretion in health and disease. *J Oral Rehabil*. 2018;45:730-46.
-4. Shiboski CH, Shiboski SC, Seror R, et al. 2016 ACR/EULAR classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16.
-5. Thomson WM, Chalmers JM, Spencer AJ, Williams SM. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16:12-7.
-6. Osailan SM, Pramanik R, Shirlaw P, et al. Clinical assessment of oral dryness: development of a scoring system related to salivary flow and mucosal wetness. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2012;114:597-603.
-7. Furness S, Worthington HV, Bryan G, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;12:CD008934.
-8. Nutting CM, Morden JP, Harrington KJ, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT). *Lancet Oncol*. 2011;12:127-36.
-9. Mercadante V, Jensen SB, Smith DK, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39:2825-43.
+1. Agostini BA, Cericato GO, Silveira ERD, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29:606-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+common+is+dry+mouth%3F+Systematic+review+and+meta-regression+analysis+of+prevalence+estimates+Agostini+2018)
+2. Villa A, Wolff A, Narayana N, et al. World Workshop on Oral Medicine VI: a systematic review of medication-induced salivary gland dysfunction. *Oral Dis*. 2016;22:365-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+Workshop+on+Oral+Medicine+VI%3A+a+systematic+review+of+medication-induced+salivary+gland+dysfunction+Villa+2016)
+3. Pedersen AML, Sørensen CE, Proctor GB, et al. Salivary secretion in health and disease. *J Oral Rehabil*. 2018;45:730-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+secretion+in+health+and+disease+Pedersen+2018)
+4. Shiboski CH, Shiboski SC, Seror R, et al. 2016 ACR/EULAR classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+ACR%2FEULAR+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
+5. Thomson WM, Chalmers JM, Spencer AJ, Williams SM. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16:12-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Xerostomia+Inventory%3A+a+multi-item+approach+to+measuring+dry+mouth+Thomson+1999)
+6. Osailan SM, Pramanik R, Shirlaw P, et al. Clinical assessment of oral dryness: development of a scoring system related to salivary flow and mucosal wetness. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2012;114:597-603. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+assessment+of+oral+dryness%3A+development+of+a+scoring+system+related+to+salivary+flow+and+mucosal+wetness+Osailan+2012)
+7. Furness S, Worthington HV, Bryan G, et al. Interventions for the management of dry mouth: topical therapies. *Cochrane Database Syst Rev*. 2011;12:CD008934. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+management+of+dry+mouth%3A+topical+therapies+Furness+2011)
+8. Nutting CM, Morden JP, Harrington KJ, et al. Parotid-sparing intensity modulated versus conventional radiotherapy in head and neck cancer (PARSPORT). *Lancet Oncol*. 2011;12:127-36. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parotid-sparing+intensity+modulated+versus+conventional+radiotherapy+in+head+and+neck+cancer+%28PARSPORT%29+Nutting+2011)
+9. Mercadante V, Jensen SB, Smith DK, et al. Salivary gland hypofunction and/or xerostomia induced by nonsurgical cancer therapies: ISOO/MASCC/ASCO guideline. *J Clin Oncol*. 2021;39:2825-43. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+gland+hypofunction+and%2For+xerostomia+induced+by+nonsurgical+cancer+therapies%3A+ISOO%2FMASCC%2FASCO+guideline+Mercadante+2021)
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021 (with later updates).
 11. National Institute of Dental and Craniofacial Research (NIDCR). [Dry mouth](https://www.nidcr.nih.gov/health-info/dry-mouth).
 

@@ -55,7 +55,7 @@ As for frequency, Valesan's 2021 meta-analysis, based on studies using RDC/TMD o
 
 ## Warning signs
 
-**Act immediately**: go to A&E the same day if your jaw has stayed **open and will not close** (dislocation), if you have had a **blow** to the face and your bite no longer fits or moving the jaw is very painful (see [facial trauma and fractures](../../urgencias/traumatismo-facial-fracturas/)), or if there is **swelling with fever** in front of the ear or in the face, or difficulty swallowing or breathing. If jaw pain comes on with **exertion**, with chest tightness, sweating or breathlessness, call **112 in Europe, 999 in the UK, or your local emergency number**: it may be angina or a heart attack.
+**Act immediately**: go to A&E if your jaw has stayed **open and will not close** (dislocation), if you have had a **blow** to the face and your bite no longer fits or moving the jaw is very painful (see [facial trauma and fractures](../../urgencias/traumatismo-facial-fracturas/)), or if there is **swelling with fever** in front of the ear or in the face, or difficulty swallowing or breathing. If jaw pain comes on with **exertion**, with chest tightness, sweating or breathlessness, call **112 in Europe, 999 in the UK, or your local emergency number**: it may be angina or a heart attack.
 
 **Warning signs**: get seen soon if:
 
@@ -122,15 +122,15 @@ Most TMD improves with **conservative, reversible care**: explanation and reassu
 
 ## Sources
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. doi:10.1007/s00784-020-03710-w.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. doi:10.1007/s00784-020-03710-w. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
 3. Zieliński G, Pająk-Zielińska B, Ginszt M. A meta-analysis of the global prevalence of temporomandibular disorders. *J Clin Med*. 2024;13:1365. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10931584/).
-4. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92.
-5. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
-6. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion: a systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44:908-23.
-7. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812.
+4. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Painful+temporomandibular+disorder%3A+decade+of+discovery+from+OPPERA+studies+Slade+2016)
+5. Busse JW, Casassus R, Carrasco-Labra A, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
+6. Manfredini D, Lombardo L, Siciliani G. Temporomandibular disorders and dental occlusion: a systematic review of association studies: end of an era? *J Oral Rehabil*. 2017;44:908-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Temporomandibular+disorders+and+dental+occlusion%3A+a+systematic+review+of+association+studies%3A+end+of+an+era+Manfredini+2017)
+7. Koh H, Robinson PG. Occlusal adjustment for treating and preventing temporomandibular joint disorders. *Cochrane Database Syst Rev*. 2003;(1):CD003812. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+adjustment+for+treating+and+preventing+temporomandibular+joint+disorders+Koh+2003)
 8. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. St. Louis: Elsevier; 2020.
 9. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
-10. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23.
+10. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=British+Society+for+Rheumatology+guideline+on+diagnosis+and+treatment+of+giant+cell+arteritis+Mackie+2020)
 
 *Sources reviewed in December 2026.*

@@ -137,7 +137,7 @@ El **higienista dental** enseña técnicas de higiene interdental, realiza la in
 
 La periodontitis no se «cura» del todo, pero se **estabiliza**: con tratamiento y mantenimiento, la mayoría de las personas conserva sus dientes durante décadas. Quien abandona el mantenimiento tiene más pérdida dentaria. Para el corazón, el pronóstico depende sobre todo del control de los factores de riesgo clásicos; la salud periodontal es un elemento más del cuidado global.
 
-**Señales de alarma**: llama al **112** si tienes dolor u opresión en el pecho, dolor en la mandíbula o el brazo con sudor o falta de aire, pérdida brusca de fuerza, de sensibilidad o del habla, o desviación de la boca. Ve a urgencias el mismo día si una infección dental se acompaña de hinchazón que se extiende al cuello o al ojo, dificultad para tragar o respirar o fiebre alta.
+**Señales de alarma**: llama al **112** si tienes dolor u opresión en el pecho, dolor en la mandíbula o el brazo con sudor o falta de aire, pérdida brusca de fuerza, de sensibilidad o del habla, o desviación de la boca. Ve a urgencias de inmediato si una infección dental se acompaña de hinchazón que se extiende al cuello o al ojo, dificultad para tragar o respirar o fiebre alta.
 
 ## Mitos y realidades
 
@@ -156,17 +156,17 @@ La periodontitis no se «cura» del todo, pero se **estabiliza**: con tratamient
 
 ## Fuentes
 
-1. Sanz M, Marco del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88. doi:10.1111/jcpe.13189. Publicado también en *Global Heart*. 2020;15(1):1.
-2. Ye Z, Cao Y, Miao C, et al. Periodontal therapy for primary or secondary prevention of cardiovascular disease in people with periodontitis. *Cochrane Database Syst Rev*. 2022;10:CD009197. doi:10.1002/14651858.CD009197.pub5.
-3. Tonetti MS, D'Aiuto F, Nibali L, et al. Treatment of periodontitis and endothelial function. *N Engl J Med*. 2007;356:911-20.
-4. Czesnikiewicz-Guzik M, Osmenda G, Siedlinski M, et al. Causal association between periodontitis and hypertension: evidence from Mendelian randomization and a randomized controlled trial of non-surgical periodontal therapy. *Eur Heart J*. 2019;40:3459-70.
-5. Muñoz Aguilera E, Suvan J, Buti J, et al. Periodontitis is associated with hypertension: a systematic review and meta-analysis. *Cardiovasc Res*. 2020;116:28-39.
-6. Lockhart PB, Bolger AF, Papapanou PN, et al. Periodontal disease and atherosclerotic vascular disease: does the evidence support an independent association? A scientific statement from the American Heart Association. *Circulation*. 2012;125:2520-44.
-7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-8. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70.
+1. Sanz M, Marco del Castillo A, Jepsen S, et al. Periodontitis and cardiovascular diseases: consensus report. *J Clin Periodontol*. 2020;47:268-88. doi:10.1111/jcpe.13189. Publicado también en *Global Heart*. 2020;15(1):1. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+cardiovascular+diseases%3A+consensus+report+Sanz+2020)
+2. Ye Z, Cao Y, Miao C, et al. Periodontal therapy for primary or secondary prevention of cardiovascular disease in people with periodontitis. *Cochrane Database Syst Rev*. 2022;10:CD009197. doi:10.1002/14651858.CD009197.pub5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+therapy+for+primary+or+secondary+prevention+of+cardiovascular+disease+in+people+with+periodontitis+Ye+2022)
+3. Tonetti MS, D'Aiuto F, Nibali L, et al. Treatment of periodontitis and endothelial function. *N Engl J Med*. 2007;356:911-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontitis+and+endothelial+function+Tonetti+2007)
+4. Czesnikiewicz-Guzik M, Osmenda G, Siedlinski M, et al. Causal association between periodontitis and hypertension: evidence from Mendelian randomization and a randomized controlled trial of non-surgical periodontal therapy. *Eur Heart J*. 2019;40:3459-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Causal+association+between+periodontitis+and+hypertension%3A+evidence+from+Mendelian+randomization+and+a+randomized+controlled+trial+of+non-surgical+periodontal+therapy+Czesnikiewicz-Guzik+2019)
+5. Muñoz Aguilera E, Suvan J, Buti J, et al. Periodontitis is associated with hypertension: a systematic review and meta-analysis. *Cardiovasc Res*. 2020;116:28-39. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+is+associated+with+hypertension%3A+a+systematic+review+and+meta-analysis+Mu%C3%B1oz+2020)
+6. Lockhart PB, Bolger AF, Papapanou PN, et al. Periodontal disease and atherosclerotic vascular disease: does the evidence support an independent association? A scientific statement from the American Heart Association. *Circulation*. 2012;125:2520-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+and+atherosclerotic+vascular+disease%3A+does+the+evidence+support+an+independent+association%3F+A+scientific+statement+from+the+American+Heart+Association+Lockhart+2012)
+7. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+8. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
 9. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-11. Visseren FLJ, Mach F, Smulders YM, et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *Eur Heart J*. 2021;42:3227-337.
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+11. Visseren FLJ, Mach F, Smulders YM, et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. *Eur Heart J*. 2021;42:3227-337. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2021+ESC+Guidelines+on+cardiovascular+disease+prevention+in+clinical+practice+Visseren+2021)
 12. Sociedad Española de Periodoncia (SEPA). [Información para pacientes: encías y salud general](https://sepa.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

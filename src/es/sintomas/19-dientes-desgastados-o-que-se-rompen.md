@@ -63,7 +63,7 @@ Para describir lo que te pasa ayuda decir: si los dientes **se ven más cortos o
 - **Dolor intenso, espontáneo o que despierta** tras romperse un diente: el nervio puede estar afectado; consulta en 24-48 horas.
 - **Dolor agudo al morder**, a veces al soltar, en una muela concreta: sospecha de diente fisurado; no lo dejes pasar, porque la grieta puede avanzar.
 - Fractura tras un **golpe**, sobre todo si se ve un punto rosado o sangra el centro del diente: busca atención dental el mismo día y guarda el fragmento en agua o leche (diente roto por un golpe).
-- **Hinchazón de la cara**, fiebre o dificultad para abrir la boca o tragar: el mismo día; urgencias si se extiende al ojo, el cuello o el suelo de la boca.
+- **Hinchazón de la cara** o fiebre: el mismo día; urgencias de inmediato si se extiende al ojo, el cuello o el suelo de la boca, o si cuesta abrir la boca o tragar.
 - Traumatismo facial con **mordida que no encaja**, pérdida de conocimiento o vómitos: urgencias hospitalarias o **112**.
 - **Desgaste rápido** en meses, sobre todo con vómitos frecuentes, pérdida de peso o ardor de estómago: hay que estudiar la causa general.
 
@@ -139,11 +139,11 @@ El **médico de familia** tiene un papel importante: muchas veces el dentista de
 
 ## Fuentes
 
-1. Bartlett DW, Lussi A, West NX, Bouchard P, Sanz M, Bourgeois D. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13.
-2. Salas MM, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43:42-50.
-3. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8.
-4. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9.
-5. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54:2-6.
-6. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44.
+1. Bartlett DW, Lussi A, West NX, Bouchard P, Sanz M, Bourgeois D. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+tooth+wear+on+buccal+and+lingual+surfaces+and+possible+risk+factors+in+young+European+adults+Bartlett+2013)
+2. Salas MM, Nascimento GG, Huysmans MC, Demarco FF. Estimated prevalence of erosive tooth wear in permanent teeth of children and adolescents: an epidemiological systematic review and meta-regression analysis. *J Dent*. 2015;43:42-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+erosive+tooth+wear+in+permanent+teeth+of+children+and+adolescents%3A+an+epidemiological+systematic+review+and+meta-regression+analysis+Salas+2015)
+3. Bartlett D, Ganss C, Lussi A. Basic Erosive Wear Examination (BEWE): a new scoring system for scientific and clinical needs. *Clin Oral Investig*. 2008;12(Suppl 1):S65-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Basic+Erosive+Wear+Examination+%28BEWE%29%3A+a+new+scoring+system+for+scientific+and+clinical+needs+Bartlett+2008)
+4. Loomans B, Opdam N, Attin T, et al. Severe tooth wear: European consensus statement on management guidelines. *J Adhes Dent*. 2017;19:111-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+tooth+wear%3A+European+consensus+statement+on+management+guidelines+Loomans+2017)
+5. Schlueter N, Amaechi BT, Bartlett D, et al. Terminology of erosive tooth wear: consensus report of a workshop organized by the ORCA and the Cariology Research Group of the IADR. *Caries Res*. 2020;54:2-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Terminology+of+erosive+tooth+wear%3A+consensus+report+of+a+workshop+organized+by+the+ORCA+and+the+Cariology+Research+Group+of+the+IADR+Schlueter+2020)
+6. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
 7. American Association of Endodontists. [Cracked teeth](https://www.aae.org/patients/dental-symptoms/cracked-teeth/). Información para pacientes y clasificación de las fisuras dentales.
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones (capítulo sobre desgaste erosivo).

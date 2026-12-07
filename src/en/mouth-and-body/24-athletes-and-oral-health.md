@@ -113,7 +113,7 @@ GPs and sports medicine doctors can **ask about the mouth** during the medical a
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day for a knocked-out permanent tooth; a facial injury with a bite that does not fit, loss of consciousness, vomiting or confusion; bleeding that does not stop with pressure; or spreading swelling with fever or difficulty swallowing or breathing.
+**Act immediately** and go to A&E for a knocked-out permanent tooth; a facial injury with a bite that does not fit, loss of consciousness, vomiting or confusion; bleeding that does not stop with pressure; or spreading swelling with fever or difficulty swallowing or breathing.
 
 ## Myths and facts
 
@@ -124,14 +124,14 @@ GPs and sports medicine doctors can **ask about the mouth** during the medical a
 
 ## Sources
 
-1. Needleman I, Ashley P, Petrie A, et al. Oral health and impact on performance of athletes participating in the London 2012 Olympic Games: a cross-sectional study. *Br J Sports Med*. 2013;47:1054-8.
-2. Gallagher J, Ashley P, Petrie A, Needleman I. Oral health and performance impacts in elite and professional athletes. *Community Dent Oral Epidemiol*. 2018;46:563-8.
-3. Ashley P, Di Iorio A, Cole E, Tanday A, Needleman I. Oral health of elite athletes and association with performance: a systematic review. *Br J Sports Med*. 2015;49:14-9.
-4. Needleman I, Ashley P, Fine P, et al. Oral health and elite sport performance. *Br J Sports Med*. 2015;49:3-6.
-5. Knapik JJ, Marshall SW, Lee RB, et al. Mouthguards in sport activities: history, physical properties and injury prevention effectiveness. *Sports Med*. 2007;37:117-44.
-6. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42.
-7. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
-8. World Anti-Doping Agency (WADA). [Prohibited List](https://www.wada-ama.org/) (current edition, updated annually).
+1. Needleman I, Ashley P, Petrie A, et al. Oral health and impact on performance of athletes participating in the London 2012 Olympic Games: a cross-sectional study. *Br J Sports Med*. 2013;47:1054-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+and+impact+on+performance+of+athletes+participating+in+the+London+2012+Olympic+Games%3A+a+cross-sectional+study+Needleman+2013)
+2. Gallagher J, Ashley P, Petrie A, Needleman I. Oral health and performance impacts in elite and professional athletes. *Community Dent Oral Epidemiol*. 2018;46:563-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+and+performance+impacts+in+elite+and+professional+athletes+Gallagher+2018)
+3. Ashley P, Di Iorio A, Cole E, Tanday A, Needleman I. Oral health of elite athletes and association with performance: a systematic review. *Br J Sports Med*. 2015;49:14-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+of+elite+athletes+and+association+with+performance%3A+a+systematic+review+Ashley+2015)
+4. Needleman I, Ashley P, Fine P, et al. Oral health and elite sport performance. *Br J Sports Med*. 2015;49:3-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+and+elite+sport+performance+Needleman+2015)
+5. Knapik JJ, Marshall SW, Lee RB, et al. Mouthguards in sport activities: history, physical properties and injury prevention effectiveness. *Sports Med*. 2007;37:117-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mouthguards+in+sport+activities%3A+history%2C+physical+properties+and+injury+prevention+effectiveness+Knapik+2007)
+6. Fouad AF, Abbott PV, Tsilingaridis G, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 2. Avulsion of permanent teeth. *Dent Traumatol*. 2020;36:331-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+2.+Avulsion+of+permanent+teeth+Fouad+2020)
+7. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+8. World Anti-Doping Agency (WADA). [Prohibited List](https://www.wada-ama.org/en/prohibited-list) (current edition, updated annually).
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 

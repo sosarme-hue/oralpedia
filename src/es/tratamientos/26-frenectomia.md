@@ -112,11 +112,11 @@ En el Sistema Nacional de Salud, la frenotomía del lactante y la frenectomía c
 
 ## Fuentes
 
-1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065.
+1. O'Shea JE, Foster JP, O'Donnell CP, et al. Frenotomy for tongue-tie in newborn infants. *Cochrane Database Syst Rev*. 2017;3:CD011065. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frenotomy+for+tongue-tie+in+newborn+infants+O%27Shea+2017)
 2. National Institute for Health and Care Excellence. [Division of ankyloglossia (tongue-tie) for breastfeeding. Interventional procedures guidance IPG149](https://www.nice.org.uk/guidance/ipg149). 2005 (actualmente HTG95, sin cambios en las recomendaciones).
-3. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611.
-4. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *JAMA Otolaryngol Head Neck Surg*. 2017;143:1032-9.
-5. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81.
+3. Messner AH, Walsh J, Rosenfeld RM, et al. Clinical consensus statement: ankyloglossia in children. *Otolaryngol Head Neck Surg*. 2020;162:597-611. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+consensus+statement%3A+ankyloglossia+in+children+Messner+2020)
+4. Walsh J, Links A, Boss E, Tunkel D. Ankyloglossia and lingual frenotomy: national trends in inpatient diagnosis and management in the United States, 1997-2012. *JAMA Otolaryngol Head Neck Surg*. 2017;143:1032-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Ankyloglossia+and+lingual+frenotomy%3A+national+trends+in+inpatient+diagnosis+and+management+in+the+United+States%2C+1997-2012+Walsh+2017)
+5. LeFort Y, Evans A, Livingstone V, et al. Academy of Breastfeeding Medicine position statement on ankyloglossia in breastfeeding dyads. *Breastfeed Med*. 2021;16:278-81. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Academy+of+Breastfeeding+Medicine+position+statement+on+ankyloglossia+in+breastfeeding+dyads+LeFort+2021)
 6. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019 (diastema de la línea media y frenillo labial).
 7. Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Wiley-Blackwell; 2021 (cirugía mucogingival).
 

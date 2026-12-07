@@ -126,12 +126,12 @@ In Spain, retainers are part of orthodontic treatment, which is not generally in
 
 ## Sources
 
-1. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5:CD002283.
-2. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2016;(1):CD002283.
-3. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-65.
-4. Al-Moghrabi D, Johal A, O'Rourke N, et al. Effects of fixed vs removable orthodontic retainers on stability and periodontal health: 4-year follow-up of a randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2018;154:167-74.
-5. Kučera J, Marek I. Unexpected complications associated with mandibular fixed retainers: a retrospective study. *Am J Orthod Dentofacial Orthop*. 2016;149:202-11.
-6. Littlewood SJ, Kandasamy S, Huang G. Retention and relapse in clinical practice. *Aust Dent J*. 2017;62(Suppl 1):51-7.
+1. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;5:CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Martin+2023)
+2. Littlewood SJ, Millett DT, Doubleday B, Bearn DR, Worthington HV. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2016;(1):CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Littlewood+2016)
+3. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Stability+and+relapse+of+mandibular+anterior+alignment%3A+first+premolar+extraction+cases+treated+by+traditional+edgewise+orthodontics+Little+1981)
+4. Al-Moghrabi D, Johal A, O'Rourke N, et al. Effects of fixed vs removable orthodontic retainers on stability and periodontal health: 4-year follow-up of a randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2018;154:167-74. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effects+of+fixed+vs+removable+orthodontic+retainers+on+stability+and+periodontal+health%3A+4-year+follow-up+of+a+randomized+controlled+trial+Al-Moghrabi+2018)
+5. Kučera J, Marek I. Unexpected complications associated with mandibular fixed retainers: a retrospective study. *Am J Orthod Dentofacial Orthop*. 2016;149:202-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Unexpected+complications+associated+with+mandibular+fixed+retainers%3A+a+retrospective+study+Ku%C4%8Dera+2016)
+6. Littlewood SJ, Kandasamy S, Huang G. Retention and relapse in clinical practice. *Aust Dent J*. 2017;62(Suppl 1):51-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+and+relapse+in+clinical+practice+Littlewood+2017)
 7. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
 8. British Orthodontic Society. [Retainers: patient information](https://www.bos.org.uk/).
 9. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

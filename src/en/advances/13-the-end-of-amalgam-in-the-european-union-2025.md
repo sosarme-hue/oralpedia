@@ -100,13 +100,13 @@ Asked "should I have my fillings out?", GPs, practice nurses and **dental hygien
 
 ## Sources
 
-1. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [EUR-Lex](https://eur-lex.europa.eu/)
-2. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury.
-3. European Commission. Proposal for a revision of the Mercury Regulation and accompanying impact assessment. July 2023.
+1. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
+2. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury. [Document](https://eur-lex.europa.eu/eli/reg/2017/852/oj)
+3. European Commission. Proposal for a revision of the Mercury Regulation and accompanying impact assessment. July 2023. [Document](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0395)
 4. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/): decisions of the Conference of the Parties (COP-4, 2022; COP-6, 2025). UNEP press release: [Minamata Convention COP-6 agrees end to use of dental amalgam by 2034](https://www.unep.org/news-and-stories/press-release/minamata-convention-cop-6-agrees-end-use-dental-amalgam-2034) (7 November 2025).
 5. SCENIHR. *Opinion on the safety of dental amalgam and alternative dental restoration materials for patients and users*. European Commission, 2015.
-6. U.S. Food and Drug Administration. *Recommendations about the use of dental amalgam in certain high-risk populations*. 2020.
-7. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83.
-8. DeRouen TA, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1784-92.
-9. Worthington HV, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database Syst Rev*. 2021.
-10. FDI World Dental Federation. *Policy statement: Dental amalgam and the Minamata Convention on Mercury*. [fdiworlddental.org](https://www.fdiworlddental.org/)
+6. U.S. Food and Drug Administration. *Recommendations about the use of dental amalgam in certain high-risk populations*. 2020. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Food+and+Drug+Administration+U.S+2020)
+7. Bellinger DC, et al. Neuropsychological and renal effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1775-83. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neuropsychological+and+renal+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+Bellinger+2006)
+8. DeRouen TA, et al. Neurobehavioral effects of dental amalgam in children: a randomized clinical trial. *JAMA*. 2006;295:1784-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Neurobehavioral+effects+of+dental+amalgam+in+children%3A+a+randomized+clinical+trial+DeRouen+2006)
+9. Worthington HV, et al. Direct composite resin fillings versus amalgam fillings for permanent posterior teeth. *Cochrane Database Syst Rev*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Direct+composite+resin+fillings+versus+amalgam+fillings+for+permanent+posterior+teeth+Worthington+2021)
+10. FDI World Dental Federation. *Policy statement: Dental amalgam and the Minamata Convention on Mercury*. [fdiworlddental.org](https://www.fdiworlddental.org/node/1549)

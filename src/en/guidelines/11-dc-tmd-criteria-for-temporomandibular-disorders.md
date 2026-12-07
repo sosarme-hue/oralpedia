@@ -102,13 +102,13 @@ The DC/TMD **do not** diagnose other causes of facial pain, which must be ruled 
 
 ## Sources
 
-1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications: recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. Peck CC, Goulet JP, Lobbezoo F, et al. Expanding the taxonomy of the Diagnostic Criteria for Temporomandibular Disorders. *J Oral Rehabil*. 2014;41:2-23.
-3. Dworkin SF, LeResche L. Research Diagnostic Criteria for Temporomandibular Disorders: review, criteria, examinations and specifications, critique. *J Craniomandib Disord*. 1992;6:301-55.
-4. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
-5. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53.
-6. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92.
-7. Ohrbach R, Dworkin SF. The evolution of TMD diagnosis: past, present, future. *J Dent Res*. 2016;95:1093-101.
+1. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications: recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications%3A+recommendations+of+the+International+RDC%2FTMD+Consortium+Network+and+Orofacial+Pain+Special+Interest+Group+Schiffman+2014)
+2. Peck CC, Goulet JP, Lobbezoo F, et al. Expanding the taxonomy of the Diagnostic Criteria for Temporomandibular Disorders. *J Oral Rehabil*. 2014;41:2-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Expanding+the+taxonomy+of+the+Diagnostic+Criteria+for+Temporomandibular+Disorders+Peck+2014)
+3. Dworkin SF, LeResche L. Research Diagnostic Criteria for Temporomandibular Disorders: review, criteria, examinations and specifications, critique. *J Craniomandib Disord*. 1992;6:301-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Research+Diagnostic+Criteria+for+Temporomandibular+Disorders%3A+review%2C+criteria%2C+examinations+and+specifications%2C+critique+Dworkin+1992)
+4. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
+5. Valesan LF, Da-Cas CD, Réus JC, et al. Prevalence of temporomandibular joint disorders: a systematic review and meta-analysis. *Clin Oral Investig*. 2021;25:441-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+temporomandibular+joint+disorders%3A+a+systematic+review+and+meta-analysis+Valesan+2021)
+6. Slade GD, Ohrbach R, Greenspan JD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Painful+temporomandibular+disorder%3A+decade+of+discovery+from+OPPERA+studies+Slade+2016)
+7. Ohrbach R, Dworkin SF. The evolution of TMD diagnosis: past, present, future. *J Dent Res*. 2016;95:1093-101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+evolution+of+TMD+diagnosis%3A+past%2C+present%2C+future+Ohrbach+2016)
 8. INfORM (International Network for Orofacial Pain and Related Disorders Methodology). [DC/TMD protocols and translations](https://inform-iadr.com/).
 
 *Sources reviewed in December 2026.*

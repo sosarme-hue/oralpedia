@@ -13,7 +13,7 @@ rel: enfermedades/gingivitis-del-embarazo-y-epulis, preguntas-frecuentes/puedo-i
 - **How they are linked:** Oestrogen and progesterone exaggerate the gums' inflammatory response to plaque; nausea, vomiting, cravings and poorer oral hygiene favour decay and erosion. The mother's oral health also influences her baby's.
 - **What the risks are:** Pregnancy gingivitis (very common), pregnancy epulis (pyogenic granuloma), worsening of pre-existing periodontitis, tooth decay and enamel erosion. Periodontitis is associated in observational studies with preterm birth and low birth weight, but treating it during pregnancy has not been shown to reduce those outcomes.
 - **What to do before dental treatment:** Always say that you are pregnant and how many weeks, and bring your list of medicines and any obstetric report if the pregnancy is high risk. Check-ups and professional cleaning can be done in any trimester; the second is the most comfortable for planned treatment. Emergencies are always treated.
-- **When to get help:** When you find out you are pregnant (check-up), or if your gums bleed or swell, a lump appears on the gum, or you have toothache or sensitivity. Facial swelling with fever or difficulty swallowing or opening the mouth needs same-day urgent care.
+- **When to get help:** When you find out you are pregnant (check-up), or if your gums bleed or swell, a lump appears on the gum, or you have toothache or sensitivity. Facial swelling with fever or difficulty swallowing or opening the mouth needs emergency care immediately.
 
 ## How pregnancy and the mouth are linked
 
@@ -98,11 +98,11 @@ Midwives, nurses, GPs and obstetricians see pregnant women many times. In primar
 | Epulis that bleeds a lot or is troublesome | Dentist: soon |
 | Toothache, visible decay | Dentist: soon, without waiting for the birth |
 | White or red patch or ulcer that has not healed in 3 weeks | Dentist or oral and maxillofacial surgery to consider biopsy |
-| Dental abscess with fever, swelling towards the eye or neck, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) the same day |
+| Dental abscess with fever, swelling towards the eye or neck, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) immediately |
 
 The **dental hygienist** teaches techniques adapted to nausea and carries out professional cleaning; **nurses** and **midwives** build this advice into antenatal education.
 
-**Act immediately** and seek same-day emergency care if you have facial swelling spreading to the eye, neck or floor of the mouth, fever with feeling generally unwell, difficulty swallowing, breathing or opening the mouth, or bleeding that does not stop after 20 minutes of pressure. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and seek emergency care if you have facial swelling spreading to the eye, neck or floor of the mouth, fever with feeling generally unwell, difficulty swallowing, breathing or opening the mouth, or bleeding that does not stop after 20 minutes of pressure. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## The situation in Spain and other countries
 
@@ -127,16 +127,16 @@ In Spain, the National Health System's common oral health services portfolio has
 
 ## Sources
 
-1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reaffirmed).
-2. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9.
-3. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94.
-4. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297.
+1. American College of Obstetricians and Gynecologists. Committee Opinion No. 569: Oral health care during pregnancy and through the lifespan. *Obstet Gynecol*. 2013;122:417-22 (reaffirmed). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Committee+Opinion+No.+569%3A+Oral+health+care+during+pregnancy+and+through+the+lifespan+American+2013)
+2. Sanz M, Kornman K; working group 3 of the joint EFP/AAP workshop. Periodontitis and adverse pregnancy outcomes: consensus report. *J Clin Periodontol*. 2013;40(Suppl 14):S164-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis+and+adverse+pregnancy+outcomes%3A+consensus+report+Sanz+2013)
+3. Michalowicz BS, et al. Treatment of periodontal disease and the risk of preterm birth (OPT). *N Engl J Med*. 2006;355:1885-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+periodontal+disease+and+the+risk+of+preterm+birth+%28OPT%29+Michalowicz+2006)
+4. Iheozor-Ejiofor Z, et al. Treating periodontal disease for preventing adverse birth outcomes in pregnant women. *Cochrane Database Syst Rev*. 2017;6:CD005297. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treating+periodontal+disease+for+preventing+adverse+birth+outcomes+in+pregnant+women+Iheozor-Ejiofor+2017)
 5. European Federation of Periodontology. [Oral health and pregnancy](https://www.efp.org/).
 6. Sociedad Española de Periodoncia (SEPA). [Salud bucodental y embarazo](https://www.sepa.es/).
 7. American Dental Association. [Pregnancy: Oral Health Topics](https://www.ada.org/resources/ada-library/oral-health-topics/pregnancy).
 8. Ministerio de Sanidad. [Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera común de servicios del SNS)](https://www.boe.es/eli/es/o/2024/06/13/snd606). BOE, 18 de junio de 2024.
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed., 2021, with updates.
-10. NHS. [Dental treatment during pregnancy and free NHS dental care](https://www.nhs.uk/).
+10. NHS. [Dental treatment during pregnancy and free NHS dental care](https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/bleeding-gums/).
 11. Newman MG, Takei HH, Klokkevold PR, Carranza FA (eds.). *Newman and Carranza's Clinical Periodontology*. 13th ed. Elsevier; 2019.
 
 *Sources reviewed in December 2026.*

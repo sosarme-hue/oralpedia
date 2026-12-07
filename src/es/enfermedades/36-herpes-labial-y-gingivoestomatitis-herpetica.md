@@ -14,7 +14,7 @@ rel: farmacos/antivirales-para-el-herpes-oral, sintomas/llagas-en-la-boca, enfer
 - **Cuánto afecta:** La OMS estimó que unos **3.700 millones** de personas menores de 50 años, alrededor del **67 %**, tenían infección por VHS-1 en 2012 (Looker y colaboradores, 2015), con cifras similares en la actualización para 2016.
 - **Síntomas o cómo se detecta:** Hormigueo o escozor, y después un racimo de vesículas en el borde del labio que se rompen, forman costra y curan en 7-10 días. El diagnóstico es clínico casi siempre.
 - **Tratamiento y seguimiento:** Suele curar solo; los antivirales orales empezados muy pronto acortan el brote. En la gingivoestomatitis, hidratación, analgesia y, en los primeros días, antiviral si lo indica el médico.
-- **Cuándo consultar o ir a urgencias:** Urgencias el mismo día si un niño **no bebe** o está deshidratado, si hay lesiones cerca del ojo o el ojo está rojo y doloroso, si el herpes se extiende sobre una piel con eccema, en recién nacidos o personas inmunodeprimidas, o si hay fiebre alta con confusión.
+- **Cuándo consultar o ir a urgencias:** Urgencias de inmediato si un niño **no bebe** o está deshidratado, si hay lesiones cerca del ojo o el ojo está rojo y doloroso, si el herpes se extiende sobre una piel con eccema, en recién nacidos o personas inmunodeprimidas, o si hay fiebre alta con confusión.
 
 ## Qué es
 
@@ -172,14 +172,14 @@ La gingivoestomatitis cura en unas dos semanas sin secuelas en niños sanos. El 
 
 ## Fuentes
 
-1. Looker KJ, Magaret AS, May MT, et al. Global and regional estimates of prevalent and incident herpes simplex virus type 1 infections in 2012. *PLoS One*. 2015;10:e0140765.
-2. James C, Harfouche M, Welton NJ, et al. Herpes simplex virus: global infection prevalence and incidence estimates, 2016. *Bull World Health Organ*. 2020;98:315-29.
+1. Looker KJ, Magaret AS, May MT, et al. Global and regional estimates of prevalent and incident herpes simplex virus type 1 infections in 2012. *PLoS One*. 2015;10:e0140765. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+and+regional+estimates+of+prevalent+and+incident+herpes+simplex+virus+type+1+infections+in+2012+Looker+2015)
+2. James C, Harfouche M, Welton NJ, et al. Herpes simplex virus: global infection prevalence and incidence estimates, 2016. *Bull World Health Organ*. 2020;98:315-29. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Herpes+simplex+virus%3A+global+infection+prevalence+and+incidence+estimates%2C+2016+James+2020)
 3. Organización Mundial de la Salud. [Virus del herpes simple: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/herpes-simplex-virus).
-4. Arduino PG, Porter SR. Herpes simplex virus type 1 infection: overview on relevant clinico-pathological features. *J Oral Pathol Med*. 2008;37:107-21.
-5. Amir J, Harel L, Smetana Z, Varsano I. Treatment of herpes simplex gingivostomatitis with aciclovir in children: a randomised double blind placebo controlled study. *BMJ*. 1997;314:1800-3.
-6. Nasser M, Fedorowicz Z, Khoshnevisan MH, Shahiri Tabarestani M. Acyclovir for treating primary herpetic gingivostomatitis. *Cochrane Database Syst Rev*. 2008;(4):CD006700.
-7. Chi CC, Wang SH, Delamere FM, et al. Interventions for prevention of herpes simplex labialis (cold sores on the lips). *Cochrane Database Syst Rev*. 2015;(8):CD010095.
-8. Spruance SL, Jones TM, Blatter MM, et al. High-dose, short-duration, early valacyclovir therapy for episodic treatment of cold sores. *Antimicrob Agents Chemother*. 2003;47:1072-80.
+4. Arduino PG, Porter SR. Herpes simplex virus type 1 infection: overview on relevant clinico-pathological features. *J Oral Pathol Med*. 2008;37:107-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Herpes+simplex+virus+type+1+infection%3A+overview+on+relevant+clinico-pathological+features+Arduino+2008)
+5. Amir J, Harel L, Smetana Z, Varsano I. Treatment of herpes simplex gingivostomatitis with aciclovir in children: a randomised double blind placebo controlled study. *BMJ*. 1997;314:1800-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+herpes+simplex+gingivostomatitis+with+aciclovir+in+children%3A+a+randomised+double+blind+placebo+controlled+study+Amir+1997)
+6. Nasser M, Fedorowicz Z, Khoshnevisan MH, Shahiri Tabarestani M. Acyclovir for treating primary herpetic gingivostomatitis. *Cochrane Database Syst Rev*. 2008;(4):CD006700. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acyclovir+for+treating+primary+herpetic+gingivostomatitis+Nasser+2008)
+7. Chi CC, Wang SH, Delamere FM, et al. Interventions for prevention of herpes simplex labialis (cold sores on the lips). *Cochrane Database Syst Rev*. 2015;(8):CD010095. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+prevention+of+herpes+simplex+labialis+%28cold+sores+on+the+lips%29+Chi+2015)
+8. Spruance SL, Jones TM, Blatter MM, et al. High-dose, short-duration, early valacyclovir therapy for episodic treatment of cold sores. *Antimicrob Agents Chemother*. 2003;47:1072-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=High-dose%2C+short-duration%2C+early+valacyclovir+therapy+for+episodic+treatment+of+cold+sores+Spruance+2003)
 9. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Herpes simplex - oral](https://cks.nice.org.uk/topics/herpes-simplex-oral/).
 10. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Wiley Blackwell; 2021.
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de aciclovir, valaciclovir y famciclovir](https://cima.aemps.es/).

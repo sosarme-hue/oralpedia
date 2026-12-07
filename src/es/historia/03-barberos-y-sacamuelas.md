@@ -92,7 +92,7 @@ El legado de los barberos y sacamuelas es, sobre todo, una lección de lo que la
 
 En España, el camino desde el barbero hasta el odontólogo pasó por los sangradores, los cirujanos-dentistas de 1875, los odontólogos de comienzos del siglo XX y la licenciatura en Odontología de 1986; lo contamos en [la odontología en España](../la-odontologia-en-espana-de-los-cirujanos-dentistas-a-las-facultades/).
 
-**Importante**: tras una extracción es normal un sangrado leve que cede con presión sobre una gasa; si la hemorragia no se controla tras 20-30 minutos de presión firme, o aparece hinchazón que se extiende, fiebre alta o dificultad para tragar o abrir la boca, hay que consultar el mismo día o acudir a urgencias.
+**Importante**: tras una extracción es normal un sangrado leve que cede con presión sobre una gasa; si la hemorragia no se controla tras 20-30 minutos de presión firme, o aparece hinchazón que se extiende, fiebre alta o dificultad para tragar o abrir la boca, hay que acudir a urgencias de inmediato.
 
 ## Fuentes
 

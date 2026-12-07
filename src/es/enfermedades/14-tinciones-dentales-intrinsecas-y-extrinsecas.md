@@ -14,7 +14,7 @@ rel: sintomas/dientes-manchados-o-cambio-de-color, tratamientos/blanqueamiento-d
 - **Cuánto afecta:** Es un motivo de consulta muy frecuente. En una encuesta británica, alrededor de la mitad de los adultos consideraba que tenía los dientes descoloridos (Alkhatib y colaboradores, *Journal of Dentistry*, 2004). La tinción negra de origen bacteriano aparece en una minoría de niños (entre un 2 % y un 18 % según los estudios). No hay cifras poblacionales españolas del conjunto de tinciones.
 - **Síntomas o cómo se detecta:** No duele. Se ve una mancha marrón, negra, verde, amarilla, gris o blanca. El dentista distingue el tipo por su aspecto, su distribución, la historia (dieta, fármacos, golpes) y si desaparece con una limpieza profesional.
 - **Tratamiento y seguimiento:** Las extrínsecas se eliminan con limpieza profesional y se previenen corrigiendo la causa. Las intrínsecas pueden mejorar con blanqueamiento (externo o interno), microabrasión o infiltración de resina; si no, carillas o coronas. Muchas no requieren tratamiento.
-- **Cuándo consultar o ir a urgencias:** Consulta al dentista si un solo diente se oscurece (sobre todo tras un golpe), si aparece una mancha nueva o si quieres tratarlas. No son urgencias; ve **el mismo día** a urgencias solo si se acompañan de hinchazón que se extiende a la cara o al cuello, dificultad para tragar o respirar, o fiebre alta.
+- **Cuándo consultar o ir a urgencias:** Consulta al dentista si un solo diente se oscurece (sobre todo tras un golpe), si aparece una mancha nueva o si quieres tratarlas. No son urgencias; ve **de inmediato** a urgencias solo si se acompañan de hinchazón que se extiende a la cara o al cuello, dificultad para tragar o respirar, o fiebre alta.
 
 ## Qué es
 
@@ -151,7 +151,7 @@ El médico, el pediatra y la enfermera de familia pueden orientar y prevenir:
 | Un solo diente oscurecido, sobre todo tras un golpe | Dentista, **preferente** (semanas) para valorar la pulpa |
 | Mancha rosada en la corona | Dentista, **preferente** (posible reabsorción interna) |
 | Mancha que se acompaña de dolor, fístula o hinchazón localizada | Dentista, **urgente** (24-48 h) |
-| Hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar, fiebre alta | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende a la cara o el cuello, dificultad para tragar o respirar, fiebre alta | **Urgencias hospitalarias** de inmediato |
 | Mancha oscura nueva en la encía o la mucosa que no se explica | Dentista o médico de familia; si no cura o crece, cirugía oral y maxilofacial |
 
 **El higienista dental** elimina las tinciones extrínsecas, enseña técnicas de higiene y aconseja sobre dieta y tabaco; **enfermería** refuerza el consejo en la consulta del niño sano (suplementos de hierro, flúor según la edad) y en personas que usan clorhexidina por indicación.
@@ -174,7 +174,7 @@ Las tinciones extrínsecas tienen un pronóstico excelente, pero **reaparecen** 
 
 **Señales de alarma**: consulta al dentista si **un solo diente cambia de color** (gris, marrón o rosado), sobre todo tras un golpe, si la mancha se acompaña de **dolor, sensibilidad o una fístula** en la encía, o si aparece una **mancha oscura en la encía o la mucosa** que no sabes explicar.
 
-**Acude a urgencias**: ve **el mismo día** si hay hinchazón que se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil.
+**Acude a urgencias**: ve **de inmediato** si hay hinchazón que se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si respirar es difícil.
 
 ## Mitos y realidades
 
@@ -195,17 +195,17 @@ Las tinciones extrínsecas tienen un pronóstico excelente, pero **reaparecen** 
 
 ## Fuentes
 
-1. Watts A, Addy M. Tooth discolouration and staining: a review of the literature. *Br Dent J*. 2001;190:309-16.
-2. Nathoo SA. The chemistry and mechanisms of extrinsic and intrinsic discoloration. *J Am Dent Assoc*. 1997;128 Suppl:6S-10S.
-3. Sulieman M. An overview of tooth discoloration: extrinsic, intrinsic and internalized stains. *Dent Update*. 2005;32:463-71.
-4. Hattab FN, Qudeimat MA, al-Rimawi HS. Dental discoloration: an overview. *J Esthet Dent*. 1999;11:291-310.
-5. Alkhatib MN, Holt R, Bedi R. Prevalence of self-assessed tooth discolouration in the United Kingdom. *J Dent*. 2004;32:561-6.
-6. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676.
-7. Carey CM. Tooth whitening: what we now know. *J Evid Based Dent Pract*. 2014;14 Suppl:70-6.
-8. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70.
+1. Watts A, Addy M. Tooth discolouration and staining: a review of the literature. *Br Dent J*. 2001;190:309-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+discolouration+and+staining%3A+a+review+of+the+literature+Watts+2001)
+2. Nathoo SA. The chemistry and mechanisms of extrinsic and intrinsic discoloration. *J Am Dent Assoc*. 1997;128 Suppl:6S-10S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+chemistry+and+mechanisms+of+extrinsic+and+intrinsic+discoloration+Nathoo+1997)
+3. Sulieman M. An overview of tooth discoloration: extrinsic, intrinsic and internalized stains. *Dent Update*. 2005;32:463-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+overview+of+tooth+discoloration%3A+extrinsic%2C+intrinsic+and+internalized+stains+Sulieman+2005)
+4. Hattab FN, Qudeimat MA, al-Rimawi HS. Dental discoloration: an overview. *J Esthet Dent*. 1999;11:291-310. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+discoloration%3A+an+overview+Hattab+1999)
+5. Alkhatib MN, Holt R, Bedi R. Prevalence of self-assessed tooth discolouration in the United Kingdom. *J Dent*. 2004;32:561-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+self-assessed+tooth+discolouration+in+the+United+Kingdom+Alkhatib+2004)
+6. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Chlorhexidine+mouthrinse+as+an+adjunctive+treatment+for+gingival+health+James+2017)
+7. Carey CM. Tooth whitening: what we now know. *J Evid Based Dent Pract*. 2014;14 Suppl:70-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+whitening%3A+what+we+now+know+Carey+2014)
+8. Brooks JK, Bashirelahi N, Reynolds MA. Charcoal and charcoal-based dentifrices: a literature review. *J Am Dent Assoc*. 2017;148:661-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Charcoal+and+charcoal-based+dentifrices%3A+a+literature+review+Brooks+2017)
 9. Unión Europea. [Directiva 2011/84/UE del Consejo, de 20 de septiembre de 2011, sobre productos cosméticos (peróxido de hidrógeno en productos para los dientes)](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32011L0084).
-10. Todd SR, Dahlgren FS, Traeger MS, et al. No visible dental staining in children treated with doxycycline for suspected Rocky Mountain spotted fever. *J Pediatr*. 2015;166:1246-51.
+10. Todd SR, Dahlgren FS, Traeger MS, et al. No visible dental staining in children treated with doxycycline for suspected Rocky Mountain spotted fever. *J Pediatr*. 2015;166:1246-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=No+visible+dental+staining+in+children+treated+with+doxycycline+for+suspected+Rocky+Mountain+spotted+fever+Todd+2015)
 11. Organización Mundial de la Salud. [Global Oral Health Status Report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-12. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30.
+12. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36:314-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

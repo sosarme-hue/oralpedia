@@ -91,7 +91,7 @@ Cuando un empaste tiene un defecto localizado (un margen teñido, una pequeña f
 
 **Después**: cepíllate dos veces al día con **dentífrico de 1.450 ppm de flúor** (o el que te indiquen; ver [dentífricos](../../higiene-bucodental/dentifricos-cuanto-fluor-y-cual-elegir/)), escupe sin enjuagar, limita los azúcares libres entre comidas (ver [azúcares libres, dieta y dientes](../../boca-y-salud/azucares-libres-dieta-y-dientes/)) y acude a las revisiones que te marquen según tu riesgo.
 
-**Consulta** si aparece dolor espontáneo, sensibilidad que dura o una cavidad nueva. **Acude a urgencias el mismo día** si la hinchazón se extiende a la cara, el ojo o el cuello, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
+**Consulta** si aparece dolor espontáneo, sensibilidad que dura o una cavidad nueva. **Acude a urgencias de inmediato** si la hinchazón se extiende a la cara, el ojo o el cuello, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
 
 ## Errores frecuentes
 
@@ -113,18 +113,18 @@ En el **Reino Unido**, **Delivering Better Oral Health** (4.ª ed., 2021) y las 
 
 ## Fuentes
 
-1. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/). 2016.
-2. Innes NPT, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on terminology. *Advances in Dental Research*. 2016;28:49-57.
-3. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67.
-4. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database of Systematic Reviews*. 2021.
-5. European Society of Endodontology (Duncan HF, Galler KM, Tomson PL, et al.). Position statement: management of deep caries and the exposed pulp. *International Endodontic Journal*. 2019;52:923-34.
-6. Innes NPT, Evans DJP, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18.
-7. Innes NPT, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database of Systematic Reviews*. 2015.
-8. Ricketts D, Lamont T, Innes NPT, Kidd E, Clarkson JE. Operative caries management in adults and children. *Cochrane Database of Systematic Reviews*. 2013.
-9. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database of Systematic Reviews*. 2017.
-10. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS). *Community Dentistry and Oral Epidemiology*. 2013;41:e41-52.
+1. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries). 2016.
+2. Innes NPT, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on terminology. *Advances in Dental Research*. 2016;28:49-57. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+terminology+Innes+2016)
+3. Schwendicke F, Frencken JE, Bjørndal L, et al. Managing carious lesions: consensus recommendations on carious tissue removal. *Advances in Dental Research*. 2016;28:58-67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Managing+carious+lesions%3A+consensus+recommendations+on+carious+tissue+removal+Schwendicke+2016)
+4. Schwendicke F, Walsh T, Lamont T, et al. Interventions for treating cavitated or dentine carious lesions. *Cochrane Database of Systematic Reviews*. 2021. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+treating+cavitated+or+dentine+carious+lesions+Schwendicke+2021)
+5. European Society of Endodontology (Duncan HF, Galler KM, Tomson PL, et al.). Position statement: management of deep caries and the exposed pulp. *International Endodontic Journal*. 2019;52:923-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Position+statement%3A+management+of+deep+caries+and+the+exposed+pulp+European+2019)
+6. Innes NPT, Evans DJP, Stirrups DR. The Hall Technique; a randomized controlled clinical trial of a novel method of managing carious primary molars in general dental practice. *BMC Oral Health*. 2007;7:18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Hall+Technique%3B+a+randomized+controlled+clinical+trial+of+a+novel+method+of+managing+carious+primary+molars+in+general+dental+practice+Innes+2007)
+7. Innes NPT, Ricketts D, Chong LY, et al. Preformed crowns for decayed primary molar teeth. *Cochrane Database of Systematic Reviews*. 2015. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Preformed+crowns+for+decayed+primary+molar+teeth+Innes+2015)
+8. Ricketts D, Lamont T, Innes NPT, Kidd E, Clarkson JE. Operative caries management in adults and children. *Cochrane Database of Systematic Reviews*. 2013. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Operative+caries+management+in+adults+and+children+Ricketts+2013)
+9. Ahovuo-Saloranta A, Forss H, Walsh T, et al. Pit and fissure sealants for preventing dental decay in permanent teeth. *Cochrane Database of Systematic Reviews*. 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pit+and+fissure+sealants+for+preventing+dental+decay+in+permanent+teeth+Ahovuo-Saloranta+2017)
+10. Pitts NB, Ekstrand KR; ICDAS Foundation. International Caries Detection and Assessment System (ICDAS) and its International Caries Classification and Management System (ICCMS). *Community Dentistry and Oral Epidemiology*. 2013;41:e41-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Caries+Detection+and+Assessment+System+%28ICDAS%29+and+its+International+Caries+Classification+and+Management+System+%28ICCMS%29+Pitts+2013)
 11. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed., 2021 (con actualizaciones).
 12. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). 2004.
-13. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+13. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Fuentes revisadas en diciembre de 2026.*

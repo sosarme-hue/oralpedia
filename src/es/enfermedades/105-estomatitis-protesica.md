@@ -135,7 +135,7 @@ En la consulta del médico o la enfermera de familia, la estomatitis protésica 
 | Prótesis que roza, se mueve o se ha roto; heridas que no curan con el retoque | Dentista | Preferente |
 | Recaídas pese a buena higiene y antifúngico | Dentista; descartar diabetes, carencias o inmunosupresión con el médico de familia | Preferente |
 | Úlcera, mancha blanca o roja o bulto que no cura en **3 semanas** | Dentista o cirugía oral y maxilofacial para valorar biopsia (vía de sospecha de cáncer oral) | Preferente |
-| Candidiasis extensa con dolor al tragar en persona inmunodeprimida | Médico de familia o urgencias | Mismo día |
+| Candidiasis extensa con dolor al tragar en persona inmunodeprimida | Médico de familia o urgencias | De inmediato |
 
 **El papel del higienista dental** es central: enseña a limpiar la prótesis y la boca, revisa la higiene en cada visita y, en residencias, forma a los cuidadores. **Enfermería** incorpora la limpieza de la prótesis y el descanso nocturno a los planes de cuidados de las personas dependientes, con una rutina sencilla (ver [higiene oral en personas dependientes](../../higiene-bucodental/higiene-oral-en-personas-dependientes/)) y marcando las prótesis con el nombre en los centros.
 
@@ -153,7 +153,7 @@ El pronóstico es **bueno**: con higiene, descanso nocturno y una prótesis adec
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta pronto si aparece una **úlcera, una mancha blanca o roja o un bulto que no cura en 3 semanas**, si hay **sangrado sin causa**, **dolor que aumenta** o si la lesión **no tiene la forma de la prótesis**. Ve a urgencias el mismo día si tienes **hinchazón que se extiende a la cara, el cuello o el suelo de la boca**, **dificultad para tragar o respirar**, o **fiebre alta con mal estado general**, sobre todo si estás inmunodeprimido.
+**Señales de alarma**: consulta pronto si aparece una **úlcera, una mancha blanca o roja o un bulto que no cura en 3 semanas**, si hay **sangrado sin causa**, **dolor que aumenta** o si la lesión **no tiene la forma de la prótesis**. Ve a urgencias de inmediato si tienes **hinchazón que se extiende a la cara, el cuello o el suelo de la boca**, **dificultad para tragar o respirar**, o **fiebre alta con mal estado general**, sobre todo si estás inmunodeprimido.
 
 ## Mitos y realidades
 
@@ -174,13 +174,13 @@ El pronóstico es **bueno**: con higiene, descanso nocturno y una prótesis adec
 
 ## Fuentes
 
-1. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60.
-2. Newton AV. Denture sore mouth: a possible aetiology. *Br Dent J*. 1962;112:357-60.
-3. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S.
-4. Yarborough A, Cooper L, Duqum I, et al. Evidence regarding the treatment of denture stomatitis. *J Prosthodont*. 2016;25:288-301.
-5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
+1. Gendreau L, Loewy ZG. Epidemiology and etiology of denture stomatitis. *J Prosthodont*. 2011;20:251-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Epidemiology+and+etiology+of+denture+stomatitis+Gendreau+2011)
+2. Newton AV. Denture sore mouth: a possible aetiology. *Br Dent J*. 1962;112:357-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+sore+mouth%3A+a+possible+aetiology+Newton+1962)
+3. Felton D, Cooper L, Duqum I, et al. Evidence-based guidelines for the care and maintenance of complete dentures: a publication of the American College of Prosthodontists. *J Am Dent Assoc*. 2011;142(Suppl 1):1S-20S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+guidelines+for+the+care+and+maintenance+of+complete+dentures%3A+a+publication+of+the+American+College+of+Prosthodontists+Felton+2011)
+4. Yarborough A, Cooper L, Duqum I, et al. Evidence regarding the treatment of denture stomatitis. *J Prosthodont*. 2016;25:288-301. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence+regarding+the+treatment+of+denture+stomatitis+Yarborough+2016)
+5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
 6. Organización Mundial de la Salud. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-7. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+7. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 8. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 10. NHS. [Dentures (false teeth)](https://www.nhs.uk/tests-and-treatments/dentures/).

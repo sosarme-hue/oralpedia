@@ -103,7 +103,7 @@ The effective dose of a periapical is **the same as any intraoral radiograph**: 
 
 The **dentist** (or endodontist, periodontist or oral surgeon) prescribes and interprets it. A suitably trained **dental hygienist or therapist** may take the exposure on the dentist's prescription. A **GP** seeing toothache or facial swelling does not request it, but should refer to a dentist for radiographic diagnosis and removal of the cause, and send the patient to A&E if there are signs of severe infection.
 
-**Act immediately:** go to A&E the same day (112 in Europe, 999 in the UK, or your local emergency number if breathing is affected) if swelling spreads to the eye, neck or floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)).
+**Act immediately:** go to A&E immediately (112 in Europe, 999 in the UK, or your local emergency number if breathing is affected) if swelling spreads to the eye, neck or floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high fever and feel very unwell (see [dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)).
 
 ## Questions to ask
 
@@ -113,12 +113,12 @@ The **dentist** (or endodontist, periodontist or oral surgeon) prescribes and in
 
 ## Sources
 
-1. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39(12):921-930.
-2. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: Use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52(12):1675-1678.
-3. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018).
-4. Ørstavik D, Kerekes K, Eriksen HM. The periapical index: a scoring system for radiographic assessment of apical periodontitis. *Endod Dent Traumatol*. 1986;2(1):20-34.
-5. Bender IB, Seltzer S. Roentgenographic and direct observation of experimental lesions in bone: I. *J Am Dent Assoc*. 1961;62:152-160.
-6. Estrela C, Bueno MR, Leles CR, Azevedo B, Azevedo JR. Accuracy of cone beam computed tomography and panoramic and periapical radiography for detection of apical periodontitis. *J Endod*. 2008;34(3):273-279.
-7. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-330.
-8. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020.
+1. European Society of Endodontology. Quality guidelines for endodontic treatment: consensus report. *Int Endod J*. 2006;39(12):921-930. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Quality+guidelines+for+endodontic+treatment%3A+consensus+report+European+2006)
+2. Patel S, Brown J, Semper M, Abella F, Mannocci F. European Society of Endodontology position statement: Use of cone beam computed tomography in Endodontics. *Int Endod J*. 2019;52(12):1675-1678. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Endodontology+position+statement%3A+Use+of+cone+beam+computed+tomography+in+Endodontics+Patel+2019)
+3. Faculty of General Dental Practice (UK). Horner K, Eaton KA, eds. *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP(UK); 2013 (online update 2018). [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+4. Ørstavik D, Kerekes K, Eriksen HM. The periapical index: a scoring system for radiographic assessment of apical periodontitis. *Endod Dent Traumatol*. 1986;2(1):20-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+periapical+index%3A+a+scoring+system+for+radiographic+assessment+of+apical+periodontitis+%C3%98rstavik+1986)
+5. Bender IB, Seltzer S. Roentgenographic and direct observation of experimental lesions in bone: I. *J Am Dent Assoc*. 1961;62:152-160. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Roentgenographic+and+direct+observation+of+experimental+lesions+in+bone%3A+I+Bender+1961)
+6. Estrela C, Bueno MR, Leles CR, Azevedo B, Azevedo JR. Accuracy of cone beam computed tomography and panoramic and periapical radiography for detection of apical periodontitis. *J Endod*. 2008;34(3):273-279. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Accuracy+of+cone+beam+computed+tomography+and+panoramic+and+periapical+radiography+for+detection+of+apical+periodontitis+Estrela+2008)
+7. Bourguignon C, Cohenca N, Lauridsen E, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 1. Fractures and luxations. *Dent Traumatol*. 2020;36(4):314-330. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+1.+Fractures+and+luxations+Bourguignon+2020)
+8. Public Health England, Faculty of General Dental Practice (UK). *Guidance Notes for Dental Practitioners on the Safe Use of X-ray Equipment*. 2nd ed. 2020. [Document](https://www.rqia.org.uk/RQIA/files/44/449bdd1c-ccb0-4322-b0df-616a0de88fe4.pdf)
 9. Berman LH, Hargreaves KM, eds. *Cohen's Pathways of the Pulp*. 12th ed. St Louis: Elsevier; 2021.

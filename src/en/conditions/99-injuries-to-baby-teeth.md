@@ -164,7 +164,7 @@ Follow-up uses **clinical reviews** (for example at 1 week, 6-8 weeks and 1 year
 - **In the baby tooth**: discolouration, pulp death and infection, calcification of the canal, root resorption or ankylosis. A grey tooth **is not always dead**: many regain their colour or stay grey without problems; treatment is only needed if a sinus, swelling or mobility appears.
 - **In the permanent tooth**: white or yellow marks and enamel defects (Turner tooth), **dilaceration** (bent crown or root), eruption problems and, rarely, arrested root development. These are more common after **intrusion and avulsion** and the **younger the child**. They show up years later, when the permanent tooth erupts.
 
-**Warning signs**: go back to the dentist if a **swelling** or a **pimple of pus** appears on the gum, there is **fever**, or the tooth **darkens and hurts** or becomes looser. Go to A&E the same day if swelling spreads to the face or eye, or if the child is unwell or has a high fever.
+**Warning signs**: go back to the dentist if a **swelling** or a **pimple of pus** appears on the gum, there is **fever**, or the tooth **darkens and hurts** or becomes looser. Go to A&E immediately if swelling spreads to the face or eye, or if the child is unwell or has a high fever.
 
 ## Myths and facts
 
@@ -184,9 +184,9 @@ Follow-up uses **clinical reviews** (for example at 1 week, 6-8 weeks and 1 year
 
 ## Sources
 
-1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
+1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
 4. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5th ed. Oxford: Wiley-Blackwell; 2019.
 5. American Academy of Pediatric Dentistry. Oral health care for the pediatric patient with traumatic dental injuries / Child abuse and neglect. *The Reference Manual of Pediatric Dentistry*. Current edition.
 6. [International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). Guidelines and ToothSOS app.

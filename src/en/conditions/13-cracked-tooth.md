@@ -14,7 +14,7 @@ rel: sintomas/dolor-al-masticar, enfermedades/bruxismo, tratamientos/coronas-den
 - **How common it is:** Cracks in back teeth are very common in adults and most cause no symptoms. In the US National Dental Practice-Based Research Network (PBRN) Cracked Tooth Registry, with nearly 3,000 teeth with a visible crack, about **45%** had at least one symptom: cold sensitivity (37%), pain on biting (16%) or spontaneous pain (11%) (Hilton and colleagues, *Journal of Dentistry*, 2018). There are no population figures for Spain or the UK.
 - **Symptoms or how it is found:** A sharp, brief, hard-to-locate pain when biting on something hard or, typically, **on releasing** the bite; sensitivity to cold or sweet things. The X-ray is usually normal: diagnosis relies on examination (bite test, light, dye, magnification) and sometimes only becomes clear when a filling is removed.
 - **Treatment and follow-up:** If the crack causes no symptoms, monitor it. If it does, protect the cusps with a restoration that covers them (an onlay or a crown); root canal treatment if the pulp is damaged; extraction if the crack reaches the root or splits the tooth.
-- **When to get help:** Go to A&E **the same day** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
+- **When to get help:** Go to A&E **immediately** if swelling spreads to the eye, the neck or the floor of the mouth, if it is hard to swallow, breathe or open your mouth, or if you have a high temperature and feel very unwell.
 
 ## What it is
 
@@ -134,7 +134,7 @@ The GP or practice nurse may see someone with "strange toothache" or facial pain
 | Brief pain on biting or with cold, no spontaneous pain | Dentist, **routine to soon** (weeks) |
 | Spontaneous pain, pain that wakes, or a mobile fragment | Dentist, **urgent** (days) |
 | Localised swelling without fever or systemic upset | Dentist **urgently** (24-48 h) |
-| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever | **Hospital A&E** the same day |
+| Swelling spreading to the eye, neck or floor of mouth; trismus; difficulty swallowing or breathing; high fever | **Hospital A&E** immediately |
 | Facial pain with no dental cause after dental assessment | GP; consider neurology, orofacial pain or oral and maxillofacial surgery |
 
 **The dental hygienist or therapist** spots wear facets and cracks at check-ups and advises on habits and mouthguards; **nurses** can reinforce advice on bruxism, stress and mouthguards for sport.
@@ -157,7 +157,7 @@ After a crown or onlay, it is worth checking within a few months that the pain h
 
 **Warning signs**: see a dentist within a few days if pain on biting becomes **spontaneous**, **wakes you at night** or lasts minutes after cold or heat (possible irreversible pulpitis), if a **fragment moves**, or if a **lump or gumboil** appears on the gum.
 
-**Act immediately**: go to A&E **the same day** if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. See [abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/).
+**Act immediately**: go to A&E if swelling spreads to the **eye, neck or floor of the mouth**, if it is hard to **swallow, breathe or open your mouth**, or if you have a **high temperature and feel very unwell**. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult. See [abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/).
 
 ## Myths and facts
 
@@ -176,18 +176,18 @@ After a crown or onlay, it is worth checking within a few months that the pain h
 
 ## Sources
 
-1. American Association of Endodontists. Cracking the Cracked Tooth Code: Detection and Treatment of Various Longitudinal Tooth Fractures. *Endodontics: Colleagues for Excellence*. 2008.
+1. American Association of Endodontists. Cracking the Cracked Tooth Code: Detection and Treatment of Various Longitudinal Tooth Fractures. *Endodontics: Colleagues for Excellence*. 2008. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracking+the+Cracked+Tooth+Code%3A+Detection+and+Treatment+of+Various+Longitudinal+Tooth+Fractures+American+2008)
 2. Hilton TJ, Funkhouser E, Ferracane JL, et al. Associations of types of pain with crack-level, tooth-level and patient-level characteristics in posterior teeth with visible cracks: findings from the National Dental Practice-Based Research Network. *J Dent*. 2018. [PMC5939962](https://pmc.ncbi.nlm.nih.gov/articles/PMC5939962).
 3. Ferracane JL, Hilton TJ, Funkhouser E, et al. Outcomes of treatment and monitoring of posterior teeth with cracks: three-year results from the National Dental Practice-Based Research Network. *Clin Oral Investig*. 2021. [PMC8898304](https://pmc.ncbi.nlm.nih.gov/articles/PMC8898304).
 4. Funkhouser E, Hilton TJ, Ferracane JL, et al. Onset and resolution of pain in posterior teeth with visible cracks: three-year results from the National Dental Practice-Based Research Network. *J Dent*. 2022. [PMC8988449](https://pmc.ncbi.nlm.nih.gov/articles/PMC8988449).
-5. Cameron CE. Cracked-tooth syndrome. *J Am Dent Assoc*. 1964;68:405-11.
-6. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 1: aetiology and diagnosis. *Br Dent J*. 2010;208:459-63.
-7. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 2: restorative options for the management of cracked tooth syndrome. *Br Dent J*. 2010;208:503-14.
-8. Kang SH, Kim BS, Kim Y. Cracked teeth: distribution, characteristics, and survival after root canal treatment. *J Endod*. 2016;42:557-62.
-9. Davis MC, Shariff SS. Success and survival of endodontically treated cracked teeth with radicular extensions: a 2- to 4-year prospective cohort. *J Endod*. 2019;45:848-55.
-10. Krell KV, Rivera EM. A six year evaluation of cracked teeth diagnosed with reversible pulpitis: treatment and prognosis. *J Endod*. 2007;33:1405-7.
+5. Cameron CE. Cracked-tooth syndrome. *J Am Dent Assoc*. 1964;68:405-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked-tooth+syndrome+Cameron+1964)
+6. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 1: aetiology and diagnosis. *Br Dent J*. 2010;208:459-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+tooth+syndrome.+Part+1%3A+aetiology+and+diagnosis+Banerji+2010)
+7. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 2: restorative options for the management of cracked tooth syndrome. *Br Dent J*. 2010;208:503-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+tooth+syndrome.+Part+2%3A+restorative+options+for+the+management+of+cracked+tooth+syndrome+Banerji+2010)
+8. Kang SH, Kim BS, Kim Y. Cracked teeth: distribution, characteristics, and survival after root canal treatment. *J Endod*. 2016;42:557-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+teeth%3A+distribution%2C+characteristics%2C+and+survival+after+root+canal+treatment+Kang+2016)
+9. Davis MC, Shariff SS. Success and survival of endodontically treated cracked teeth with radicular extensions: a 2- to 4-year prospective cohort. *J Endod*. 2019;45:848-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Success+and+survival+of+endodontically+treated+cracked+teeth+with+radicular+extensions%3A+a+2-+to+4-year+prospective+cohort+Davis+2019)
+10. Krell KV, Rivera EM. A six year evaluation of cracked teeth diagnosed with reversible pulpitis: treatment and prognosis. *J Endod*. 2007;33:1405-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+six+year+evaluation+of+cracked+teeth+diagnosed+with+reversible+pulpitis%3A+treatment+and+prognosis+Krell+2007)
 11. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12th ed. St. Louis: Elsevier; 2020.
-12. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-13. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+12. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+13. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Sources reviewed in December 2026.*

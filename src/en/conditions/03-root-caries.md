@@ -14,7 +14,7 @@ rel: boca-y-salud-general/odontogeriatria-la-boca-en-las-personas-mayores, enfer
 - **How common it is:** A meta-analysis of 74 studies (Pentapati and colleagues, 2019) estimated a prevalence of **41.5%** in adults, with much higher figures among older people in care homes. In Spain and the UK, people aged 65-74 keep more of their natural teeth than ever, which increases the number of roots at risk.
 - **Symptoms or how it is found:** A yellowish, brown or black area, soft or leathery, next to the gum; sometimes sensitivity to cold or sweet things; often painless. A dentist finds it by looking and with a blunt probe.
 - **Treatment and follow-up:** Active lesions can be **arrested** with 5,000 ppm fluoride toothpaste and silver diamine fluoride; if there is a cavity it is restored, often with glass ionomer. Reviews every 3-6 months for people at risk.
-- **When to get help:** See a dentist if you notice dark patches at the necks of your teeth, sensitivity, or a tooth that snaps off at the gum line; go to A&E the same day if swelling spreads, swallowing is difficult or you have a high fever.
+- **When to get help:** See a dentist if you notice dark patches at the necks of your teeth, sensitivity, or a tooth that snaps off at the gum line; go to A&E immediately if swelling spreads, swallowing is difficult or you have a high fever.
 
 ## What it is
 
@@ -118,7 +118,7 @@ GPs and community nurses see the people at highest risk every day: older people 
 | Broken tooth with pain, extensive decay, person who has stopped eating | Dentist, **soon** |
 | Patient about to have head and neck radiotherapy | Dentist **before treatment starts**, coordinated with oncology |
 | Localised swelling without systemic upset | Dentist **urgently** (24-48 h); NHS 111 out of hours |
-| Spreading swelling, difficulty swallowing or breathing, high fever, new confusion | **A&E** the same day |
+| Spreading swelling, difficulty swallowing or breathing, high fever, new confusion | **A&E** immediately |
 | Housebound person unable to attend a surgery | Domiciliary or community dental services where available |
 
 **The dental hygienist or therapist** plans hygiene, applies fluoride and trains carers. **Nurses and care staff** are key: NICE guideline NG48 (2016) recommends assessing oral health on admission to a care home, recording a mouth care plan and making it easy to see a dentist. See [mouth care for dependent people](../../higiene-bucodental/higiene-oral-en-personas-dependientes/) and [dementia and mouth care](../../boca-y-salud-general/demencia-y-cuidado-de-la-boca/).
@@ -140,7 +140,7 @@ Root lesions **can be arrested** and stay stable for years if fluoride and diet 
 
 ## Warning signs
 
-**Act immediately** and go to A&E the same day if there is **facial swelling** spreading to the eye, neck or floor of the mouth, **difficulty swallowing, breathing or opening the mouth**, **high fever** or, in an older person, **new confusion** or drowsiness with toothache. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
+**Act immediately** and go to A&E if there is **facial swelling** spreading to the eye, neck or floor of the mouth, **difficulty swallowing, breathing or opening the mouth**, **high fever** or, in an older person, **new confusion** or drowsiness with toothache. Call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -159,13 +159,13 @@ Root lesions **can be arrested** and stay stable for years if fluoride and diet 
 
 ## Sources
 
-1. Pentapati KC, Siddiq H, Yeturu SK. Global and regional estimates of the prevalence of root caries: systematic review and meta-analysis. *Saudi Dent J*. 2019;31:3-15.
-2. Chan AKY, Tamrakar M, Jiang CM, et al. A systematic review on caries status of older adults. *Int J Environ Res Public Health*. 2021;18:10662.
-3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-4. Wierichs RJ, Meyer-Lueckel H. Systematic review on noninvasive treatment of root caries lesions. *J Dent Res*. 2015;94:261-71.
-5. Ekstrand KR, Poulsen JE, Hede B, et al. A randomized clinical trial of the anti-caries efficacy of 5,000 compared to 1,450 ppm fluoridated toothpaste on root caries lesions in elderly disabled nursing home residents. *Caries Res*. 2013;47:391-8.
-6. Hendre AD, Taylor GW, Chávez EM, Hyde S. A systematic review of silver diamine fluoride: effectiveness and application in older adults. *Gerodontology*. 2017;34:411-9.
-7. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49.
+1. Pentapati KC, Siddiq H, Yeturu SK. Global and regional estimates of the prevalence of root caries: systematic review and meta-analysis. *Saudi Dent J*. 2019;31:3-15. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+and+regional+estimates+of+the+prevalence+of+root+caries%3A+systematic+review+and+meta-analysis+Pentapati+2019)
+2. Chan AKY, Tamrakar M, Jiang CM, et al. A systematic review on caries status of older adults. *Int J Environ Res Public Health*. 2021;18:10662. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+on+caries+status+of+older+adults+Chan+2021)
+3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+4. Wierichs RJ, Meyer-Lueckel H. Systematic review on noninvasive treatment of root caries lesions. *J Dent Res*. 2015;94:261-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review+on+noninvasive+treatment+of+root+caries+lesions+Wierichs+2015)
+5. Ekstrand KR, Poulsen JE, Hede B, et al. A randomized clinical trial of the anti-caries efficacy of 5,000 compared to 1,450 ppm fluoridated toothpaste on root caries lesions in elderly disabled nursing home residents. *Caries Res*. 2013;47:391-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomized+clinical+trial+of+the+anti-caries+efficacy+of+5%2C000+compared+to+1%2C450+ppm+fluoridated+toothpaste+on+root+caries+lesions+in+elderly+disabled+nursing+home+residents+Ekstrand+2013)
+6. Hendre AD, Taylor GW, Chávez EM, Hyde S. A systematic review of silver diamine fluoride: effectiveness and application in older adults. *Gerodontology*. 2017;34:411-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+silver+diamine+fluoride%3A+effectiveness+and+application+in+older+adults+Hendre+2017)
+7. Slayton RL, Urquhart O, Araujo MWB, et al. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions. *J Am Dent Assoc*. 2018;149:837-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+nonrestorative+treatments+for+carious+lesions+Slayton+2018)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021 (with updates).
 9. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). 2016.
 10. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3rd ed. Oxford: Wiley Blackwell; 2015.

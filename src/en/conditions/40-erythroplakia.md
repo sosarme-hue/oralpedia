@@ -148,7 +148,7 @@ The outlook depends on **what the biopsy shows and how quickly it is acted upon*
 
 ## Warning signs
 
-**Warning signs**: seek advice within days for any **red or red-and-white patch** in the mouth lasting **more than 2-3 weeks**, especially if it is **hard**, **bleeds**, forms an **ulcer**, grows, or comes with a **neck lump**, ear pain, or difficulty moving the tongue, swallowing, or numbness. Go to A&E **the same day** (or call 112 in Europe, 999 in the UK, or your local emergency number) if there is **bleeding that will not stop** with pressure, **difficulty breathing or swallowing**, or **swelling** spreading to the neck or floor of the mouth.
+**Warning signs**: seek advice within days for any **red or red-and-white patch** in the mouth lasting **more than 2-3 weeks**, especially if it is **hard**, **bleeds**, forms an **ulcer**, grows, or comes with a **neck lump**, ear pain, or difficulty moving the tongue, swallowing, or numbness. Go to A&E **immediately** (or call 112 in Europe, 999 in the UK, or your local emergency number) if there is **bleeding that will not stop** with pressure, **difficulty breathing or swallowing**, or **swelling** spreading to the neck or floor of the mouth.
 
 ## Myths and facts
 
@@ -168,13 +168,13 @@ The outlook depends on **what the biopsy shows and how quickly it is acted upon*
 
 ## Sources
 
-1. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80.
-2. Lorenzo-Pouso AI, Lafuente-Ibáñez de Mendoza I, Pérez-Sayáns M, et al. Critical update, systematic review, and meta-analysis of oral erythroplakia as an oral potentially malignant disorder. *J Oral Pathol Med*. 2022.
-3. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40.
-4. Reichart PA, Philipsen HP. Oral erythroplakia: a review. *Oral Oncol*. 2005;41:551-61.
-5. Shafer WG, Waldron CA. Erythroplakia of the oral cavity. *Cancer*. 1975;36:1021-8.
-6. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276.
-7. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63.
+1. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27:1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+2. Lorenzo-Pouso AI, Lafuente-Ibáñez de Mendoza I, Pérez-Sayáns M, et al. Critical update, systematic review, and meta-analysis of oral erythroplakia as an oral potentially malignant disorder. *J Oral Pathol Med*. 2022. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Critical+update%2C+systematic+review%2C+and+meta-analysis+of+oral+erythroplakia+as+an+oral+potentially+malignant+disorder+Lorenzo-Pouso+2022)
+3. Mello FW, Miguel AFP, Dutra KL, et al. Prevalence of oral potentially malignant disorders: a systematic review and meta-analysis. *J Oral Pathol Med*. 2018;47:633-40. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+oral+potentially+malignant+disorders%3A+a+systematic+review+and+meta-analysis+Mello+2018)
+4. Reichart PA, Philipsen HP. Oral erythroplakia: a review. *Oral Oncol*. 2005;41:551-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+erythroplakia%3A+a+review+Reichart+2005)
+5. Shafer WG, Waldron CA. Erythroplakia of the oral cavity. *Cancer*. 1975;36:1021-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Erythroplakia+of+the+oral+cavity+Shafer+1975)
+6. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;7:CD010276. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+tests+for+oral+cancer+and+potentially+malignant+disorders+in+patients+presenting+with+clinically+evident+lesions+Walsh+2021)
+7. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74:229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12).
 9. World Health Organization. *WHO Classification of Tumours: Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.

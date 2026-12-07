@@ -119,14 +119,14 @@ Los **contactos dentarios** y la forma de la mordida, que durante décadas se co
 
 ## Fuentes
 
-1. Lobbezoo F, Ahlberg J, Glaros AG, et al. Bruxism defined and graded: an international consensus. *J Oral Rehabil*. 2013;40:2-4.
-2. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. doi:10.1111/joor.12663.
-3. Manfredini D, Ahlberg J, Aarab G, et al. Standardised Tool for the Assessment of Bruxism. *J Oral Rehabil*. 2024;51:29-58.
+1. Lobbezoo F, Ahlberg J, Glaros AG, et al. Bruxism defined and graded: an international consensus. *J Oral Rehabil*. 2013;40:2-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bruxism+defined+and+graded%3A+an+international+consensus+Lobbezoo+2013)
+2. Lobbezoo F, Ahlberg J, Raphael KG, et al. International consensus on the assessment of bruxism: report of a work in progress. *J Oral Rehabil*. 2018;45:837-44. doi:10.1111/joor.12663. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+consensus+on+the+assessment+of+bruxism%3A+report+of+a+work+in+progress+Lobbezoo+2018)
+3. Manfredini D, Ahlberg J, Aarab G, et al. Standardised Tool for the Assessment of Bruxism. *J Oral Rehabil*. 2024;51:29-58. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Standardised+Tool+for+the+Assessment+of+Bruxism+Manfredini+2024)
 4. Zieliński G, Pająk A, Wójcicki M. Global prevalence of sleep bruxism and awake bruxism in pediatric and adult populations: a systematic review and meta-analysis. *J Clin Med*. 2024;13(14):4259. [PMC11278015](https://pmc.ncbi.nlm.nih.gov/articles/PMC11278015/).
 5. Manfredini D, Winocur E, Guarda-Nardini L, Paesani D, Lobbezoo F. Epidemiology of bruxism in adults: a systematic review of the literature. *J Orofac Pain*. 2013;27:99-110. [PubMed 23630682](https://pubmed.ncbi.nlm.nih.gov/23630682/).
-6. Macedo CR, Silva AB, Machado MA, Saconato H, Prado GF. Occlusal splints for treating sleep bruxism (tooth grinding). *Cochrane Database Syst Rev*. 2007;(4):CD005514.
-7. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-8. American Academy of Sleep Medicine. *International Classification of Sleep Disorders*, 3.ª ed., revisión de texto (ICSD-3-TR). Darien (IL): AASM; 2023.
+6. Macedo CR, Silva AB, Machado MA, Saconato H, Prado GF. Occlusal splints for treating sleep bruxism (tooth grinding). *Cochrane Database Syst Rev*. 2007;(4):CD005514. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Occlusal+splints+for+treating+sleep+bruxism+%28tooth+grinding%29+Macedo+2007)
+7. Schiffman E, Ohrbach R, Truelove E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+8. American Academy of Sleep Medicine. *International Classification of Sleep Disorders*, 3.ª ed., revisión de texto (ICSD-3-TR). Darien (IL): AASM; 2023. [Documento](https://aasm.org/clinical-resources/international-classification-sleep-disorders/)
 9. NHS. [Teeth grinding (bruxism)](https://www.nhs.uk/conditions/teeth-grinding/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -14,7 +14,7 @@ rel: sintomas/dolor-al-masticar, enfermedades/bruxismo, tratamientos/coronas-den
 - **Cuánto afecta:** Las grietas en dientes posteriores son muy frecuentes en adultos y la mayoría no dan síntomas. En el registro de dientes fisurados de la red estadounidense de consultas (National Dental PBRN), con casi 3.000 dientes con grieta visible, alrededor del **45 %** tenían algún síntoma: sensibilidad al frío (37 %), dolor al morder (16 %) o dolor espontáneo (11 %) (Hilton y colaboradores, *Journal of Dentistry*, 2018). No hay cifras poblacionales españolas.
 - **Síntomas o cómo se detecta:** Dolor agudo, breve y difícil de localizar al morder algo duro o, típicamente, **al soltar** la mordida; sensibilidad al frío o al dulce. La radiografía suele ser normal: el diagnóstico se hace con la exploración (prueba de mordida, luz, tinción, aumento) y a veces solo al levantar el empaste.
 - **Tratamiento y seguimiento:** Si la grieta no da síntomas, vigilar. Si los da, proteger las cúspides con una restauración que las abrace (incrustación tipo *onlay* o corona); endodoncia si la pulpa está dañada; extracción si la grieta llega a la raíz o parte el diente.
-- **Cuándo consultar o ir a urgencias:** Al dentista, de forma preferente, si notas dolor al morder en un punto concreto. A urgencias **el mismo día** si aparece una hinchazón que se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
+- **Cuándo consultar o ir a urgencias:** Al dentista, de forma preferente, si notas dolor al morder en un punto concreto. A urgencias **de inmediato** si aparece una hinchazón que se extiende al ojo, al cuello o al suelo de la boca, cuesta tragar, respirar o abrir la boca, o hay fiebre alta con mal estado general.
 
 ## Qué es
 
@@ -134,7 +134,7 @@ El médico o la enfermera de familia pueden ver a una persona con «dolor de mue
 | Dolor breve al morder o al frío, sin dolor espontáneo | Dentista, **normal-preferente** (semanas) |
 | Dolor espontáneo, que despierta, o fragmento que se mueve | Dentista, **preferente** (días) |
 | Flemón localizado sin fiebre ni afectación general | Dentista **urgente** (24-48 h) |
-| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta | **Urgencias hospitalarias** el mismo día |
+| Hinchazón que se extiende al ojo, cuello o suelo de la boca; trismo; disfagia o disnea; fiebre alta | **Urgencias hospitalarias** de inmediato |
 | Dolor facial sin causa dental tras valoración del dentista | Médico de familia; valorar neurología, dolor orofacial o cirugía oral y maxilofacial |
 
 **El higienista dental** detecta facetas de desgaste y grietas en las revisiones, educa sobre hábitos y protectores; **enfermería** puede reforzar el consejo sobre bruxismo, estrés y protectores bucales en el deporte.
@@ -157,7 +157,7 @@ Tras una corona u onlay conviene revisar en unos meses si el dolor ha desapareci
 
 **Señales de alarma**: consulta al dentista en pocos días si el dolor al morder se vuelve **espontáneo**, te **despierta por la noche** o dura minutos tras el frío o el calor (posible pulpitis irreversible), si un **fragmento se mueve** o si aparece un **bulto o fístula** en la encía.
 
-**Acude a urgencias**: ve **el mismo día** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si la dificultad para respirar es importante. Ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/).
+**Acude a urgencias**: ve **de inmediato** si la hinchazón se extiende al **ojo, al cuello o al suelo de la boca**, si cuesta **tragar, respirar o abrir la boca**, o si hay **fiebre alta con mal estado general**. Llama al **112** si la dificultad para respirar es importante. Ver [flemón e hinchazón facial](../../urgencias/flemon-e-hinchazon-facial/).
 
 ## Mitos y realidades
 
@@ -176,18 +176,18 @@ Tras una corona u onlay conviene revisar en unos meses si el dolor ha desapareci
 
 ## Fuentes
 
-1. American Association of Endodontists. Cracking the Cracked Tooth Code: Detection and Treatment of Various Longitudinal Tooth Fractures. *Endodontics: Colleagues for Excellence*. 2008.
+1. American Association of Endodontists. Cracking the Cracked Tooth Code: Detection and Treatment of Various Longitudinal Tooth Fractures. *Endodontics: Colleagues for Excellence*. 2008. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracking+the+Cracked+Tooth+Code%3A+Detection+and+Treatment+of+Various+Longitudinal+Tooth+Fractures+American+2008)
 2. Hilton TJ, Funkhouser E, Ferracane JL, et al. Associations of types of pain with crack-level, tooth-level and patient-level characteristics in posterior teeth with visible cracks: findings from the National Dental Practice-Based Research Network. *J Dent*. 2018. [PMC5939962](https://pmc.ncbi.nlm.nih.gov/articles/PMC5939962).
 3. Ferracane JL, Hilton TJ, Funkhouser E, et al. Outcomes of treatment and monitoring of posterior teeth with cracks: three-year results from the National Dental Practice-Based Research Network. *Clin Oral Investig*. 2021. [PMC8898304](https://pmc.ncbi.nlm.nih.gov/articles/PMC8898304).
 4. Funkhouser E, Hilton TJ, Ferracane JL, et al. Onset and resolution of pain in posterior teeth with visible cracks: three-year results from the National Dental Practice-Based Research Network. *J Dent*. 2022. [PMC8988449](https://pmc.ncbi.nlm.nih.gov/articles/PMC8988449).
-5. Cameron CE. Cracked-tooth syndrome. *J Am Dent Assoc*. 1964;68:405-11.
-6. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 1: aetiology and diagnosis. *Br Dent J*. 2010;208:459-63.
-7. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 2: restorative options for the management of cracked tooth syndrome. *Br Dent J*. 2010;208:503-14.
-8. Kang SH, Kim BS, Kim Y. Cracked teeth: distribution, characteristics, and survival after root canal treatment. *J Endod*. 2016;42:557-62.
-9. Davis MC, Shariff SS. Success and survival of endodontically treated cracked teeth with radicular extensions: a 2- to 4-year prospective cohort. *J Endod*. 2019;45:848-55.
-10. Krell KV, Rivera EM. A six year evaluation of cracked teeth diagnosed with reversible pulpitis: treatment and prognosis. *J Endod*. 2007;33:1405-7.
+5. Cameron CE. Cracked-tooth syndrome. *J Am Dent Assoc*. 1964;68:405-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked-tooth+syndrome+Cameron+1964)
+6. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 1: aetiology and diagnosis. *Br Dent J*. 2010;208:459-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+tooth+syndrome.+Part+1%3A+aetiology+and+diagnosis+Banerji+2010)
+7. Banerji S, Mehta SB, Millar BJ. Cracked tooth syndrome. Part 2: restorative options for the management of cracked tooth syndrome. *Br Dent J*. 2010;208:503-14. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+tooth+syndrome.+Part+2%3A+restorative+options+for+the+management+of+cracked+tooth+syndrome+Banerji+2010)
+8. Kang SH, Kim BS, Kim Y. Cracked teeth: distribution, characteristics, and survival after root canal treatment. *J Endod*. 2016;42:557-62. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cracked+teeth%3A+distribution%2C+characteristics%2C+and+survival+after+root+canal+treatment+Kang+2016)
+9. Davis MC, Shariff SS. Success and survival of endodontically treated cracked teeth with radicular extensions: a 2- to 4-year prospective cohort. *J Endod*. 2019;45:848-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Success+and+survival+of+endodontically+treated+cracked+teeth+with+radicular+extensions%3A+a+2-+to+4-year+prospective+cohort+Davis+2019)
+10. Krell KV, Rivera EM. A six year evaluation of cracked teeth diagnosed with reversible pulpitis: treatment and prognosis. *J Endod*. 2007;33:1405-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+six+year+evaluation+of+cracked+teeth+diagnosed+with+reversible+pulpitis%3A+treatment+and+prognosis+Krell+2007)
 11. Berman LH, Hargreaves KM (eds). *Cohen's Pathways of the Pulp*. 12.ª ed. St. Louis: Elsevier; 2020.
-12. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95.
-13. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
+12. Duncan HF, Kirkevang LL, Peters OA, et al. Treatment of pulpal and apical disease: the European Society of Endodontology (ESE) S3-level clinical practice guideline. *Int Endod J*. 2023;56(Suppl 3):238-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+pulpal+and+apical+disease%3A+the+European+Society+of+Endodontology+%28ESE%29+S3-level+clinical+practice+guideline+Duncan+2023)
+13. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 
 *Fuentes revisadas en diciembre de 2026.*

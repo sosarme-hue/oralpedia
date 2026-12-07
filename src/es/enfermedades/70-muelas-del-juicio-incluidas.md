@@ -14,7 +14,7 @@ rel: tratamientos/extraccion-de-las-muelas-del-juicio, enfermedades/pericoronari
 - **Cuánto afecta:** Un metaanálisis de *Journal of Dental Research* (Carter y Worthington, 2016) estimó que en torno a **una de cada cuatro personas** (alrededor del 24 %) tiene al menos un tercer molar incluido; la inclinación más frecuente es la **mesioangular** (hacia delante). Otra revisión de los mismos autores (2015) calculó que casi una de cada cuatro personas **no tiene** al menos una muela del juicio.
 - **Síntomas o cómo se detecta:** Muchas no dan ningún síntoma y se descubren en una [ortopantomografía](../../pruebas/ortopantomografia/). Cuando dan problemas: dolor e inflamación de la encía del fondo de la boca ([pericoronaritis](../pericoronaritis/)), caries del segundo molar, mal sabor, dificultad para abrir la boca o, rara vez, un quiste.
 - **Tratamiento y seguimiento:** Si no dan problemas, **vigilar** con revisiones e higiene cuidadosa. Se quitan cuando hay enfermedad (infecciones repetidas o graves, caries no restaurable, caries o reabsorción del segundo molar, quiste o tumor) o en situaciones concretas. Si la raíz toca el nervio, la **coronectomía** es una alternativa.
-- **Cuándo consultar o ir a urgencias:** Pide cita con el dentista si te duele o se inflama la encía del fondo, si te cuesta abrir la boca o notas mal sabor. Ve a **urgencias el mismo día** si la hinchazón se extiende a la cara, el cuello o el suelo de la boca, si te cuesta tragar o respirar o si hay fiebre alta.
+- **Cuándo consultar o ir a urgencias:** Pide cita con el dentista si te duele o se inflama la encía del fondo, si te cuesta abrir la boca o notas mal sabor. Ve a **urgencias de inmediato** si la hinchazón se extiende a la cara, el cuello o el suelo de la boca, si te cuesta tragar o respirar o si hay fiebre alta.
 
 ## Qué es
 
@@ -146,7 +146,7 @@ En atención primaria se ve sobre todo a jóvenes con **dolor al fondo de la boc
 
 | Situación | Derivación |
 |---|---|
-| Hinchazón que se extiende al cuello o al suelo de la boca, dificultad para tragar o respirar, trismo intenso, fiebre alta | **Urgencias hospitalarias el mismo día** |
+| Hinchazón que se extiende al cuello o al suelo de la boca, dificultad para tragar o respirar, trismo intenso, fiebre alta | **Urgencias hospitalarias de inmediato** |
 | Pericoronaritis con dolor intenso o trismo moderado sin signos de gravedad | **Dentista, preferente** (en 24-48 horas) |
 | Muela del juicio incluida descubierta por casualidad, sin síntomas | **Dentista, cita normal**, para valorarla |
 | Imagen de quiste, reabsorción o lesión alrededor de la muela | **Cirugía oral y maxilofacial, preferente** |
@@ -191,14 +191,14 @@ Las muelas incluidas sin enfermedad pueden permanecer así toda la vida. Un porc
 
 ## Fuentes
 
-1. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76.
-2. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94:886-94.
+1. Carter K, Worthington S. Predictors of third molar impaction: a systematic review and meta-analysis. *J Dent Res*. 2016;95:267-76. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Predictors+of+third+molar+impaction%3A+a+systematic+review+and+meta-analysis+Carter+2016)
+2. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94:886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
 3. National Institute for Health and Care Excellence. [Guidance on the extraction of wisdom teeth (TA1)](https://www.nice.org.uk/guidance/ta1). Londres: NICE; 2000.
-4. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879.
-5. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. Londres: RCS England; 2020.
-6. McArdle LW, Renton T. The effects of NICE guidelines on the management of third molar teeth. *Br Dent J*. 2012;213:E8.
-7. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12.
+4. Ghaeminia H, et al. Surgical removal versus retention for the management of asymptomatic disease-free impacted wisdom teeth. *Cochrane Database Syst Rev*. 2020;5:CD003879. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+removal+versus+retention+for+the+management+of+asymptomatic+disease-free+impacted+wisdom+teeth+Ghaeminia+2020)
+5. Faculty of Dental Surgery, Royal College of Surgeons of England. *Parameters of care for patients undergoing mandibular third molar surgery*. Londres: RCS England; 2020. [Documento](https://www.rcseng.ac.uk/-/media/Files/RCS/FDS/3rd-molar-guidelines--April-2021-v3.pdf)
+6. McArdle LW, Renton T. The effects of NICE guidelines on the management of third molar teeth. *Br Dent J*. 2012;213:E8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effects+of+NICE+guidelines+on+the+management+of+third+molar+teeth+McArdle+2012)
+7. Renton T, Hankins M, Sproate C, McGurk M. A randomised controlled clinical trial to compare the incidence of injury to the inferior alveolar nerve as a result of coronectomy and removal of mandibular third molars. *Br J Oral Maxillofac Surg*. 2005;43:7-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+randomised+controlled+clinical+trial+to+compare+the+incidence+of+injury+to+the+inferior+alveolar+nerve+as+a+result+of+coronectomy+and+removal+of+mandibular+third+molars+Renton+2005)
 8. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7.ª ed. Filadelfia: Elsevier; 2019 (capítulo de dientes incluidos).
-9. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811.
+9. Lodi G, et al. Antibiotics to prevent complications following tooth extractions. *Cochrane Database Syst Rev*. 2021;2:CD003811. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+to+prevent+complications+following+tooth+extractions+Lodi+2021)
 
 *Fuentes revisadas en diciembre de 2026.*

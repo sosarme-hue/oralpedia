@@ -114,7 +114,7 @@ There is no single interval for everyone. **NICE guideline CG19** (Dental checks
 
 ## Risks
 
-The history and examination carry no meaningful risks. Probing may cause a **brief passage of bacteria into the blood** (bacteraemia), just as toothbrushing does; only a small group of people at very high risk of endocarditis are considered for antibiotic prophylaxis for certain procedures (see [heart, endocarditis and prophylaxis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/)); in the UK, NICE does not recommend routine prophylaxis. X-rays involve very low doses but are taken only when they add something.
+The history and examination carry no meaningful risks. Probing may cause a **brief passage of bacteria into the blood** (bacteraemia), just as toothbrushing does; only a small group of people at very high risk of endocarditis are considered for antibiotic prophylaxis for certain procedures (see [heart, endocarditis and prophylaxis](../../boca-y-salud-general/corazon-endocarditis-y-profilaxis-antibiotica/)); in the UK, NICE points to the SDCEP advice (2026), which recommends offering it to high-risk people before extractions and oral surgery. X-rays involve very low doses but are taken only when they add something.
 
 ## Who does what
 
@@ -145,16 +145,16 @@ In Spain, the [common package of public dental services](../../guias/cartera-de-
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 2. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). London: NICE; 2004.
-3. Fee PA, Riley P, Worthington HV, et al. Recall intervals for oral health in primary care patients. *Cochrane Database Syst Rev*. 2020;(10):CD004346.
+3. Fee PA, Riley P, Worthington HV, et al. Recall intervals for oral health in primary care patients. *Cochrane Database Syst Rev*. 2020;(10):CD004346. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recall+intervals+for+oral+health+in+primary+care+patients+Fee+2020)
 4. Faculty of General Dental Practice (UK). *Clinical Examination and Record-Keeping: Good Practice Guidelines*. 3rd ed. London: FGDP; 2016.
-5. Faculty of General Dental Practice (UK). *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP; 2018.
-6. European Commission. *Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxembourg; 2012.
-7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021;(6):CD014546.
-8. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8.
-9. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition.
-10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978.
-11. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). London: NICE; 2008, updated 2016.
-12. Ministerio de Sanidad (Spain). [Common package of NHS services: oral health](https://www.sanidad.gob.es/). Current edition.
-13. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+5. Faculty of General Dental Practice (UK). *Selection Criteria for Dental Radiography*. 3rd ed. London: FGDP; 2018. [Document](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+6. European Commission. *Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxembourg; 2012. [Document](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021;(6):CD014546. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Visual+or+visual-tactile+examination+to+detect+and+inform+the+diagnosis+of+enamel+caries+Macey+2021)
+8. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Caries+Detection+and+Assessment+System+%28ICDAS%29%3A+an+integrated+system+for+measuring+dental+caries+Ismail+2007)
+9. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; current edition. [Document](https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/)
+10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+11. National Institute for Health and Care Excellence. [Prophylaxis against infective endocarditis (CG64)](https://www.nice.org.uk/guidance/cg64). London: NICE; 2008; wording changed in 2016 and dental recommendation clarified in 2024 after a [surveillance review](https://www.nice.org.uk/guidance/cg64/resources/2024-exceptional-surveillance-of-prophylaxis-against-infective-endocarditis-nice-guideline-cg64-13549556845/chapter/Surveillance-proposal).
+12. Ministerio de Sanidad (Spain). [Common package of NHS services: oral health](https://www.boe.es/buscar/act.php?id=BOE-A-2006-16212). Current edition.
+13. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 
 *Sources reviewed in December 2026.*

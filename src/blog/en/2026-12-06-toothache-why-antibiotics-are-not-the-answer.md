@@ -35,7 +35,7 @@ Antibiotics have a clear role when the infection **spreads beyond the tooth** or
 
 The article [antibiotics in dentistry: when yes and when no](../../farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no/) goes through each situation. We give no regimens or doses here: the clinician decides them using the product information.
 
-**Go to A&E** if toothache comes with swelling of the face, jaw or neck that is spreading, difficulty swallowing, speaking or breathing, a high temperature or feeling very unwell. These are the signs of a [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), which can threaten the airway, as in [Ludwig's angina](../../urgencias/angina-de-ludwig/). Call 112 in Europe, 999 in the UK or your local emergency number.
+**Go to A&E** immediately if toothache comes with swelling of the face, jaw or neck that is spreading, difficulty swallowing, speaking or breathing, a high temperature or feeling very unwell. These are the signs of a [dental infection with difficulty swallowing or breathing](../../urgencias/infeccion-dental-con-dificultad-para-tragar-o-respirar/), which can threaten the airway, as in [Ludwig's angina](../../urgencias/angina-de-ludwig/). Call 112 in Europe, 999 in the UK or your local emergency number.
 
 ## What really helps until you see the dentist
 
@@ -57,10 +57,10 @@ Toothache almost always starts in an inflamed pulp or in an infection confined t
 
 ## Sources
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150(11):906-921.e12.
-2. Agnihotry A, Thompson W, Fedorowicz Z, van Zuuren EJ, Sprakel J. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969.
-3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-4. Thornhill MH, Dayer MJ, Durkin MJ, Lockhart PB, Baddour LM. Risk of adverse reactions to oral antibiotics prescribed by dentists. *J Dent Res*. 2019;98(10):1081-1087.
-5. Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. *Lancet*. 2022;399(10325):629-655.
-6. Moore PA, Ziegler KM, Lipman RD, Aminoshariae A, Carrasco-Labra A, Mariotti A. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-265.e3.
-7. Scottish Dental Clinical Effectiveness Programme. *Drug Prescribing for Dentistry: Dental Clinical Guidance*. 3rd ed. Dundee: SDCEP; 2016 (with later updates).
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling: a report from the American Dental Association. *J Am Dent Assoc*. 2019;150(11):906-921.e12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling%3A+a+report+from+the+American+Dental+Association+Lockhart+2019)
+2. Agnihotry A, Thompson W, Fedorowicz Z, van Zuuren EJ, Sprakel J. Antibiotic use for irreversible pulpitis. *Cochrane Database Syst Rev*. 2019;5:CD004969. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+use+for+irreversible+pulpitis+Agnihotry+2019)
+3. Cope AL, Francis N, Wood F, Chestnutt IG. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+4. Thornhill MH, Dayer MJ, Durkin MJ, Lockhart PB, Baddour LM. Risk of adverse reactions to oral antibiotics prescribed by dentists. *J Dent Res*. 2019;98(10):1081-1087. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Risk+of+adverse+reactions+to+oral+antibiotics+prescribed+by+dentists+Thornhill+2019)
+5. Antimicrobial Resistance Collaborators. Global burden of bacterial antimicrobial resistance in 2019: a systematic analysis. *Lancet*. 2022;399(10325):629-655. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+burden+of+bacterial+antimicrobial+resistance+in+2019%3A+a+systematic+analysis+Antimicrobial+2022)
+6. Moore PA, Ziegler KM, Lipman RD, Aminoshariae A, Carrasco-Labra A, Mariotti A. Benefits and harms associated with analgesic medications used in the management of acute dental pain: an overview of systematic reviews. *J Am Dent Assoc*. 2018;149(4):256-265.e3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Benefits+and+harms+associated+with+analgesic+medications+used+in+the+management+of+acute+dental+pain%3A+an+overview+of+systematic+reviews+Moore+2018)
+7. Scottish Dental Clinical Effectiveness Programme. *Drug Prescribing for Dentistry: Dental Clinical Guidance*. 3rd ed. Dundee: SDCEP; 2016 (with later updates). [Document](https://www.sdcep.org.uk/published-guidance/drug-prescribing/)

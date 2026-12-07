@@ -145,7 +145,7 @@ El **pediatra, la enfermera y el médico de familia** pueden sospecharla al ver 
 | Dientes de aspecto anormal en todos los cuadrantes | Odontopediatra o dentista, **normal**; idealmente un equipo con experiencia en anomalías dentales |
 | Sensibilidad que impide comer o cepillarse, roturas o caries | Dentista, **preferente** |
 | Sospecha de forma sindrómica | **Pediatría y genética clínica**; ecografía renal si hay sospecha de síndrome esmalte-renal (ver [enfermedad renal y salud oral](../../boca-y-salud-general/enfermedad-renal-cronica-y-dialisis-salud-oral/)) |
-| Hinchazón facial, fiebre, dificultad para tragar o abrir la boca | **Urgencias** el mismo día |
+| Hinchazón facial, fiebre, dificultad para tragar o abrir la boca | **Urgencias** de inmediato |
 
 **La higienista dental** enseña técnicas de cepillado con poca sensibilidad, elimina el sarro y aplica flúor. **Enfermería** apoya a la familia y refuerza la higiene. El **psicólogo** puede ayudar si hay ansiedad o problemas de autoestima.
 
@@ -165,7 +165,7 @@ Es una condición **para toda la vida**, pero con un plan bien hecho la mayoría
 
 ## Señales de alarma
 
-**Señales de alarma**: dolor espontáneo o nocturno, un bulto o fístula en la encía, o un niño que deja de comer por la sensibilidad: consulta al dentista en pocos días. **Acude a urgencias** el mismo día si hay hinchazón de la cara que se extiende al ojo o al cuello, fiebre alta, o dificultad para tragar, respirar o abrir la boca; llama al **112** si cuesta respirar.
+**Señales de alarma**: dolor espontáneo o nocturno, un bulto o fístula en la encía, o un niño que deja de comer por la sensibilidad: consulta al dentista en pocos días. **Acude a urgencias** de inmediato si hay hinchazón de la cara que se extiende al ojo o al cuello, fiebre alta, o dificultad para tragar, respirar o abrir la boca; llama al **112** si cuesta respirar.
 
 ## Mitos y realidades
 
@@ -184,14 +184,14 @@ Es una condición **para toda la vida**, pero con un plan bien hecho la mayoría
 
 ## Fuentes
 
-1. Crawford PJM, Aldred M, Bloch-Zupan A. Amelogenesis imperfecta. *Orphanet J Rare Dis*. 2007;2:17.
-2. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53.
-3. Aldred MJ, Savarirayan R, Crawford PJM. Amelogenesis imperfecta: a classification and catalogue for the 21st century. *Oral Dis*. 2003;9:19-23.
-4. Smith CEL, Poulter JA, Antanaviciute A, et al. Amelogenesis imperfecta; genes, proteins, and pathways. *Front Physiol*. 2017;8:435.
-5. Dashash M, Yeung CA, Jamous I, Blinkhorn A. Interventions for the restorative care of amelogenesis imperfecta in children and adolescents. *Cochrane Database Syst Rev*. 2013;(6):CD007157.
-6. Pousette Lundgren G, Dahllöf G. Outcome of restorative treatment in young patients with amelogenesis imperfecta: a cross-sectional, retrospective study. *J Dent*. 2014;42:1382-9.
-7. Coffield KD, Phillips C, Brady M, Roberts MW, Strauss RP, Wright JT. The psychosocial impact of developmental dental defects in people with hereditary amelogenesis imperfecta. *J Am Dent Assoc*. 2005;136:620-30.
-8. Wright JT, Carrion IA, Morris C. The molecular basis of hereditary enamel defects in humans. *J Dent Res*. 2015;94:52-61.
+1. Crawford PJM, Aldred M, Bloch-Zupan A. Amelogenesis imperfecta. *Orphanet J Rare Dis*. 2007;2:17. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta+Crawford+2007)
+2. Witkop CJ Jr. Amelogenesis imperfecta, dentinogenesis imperfecta and dentin dysplasia revisited: problems in classification. *J Oral Pathol*. 1988;17:547-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%2C+dentinogenesis+imperfecta+and+dentin+dysplasia+revisited%3A+problems+in+classification+Witkop+1988)
+3. Aldred MJ, Savarirayan R, Crawford PJM. Amelogenesis imperfecta: a classification and catalogue for the 21st century. *Oral Dis*. 2003;9:19-23. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%3A+a+classification+and+catalogue+for+the+21st+century+Aldred+2003)
+4. Smith CEL, Poulter JA, Antanaviciute A, et al. Amelogenesis imperfecta; genes, proteins, and pathways. *Front Physiol*. 2017;8:435. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Amelogenesis+imperfecta%3B+genes%2C+proteins%2C+and+pathways+Smith+2017)
+5. Dashash M, Yeung CA, Jamous I, Blinkhorn A. Interventions for the restorative care of amelogenesis imperfecta in children and adolescents. *Cochrane Database Syst Rev*. 2013;(6):CD007157. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+the+restorative+care+of+amelogenesis+imperfecta+in+children+and+adolescents+Dashash+2013)
+6. Pousette Lundgren G, Dahllöf G. Outcome of restorative treatment in young patients with amelogenesis imperfecta: a cross-sectional, retrospective study. *J Dent*. 2014;42:1382-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Outcome+of+restorative+treatment+in+young+patients+with+amelogenesis+imperfecta%3A+a+cross-sectional%2C+retrospective+study+Pousette+2014)
+7. Coffield KD, Phillips C, Brady M, Roberts MW, Strauss RP, Wright JT. The psychosocial impact of developmental dental defects in people with hereditary amelogenesis imperfecta. *J Am Dent Assoc*. 2005;136:620-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+psychosocial+impact+of+developmental+dental+defects+in+people+with+hereditary+amelogenesis+imperfecta+Coffield+2005)
+8. Wright JT, Carrion IA, Morris C. The molecular basis of hereditary enamel defects in humans. *J Dent Res*. 2015;94:52-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+molecular+basis+of+hereditary+enamel+defects+in+humans+Wright+2015)
 9. Orphanet. [Amelogénesis imperfecta](https://www.orpha.net/).
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 

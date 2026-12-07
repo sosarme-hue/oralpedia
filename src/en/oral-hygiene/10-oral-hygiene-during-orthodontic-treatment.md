@@ -91,7 +91,7 @@ Allow **at least 3-4 minutes** for a full brush. Carry a travel brush for meals 
 | Bleeding gums | More cleaning, not less; if it persists beyond two weeks, get it checked |
 | Sports knock | Wear a mouthguard adapted for braces (see [sports mouthguards](../../tratamientos/protectores-bucales-deportivos/)) |
 
-**Warning signs**: go to A&E **the same day** if after a knock a tooth has moved or come out, if there is **facial swelling** spreading to the eye or neck, **fever** or **difficulty swallowing or opening the mouth**, or if part of the appliance has been swallowed or inhaled and there is coughing or difficulty breathing (call **112 in Europe, 999 in the UK, or your local emergency number**). Also get any **ulcer** that has not healed in **three weeks** checked.
+**Warning signs**: go to A&E **immediately** if after a knock a tooth has moved or come out, if there is **facial swelling** spreading to the eye or neck, **fever** or **difficulty swallowing or opening the mouth**, or if part of the appliance has been swallowed or inhaled and there is coughing or difficulty breathing (call **112 in Europe, 999 in the UK, or your local emergency number**). Also get any **ulcer** that has not healed in **three weeks** checked.
 
 ## Who does what
 
@@ -121,12 +121,12 @@ Teeth that come out of orthodontics with white spots can be treated with [remine
 
 ## Sources
 
-1. Sundararaj D, Venkatachalapathy S, Tandon A, Pereira A. Critical evaluation of incidence and prevalence of white spot lesions during fixed orthodontic appliance treatment: a meta-analysis. *J Int Soc Prev Community Dent*. 2015;5:433-9.
-2. Benson PE, Parkin N, Dyer F, Millett DT, Germain P. Fluorides for preventing early tooth demineralisation (white spot lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;11:CD003809.
-3. Sonesson M, Twetman S, Bondemark L. Effectiveness of high-fluoride toothpaste on enamel demineralization during orthodontic treatment: a multicenter randomized controlled trial. *Eur J Orthod*. 2014;36:678-82.
+1. Sundararaj D, Venkatachalapathy S, Tandon A, Pereira A. Critical evaluation of incidence and prevalence of white spot lesions during fixed orthodontic appliance treatment: a meta-analysis. *J Int Soc Prev Community Dent*. 2015;5:433-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Critical+evaluation+of+incidence+and+prevalence+of+white+spot+lesions+during+fixed+orthodontic+appliance+treatment%3A+a+meta-analysis+Sundararaj+2015)
+2. Benson PE, Parkin N, Dyer F, Millett DT, Germain P. Fluorides for preventing early tooth demineralisation (white spot lesions) during fixed brace treatment. *Cochrane Database Syst Rev*. 2019;11:CD003809. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluorides+for+preventing+early+tooth+demineralisation+%28white+spot+lesions%29+during+fixed+brace+treatment+Benson+2019)
+3. Sonesson M, Twetman S, Bondemark L. Effectiveness of high-fluoride toothpaste on enamel demineralization during orthodontic treatment: a multicenter randomized controlled trial. *Eur J Orthod*. 2014;36:678-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+high-fluoride+toothpaste+on+enamel+demineralization+during+orthodontic+treatment%3A+a+multicenter+randomized+controlled+trial+Sonesson+2014)
 4. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. London; 2021 (updated).
-5. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
-6. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868.
+5. Toumba KJ, Twetman S, Splieth C, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+6. Walsh T, Worthington HV, Glenny AM, et al. Fluoride toothpastes of different concentrations for preventing dental caries. *Cochrane Database Syst Rev*. 2019;3:CD007868. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+toothpastes+of+different+concentrations+for+preventing+dental+caries+Walsh+2019)
 7. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Philadelphia: Elsevier; 2019.
 8. British Orthodontic Society. [Patient information](https://www.bos.org.uk/).
 

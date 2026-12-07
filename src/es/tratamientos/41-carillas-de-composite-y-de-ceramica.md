@@ -143,16 +143,16 @@ El médico o la enfermera de familia pueden detectar causas de fondo que convien
 
 ## Fuentes
 
-1. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for anterior teeth. *Journal of Prosthetic Dentistry*. 2002;87:503-9.
-2. Petridis HP, et al. Survival of ceramic and composite resin veneers: a systematic review. *Journal of Oral Rehabilitation*. 2012.
-3. Morimoto S, et al. Main clinical outcomes of feldspathic porcelain and glass-ceramic laminate veneers: a systematic review and meta-analysis of survival and complication rates. *Journal of Dental Research*. 2016.
-4. Beier US, et al. Clinical performance of porcelain laminate veneers for up to 20 years. *International Journal of Prosthodontics*. 2012.
-5. Layton DM, Walton TR. The up to 21-year clinical outcome and survival of feldspathic porcelain veneers: accounting for clustering. *International Journal of Prosthodontics*. 2012.
-6. Gresnigt MMM, et al. Randomized clinical trial on indirect resin composite and ceramic laminate veneers: up to 10-year findings. *Journal of Dentistry*. 2019.
-7. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *Journal of Dental Research*. 1955;34:849-53.
+1. Edelhoff D, Sorensen JA. Tooth structure removal associated with various preparation designs for anterior teeth. *Journal of Prosthetic Dentistry*. 2002;87:503-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tooth+structure+removal+associated+with+various+preparation+designs+for+anterior+teeth+Edelhoff+2002)
+2. Petridis HP, et al. Survival of ceramic and composite resin veneers: a systematic review. *Journal of Oral Rehabilitation*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Survival+of+ceramic+and+composite+resin+veneers%3A+a+systematic+review+Petridis+2012)
+3. Morimoto S, et al. Main clinical outcomes of feldspathic porcelain and glass-ceramic laminate veneers: a systematic review and meta-analysis of survival and complication rates. *Journal of Dental Research*. 2016. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Main+clinical+outcomes+of+feldspathic+porcelain+and+glass-ceramic+laminate+veneers%3A+a+systematic+review+and+meta-analysis+of+survival+and+complication+rates+Morimoto+2016)
+4. Beier US, et al. Clinical performance of porcelain laminate veneers for up to 20 years. *International Journal of Prosthodontics*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+performance+of+porcelain+laminate+veneers+for+up+to+20+years+Beier+2012)
+5. Layton DM, Walton TR. The up to 21-year clinical outcome and survival of feldspathic porcelain veneers: accounting for clustering. *International Journal of Prosthodontics*. 2012. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+up+to+21-year+clinical+outcome+and+survival+of+feldspathic+porcelain+veneers%3A+accounting+for+clustering+Layton+2012)
+6. Gresnigt MMM, et al. Randomized clinical trial on indirect resin composite and ceramic laminate veneers: up to 10-year findings. *Journal of Dentistry*. 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Randomized+clinical+trial+on+indirect+resin+composite+and+ceramic+laminate+veneers%3A+up+to+10-year+findings+Gresnigt+2019)
+7. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *Journal of Dental Research*. 1955;34:849-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+simple+method+of+increasing+the+adhesion+of+acrylic+filling+materials+to+enamel+surfaces+Buonocore+1955)
 8. British Dental Association. [Información sobre turismo dental y tratamientos estéticos](https://bda.org/). Consultado en 2026.
-9. General Dental Council. [Standards for the Dental Team](https://www.gdc-uk.org/). 2013 (vigente).
-10. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente. *BOE*. 2002.
-11. Ministerio de Sanidad. [Cartera común de servicios de salud bucodental del SNS](https://www.sanidad.gob.es/). Consultado en 2026.
+9. General Dental Council. [Standards for the Dental Team](https://www.gdc-uk.org/standards-guidance/standards-and-guidance/standards-for-the-dental-team). 2013 (vigente).
+10. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente. *BOE*. 2002. [Documento](https://www.boe.es/eli/es/l/2002/11/14/41/con)
+11. Ministerio de Sanidad. [Cartera común de servicios de salud bucodental del SNS](https://www.boe.es/eli/es/rd/2006/09/15/1030/con). Consultado en 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

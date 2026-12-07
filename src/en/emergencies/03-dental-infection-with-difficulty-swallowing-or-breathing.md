@@ -174,12 +174,12 @@ With early airway management, drainage and antibiotics, most patients recover wi
 
 ## Sources
 
-1. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103.
-2. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
+1. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+odontogenic+infections%2C+part+1%3A+prospective+report+Flynn+2006)
+2. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
 3. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
-4. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (updated web version; bacterial infections section revised in 2026).
+4. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. Dundee: SDCEP; 2016 (updated web version; bacterial infections section revised in 2026).
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 6. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Elsevier; 2019.
-7. Estrera AS, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52.
+7. Estrera AS, et al. Descending necrotizing mediastinitis. *Surg Gynecol Obstet*. 1983;157(6):545-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Descending+necrotizing+mediastinitis+Estrera+1983)
 
 *Sources reviewed in December 2026.*

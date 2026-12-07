@@ -103,15 +103,15 @@ The EU went further than the Convention. **Regulation (EU) 2017/852** banned ama
 
 ## Sources
 
-1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024.
-3. World Health Assembly. Resolution WHA74.5: Oral health. Geneva: WHO; 2021.
-4. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015.
-5. World Health Organization. *WHO Model List of Essential Medicines, 22nd list*. Geneva: WHO; 2021.
+1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+3. World Health Assembly. Resolution WHA74.5: Oral health. Geneva: WHO; 2021. [Document](https://resolutionsportal.who.int/akn/un/statement/deliberation/whowha/2021-05-31/wha74_5/eng@/!main)
+4. World Health Organization. *Guideline: sugars intake for adults and children*. Geneva: WHO; 2015. [Document](https://www.who.int/publications/i/item/9789241549028)
+5. World Health Organization. *WHO Model List of Essential Medicines, 22nd list*. Geneva: WHO; 2021. [Document](https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2021.02)
 6. United Nations Environment Programme. [Minamata Convention on Mercury](https://www.mercuryconvention.org/). Text and decisions of the Conference of the Parties.
-7. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury.
-8. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products.
-9. GBD 2017 Oral Disorders Collaborators. Global, regional, and national levels and trends in burden of oral conditions from 1990 to 2017. *J Dent Res*. 2020;99:362-73.
-10. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/).
+7. Regulation (EU) 2017/852 of the European Parliament and of the Council of 17 May 2017 on mercury. [Document](https://eur-lex.europa.eu/eli/reg/2017/852/oj)
+8. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 as regards dental amalgam and other mercury-added products. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
+9. GBD 2017 Oral Disorders Collaborators. Global, regional, and national levels and trends in burden of oral conditions from 1990 to 2017. *J Dent Res*. 2020;99:362-73. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global%2C+regional%2C+and+national+levels+and+trends+in+burden+of+oral+conditions+from+1990+to+2017+GBD+2020)
+10. FDI World Dental Federation. [Policy statement: Dental amalgam and the Minamata Convention on Mercury](https://www.fdiworlddental.org/node/1549).
 
 *Sources reviewed in December 2026.*

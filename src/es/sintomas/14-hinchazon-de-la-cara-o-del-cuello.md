@@ -3,7 +3,7 @@ title: Hinchazón de la cara o del cuello
 desc: Una cara o un cuello hinchados se deben casi siempre a una infección dental (flemón), a una glándula salival inflamada, a un ganglio reactivo o a una reacción alérgica. Algunas hinchazones son urgentes. Causas, signos de alarma, quién lo valora y qué no hacer.
 img: sintom-hinchazon-de-la-cara-o-del-
 img_alt: Persona con la mejilla hinchada de un lado
-img_pie: La hinchazón que se extiende al ojo, al cuello o al suelo de la boca necesita atención el mismo día.
+img_pie: La hinchazón que se extiende al ojo, al cuello o al suelo de la boca necesita atención inmediata.
 health: si
 grupo: Del síntoma al contexto
 rel: urgencias/flemon-e-hinchazon-facial, enfermedades/infecciones-odontogenas-y-celulitis-facial, enfermedades/sialoadenitis-y-parotiditis, urgencias/angina-de-ludwig, pruebas/ecografia-de-glandulas-salivales-y-cuello, farmacos/antibioticos-en-odontologia-cuando-si-y-cuando-no
@@ -114,13 +114,13 @@ En cuanto al angioedema por IECA, un estudio de cohortes en Tennessee (Brown y c
 
 ## Fuentes
 
-1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/) y [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). Dundee: SDCEP (ediciones vigentes).
+1. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/) y [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). Dundee: SDCEP (ediciones vigentes).
 3. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones posteriores.
-4. Brown NJ, Ray WA, Snowden M, Griffin MR. Black Americans have an increased rate of angiotensin converting enzyme inhibitor-associated angioedema. *Clin Pharmacol Ther*. 1996;60:8-13.
-5. Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77:1961-90.
-6. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52.
-7. Organización Mundial de la Salud. Global oral health status report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022.
+4. Brown NJ, Ray WA, Snowden M, Griffin MR. Black Americans have an increased rate of angiotensin converting enzyme inhibitor-associated angioedema. *Clin Pharmacol Ther*. 1996;60:8-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Black+Americans+have+an+increased+rate+of+angiotensin+converting+enzyme+inhibitor-associated+angioedema+Brown+1996)
+5. Maurer M, Magerl M, Betschel S, et al. The international WAO/EAACI guideline for the management of hereditary angioedema: the 2021 revision and update. *Allergy*. 2022;77:1961-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+international+WAO%2FEAACI+guideline+for+the+management+of+hereditary+angioedema%3A+the+2021+revision+and+update+Maurer+2022)
+6. Ogle OE. Odontogenic infections. *Dent Clin North Am*. 2017;61:235-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Odontogenic+infections+Ogle+2017)
+7. Organización Mundial de la Salud. Global oral health status report: towards universal health coverage for oral health by 2030. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 8. Ministerio de Sanidad. [Calendario común de vacunación e inmunización a lo largo de toda la vida](https://www.sanidad.gob.es/areas/promocionPrevencion/vacunaciones/calendario/home.htm) (edición vigente).
 9. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. St. Louis: Elsevier (edición vigente).

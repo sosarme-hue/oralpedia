@@ -128,7 +128,7 @@ El **pediatra, el médico y la enfermera de familia** son esenciales: exploran e
 | Voz nasal, escape nasal o habla poco inteligible a los 3-4 años | **Logopedia** y unidad de fisuras |
 | Otitis serosa persistente o sospecha de pérdida auditiva | **Otorrinolaringología** (preferente) |
 | Primer diente o primer año de vida | **Dentista u odontopediatra** (normal), con revisiones frecuentes |
-| Tras una cirugía: sangrado persistente, fiebre alta, rechazo de líquidos, dificultad respiratoria | **Urgencias hospitalarias** el mismo día |
+| Tras una cirugía: sangrado persistente, fiebre alta, rechazo de líquidos, dificultad respiratoria | **Urgencias hospitalarias** de inmediato |
 
 ### Papel del higienista dental y de enfermería
 
@@ -154,7 +154,7 @@ El **pediatra, el médico y la enfermera de familia** son esenciales: exploran e
 
 Con un tratamiento coordinado, la gran mayoría de los niños con fisura crecen con un habla inteligible, una buena audición, una dentición funcional y una vida social, escolar y laboral plena. El seguimiento por la unidad suele mantenerse hasta los 18-20 años, con evaluaciones estandarizadas a edades clave (5, 10, 15 y 20 años en el modelo británico). Los niños con síndromes asociados pueden necesitar apoyos adicionales (ver [niños con necesidades especiales y salud oral](../ninos-con-necesidades-especiales-y-salud-oral/) y discapacidad y atención dental adaptada).
 
-**Señales de alarma**: acude a **urgencias el mismo día** o llama al **112** si el bebé tiene **dificultad para respirar**, se pone **azulado o pálido** al comer, hace **pausas respiratorias**, deja de comer o beber, o si tras una cirugía hay **sangrado que no cede**, **fiebre alta** con decaimiento o la herida se abre.
+**Señales de alarma**: acude a **urgencias de inmediato** o llama al **112** si el bebé tiene **dificultad para respirar**, se pone **azulado o pálido** al comer, hace **pausas respiratorias**, deja de comer o beber, o si tras una cirugía hay **sangrado que no cede**, **fiebre alta** con decaimiento o la herida se abre.
 
 ## Mitos y realidades
 
@@ -176,12 +176,12 @@ Con un tratamiento coordinado, la gran mayoría de los niños con fisura crecen 
 
 ## Fuentes
 
-1. Mossey PA, Little J, Munger RG, Dixon MJ, Shaw WC. Cleft lip and palate. *Lancet*. 2009;374:1773-85.
-2. Dixon MJ, Marazita ML, Beaty TH, Murray JC. Cleft lip and palate: understanding genetic and environmental influences. *Nat Rev Genet*. 2011;12:167-78.
-3. Shaw W, Semb G, Lohmander A, et al. Timing of primary surgery for cleft palate. *N Engl J Med*. 2023;389:795-807.
-4. Little J, Cardy A, Munger RG. Tobacco smoking and oral clefts: a meta-analysis. *Bull World Health Organ*. 2004;82:213-8.
-5. Wilcox AJ, Lie RT, Solvoll K, et al. Folic acid supplements and risk of facial clefts: national population based case-control study. *BMJ*. 2007;334:464.
-6. American Cleft Palate-Craniofacial Association. Parameters for evaluation and treatment of patients with cleft lip/palate or other craniofacial differences. *Cleft Palate Craniofac J*. 2018;55:137-56.
+1. Mossey PA, Little J, Munger RG, Dixon MJ, Shaw WC. Cleft lip and palate. *Lancet*. 2009;374:1773-85. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cleft+lip+and+palate+Mossey+2009)
+2. Dixon MJ, Marazita ML, Beaty TH, Murray JC. Cleft lip and palate: understanding genetic and environmental influences. *Nat Rev Genet*. 2011;12:167-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cleft+lip+and+palate%3A+understanding+genetic+and+environmental+influences+Dixon+2011)
+3. Shaw W, Semb G, Lohmander A, et al. Timing of primary surgery for cleft palate. *N Engl J Med*. 2023;389:795-807. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Timing+of+primary+surgery+for+cleft+palate+Shaw+2023)
+4. Little J, Cardy A, Munger RG. Tobacco smoking and oral clefts: a meta-analysis. *Bull World Health Organ*. 2004;82:213-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tobacco+smoking+and+oral+clefts%3A+a+meta-analysis+Little+2004)
+5. Wilcox AJ, Lie RT, Solvoll K, et al. Folic acid supplements and risk of facial clefts: national population based case-control study. *BMJ*. 2007;334:464. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Folic+acid+supplements+and+risk+of+facial+clefts%3A+national+population+based+case-control+study+Wilcox+2007)
+6. American Cleft Palate-Craniofacial Association. Parameters for evaluation and treatment of patients with cleft lip/palate or other craniofacial differences. *Cleft Palate Craniofac J*. 2018;55:137-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Parameters+for+evaluation+and+treatment+of+patients+with+cleft+lip%2Fpalate+or+other+craniofacial+differences+American+2018)
 7. Cleft Registry and Audit Network (CRANE). [Annual reports](https://www.crane-database.org.uk/).
 8. Organización Mundial de la Salud. [Defectos congénitos: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/birth-defects).
 9. Estudio Colaborativo Español de Malformaciones Congénitas (ECEMC). Informes periódicos de vigilancia epidemiológica.

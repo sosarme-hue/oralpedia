@@ -118,12 +118,12 @@ In **Spain**, guided surgery is offered in **private practice** and, for complex
 
 ## Sources
 
-1. Tahmaseb A, Wu V, Wismeijer D, Coucke W, Evans C. The accuracy of static computer-aided implant surgery: a systematic review and meta-analysis. *Clin Oral Implants Res*. 2018;29(Suppl 16):416-35.
-2. Tahmaseb A, Wismeijer D, Coucke W, Derksen W. Computer technology applications in surgical implant dentistry: a systematic review. *Int J Oral Maxillofac Implants*. 2014;29(Suppl):25-42.
-3. Jung RE, Schneider D, Ganeles J, et al. Computer technology applications in surgical implant dentistry: a systematic review. *Int J Oral Maxillofac Implants*. 2009;24(Suppl):92-109.
-4. Harris D, Horner K, Gröndahl K, et al. E.A.O. guidelines for the use of diagnostic imaging in implant dentistry 2011: a consensus workshop organized by the European Association for Osseointegration at the Medical University of Warsaw. *Clin Oral Implants Res*. 2012;23:1243-53.
-5. Block MS, Emery RW, Lank K, Ryan J. Implant placement accuracy using dynamic navigation. *Int J Oral Maxillofac Implants*. 2017;32:92-9.
-6. Esposito M, Grusovin MG, Maghaireh H, Worthington HV. Interventions for replacing missing teeth: different times for loading dental implants. *Cochrane Database Syst Rev*. 2013;(3):CD003878.
+1. Tahmaseb A, Wu V, Wismeijer D, Coucke W, Evans C. The accuracy of static computer-aided implant surgery: a systematic review and meta-analysis. *Clin Oral Implants Res*. 2018;29(Suppl 16):416-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+accuracy+of+static+computer-aided+implant+surgery%3A+a+systematic+review+and+meta-analysis+Tahmaseb+2018)
+2. Tahmaseb A, Wismeijer D, Coucke W, Derksen W. Computer technology applications in surgical implant dentistry: a systematic review. *Int J Oral Maxillofac Implants*. 2014;29(Suppl):25-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Computer+technology+applications+in+surgical+implant+dentistry%3A+a+systematic+review+Tahmaseb+2014)
+3. Jung RE, Schneider D, Ganeles J, et al. Computer technology applications in surgical implant dentistry: a systematic review. *Int J Oral Maxillofac Implants*. 2009;24(Suppl):92-109. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Computer+technology+applications+in+surgical+implant+dentistry%3A+a+systematic+review+Jung+2009)
+4. Harris D, Horner K, Gröndahl K, et al. E.A.O. guidelines for the use of diagnostic imaging in implant dentistry 2011: a consensus workshop organized by the European Association for Osseointegration at the Medical University of Warsaw. *Clin Oral Implants Res*. 2012;23:1243-53. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=E.A.O.+guidelines+for+the+use+of+diagnostic+imaging+in+implant+dentistry+2011%3A+a+consensus+workshop+organized+by+the+European+Association+for+Osseointegration+at+the+Medical+University+of+Warsaw+Harris+2012)
+5. Block MS, Emery RW, Lank K, Ryan J. Implant placement accuracy using dynamic navigation. *Int J Oral Maxillofac Implants*. 2017;32:92-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Implant+placement+accuracy+using+dynamic+navigation+Block+2017)
+6. Esposito M, Grusovin MG, Maghaireh H, Worthington HV. Interventions for replacing missing teeth: different times for loading dental implants. *Cochrane Database Syst Rev*. 2013;(3):CD003878. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+replacing+missing+teeth%3A+different+times+for+loading+dental+implants+Esposito+2013)
 7. Lang NP, Berglundh T, Giannobile WV, Sanz M (eds.). *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley-Blackwell; 2021.
 8. European Association for Osseointegration (EAO). [eao.org](https://eao.org/).
 

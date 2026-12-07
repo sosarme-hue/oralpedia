@@ -189,21 +189,21 @@ El pronóstico es **muy bueno** cuando el alérgeno se identifica y se evita: la
 
 ## Fuentes
 
-1. Alinaghi F, Bennike NH, Egeberg A, Thyssen JP, Johansen JD. Prevalence of contact allergy in the general population: a systematic review and meta-analysis. *Contact Dermatitis*. 2019;80(2):77-85.
-2. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58(2):138-44.
-3. Johansen JD, et al. European Society of Contact Dermatitis guideline for diagnostic patch testing: recommendations on best practice. *Contact Dermatitis*. 2015;73:195-221.
-4. Muraro A, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77:357-77.
+1. Alinaghi F, Bennike NH, Egeberg A, Thyssen JP, Johansen JD. Prevalence of contact allergy in the general population: a systematic review and meta-analysis. *Contact Dermatitis*. 2019;80(2):77-85. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+contact+allergy+in+the+general+population%3A+a+systematic+review+and+meta-analysis+Alinaghi+2019)
+2. Wu M, McIntosh J, Liu J. Current prevalence rate of latex allergy: why it remains a problem? *J Occup Health*. 2016;58(2):138-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Current+prevalence+rate+of+latex+allergy%3A+why+it+remains+a+problem+Wu+2016)
+3. Johansen JD, et al. European Society of Contact Dermatitis guideline for diagnostic patch testing: recommendations on best practice. *Contact Dermatitis*. 2015;73:195-221. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Society+of+Contact+Dermatitis+guideline+for+diagnostic+patch+testing%3A+recommendations+on+best+practice+Johansen+2015)
+4. Muraro A, et al. EAACI guidelines: anaphylaxis (2021 update). *Allergy*. 2022;77:357-77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=EAACI+guidelines%3A+anaphylaxis+%282021+update%29+Muraro+2022)
 5. Resuscitation Council UK. [Emergency treatment of anaphylaxis: guidelines for healthcare providers](https://www.resus.org.uk/library/additional-guidance/guidance-anaphylaxis/emergency-treatment). 2021.
 6. Sociedad Española de Alergología e Inmunología Clínica (SEAIC). GALAXIA: Guía de actuación en anafilaxia. Edición vigente.
-7. Bhole MV, Manson AL, Seneviratne SL, Misbah SA. IgE-mediated allergy to local anaesthetics: separating fact from perception: a UK perspective. *Br J Anaesth*. 2012;108:903-11.
-8. Trautmann A, Goebeler M, Stoevesandt J. Twenty years' experience with anaphylaxis-like reactions to local anesthetics: genuine allergy is rare. *J Allergy Clin Immunol Pract*. 2018;6:2051-8.
-9. Harper NJN, et al. Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in the 6th National Audit Project (NAP6). *Br J Anaesth*. 2018;121:159-71.
-10. U.S. Food and Drug Administration. FDA warns about rare but serious allergic reactions with the skin antiseptic chlorhexidine gluconate. Drug Safety Communication, febrero de 2017.
-11. Pemberton MN, Gibson J. Chlorhexidine and hypersensitivity reactions in dentistry. *Br Dent J*. 2012;213:547-50.
-12. Issa Y, Brunton PA, Glenny AM, Duxbury AJ. Healing of oral lichenoid lesions after replacing amalgam restorations: a systematic review. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:553-65.
-13. Sicilia A, et al. Titanium allergy in dental implant patients: a clinical study on 1500 consecutive patients. *Clin Oral Implants Res*. 2008;19:823-35.
-14. Blumenthal KG, Peter JG, Trubiano JA, Phillips EJ. Antibiotic allergy. *Lancet*. 2019;393:183-98.
-15. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, que modifica el Reglamento (UE) 2017/852 sobre el mercurio. *Diario Oficial de la Unión Europea*.
+7. Bhole MV, Manson AL, Seneviratne SL, Misbah SA. IgE-mediated allergy to local anaesthetics: separating fact from perception: a UK perspective. *Br J Anaesth*. 2012;108:903-11. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=IgE-mediated+allergy+to+local+anaesthetics%3A+separating+fact+from+perception%3A+a+UK+perspective+Bhole+2012)
+8. Trautmann A, Goebeler M, Stoevesandt J. Twenty years' experience with anaphylaxis-like reactions to local anesthetics: genuine allergy is rare. *J Allergy Clin Immunol Pract*. 2018;6:2051-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Twenty+years%27+experience+with+anaphylaxis-like+reactions+to+local+anesthetics%3A+genuine+allergy+is+rare+Trautmann+2018)
+9. Harper NJN, et al. Anaesthesia, surgery, and life-threatening allergic reactions: epidemiology and clinical features of perioperative anaphylaxis in the 6th National Audit Project (NAP6). *Br J Anaesth*. 2018;121:159-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Anaesthesia%2C+surgery%2C+and+life-threatening+allergic+reactions%3A+epidemiology+and+clinical+features+of+perioperative+anaphylaxis+in+the+6th+National+Audit+Project+%28NAP6%29+Harper+2018)
+10. U.S. Food and Drug Administration. FDA warns about rare but serious allergic reactions with the skin antiseptic chlorhexidine gluconate. Drug Safety Communication, febrero de 2017. [Documento](https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-warns-about-rare-serious-allergic-reactions-skin-antiseptic)
+11. Pemberton MN, Gibson J. Chlorhexidine and hypersensitivity reactions in dentistry. *Br Dent J*. 2012;213:547-50. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Chlorhexidine+and+hypersensitivity+reactions+in+dentistry+Pemberton+2012)
+12. Issa Y, Brunton PA, Glenny AM, Duxbury AJ. Healing of oral lichenoid lesions after replacing amalgam restorations: a systematic review. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:553-65. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Healing+of+oral+lichenoid+lesions+after+replacing+amalgam+restorations%3A+a+systematic+review+Issa+2004)
+13. Sicilia A, et al. Titanium allergy in dental implant patients: a clinical study on 1500 consecutive patients. *Clin Oral Implants Res*. 2008;19:823-35. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Titanium+allergy+in+dental+implant+patients%3A+a+clinical+study+on+1500+consecutive+patients+Sicilia+2008)
+14. Blumenthal KG, Peter JG, Trubiano JA, Phillips EJ. Antibiotic allergy. *Lancet*. 2019;393:183-98. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotic+allergy+Blumenthal+2019)
+15. Reglamento (UE) 2024/1849 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, que modifica el Reglamento (UE) 2017/852 sobre el mercurio. *Diario Oficial de la Unión Europea*. [Documento](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 16. Glick M, et al. *Burket's Oral Medicine*. 13.ª ed. Wiley-Blackwell; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

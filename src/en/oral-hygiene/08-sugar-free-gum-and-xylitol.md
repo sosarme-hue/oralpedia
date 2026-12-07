@@ -114,16 +114,16 @@ The **dental hygienist or dental therapist** and the **dentist** assess decay ri
 
 ## Sources
 
-1. Newton JT, Awojobi O, Nasseripour M, et al. A systematic review and meta-analysis of the role of sugar-free chewing gum in dental caries. *JDR Clin Trans Res*. 2020;5(3):214-23. doi:10.1177/2380084419887178.
-2. Riley P, Moore D, Ahmed F, Sharif MO, Worthington HV. Xylitol-containing products for preventing dental caries in children and adults. *Cochrane Database Syst Rev*. 2015;3:CD010743.
-3. Bader JD, Vollmer WM, Shugars DA, et al. Results from the Xylitol for Adult Caries Trial (X-ACT). *J Am Dent Assoc*. 2013;144:21-30.
-4. Commission Regulation (EU) No 432/2012 of 16 May 2012 establishing a list of permitted health claims made on foods. *Official Journal of the European Union*. 2012;L136:1-40.
-5. Witkowski M, Nemet I, Li XS, et al. Xylitol is prothrombotic and associated with cardiovascular risk. *Eur Heart J*. 2024;45:2439-52.
-6. Nasseripour M, et al. A systematic review and meta-analysis of the role of sugar-free chewing gum on plaque quantity in the oral cavity. *Front Oral Health*. 2022;3:845921.
-7. Dawes C, Macpherson LMD. Effects of nine different chewing-gums and lozenges on salivary flow rate and pH. *Caries Res*. 1992;26:176-82.
-8. American Academy of Pediatric Dentistry. Policy on the use of xylitol. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition).
-9. World Health Organization. Guideline: sugars intake for adults and children. Geneva: WHO; 2015.
-10. World Health Organization. Global oral health status report. Geneva: WHO; 2022.
-11. Söderling E, Isokangas P, Pienihäkkinen K, Tenovuo J. Influence of maternal xylitol consumption on acquisition of mutans streptococci by infants. *J Dent Res*. 2000;79:882-7.
+1. Newton JT, Awojobi O, Nasseripour M, et al. A systematic review and meta-analysis of the role of sugar-free chewing gum in dental caries. *JDR Clin Trans Res*. 2020;5(3):214-23. doi:10.1177/2380084419887178. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+the+role+of+sugar-free+chewing+gum+in+dental+caries+Newton+2020)
+2. Riley P, Moore D, Ahmed F, Sharif MO, Worthington HV. Xylitol-containing products for preventing dental caries in children and adults. *Cochrane Database Syst Rev*. 2015;3:CD010743. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Xylitol-containing+products+for+preventing+dental+caries+in+children+and+adults+Riley+2015)
+3. Bader JD, Vollmer WM, Shugars DA, et al. Results from the Xylitol for Adult Caries Trial (X-ACT). *J Am Dent Assoc*. 2013;144:21-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Results+from+the+Xylitol+for+Adult+Caries+Trial+%28X-ACT%29+Bader+2013)
+4. Commission Regulation (EU) No 432/2012 of 16 May 2012 establishing a list of permitted health claims made on foods. *Official Journal of the European Union*. 2012;L136:1-40. [Document](https://eur-lex.europa.eu/eli/reg/2012/432/oj)
+5. Witkowski M, Nemet I, Li XS, et al. Xylitol is prothrombotic and associated with cardiovascular risk. *Eur Heart J*. 2024;45:2439-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Xylitol+is+prothrombotic+and+associated+with+cardiovascular+risk+Witkowski+2024)
+6. Nasseripour M, et al. A systematic review and meta-analysis of the role of sugar-free chewing gum on plaque quantity in the oral cavity. *Front Oral Health*. 2022;3:845921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+and+meta-analysis+of+the+role+of+sugar-free+chewing+gum+on+plaque+quantity+in+the+oral+cavity+Nasseripour+2022)
+7. Dawes C, Macpherson LMD. Effects of nine different chewing-gums and lozenges on salivary flow rate and pH. *Caries Res*. 1992;26:176-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effects+of+nine+different+chewing-gums+and+lozenges+on+salivary+flow+rate+and+pH+Dawes+1992)
+8. American Academy of Pediatric Dentistry. Policy on the use of xylitol. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD (current edition). [Document](https://www.aapd.org/research/oral-health-policies--recommendations/use-of-xylitol/)
+9. World Health Organization. Guideline: sugars intake for adults and children. Geneva: WHO; 2015. [Document](https://www.who.int/publications/i/item/9789241549028)
+10. World Health Organization. Global oral health status report. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+11. Söderling E, Isokangas P, Pienihäkkinen K, Tenovuo J. Influence of maternal xylitol consumption on acquisition of mutans streptococci by infants. *J Dent Res*. 2000;79:882-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Influence+of+maternal+xylitol+consumption+on+acquisition+of+mutans+streptococci+by+infants+S%C3%B6derling+2000)
 
 *Sources reviewed in December 2026.*

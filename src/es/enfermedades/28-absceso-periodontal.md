@@ -14,7 +14,7 @@ rel: enfermedades/periodontitis, enfermedades/absceso-dental, enfermedades/lesio
 - **Cuánto afecta:** Es una de las **urgencias periodontales** más frecuentes: en los estudios recogidos por Herrera y colaboradores (2014) supone en torno al **6-14 % de las urgencias dentales**, y es una de las principales causas de **extracción** de dientes en personas en mantenimiento periodontal. La periodontitis grave, el terreno en que suele aparecer, afecta a alrededor del 12,5 % de la población mundial (GBD 2021).
 - **Síntomas o cómo se detecta:** **Hinchazón** roja y blanda en la encía, a un lado del diente; dolor (a menudo moderado), molestia al morder, sensación de diente «alto» o flojo y **pus** que sale al presionar o al sondar. El dentista lo confirma con el sondaje, las pruebas de vitalidad del diente y una radiografía.
 - **Tratamiento y seguimiento:** **Drenaje** a través de la bolsa y **limpieza** de la raíz, retirada del cuerpo extraño si lo hay y analgésicos. Antibiótico **solo si hay afectación general** o la persona tiene defensas bajas. Después, tratar la periodontitis de base o, si el diente no tiene arreglo, extraerlo.
-- **Cuándo consultar o ir a urgencias:** Al dentista en **24-48 horas** ante un bulto doloroso en la encía. A **urgencias el mismo día** si la hinchazón se extiende a la cara, el ojo, el cuello o el suelo de la boca, hay fiebre alta o cuesta tragar, respirar o abrir la boca.
+- **Cuándo consultar o ir a urgencias:** Al dentista en **24-48 horas** ante un bulto doloroso en la encía. A **urgencias de inmediato** si la hinchazón se extiende a la cara, el ojo, el cuello o el suelo de la boca, hay fiebre alta o cuesta tragar, respirar o abrir la boca.
 
 ## Qué es
 
@@ -132,7 +132,7 @@ El médico y la enfermera de familia, o los servicios de urgencias generales, at
 |---|---|---|
 | Bulto en la encía con dolor moderado, sin fiebre | Dentista | 24-48 horas |
 | Absceso con fiebre, ganglios o persona inmunodeprimida o con diabetes mal controlada | Dentista; médico de familia para valorar antibiótico | El mismo día o en 24 horas |
-| Hinchazón que se extiende a la cara, el ojo o el cuello; fiebre alta; trismo | [Urgencias hospitalarias](../../urgencias/flemon-e-hinchazon-facial/) | El mismo día |
+| Hinchazón que se extiende a la cara, el ojo o el cuello; fiebre alta; trismo | [Urgencias hospitalarias](../../urgencias/flemon-e-hinchazon-facial/) | De inmediato |
 | Dificultad para tragar o respirar, elevación del suelo de la boca | Urgencias hospitalarias / 112 (ver infección dental con dificultad para tragar o respirar) | Inmediata |
 | Abscesos de repetición en distintos dientes | Dentista o periodoncista; valorar diabetes | Preferente |
 
@@ -156,7 +156,7 @@ El **higienista dental** enseña a limpiar las zonas de riesgo (furcas, espacios
 
 ## Señales de alarma
 
-**Acude a urgencias**: el **mismo día** si la hinchazón **se extiende a la cara, el ojo, el cuello o el suelo de la boca**, si tienes **fiebre alta** con mal estado general, si te cuesta **tragar, respirar o abrir la boca**, o si eres una persona inmunodeprimida y el absceso empeora. Llama al **112** si hay dificultad para respirar.
+**Acude a urgencias** de inmediato si la hinchazón **se extiende a la cara, el ojo, el cuello o el suelo de la boca**, si tienes **fiebre alta** con mal estado general, si te cuesta **tragar, respirar o abrir la boca**, o si eres una persona inmunodeprimida y el absceso empeora. Llama al **112** si hay dificultad para respirar.
 
 ## Mitos y realidades
 
@@ -177,16 +177,16 @@ El **higienista dental** enseña a limpiar las zonas de riesgo (furcas, espacios
 
 ## Fuentes
 
-1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94.
-2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177.
-3. Herrera D, Roldán S, Sanz M. The periodontal abscess: a review. *J Clin Periodontol*. 2000;27:377-386.
-4. Herrera D, Roldán S, O'Connor A, Sanz M. The periodontal abscess (II). Short-term clinical and microbiological efficacy of 2 systemic antibiotic regimes. *J Clin Periodontol*. 2000;27:395-404.
-5. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170.
-6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-7. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-921.
-8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug prescribing for dentistry](https://www.sdcep.org.uk/). 3.ª ed. 2016 (con actualizaciones).
-9. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025.
-10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
+1. Herrera D, Retamal-Valdes B, Alonso B, Feres M. Acute periodontal lesions (periodontal abscesses and necrotizing periodontal diseases) and endo-periodontal lesions. *J Clin Periodontol*. 2018;45(Suppl 20):S78-S94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+%28periodontal+abscesses+and+necrotizing+periodontal+diseases%29+and+endo-periodontal+lesions+Herrera+2018)
+2. Herrera D, Alonso B, de Arriba L, et al. Acute periodontal lesions. *Periodontol 2000*. 2014;65:149-177. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Acute+periodontal+lesions+Herrera+2014)
+3. Herrera D, Roldán S, Sanz M. The periodontal abscess: a review. *J Clin Periodontol*. 2000;27:377-386. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+periodontal+abscess%3A+a+review+Herrera+2000)
+4. Herrera D, Roldán S, O'Connor A, Sanz M. The periodontal abscess (II). Short-term clinical and microbiological efficacy of 2 systemic antibiotic regimes. *J Clin Periodontol*. 2000;27:395-404. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+periodontal+abscess+%28II%29.+Short-term+clinical+and+microbiological+efficacy+of+2+systemic+antibiotic+regimes+Herrera+2000)
+5. Papapanou PN, Sanz M, Buduneli N, et al. Periodontitis: consensus report of workgroup 2 of the 2017 World Workshop on the Classification of Periodontal and Peri-Implant Diseases and Conditions. *J Clin Periodontol*. 2018;45(Suppl 20):S162-S170. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontitis%3A+consensus+report+of+workgroup+2+of+the+2017+World+Workshop+on+the+Classification+of+Periodontal+and+Peri-Implant+Diseases+and+Conditions+Papapanou+2018)
+6. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+7. Lockhart PB, Tampi MP, Abt E, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-921. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug prescribing for dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3.ª ed. 2016 (con actualizaciones).
+9. GBD 2021 Oral Disorders Collaborators. Trends in the global, regional, and national burden of oral conditions from 1990 to 2021: a systematic analysis for the Global Burden of Disease Study 2021. *Lancet*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Trends+in+the+global%2C+regional%2C+and+national+burden+of+oral+conditions+from+1990+to+2021%3A+a+systematic+analysis+for+the+Global+Burden+of+Disease+Study+2021+GBD+2025)
+10. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 11. Lang NP, Berglundh T, Giannobile WV, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7.ª ed. Hoboken: Wiley Blackwell; 2021.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -194,14 +194,14 @@ With appropriate treatment the great majority of fractures **heal in about 6 wee
 
 ## Sources
 
-1. Boffano P, Roccia F, Zavattero E, et al. European Maxillofacial Trauma (EURMAT) project: a multicentre and prospective study. *J Craniomaxillofac Surg*. 2015;43:62-70.
-2. Boffano P, et al. European Maxillofacial Trauma (EURMAT) in children: a multicenter and prospective study. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2015;119:499-504.
+1. Boffano P, Roccia F, Zavattero E, et al. European Maxillofacial Trauma (EURMAT) project: a multicentre and prospective study. *J Craniomaxillofac Surg*. 2015;43:62-70. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Maxillofacial+Trauma+%28EURMAT%29+project%3A+a+multicentre+and+prospective+study+Boffano+2015)
+2. Boffano P, et al. European Maxillofacial Trauma (EURMAT) in children: a multicenter and prospective study. *Oral Surg Oral Med Oral Pathol Oral Radiol*. 2015;119:499-504. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Maxillofacial+Trauma+%28EURMAT%29+in+children%3A+a+multicenter+and+prospective+study+Boffano+2015)
 3. AO Foundation. [AO Surgery Reference: CMF](https://surgeryreference.aofoundation.org/cmf). Current online edition.
 4. American College of Surgeons. *ATLS: Advanced Trauma Life Support*. 10th ed. 2018.
-5. Champy M, Loddé JP, Schmitt R, et al. Mandibular osteosynthesis by miniature screwed plates via a buccal approach. *J Maxillofac Surg*. 1978;6:14-21.
-6. Al-Moraissi EA, Ellis E 3rd. Surgical treatment of adult mandibular condylar fractures provides better outcomes than closed treatment: a systematic review and meta-analysis. *J Oral Maxillofac Surg*. 2015;73:482-93.
-7. Mundinger GS, Borsuk DE, Okhah Z, et al. Antibiotics and facial fractures: evidence-based recommendations compared with experience-based practice. *Craniomaxillofac Trauma Reconstr*. 2015;8:64-78.
-8. Le Fort R. Étude expérimentale sur les fractures de la mâchoire supérieure. *Rev Chir Paris*. 1901;23:208-27, 360-79, 479-507.
+5. Champy M, Loddé JP, Schmitt R, et al. Mandibular osteosynthesis by miniature screwed plates via a buccal approach. *J Maxillofac Surg*. 1978;6:14-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Mandibular+osteosynthesis+by+miniature+screwed+plates+via+a+buccal+approach+Champy+1978)
+6. Al-Moraissi EA, Ellis E 3rd. Surgical treatment of adult mandibular condylar fractures provides better outcomes than closed treatment: a systematic review and meta-analysis. *J Oral Maxillofac Surg*. 2015;73:482-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Surgical+treatment+of+adult+mandibular+condylar+fractures+provides+better+outcomes+than+closed+treatment%3A+a+systematic+review+and+meta-analysis+Al-Moraissi+2015)
+7. Mundinger GS, Borsuk DE, Okhah Z, et al. Antibiotics and facial fractures: evidence-based recommendations compared with experience-based practice. *Craniomaxillofac Trauma Reconstr*. 2015;8:64-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antibiotics+and+facial+fractures%3A+evidence-based+recommendations+compared+with+experience-based+practice+Mundinger+2015)
+8. Le Fort R. Étude expérimentale sur les fractures de la mâchoire supérieure. *Rev Chir Paris*. 1901;23:208-27, 360-79, 479-507. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=%C3%89tude+exp%C3%A9rimentale+sur+les+fractures+de+la+m%C3%A2choire+sup%C3%A9rieure+Le+1901)
 9. NICE. [Head injury: assessment and early management (NG232)](https://www.nice.org.uk/guidance/ng232). 2023.
 10. NHS. [Broken or dislocated jaw](https://www.nhs.uk/conditions/broken-or-dislocated-jaw/).
 

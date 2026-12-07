@@ -14,7 +14,7 @@ rel: tratamientos/retenedores, enfermedades/apinamiento-dental, tratamientos/ort
 - **How common it is:** It is common. In the classic University of Washington studies (Little and colleagues, 1981 and 1988), **fewer than 30%** of patients kept satisfactory lower incisor alignment **10 years after** retention was stopped, and crowding kept increasing between 10 and 20 years.
 - **Symptoms or how it is found:** Teeth becoming crooked or crowded again (especially the lower incisors), gaps reopening, rotations returning, the bite opening or deepening, a removable retainer that no longer fits, or a bonded retainer that has come loose.
 - **Treatment and follow-up:** Prevention means **retention**: fixed retainers, removable retainers or both, often **for many years or indefinitely**. If relapse has occurred, options range from accepting it or re-fitting the retainer to a short **re-treatment** with aligners or braces.
-- **When to get help:** Contact your orthodontist **soon** (days or a few weeks) if a bonded retainer comes loose or breaks, or a removable one stops fitting. Emergency care is rarely needed; seek same-day help if a loose wire is cutting you and cannot be covered, or if you have swallowed or inhaled a fragment and have a cough or difficulty breathing.
+- **When to get help:** Contact your orthodontist **soon** (days or a few weeks) if a bonded retainer comes loose or breaks, or a removable one stops fitting. Emergency care is rarely needed; seek same-day help if a loose wire is cutting you and cannot be covered, and go to A&E immediately if you have swallowed or inhaled a fragment and have a cough or difficulty breathing.
 
 ## What it is
 
@@ -148,7 +148,7 @@ The **dental hygienist or therapist** plays a central role: removing tartar arou
 
 With a retainer that is worn and checked, most results stay **stable for many years**. Even so, the mouth changes with age and small changes are normal. After re-treatment, retention should be at least as strict as the first time. The outlook is poorer in cases with periodontitis or skeletal discrepancies that are still growing, which need more frequent reviews.
 
-**Warning signs**: seek advice soon if your retainer comes loose or breaks, if a tooth moves or changes position over a short time, or if your gums bleed and the teeth spread. Go to **A&E the same day** if you have inhaled a fragment and have a persistent cough or difficulty breathing, or if a blow loosens or displaces teeth (see displaced or pushed-in tooth).
+**Warning signs**: seek advice soon if your retainer comes loose or breaks, if a tooth moves or changes position over a short time, or if your gums bleed and the teeth spread. Go to **A&E immediately** if you have inhaled a fragment and have a persistent cough or difficulty breathing, or if a blow loosens or displaces teeth (see displaced or pushed-in tooth).
 
 ## Myths and facts
 
@@ -167,15 +167,15 @@ With a retainer that is worn and checked, most results stay **stable for many ye
 
 ## Sources
 
-1. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-365.
-2. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *Am J Orthod Dentofacial Orthop*. 1988;93:423-428.
-3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68:554-563.
-4. Reitan K. Clinical and histologic observations on tooth movement during and after orthodontic treatment. *Am J Orthod*. 1967;53:721-745.
-5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283.
-6. Rowland H, Hichens L, Williams A, et al. The effectiveness of Hawley and vacuum-formed retainers: a single-center randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2007;132:730-737.
-7. Edwards JG. A long-term prospective evaluation of the circumferential supracrestal fiberotomy in alleviating orthodontic relapse. *Am J Orthod Dentofacial Orthop*. 1988;93:380-387.
-8. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25:117-122.
-9. Zawawi KH, Melis M. The role of mandibular third molars on lower anterior teeth crowding and relapse after orthodontic treatment: a systematic review. *ScientificWorldJournal*. 2014;2014:615429.
+1. Little RM, Wallen TR, Riedel RA. Stability and relapse of mandibular anterior alignment: first premolar extraction cases treated by traditional edgewise orthodontics. *Am J Orthod*. 1981;80:349-365. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Stability+and+relapse+of+mandibular+anterior+alignment%3A+first+premolar+extraction+cases+treated+by+traditional+edgewise+orthodontics+Little+1981)
+2. Little RM, Riedel RA, Årtun J. An evaluation of changes in mandibular anterior alignment from 10 to 20 years postretention. *Am J Orthod Dentofacial Orthop*. 1988;93:423-428. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+evaluation+of+changes+in+mandibular+anterior+alignment+from+10+to+20+years+postretention+Little+1988)
+3. Little RM. The irregularity index: a quantitative score of mandibular anterior alignment. *Am J Orthod*. 1975;68:554-563. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+irregularity+index%3A+a+quantitative+score+of+mandibular+anterior+alignment+Little+1975)
+4. Reitan K. Clinical and histologic observations on tooth movement during and after orthodontic treatment. *Am J Orthod*. 1967;53:721-745. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+and+histologic+observations+on+tooth+movement+during+and+after+orthodontic+treatment+Reitan+1967)
+5. Martin C, Littlewood SJ, Millett DT, Doubleday B, Bearn D, Worthington HV, Limones A. Retention procedures for stabilising tooth position after treatment with orthodontic braces. *Cochrane Database Syst Rev*. 2023;(5):CD002283. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Retention+procedures+for+stabilising+tooth+position+after+treatment+with+orthodontic+braces+Martin+2023)
+6. Rowland H, Hichens L, Williams A, et al. The effectiveness of Hawley and vacuum-formed retainers: a single-center randomized controlled trial. *Am J Orthod Dentofacial Orthop*. 2007;132:730-737. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effectiveness+of+Hawley+and+vacuum-formed+retainers%3A+a+single-center+randomized+controlled+trial+Rowland+2007)
+7. Edwards JG. A long-term prospective evaluation of the circumferential supracrestal fiberotomy in alleviating orthodontic relapse. *Am J Orthod Dentofacial Orthop*. 1988;93:380-387. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+long-term+prospective+evaluation+of+the+circumferential+supracrestal+fiberotomy+in+alleviating+orthodontic+relapse+Edwards+1988)
+8. Harradine NW, Pearson MH, Toth B. The effect of extraction of third molars on late lower incisor crowding: a randomized controlled trial. *Br J Orthod*. 1998;25:117-122. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+effect+of+extraction+of+third+molars+on+late+lower+incisor+crowding%3A+a+randomized+controlled+trial+Harradine+1998)
+9. Zawawi KH, Melis M. The role of mandibular third molars on lower anterior teeth crowding and relapse after orthodontic treatment: a systematic review. *ScientificWorldJournal*. 2014;2014:615429. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+role+of+mandibular+third+molars+on+lower+anterior+teeth+crowding+and+relapse+after+orthodontic+treatment%3A+a+systematic+review+Zawawi+2014)
 10. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019. Chapter on retention.
 11. British Orthodontic Society. [Patient information](https://www.bos.org.uk/).
 12. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

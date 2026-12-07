@@ -12,7 +12,7 @@ rel: boca-y-salud/desarrollo-y-erupcion-de-los-dientes, boca-y-salud/calendario-
 
 - **What it is:** We have **two sets of teeth**: the **primary** (baby or milk) dentition, with **20 teeth**, and the **permanent** dentition, with **32** (28 without wisdom teeth). Between 6 and 12 years both coexist: the **mixed dentition**.
 - **Why it matters:** Baby teeth are for chewing, speaking and **holding space** for the permanent teeth. According to the 2020 Spanish Oral Health Survey, **one in three children aged 5-6** has decay in them and only about **3 in 10** decayed baby teeth have been treated; in England, **22.4%** of 5-year-olds had decay into dentine in 2024.
-- **What the guidelines recommend:** A first dental visit when the **first tooth appears or before the first birthday** (AAPD, EAPD, SEOP); brushing twice a day with **fluoride toothpaste** from the first tooth; watching out for the "**six-year molar**", which comes through without any tooth falling out.
+- **What the guidelines recommend:** A first dental visit when the **first tooth appears or before the first birthday** (AAPD in the US, EAPD in Europe, SEOP in Spain); brushing twice a day with **fluoride toothpaste** from the first tooth; watching out for the "**six-year molar**", which comes through without any tooth falling out.
 - **When to get help:** White or brown patches, a darkened tooth, pain, a gum swelling, a permanent tooth coming in behind a baby tooth that is not loose, or a sequence of tooth change that is very delayed or asymmetric.
 
 ## What the dentition is
@@ -126,18 +126,18 @@ The **dental hygienist or therapist** reinforces brushing and applies fluoride a
 
 ## Sources
 
-1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+2. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 3. Dean JA, editor. *McDonald and Avery's Dentistry for the Child and Adolescent*. 11th ed. Elsevier; 2021.
 4. Proffit WR, et al. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 5. Nanci A. *Ten Cate's Oral Histology*. 9th ed. Elsevier; 2018.
-6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90.
-7. Polder BJ, et al. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26.
-8. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94.
-9. Lygidakis NA, et al. Best clinical practice guidance for clinicians dealing with children presenting with MIH: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2022;23(1):3-21.
-10. Toumba KJ, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16.
-11. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024. 2025.
-12. Office for Health Improvement and Disparities. *Delivering Better Oral Health: an evidence-based toolkit for prevention*. 4th ed. 2021 (with later updates).
-13. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (current edition).
+6. AlQahtani SJ, Hector MP, Liversidge HM. The London atlas of human tooth development and eruption. *Am J Phys Anthropol*. 2010;142(3):481-90. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+London+atlas+of+human+tooth+development+and+eruption+AlQahtani+2010)
+7. Polder BJ, et al. A meta-analysis of the prevalence of dental agenesis of permanent teeth. *Community Dent Oral Epidemiol*. 2004;32(3):217-26. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+meta-analysis+of+the+prevalence+of+dental+agenesis+of+permanent+teeth+Polder+2004)
+8. Carter K, Worthington S. Morphologic and demographic predictors of third molar agenesis: a systematic review and meta-analysis. *J Dent Res*. 2015;94(7):886-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Morphologic+and+demographic+predictors+of+third+molar+agenesis%3A+a+systematic+review+and+meta-analysis+Carter+2015)
+9. Lygidakis NA, et al. Best clinical practice guidance for clinicians dealing with children presenting with MIH: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2022;23(1):3-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Best+clinical+practice+guidance+for+clinicians+dealing+with+children+presenting+with+MIH%3A+an+updated+EAPD+policy+document+Lygidakis+2022)
+10. Toumba KJ, et al. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20(6):507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
+11. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old schoolchildren 2024. 2025. [Document](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024)
+12. Office for Health Improvement and Disparities. *Delivering Better Oral Health: an evidence-based toolkit for prevention*. 4th ed. 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+13. American Academy of Pediatric Dentistry. *The Reference Manual of Pediatric Dentistry* (current edition). [Document](https://www.aapd.org/research/oral-health-policies--recommendations/)
 
 *Sources reviewed in December 2026.*

@@ -85,7 +85,7 @@ The dose and route are always decided by the clinician according to the product 
 - Pain relief preferably with **paracetamol**: NSAIDs increase bleeding risk in anticoagulated patients (see [paracetamol in dentistry](../paracetamol-en-odontologia/) and [ibuprofen and other NSAIDs](../ibuprofeno-y-otros-aine-en-odontologia/)).
 - Check **interactions**: some antibiotics (metronidazole, macrolides) potentiate warfarin (see [drug interactions in dental practice](../interacciones-de-farmacos-en-la-consulta-dental/)).
 
-**Act immediately:** seek same-day emergency care if bleeding does not stop after two periods of 20-30 minutes of firm pressure, if it is heavy, if you feel faint or look pale, or if a swelling grows in the floor of the mouth or the neck. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
+**Act immediately:** seek emergency care if bleeding does not stop after two periods of 20-30 minutes of firm pressure, if it is heavy, if you feel faint or look pale, or if a swelling grows in the floor of the mouth or the neck. If breathing is difficult, call **112 in Europe, 999 in the UK, or your local emergency number**.
 
 ## Common mistakes
 
@@ -113,7 +113,7 @@ GPs and practice nurses often monitor the INR and know the medication: their rol
 | Warfarin or acenocoumarol with unstable INR or INR >4 | Adjust with the prescriber before extraction |
 | Haemophilia, von Willebrand disease, severe thrombocytopenia | Coordination with haematology; often hospital-based |
 | Bleeding that stops with pressure | Local measures and follow-up |
-| Bleeding that will not stop, faintness, swelling in the floor of the mouth | Hospital A&E the same day |
+| Bleeding that will not stop, faintness, swelling in the floor of the mouth | Hospital A&E immediately |
 
 Nurses in care homes and community teams can teach carers how to apply pressure properly and when to call for help.
 
@@ -124,12 +124,12 @@ In **Spain**, tranexamic acid is authorised by the AEMPS as tablets and as solut
 ## Sources
 
 1. Scottish Dental Clinical Effectiveness Programme. [Management of dental patients taking anticoagulants or antiplatelet drugs](https://www.sdcep.org.uk/published-guidance/anticoagulants-and-antiplatelets/). Dental clinical guidance. 2nd ed. Dundee: SDCEP; 2022.
-2. Engelen ET, Schutgens RE, Mauser-Bunschoten EP, van Es RJ, van Galen KP. Antifibrinolytic agents for the prevention of bleeding in people taking anticoagulants undergoing dental extractions. *Cochrane Database Syst Rev*. 2018;(7):CD012293.
-3. van Galen KP, Engelen ET, Mauser-Bunschoten EP, van Es RJ, Schutgens RE. Antifibrinolytic therapy for preventing oral bleeding in people with a hereditary bleeding disorder undergoing oral or dental procedures. *Cochrane Database Syst Rev*. 2019;(4):CD011385.
-4. Ockerman A, Miclotte I, Vanhaverbeke M, et al. Tranexamic acid and bleeding in patients treated with non-vitamin K oral anticoagulants undergoing dental extraction: the EXTRACT-NOAC randomized clinical trial. *PLoS Med*. 2021;18(5):e1003601.
-5. Srivastava A, Santagostino E, Dougall A, et al. WFH guidelines for the management of hemophilia, 3rd edition. *Haemophilia*. 2020;26 Suppl 6:1-158.
-6. CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2). *Lancet*. 2010;376:23-32.
-7. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16.
+2. Engelen ET, Schutgens RE, Mauser-Bunschoten EP, van Es RJ, van Galen KP. Antifibrinolytic agents for the prevention of bleeding in people taking anticoagulants undergoing dental extractions. *Cochrane Database Syst Rev*. 2018;(7):CD012293. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antifibrinolytic+agents+for+the+prevention+of+bleeding+in+people+taking+anticoagulants+undergoing+dental+extractions+Engelen+2018)
+3. van Galen KP, Engelen ET, Mauser-Bunschoten EP, van Es RJ, Schutgens RE. Antifibrinolytic therapy for preventing oral bleeding in people with a hereditary bleeding disorder undergoing oral or dental procedures. *Cochrane Database Syst Rev*. 2019;(4):CD011385. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Antifibrinolytic+therapy+for+preventing+oral+bleeding+in+people+with+a+hereditary+bleeding+disorder+undergoing+oral+or+dental+procedures+van+2019)
+4. Ockerman A, Miclotte I, Vanhaverbeke M, et al. Tranexamic acid and bleeding in patients treated with non-vitamin K oral anticoagulants undergoing dental extraction: the EXTRACT-NOAC randomized clinical trial. *PLoS Med*. 2021;18(5):e1003601. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tranexamic+acid+and+bleeding+in+patients+treated+with+non-vitamin+K+oral+anticoagulants+undergoing+dental+extraction%3A+the+EXTRACT-NOAC+randomized+clinical+trial+Ockerman+2021)
+5. Srivastava A, Santagostino E, Dougall A, et al. WFH guidelines for the management of hemophilia, 3rd edition. *Haemophilia*. 2020;26 Suppl 6:1-158. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=WFH+guidelines+for+the+management+of+hemophilia%2C+3rd+edition+Srivastava+2020)
+6. CRASH-2 trial collaborators. Effects of tranexamic acid on death, vascular occlusive events, and blood transfusion in trauma patients with significant haemorrhage (CRASH-2). *Lancet*. 2010;376:23-32. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effects+of+tranexamic+acid+on+death%2C+vascular+occlusive+events%2C+and+blood+transfusion+in+trauma+patients+with+significant+haemorrhage+%28CRASH-2%29+CRASH-2+2010)
+7. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+early+tranexamic+acid+administration+on+mortality%2C+hysterectomy%2C+and+other+morbidities+in+women+with+post-partum+haemorrhage+%28WOMAN%29+WOMAN+2017)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: product information for tranexamic acid](https://cima.aemps.es/).
 
 *Sources reviewed in December 2026.*

@@ -129,11 +129,11 @@ Son poco frecuentes y en general leves: **sangrado** (sobre todo en lengua y sue
 
 ## Fuentes
 
-1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-263.
-2. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-1880.
-3. Iocca O, Sollecito TP, Alawi F, et al. Potentially malignant disorders of the oral cavity and oral dysplasia: a systematic review and meta-analysis of malignant transformation rate by subtype. *Head Neck*. 2020;42(3):539-555.
+1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-263. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
+2. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-1880. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+3. Iocca O, Sollecito TP, Alawi F, et al. Potentially malignant disorders of the oral cavity and oral dysplasia: a systematic review and meta-analysis of malignant transformation rate by subtype. *Head Neck*. 2020;42(3):539-555. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Potentially+malignant+disorders+of+the+oral+cavity+and+oral+dysplasia%3A+a+systematic+review+and+meta-analysis+of+malignant+transformation+rate+by+subtype+Iocca+2020)
 4. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5.ª ed. Lyon: IARC; 2022.
 5. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Londres: NICE; 2015, con actualizaciones posteriores.
-6. Kumaraswamy KL, Vidhya M, Rao PK, Mukunda A. Oral biopsy: oral pathologist's perspective. *J Cancer Res Ther*. 2012;8(2):192-198.
+6. Kumaraswamy KL, Vidhya M, Rao PK, Mukunda A. Oral biopsy: oral pathologist's perspective. *J Cancer Res Ther*. 2012;8(2):192-198. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+biopsy%3A+oral+pathologist%27s+perspective+Kumaraswamy+2012)
 7. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 8. Red Española de Registros de Cáncer (REDECAN). [Estimaciones de la incidencia del cáncer en España](https://redecan.org/).

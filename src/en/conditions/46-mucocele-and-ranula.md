@@ -14,7 +14,7 @@ rel: sintomas/bulto-en-la-boca-o-en-la-encia, boca-y-salud/la-saliva-y-las-gland
 - **How common it is:** The mucocele is the most common lesion of the minor salivary glands and mainly affects **children, teenagers and young adults**; in the largest published series (Chi and colleagues, 2011; 1,824 cases) the great majority were on the lower lip. Ranulas are much less common.
 - **Symptoms or how it is found:** A painless lump that **swells and empties**, sometimes bursting to release a sticky fluid, then refilling. A ranula lifts the tongue to one side and may interfere with speaking, eating or swallowing. Diagnosis is clinical; for a ranula an **ultrasound** scan is usually requested and, if it reaches the neck, an MRI or CT scan.
 - **Treatment and follow-up:** Some mucoceles, especially in children, disappear on their own within weeks. If they persist, they are **removed together with the surrounding minor salivary glands** (or treated by laser or other techniques) and the tissue is sent for analysis. For a ranula, **removal of the sublingual gland** has the fewest recurrences (around 1% compared with more than half for techniques that leave it, in the series by Zhao and colleagues, 2004).
-- **When to get help:** See a professional if a lump in the mouth **lasts more than 3 weeks**, keeps returning, is hard or grows. Go to A&E **the same day** if a swelling of the floor of the mouth or neck grows quickly or comes with **fever, severe pain, or difficulty swallowing, speaking or breathing** (it could be a serious infection such as [Ludwig's angina](../../urgencias/angina-de-ludwig/)).
+- **When to get help:** See a professional if a lump in the mouth **lasts more than 3 weeks**, keeps returning, is hard or grows. Go to A&E **immediately** if a swelling of the floor of the mouth or neck grows quickly or comes with **fever, severe pain, or difficulty swallowing, speaking or breathing** (it could be a serious infection such as [Ludwig's angina](../../urgencias/angina-de-ludwig/)).
 
 ## What it is
 
@@ -144,7 +144,7 @@ GPs and paediatricians usually see a mucocele in a child or teenager who has not
 | Ranula in the floor of the mouth | Oral and maxillofacial surgery (routine or soon, depending on size) |
 | Soft swelling of the neck under the jaw | Ultrasound and oral and maxillofacial surgery or ENT |
 | Ranula in a newborn that interferes with feeding or breathing | **Paediatric emergency care** |
-| Swelling of the floor of the mouth or neck with **fever, pain, hardness, difficulty swallowing or breathing** | **A&E the same day / 999 or 112** |
+| Swelling of the floor of the mouth or neck with **fever, pain, hardness, difficulty swallowing or breathing** | **A&E immediately / 999 or 112** |
 
 ### The role of the dental hygienist and nursing
 
@@ -174,7 +174,7 @@ The **dental hygienist** often spots these lesions at check-ups, identifies shar
 
 ## Warning signs
 
-**Warning signs**: see a professional if a lump in the mouth **has not gone within 3 weeks**, is **hard**, keeps growing, bleeds, is on the palate or upper lip, or if a lump appears in the neck. **Go to A&E** the same day if a swelling of the floor of the mouth or neck comes with fever, severe pain, difficulty opening the mouth, swallowing, speaking or breathing, or if the tongue is pushed up and feels hard; if breathing is difficult, call **999 (UK), 112 (Europe) or your local emergency number**.
+**Warning signs**: see a professional if a lump in the mouth **has not gone within 3 weeks**, is **hard**, keeps growing, bleeds, is on the palate or upper lip, or if a lump appears in the neck. **Go to A&E** immediately if a swelling of the floor of the mouth or neck comes with fever, severe pain, difficulty opening the mouth, swallowing, speaking or breathing, or if the tongue is pushed up and feels hard; if breathing is difficult, call **999 (UK), 112 (Europe) or your local emergency number**.
 
 ## Myths and facts
 
@@ -195,10 +195,10 @@ The **dental hygienist** often spots these lesions at check-ups, identifies shar
 
 ## Sources
 
-1. Chi AC, Lambert PR 3rd, Richardson MS, Neville BW. Oral mucoceles: a clinicopathologic review of 1,824 cases, including unusual variants. *J Oral Maxillofac Surg*. 2011;69:1086-93.
-2. Zhao YF, Jia Y, Chen XM, Zhang WF. Clinical review of 580 ranulas. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:281-7.
-3. Zhao YF, Jia J, Jia Y. Complications associated with surgical management of ranulas. *J Oral Maxillofac Surg*. 2005;63:51-4.
-4. Harrison JD. Modern management and pathophysiology of ranula: literature review. *Head Neck*. 2010;32:1310-20.
+1. Chi AC, Lambert PR 3rd, Richardson MS, Neville BW. Oral mucoceles: a clinicopathologic review of 1,824 cases, including unusual variants. *J Oral Maxillofac Surg*. 2011;69:1086-93. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+mucoceles%3A+a+clinicopathologic+review+of+1%2C824+cases%2C+including+unusual+variants+Chi+2011)
+2. Zhao YF, Jia Y, Chen XM, Zhang WF. Clinical review of 580 ranulas. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2004;98:281-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+review+of+580+ranulas+Zhao+2004)
+3. Zhao YF, Jia J, Jia Y. Complications associated with surgical management of ranulas. *J Oral Maxillofac Surg*. 2005;63:51-4. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Complications+associated+with+surgical+management+of+ranulas+Zhao+2005)
+4. Harrison JD. Modern management and pathophysiology of ranula: literature review. *Head Neck*. 2010;32:1310-20. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Modern+management+and+pathophysiology+of+ranula%3A+literature+review+Harrison+2010)
 5. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.
 6. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, eds. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 7. WHO Classification of Tumours Editorial Board. *Head and Neck Tumours*. WHO Classification of Tumours, 5th ed. Lyon: IARC; 2022.

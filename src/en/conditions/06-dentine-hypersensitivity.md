@@ -14,7 +14,7 @@ rel: sintomas/sensibilidad-dental-al-frio-o-al-calor, farmacos/desensibilizantes
 - **How common it is:** Very common. A meta-analysis of 77 studies (Favaro Zeola and colleagues, *Journal of Dentistry*, 2019) gives an average of around **33%** across studies, with figures from 1% to 92% depending on the population and method. In a European study of 3,187 young adults in seven countries, including Spain and the UK (West and colleagues, 2013), about **4 in 10** reacted to an air blast.
 - **Symptoms or how it is found:** An intense twinge lasting seconds that stops when the stimulus is removed, nearly always at the necks of the teeth or where the gum has receded. A dentist makes the diagnosis after **ruling out** decay, cracks, broken fillings and other causes.
 - **Treatment and follow-up:** Correct the cause (aggressive brushing, acids, recession) and use a **desensitising toothpaste** every day for several weeks; if this is not enough, varnishes, sealants, bonding agents or laser in the surgery, and sometimes gum grafts or fillings.
-- **When to get help:** See a dentist if sensitivity does not improve within 2-4 weeks of using a desensitising toothpaste, if it is in one particular tooth, if the pain lasts more than a few seconds, wakes you at night or comes on when biting. Go to A&E the same day if swelling spreads, you have a high fever or difficulty swallowing or opening your mouth.
+- **When to get help:** See a dentist if sensitivity does not improve within 2-4 weeks of using a desensitising toothpaste, if it is in one particular tooth, if the pain lasts more than a few seconds, wakes you at night or comes on when biting. Go to A&E immediately if swelling spreads, you have a high fever or difficulty swallowing or opening your mouth.
 
 ## What it is
 
@@ -166,7 +166,7 @@ GPs see tooth sensitivity as a secondary complaint and can spot its general caus
 | Pain in one tooth, on biting, prolonged or at night | Dentist, **soon** |
 | Advanced or progressing recession | Dentist or periodontist, **routine** |
 | Marked tooth wear with suspected vomiting or reflux | Dentist and GP working together |
-| Spreading swelling, high fever, difficulty swallowing or trismus | **A&E** the same day |
+| Spreading swelling, high fever, difficulty swallowing or trismus | **A&E** immediately |
 
 **The dental hygienist or therapist** teaches atraumatic brushing, reviews diet, applies desensitising varnishes and helps control plaque. **Nurses** can reinforce dietary advice and identify people with frequent vomiting (pregnancy, chemotherapy, eating disorders).
 
@@ -185,7 +185,7 @@ The outlook is **good**: most people improve with changes in habits and a desens
 
 ## Warning signs
 
-**Warning signs**: pain lasting minutes, coming on by itself or waking you at night, pain on biting in one tooth, swollen gum or pus. See a dentist soon. **Act immediately** and go to A&E the same day if **swelling** spreads to the face, eye or neck, if you have difficulty **swallowing, breathing or opening your mouth**, or a **high fever**; call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
+**Warning signs**: pain lasting minutes, coming on by itself or waking you at night, pain on biting in one tooth, swollen gum or pus. See a dentist soon. **Act immediately** and go to A&E if **swelling** spreads to the face, eye or neck, if you have difficulty **swallowing, breathing or opening your mouth**, or a **high fever**; call **112 in Europe, 999 in the UK, or your local emergency number** if breathing is difficult.
 
 ## Myths and facts
 
@@ -205,14 +205,14 @@ The outlook is **good**: most people improve with changes in habits and a desens
 
 ## Sources
 
-1. Holland GR, Narhi MN, Addy M, Gangarosa L, Orchardson R. Guidelines for the design and conduct of clinical trials on dentine hypersensitivity. *J Clin Periodontol*. 1997;24:808-13.
-2. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6.
-3. Favaro Zeola L, Soares PV, Cunha-Cruz J. Prevalence of dentin hypersensitivity: systematic review and meta-analysis. *J Dent*. 2019;81:1-6.
-4. West NX, Sanz M, Lussi A, et al. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51.
-5. West NX, Seong J, Davies M. Management of dentine hypersensitivity: efficacy of professionally and self-administered agents. *J Clin Periodontol*. 2015;42(Suppl 16):S256-302.
-6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7.
-7. Addy M. Dentine hypersensitivity: new perspectives on an old problem. *Int Dent J*. 2002;52(Suppl 5):367-75.
-8. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13.
+1. Holland GR, Narhi MN, Addy M, Gangarosa L, Orchardson R. Guidelines for the design and conduct of clinical trials on dentine hypersensitivity. *J Clin Periodontol*. 1997;24:808-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+for+the+design+and+conduct+of+clinical+trials+on+dentine+hypersensitivity+Holland+1997)
+2. Canadian Advisory Board on Dentin Hypersensitivity. Consensus-based recommendations for the diagnosis and management of dentin hypersensitivity. *J Can Dent Assoc*. 2003;69:221-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Consensus-based+recommendations+for+the+diagnosis+and+management+of+dentin+hypersensitivity+Canadian+2003)
+3. Favaro Zeola L, Soares PV, Cunha-Cruz J. Prevalence of dentin hypersensitivity: systematic review and meta-analysis. *J Dent*. 2019;81:1-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dentin+hypersensitivity%3A+systematic+review+and+meta-analysis+Favaro+2019)
+4. West NX, Sanz M, Lussi A, et al. Prevalence of dentine hypersensitivity and study of associated factors: a European population-based cross-sectional study. *J Dent*. 2013;41:841-51. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+dentine+hypersensitivity+and+study+of+associated+factors%3A+a+European+population-based+cross-sectional+study+West+2013)
+5. West NX, Seong J, Davies M. Management of dentine hypersensitivity: efficacy of professionally and self-administered agents. *J Clin Periodontol*. 2015;42(Suppl 16):S256-302. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+dentine+hypersensitivity%3A+efficacy+of+professionally+and+self-administered+agents+West+2015)
+6. Brännström M. The hydrodynamic theory of dentinal pain: sensation in preparations, caries, and the dentinal crack syndrome. *J Endod*. 1986;12:453-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+hydrodynamic+theory+of+dentinal+pain%3A+sensation+in+preparations%2C+caries%2C+and+the+dentinal+crack+syndrome+Br%C3%A4nnstr%C3%B6m+1986)
+7. Addy M. Dentine hypersensitivity: new perspectives on an old problem. *Int Dent J*. 2002;52(Suppl 5):367-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dentine+hypersensitivity%3A+new+perspectives+on+an+old+problem+Addy+2002)
+8. Bartlett DW, Lussi A, West NX, et al. Prevalence of tooth wear on buccal and lingual surfaces and possible risk factors in young European adults. *J Dent*. 2013;41:1007-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+of+tooth+wear+on+buccal+and+lingual+surfaces+and+possible+risk+factors+in+young+European+adults+Bartlett+2013)
 9. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021 (with updates).
 10. Berglundh T, Giannobile WV, Lang NP, Sanz M, eds. *Lindhe's Clinical Periodontology and Implant Dentistry*. 7th ed. Wiley Blackwell; 2021.
 

@@ -97,7 +97,7 @@ No tiene contraindicaciones absolutas, salvo alergia demostrada a un componente.
 
 **Después**: sigue las indicaciones sobre cuánto esperar para comer (suele aconsejarse un rato, porque el material sigue madurando); cepíllate con **dentífrico fluorado**; acude a las revisiones, en las que el dentista comprobará el estado del empaste y podrá repararlo o reforzarlo.
 
-**Consulta** si el empaste se cae o se rompe, si aparece dolor espontáneo o hinchazón. **Acude a urgencias el mismo día** si la hinchazón se extiende a la cara, el ojo o el cuello, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
+**Consulta** si el empaste se cae o se rompe, si aparece dolor espontáneo o hinchazón. **Acude a urgencias de inmediato** si la hinchazón se extiende a la cara, el ojo o el cuello, si cuesta tragar, respirar o abrir la boca, o si hay fiebre alta con mal estado general.
 
 ## Errores frecuentes
 
@@ -125,15 +125,15 @@ En el **Reino Unido**, las guías del **SDCEP** sobre caries en niños incluyen 
 
 ## Fuentes
 
-1. Wilson AD, Kent BE. A new translucent cement for dentistry. The glass ionomer cement. *British Dental Journal*. 1972;132:133-5.
-2. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clinical Oral Investigations*. 2012;16:1337-46.
-3. de Amorim RG, Leal SC, Frencken JE. Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis. *Clinical Oral Investigations*. 2012;16:429-41.
-4. de Amorim RG, Frencken JE, Raggio DP, Chen X, Hu X, Leal SC. Survival percentages of atraumatic restorative treatment (ART) restorations and sealants in posterior teeth: an updated systematic review and meta-analysis. *Clinical Oral Investigations*. 2018;22:2703-25.
-5. Dorri M, Martinez-Zapata MJ, Walsh T, et al. Atraumatic restorative treatment versus conventional restorative treatment for managing dental caries. *Cochrane Database of Systematic Reviews*. 2017.
+1. Wilson AD, Kent BE. A new translucent cement for dentistry. The glass ionomer cement. *British Dental Journal*. 1972;132:133-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+translucent+cement+for+dentistry.+The+glass+ionomer+cement+Wilson+1972)
+2. Frencken JE, Leal SC, Navarro MF. Twenty-five-year atraumatic restorative treatment (ART) approach: a comprehensive overview. *Clinical Oral Investigations*. 2012;16:1337-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Twenty-five-year+atraumatic+restorative+treatment+%28ART%29+approach%3A+a+comprehensive+overview+Frencken+2012)
+3. de Amorim RG, Leal SC, Frencken JE. Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis. *Clinical Oral Investigations*. 2012;16:429-41. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Survival+of+atraumatic+restorative+treatment+%28ART%29+sealants+and+restorations%3A+a+meta-analysis+de+2012)
+4. de Amorim RG, Frencken JE, Raggio DP, Chen X, Hu X, Leal SC. Survival percentages of atraumatic restorative treatment (ART) restorations and sealants in posterior teeth: an updated systematic review and meta-analysis. *Clinical Oral Investigations*. 2018;22:2703-25. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Survival+percentages+of+atraumatic+restorative+treatment+%28ART%29+restorations+and+sealants+in+posterior+teeth%3A+an+updated+systematic+review+and+meta-analysis+de+2018)
+5. Dorri M, Martinez-Zapata MJ, Walsh T, et al. Atraumatic restorative treatment versus conventional restorative treatment for managing dental caries. *Cochrane Database of Systematic Reviews*. 2017. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Atraumatic+restorative+treatment+versus+conventional+restorative+treatment+for+managing+dental+caries+Dorri+2017)
 6. World Health Organization. [WHO Model List of Essential Medicines, 22nd list](https://www.who.int/groups/expert-committee-on-selection-and-use-of-essential-medicines/essential-medicines-lists). 2021.
-7. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/). 2016.
-8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Prevention and management of dental caries in children](https://www.sdcep.org.uk/). 2.ª ed., 2018.
-9. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *Journal of Functional Biomaterials*. 2016;7:16.
-10. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022.
+7. FDI World Dental Federation. [Policy statement: Minimal Intervention Dentistry (MID) for managing dental caries](https://www.fdiworlddental.org/minimal-intervention-dentistry-mid-managing-dental-caries). 2016.
+8. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Prevention and management of dental caries in children](https://www.sdcep.org.uk/published-guidance/caries-in-children/). 2.ª ed., 2018.
+9. Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. *Journal of Functional Biomaterials*. 2016;7:16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+review+of+glass-ionomer+cements+for+clinical+dentistry+Sidhu+2016)
+10. Ministerio de Sanidad. Plan para la ampliación de la cartera común de servicios de salud bucodental en el Sistema Nacional de Salud. 2022. [Documento](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)
 
 *Fuentes revisadas en diciembre de 2026.*

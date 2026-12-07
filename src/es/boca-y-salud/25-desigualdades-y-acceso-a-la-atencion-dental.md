@@ -13,7 +13,7 @@ rel: boca-y-salud/salud-oral-en-espana-encuestas-y-cartera-de-servicios, boca-y-
 - **Qué es:** Las enfermedades de la boca no se reparten al azar: son más frecuentes, más graves y se tratan peor en las personas con menos ingresos, menos estudios o en exclusión social. Además, la atención dental se paga en gran parte de bolsillo.
 - **Por qué importa:** Según la OMS (2022), las enfermedades orales afectan a cerca de **3.500 millones de personas**. En la Unión Europea, el **4,6 %** de los mayores de 16 años declaró en 2024 una necesidad de atención dental no cubierta, sobre todo por el coste o la espera (Eurostat). La caries no tratada causa dolor, infecciones, absentismo y pérdida de dientes.
 - **Qué recomiendan las guías:** La OMS pide integrar la salud oral en la atención primaria y en la cobertura sanitaria universal (plan de acción 2023-2030), actuar sobre el azúcar, el tabaco y el alcohol, extender el flúor y priorizar a la infancia y a los grupos vulnerables. España amplió en 2022 la cartera pública bucodental para niños, embarazadas y personas con discapacidad.
-- **Cuándo consultar:** No esperes a que duela. Si no puedes pagar un dentista privado, pregunta en tu centro de salud por la unidad de salud bucodental. Ve a urgencias el mismo día si hay hinchazón que se extiende a la cara o al cuello, fiebre o dificultad para tragar o respirar.
+- **Cuándo consultar:** No esperes a que duela. Si no puedes pagar un dentista privado, pregunta en tu centro de salud por la unidad de salud bucodental. Ve a urgencias de inmediato si hay hinchazón que se extiende a la cara o al cuello, fiebre o dificultad para tragar o respirar.
 
 ## Qué son las desigualdades en salud oral
 
@@ -96,9 +96,9 @@ Para muchas personas con pocos recursos, la consulta de medicina o enfermería d
 | Caries, dolor sin hinchazón, prótesis que hace daño | Dentista (unidad de salud bucodental o privado), preferente si hay dolor |
 | Niño de 0-14 años, embarazada o persona con discapacidad | Programa público de salud bucodental |
 | Úlcera, mancha blanca o roja o bulto que no cura en **3 semanas** | Vía de sospecha de cáncer oral para valorar biopsia |
-| Hinchazón que se extiende, fiebre, trismo, dificultad para tragar o respirar | **Urgencias hospitalarias el mismo día** |
+| Hinchazón que se extiende, fiebre, trismo, dificultad para tragar o respirar | **Urgencias hospitalarias de inmediato** |
 
-**Acude a urgencias** el mismo día si la hinchazón llega al ojo, al cuello o al suelo de la boca, si tienes fiebre alta con mal estado general, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede con presión. Si cuesta respirar, llama al **112**.
+**Acude a urgencias** de inmediato si la hinchazón llega al ojo, al cuello o al suelo de la boca, si tienes fiebre alta con mal estado general, dificultad para tragar, respirar o abrir la boca, o una hemorragia que no cede con presión. Si cuesta respirar, llama al **112**.
 
 ## Mitos y realidades
 
@@ -111,16 +111,16 @@ Para muchas personas con pocos recursos, la consulta de medicina o enfermería d
 ## Fuentes
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024.
-3. Peres MA, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60.
-4. Watt RG, Sheiham A. Integrating the common risk factor approach into a social determinants framework. *Community Dent Oral Epidemiol*. 2012;40:289-96.
-5. Sabbah W, et al. Social gradients in oral and general health. *J Dent Res*. 2007;86:992-6.
-6. Hart JT. The inverse care law. *Lancet*. 1971;297:405-12.
-7. Conway DI, et al. Socioeconomic inequalities and oral cancer risk: a systematic review and meta-analysis of case-control studies. *Int J Cancer*. 2008;122:2811-9.
-8. Eurostat. Unmet health care needs statistics (EU-SILC 2024).
-9. OECD/European Commission. Health at a Glance: Europe 2024. París: OECD Publishing; 2024.
-10. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+2. World Health Organization. Global strategy and action plan on oral health 2023-2030. Ginebra: OMS; 2024. [Documento](https://www.who.int/publications/i/item/9789240090538)
+3. Peres MA, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+diseases%3A+a+global+public+health+challenge+Peres+2019)
+4. Watt RG, Sheiham A. Integrating the common risk factor approach into a social determinants framework. *Community Dent Oral Epidemiol*. 2012;40:289-96. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Integrating+the+common+risk+factor+approach+into+a+social+determinants+framework+Watt+2012)
+5. Sabbah W, et al. Social gradients in oral and general health. *J Dent Res*. 2007;86:992-6. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Social+gradients+in+oral+and+general+health+Sabbah+2007)
+6. Hart JT. The inverse care law. *Lancet*. 1971;297:405-12. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+inverse+care+law+Hart+1971)
+7. Conway DI, et al. Socioeconomic inequalities and oral cancer risk: a systematic review and meta-analysis of case-control studies. *Int J Cancer*. 2008;122:2811-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Socioeconomic+inequalities+and+oral+cancer+risk%3A+a+systematic+review+and+meta-analysis+of+case-control+studies+Conway+2008)
+8. Eurostat. Unmet health care needs statistics (EU-SILC 2024). [Documento](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Unmet_health_care_needs_statistics)
+9. OECD/European Commission. Health at a Glance: Europe 2024. París: OECD Publishing; 2024. [Documento](https://www.oecd.org/en/publications/health-at-a-glance-europe-2024_b3704e14-en.html)
+10. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
 11. Ministerio de Sanidad. Plan de ampliación de la cartera común de servicios de salud bucodental. Consejo Interterritorial, 15 de junio de 2022.
 12. Instituto Nacional de Estadística. Estadística de Profesionales Sanitarios Colegiados 2024. Madrid: INE; 2025.
-13. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-14. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old children.
+13. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+14. Office for Health Improvement and Disparities. National Dental Epidemiology Programme for England: oral health survey of 5-year-old children. [Documento](https://www.gov.uk/government/statistics/oral-health-survey-of-5-year-old-schoolchildren-2024)

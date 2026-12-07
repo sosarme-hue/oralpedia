@@ -164,7 +164,7 @@ El seguimiento se hace con **revisiones clínicas** (por ejemplo, a la semana, a
 - **En el diente de leche**: cambio de color, necrosis e infección, calcificación del conducto, reabsorción de la raíz o anquilosis. Un diente gris **no siempre está muerto**: muchos recuperan el color o permanecen así sin problemas; se trata solo si aparecen fístula, hinchazón o movilidad.
 - **En el diente permanente**: manchas blancas o amarillas y defectos del esmalte (diente de Turner), **dilaceración** (corona o raíz dobladas), alteraciones de la erupción y, raramente, detención de la formación de la raíz. Son más frecuentes tras **intrusiones y avulsiones** y cuanto **menor es el niño**. Se ven cuando sale el diente permanente, años después.
 
-**Señales de alarma**: vuelve al dentista si aparece **hinchazón** o un **granito con pus** en la encía, **fiebre**, el diente se **oscurece y duele** o se mueve más. Acude a urgencias el mismo día si la hinchazón se extiende a la cara o al ojo, o si el niño está decaído o con fiebre alta.
+**Señales de alarma**: vuelve al dentista si aparece **hinchazón** o un **granito con pus** en la encía, **fiebre**, el diente se **oscurece y duele** o se mueve más. Acude a urgencias de inmediato si la hinchazón se extiende a la cara o al ojo, o si el niño está decaído o con fiebre alta.
 
 ## Mitos y realidades
 
@@ -184,9 +184,9 @@ El seguimiento se hace con **revisiones clínicas** (por ejemplo, a la semana, a
 
 ## Fuentes
 
-1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59.
-2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13.
-3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86.
+1. Day PF, Flores MT, O'Connell AC, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: 3. Injuries in the primary dentition. *Dent Traumatol*. 2020;36(4):343-59. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+3.+Injuries+in+the+primary+dentition+Day+2020)
+2. Levin L, Day PF, Hicks L, et al. International Association of Dental Traumatology guidelines for the management of traumatic dental injuries: general introduction. *Dent Traumatol*. 2020;36(4):309-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=International+Association+of+Dental+Traumatology+guidelines+for+the+management+of+traumatic+dental+injuries%3A+general+introduction+Levin+2020)
+3. Petti S, Glendor U, Andersson L. World traumatic dental injury prevalence and incidence, a meta-analysis: one billion living people have had traumatic dental injuries. *Dent Traumatol*. 2018;34(2):71-86. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+traumatic+dental+injury+prevalence+and+incidence%2C+a+meta-analysis%3A+one+billion+living+people+have+had+traumatic+dental+injuries+Petti+2018)
 4. Andreasen JO, Andreasen FM, Andersson L, eds. *Textbook and Color Atlas of Traumatic Injuries to the Teeth*. 5.ª ed. Oxford: Wiley-Blackwell; 2019.
 5. American Academy of Pediatric Dentistry. Oral health care for the pediatric patient with traumatic dental injuries / Child abuse and neglect. *The Reference Manual of Pediatric Dentistry*. Edición vigente.
 6. [International Association of Dental Traumatology](https://www.iadt-dentaltrauma.org/). Guías y aplicación ToothSOS.

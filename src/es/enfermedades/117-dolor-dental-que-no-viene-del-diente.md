@@ -125,7 +125,7 @@ El médico y la enfermera de familia ven a menudo «dolores de muelas» que ya h
 |---|---|---|
 | Dolor mandibular o dental con el esfuerzo, opresión torácica, disnea o sudor | **Urgencias / 112** | Inmediata |
 | Dolor al masticar + cefalea nueva + alteración visual en > 50 años | Urgencias hospitalarias (arteritis) | Mismo día |
-| Hinchazón facial que se extiende, fiebre alta, trismo, dificultad para tragar | Urgencias hospitalarias | Mismo día |
+| Hinchazón facial que se extiende, fiebre alta, trismo, dificultad para tragar | Urgencias hospitalarias | De inmediato |
 | Entumecimiento del labio o barbilla, bulto, dientes que se mueven sin causa | **Cirugía oral y maxilofacial** | Preferente |
 | Úlcera, mancha o bulto que no cura en 3 semanas | Vía de sospecha de cáncer oral | Preferente |
 | Dolor no aclarado con exploración dental normal | Dentista con experiencia en dolor orofacial | Normal o preferente |
@@ -172,16 +172,16 @@ Conviene reevaluar si aparecen síntomas nuevos (entumecimiento, bulto, cambios 
 
 ## Fuentes
 
-1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221.
-2. Yatani H, et al. Systematic review and recommendations for nonodontogenic toothache. *J Oral Rehabil*. 2014;41(11):843-52.
-3. Nixdorf DR, et al. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(9):1494-8.
-4. Kreiner M, Okeson JP, Michelis V, Lujambio M, Isberg A. Craniofacial pain as the sole symptom of cardiac ischemia: a prospective multicenter study. *J Am Dent Assoc*. 2007;138(1):74-9.
+1. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40(2):129-221. [doi](https://doi.org/10.1177/0333102419893823)
+2. Yatani H, et al. Systematic review and recommendations for nonodontogenic toothache. *J Oral Rehabil*. 2014;41(11):843-52. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systematic+review+and+recommendations+for+nonodontogenic+toothache+Yatani+2014)
+3. Nixdorf DR, et al. Frequency of nonodontogenic pain after endodontic therapy: a systematic review and meta-analysis. *J Endod*. 2010;36(9):1494-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Frequency+of+nonodontogenic+pain+after+endodontic+therapy%3A+a+systematic+review+and+meta-analysis+Nixdorf+2010)
+4. Kreiner M, Okeson JP, Michelis V, Lujambio M, Isberg A. Craniofacial pain as the sole symptom of cardiac ischemia: a prospective multicenter study. *J Am Dent Assoc*. 2007;138(1):74-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Craniofacial+pain+as+the+sole+symptom+of+cardiac+ischemia%3A+a+prospective+multicenter+study+Kreiner+2007)
 5. Okeson JP. *Bell's Oral and Facial Pain*. 7.ª ed. Chicago: Quintessence; 2014.
-6. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27.
-7. Bendtsen L, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26(6):831-49.
-8. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211.
+6. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28(1):6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+7. Bendtsen L, et al. European Academy of Neurology guideline on trigeminal neuralgia. *Eur J Neurol*. 2019;26(6):831-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=European+Academy+of+Neurology+guideline+on+trigeminal+neuralgia+Bendtsen+2019)
+8. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38(1):1-211. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Classification+of+Headache+Disorders%2C+3rd+edition+%28ICHD-3%29+Headache+2018)
 9. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
-10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/). Dundee: SDCEP; 2013.
+10. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Management of Acute Dental Problems](https://www.sdcep.org.uk/published-guidance/acute-dental-problems/). Dundee: SDCEP; 2013.
 11. Glick M (ed.). *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021 (capítulos de dolor orofacial).
 
 *Fuentes revisadas en diciembre de 2026.*

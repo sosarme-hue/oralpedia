@@ -70,6 +70,6 @@ Su manera de pensar es la que hoy recoge la odontología basada en pruebas: obse
 2. Fauchard P. *The Surgeon Dentist*. Traducción de Lindsay L. Londres: Butterworth; 1946.
 3. Ring ME. *Dentistry: An Illustrated History*. Nueva York: Abrams; 1985.
 4. Hoffmann-Axthelm W. *History of Dentistry*. Chicago: Quintessence; 1981.
-5. Lynch CD, O'Sullivan VR, McGillycuddy CT. Pierre Fauchard: the 'Father of Modern Dentistry'. *Br Dent J*. 2006;201(12):779-781.
+5. Lynch CD, O'Sullivan VR, McGillycuddy CT. Pierre Fauchard: the 'Father of Modern Dentistry'. *Br Dent J*. 2006;201(12):779-781. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pierre+Fauchard%3A+the+%27Father+of+Modern+Dentistry%27+Lynch+2006)
 6. Sanz Serrulla J. *Historia general de la odontología española*. Barcelona: Masson; 1998.
 7. Encyclopaedia Britannica. [Pierre Fauchard](https://www.britannica.com/biography/Pierre-Fauchard).

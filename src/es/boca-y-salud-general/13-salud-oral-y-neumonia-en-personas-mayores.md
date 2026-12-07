@@ -104,7 +104,7 @@ El **médico y la enfermera de familia** ven a estas personas mucho más a menud
 | Dolor dental, raíces infectadas, prótesis que hace llagas | Dentista, **preferente** |
 | Úlcera, mancha blanca o roja o bulto que **no cura en 3 semanas** | Dentista o cirugía oral y maxilofacial para valorar **biopsia** |
 | Tos al comer, atragantamientos, neumonías repetidas | Médico de familia, logopedia, unidad de disfagia |
-| Hinchazón facial que se extiende, fiebre alta, dificultad para tragar o respirar | **Urgencias hospitalarias el mismo día** |
+| Hinchazón facial que se extiende, fiebre alta, dificultad para tragar o respirar | **Urgencias hospitalarias de inmediato** |
 
 El papel de la **enfermería** en residencias y hospitales es central: valora la boca al ingreso, registra el plan, supervisa a los auxiliares y detecta problemas precozmente. El **higienista dental** aporta la limpieza profesional y la formación del personal.
 
@@ -137,16 +137,16 @@ El papel de la **enfermería** en residencias y hospitales es central: valora la
 
 ## Fuentes
 
-1. Mandell LA, Niederman MS. Aspiration pneumonia. *N Engl J Med*. 2019;380:651-63.
-2. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3.
-3. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30.
-4. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416.
-5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S.
-6. Ehrenzeller S, Klompas M. Association between daily toothbrushing and hospital-acquired pneumonia: a systematic review and meta-analysis. *JAMA Intern Med*. 2024;184:131-42.
-7. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024;24(9):974-1002.
+1. Mandell LA, Niederman MS. Aspiration pneumonia. *N Engl J Med*. 2019;380:651-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Aspiration+pneumonia+Mandell+2019)
+2. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+care+reduces+pneumonia+in+older+patients+in+nursing+homes+Yoneyama+2002)
+3. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+preventive+effect+of+oral+hygiene+on+pneumonia+and+respiratory+tract+infection+in+elderly+people+in+hospitals+and+nursing+homes+Sj%C3%B6gren+2008)
+4. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+care+measures+for+preventing+nursing+home-acquired+pneumonia+Cao+2022)
+5. Iinuma T, Arai Y, Abe Y, et al. Denture wearing during sleep doubles the risk of pneumonia in the very elderly. *J Dent Res*. 2015;94(3 Suppl):28S-36S. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Denture+wearing+during+sleep+doubles+the+risk+of+pneumonia+in+the+very+elderly+Iinuma+2015)
+6. Ehrenzeller S, Klompas M. Association between daily toothbrushing and hospital-acquired pneumonia: a systematic review and meta-analysis. *JAMA Intern Med*. 2024;184:131-42. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Association+between+daily+toothbrushing+and+hospital-acquired+pneumonia%3A+a+systematic+review+and+meta-analysis+Ehrenzeller+2024)
+7. GBD 2021 Lower Respiratory Infections and Antimicrobial Resistance Collaborators. Global, regional, and national incidence and mortality burden of non-COVID-19 lower respiratory infections and aetiologies, 1990-2021. *Lancet Infect Dis*. 2024;24(9):974-1002. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global%2C+regional%2C+and+national+incidence+and+mortality+burden+of+non-COVID-19+lower+respiratory+infections+and+aetiologies%2C+1990-2021+GBD+2024)
 8. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). 2016.
-9. Care Quality Commission. *Smiling matters: oral health care in care homes*. Londres: CQC; 2019.
+9. Care Quality Commission. *Smiling matters: oral health care in care homes*. Londres: CQC; 2019. [Documento](https://www.cqc.org.uk/publications/major-report/smiling-matters-oral-health-care-care-homes)
 10. Consejo General de Dentistas de España. *Encuesta de Salud Oral en España 2020*.
-11. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022.
+11. Organización Mundial de la Salud. *Global oral health status report: towards universal health coverage for oral health by 2030*. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240061484)
 
 *Fuentes revisadas en diciembre de 2026.*

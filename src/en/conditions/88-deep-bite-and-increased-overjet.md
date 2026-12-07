@@ -161,13 +161,13 @@ Most increased overjets and deep bites are corrected with orthodontics with **go
 
 ## Sources
 
-1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
-2. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;(3):CD003452.
-3. O'Brien K, Wright J, Conboy F, et al. Effectiveness of early orthodontic treatment with the Twin-block appliance: a multicenter, randomized, controlled trial. Part 2: psychosocial effects. *Am J Orthod Dentofacial Orthop*. 2003;124(5):488-494.
-4. O'Brien K, Wright J, Conboy F, et al. Early treatment for Class II Division 1 malocclusion with the Twin-block appliance: a multi-center, randomized, controlled trial. *Am J Orthod Dentofacial Orthop*. 2009;135(5):573-579.
-5. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21(5):503-515.
-6. Petti S. Over two hundred million injuries to anterior teeth attributable to large overjet: a meta-analysis. *Dent Traumatol*. 2015;31(1):1-8.
-7. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320.
+1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
+2. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;(3):CD003452. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+upper+front+teeth+%28Class+II+malocclusion%29+in+children+and+adolescents+Batista+2018)
+3. O'Brien K, Wright J, Conboy F, et al. Effectiveness of early orthodontic treatment with the Twin-block appliance: a multicenter, randomized, controlled trial. Part 2: psychosocial effects. *Am J Orthod Dentofacial Orthop*. 2003;124(5):488-494. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effectiveness+of+early+orthodontic+treatment+with+the+Twin-block+appliance%3A+a+multicenter%2C+randomized%2C+controlled+trial.+Part+2%3A+psychosocial+effects+O%27Brien+2003)
+4. O'Brien K, Wright J, Conboy F, et al. Early treatment for Class II Division 1 malocclusion with the Twin-block appliance: a multi-center, randomized, controlled trial. *Am J Orthod Dentofacial Orthop*. 2009;135(5):573-579. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+treatment+for+Class+II+Division+1+malocclusion+with+the+Twin-block+appliance%3A+a+multi-center%2C+randomized%2C+controlled+trial+O%27Brien+2009)
+5. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21(5):503-515. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+relationship+between+overjet+size+and+traumatic+dental+injuries+Nguyen+1999)
+6. Petti S. Over two hundred million injuries to anterior teeth attributable to large overjet: a meta-analysis. *Dent Traumatol*. 2015;31(1):1-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Over+two+hundred+million+injuries+to+anterior+teeth+attributable+to+large+overjet%3A+a+meta-analysis+Petti+2015)
+7. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11(3):309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
 8. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
 9. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).
 10. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

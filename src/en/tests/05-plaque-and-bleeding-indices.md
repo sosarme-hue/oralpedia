@@ -105,7 +105,7 @@ Other limitations:
 
 ## Risks
 
-Practically none. No radiation is involved. Disclosing agents may temporarily stain porous fillings or clothing; mention any **allergy to colourings**. Probing may cause slight bleeding that stops by itself. For people at risk of **infective endocarditis**, current guidelines do not recommend antibiotic prophylaxis for periodontal probing (see [endocarditis prophylaxis](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/)).
+Practically none. No radiation is involved. Disclosing agents may temporarily stain porous fillings or clothing; mention any **allergy to colourings**. Probing may cause slight bleeding that stops by itself. For people at **high risk of infective endocarditis**, probing manipulates the gum, so the dentist decides according to current guidance whether antibiotic prophylaxis is needed (see [endocarditis prophylaxis](../../guias/profilaxis-de-endocarditis-aha-esc-y-nice/)).
 
 ## Who does it and the role of each professional
 
@@ -131,17 +131,17 @@ Practically none. No radiation is involved. Disclosing agents may temporarily st
 
 ## Sources
 
-1. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187.
-2. Silness J, Löe H. Periodontal disease in pregnancy. II. Correlation between oral hygiene and periodontal condition. *Acta Odontol Scand*. 1964;22:121-135.
-3. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-551.
-4. O'Leary TJ, Drake RB, Naylor JE. The plaque control record. *J Periodontol*. 1972;43(1):38.
-5. Ainamo J, Bay I. Problems and proposals for recording gingivitis and plaque. *Int Dent J*. 1975;25(4):229-235.
-6. Lang NP, Joss A, Orsanic T, Gusberti FA, Siegrist BE. Bleeding on probing. A predictor for the progression of periodontal disease? *J Clin Periodontol*. 1986;13(6):590-596.
-7. Lang NP, Adler R, Joss A, Nyman S. Absence of bleeding on probing. An indicator of periodontal stability. *J Clin Periodontol*. 1990;17(10):714-721.
-8. Lang NP, Nyman S, Senn C, Joss A. Bleeding on probing as it relates to probing pressure and gingival health. *J Clin Periodontol*. 1991;18(4):257-261.
-9. Lang NP, Tonetti MS. Periodontal risk assessment (PRA) for patients in supportive periodontal therapy (SPT). *Oral Health Prev Dent*. 2003;1(1):7-16.
-10. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77.
-11. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S44-S67.
-12. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-13. British Society of Periodontology and Implant Dentistry. Basic Periodontal Examination (BPE). Guidance, 2019 update.
+1. Löe H, Theilade E, Jensen SB. Experimental gingivitis in man. *J Periodontol*. 1965;36:177-187. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Experimental+gingivitis+in+man+L%C3%B6e+1965)
+2. Silness J, Löe H. Periodontal disease in pregnancy. II. Correlation between oral hygiene and periodontal condition. *Acta Odontol Scand*. 1964;22:121-135. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+in+pregnancy.+II.+Correlation+between+oral+hygiene+and+periodontal+condition+Silness+1964)
+3. Löe H, Silness J. Periodontal disease in pregnancy. I. Prevalence and severity. *Acta Odontol Scand*. 1963;21:533-551. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+disease+in+pregnancy.+I.+Prevalence+and+severity+L%C3%B6e+1963)
+4. O'Leary TJ, Drake RB, Naylor JE. The plaque control record. *J Periodontol*. 1972;43(1):38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+plaque+control+record+O%27Leary+1972)
+5. Ainamo J, Bay I. Problems and proposals for recording gingivitis and plaque. *Int Dent J*. 1975;25(4):229-235. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Problems+and+proposals+for+recording+gingivitis+and+plaque+Ainamo+1975)
+6. Lang NP, Joss A, Orsanic T, Gusberti FA, Siegrist BE. Bleeding on probing. A predictor for the progression of periodontal disease? *J Clin Periodontol*. 1986;13(6):590-596. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bleeding+on+probing.+A+predictor+for+the+progression+of+periodontal+disease+Lang+1986)
+7. Lang NP, Adler R, Joss A, Nyman S. Absence of bleeding on probing. An indicator of periodontal stability. *J Clin Periodontol*. 1990;17(10):714-721. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Absence+of+bleeding+on+probing.+An+indicator+of+periodontal+stability+Lang+1990)
+8. Lang NP, Nyman S, Senn C, Joss A. Bleeding on probing as it relates to probing pressure and gingival health. *J Clin Periodontol*. 1991;18(4):257-261. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Bleeding+on+probing+as+it+relates+to+probing+pressure+and+gingival+health+Lang+1991)
+9. Lang NP, Tonetti MS. Periodontal risk assessment (PRA) for patients in supportive periodontal therapy (SPT). *Oral Health Prev Dent*. 2003;1(1):7-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+risk+assessment+%28PRA%29+for+patients+in+supportive+periodontal+therapy+%28SPT%29+Lang+2003)
+10. Chapple ILC, Mealey BL, Van Dyke TE, et al. Periodontal health and gingival diseases and conditions on an intact and a reduced periodontium: consensus report of workgroup 1 of the 2017 World Workshop. *J Clin Periodontol*. 2018;45(Suppl 20):S68-S77. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Periodontal+health+and+gingival+diseases+and+conditions+on+an+intact+and+a+reduced+periodontium%3A+consensus+report+of+workgroup+1+of+the+2017+World+Workshop+Chapple+2018)
+11. Trombelli L, Farina R, Silva CO, Tatakis DN. Plaque-induced gingivitis: case definition and diagnostic considerations. *J Clin Periodontol*. 2018;45(Suppl 20):S44-S67. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Plaque-induced+gingivitis%3A+case+definition+and+diagnostic+considerations+Trombelli+2018)
+12. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+13. British Society of Periodontology and Implant Dentistry. Basic Periodontal Examination (BPE). Guidance, 2019 update. [Document](https://www.bsperio.org.uk/assets/downloads/BSP_BPE_Guidelines_2019.pdf)
 14. European Federation of Periodontology (EFP). [2017 classification of periodontal and peri-implant diseases](https://www.efp.org/).

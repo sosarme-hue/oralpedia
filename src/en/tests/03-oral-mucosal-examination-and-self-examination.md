@@ -129,16 +129,16 @@ None. The only "risk" is **false reassurance** if a normal examination makes som
 
 ## Sources
 
-1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63.
-2. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-80.
-3. Sankaranarayanan R, Ramadas K, Thomas G, et al. Effect of screening on oral cancer mortality in Kerala, India: a cluster-randomised controlled trial. *Lancet*. 2005;365(9475):1927-33.
-4. Brocklehurst P, Kujan O, O'Malley LA, et al. Screening programmes for the early detection and prevention of oral cancer. *Cochrane Database Syst Rev*. 2013;(11):CD004150.
-5. Walsh T, Warnakulasuriya S, Lingen MW, et al. Clinical assessment for the detection of oral cavity cancer and oral potentially malignant disorders in apparently healthy adults. *Cochrane Database Syst Rev*. 2021;(12):CD010173.
-6. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;(7):CD010276.
+1. Bray F, Laversanne M, Sung H, et al. Global cancer statistics 2022: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 185 countries. *CA Cancer J Clin*. 2024;74(3):229-63. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+cancer+statistics+2022%3A+GLOBOCAN+estimates+of+incidence+and+mortality+worldwide+for+36+cancers+in+185+countries+Bray+2024)
+2. Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, et al. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. *Oral Dis*. 2021;27(8):1862-80. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+potentially+malignant+disorders%3A+a+consensus+report+from+an+international+seminar+on+nomenclature+and+classification%2C+convened+by+the+WHO+Collaborating+Centre+for+Oral+Cancer+Warnakulasuriya+2021)
+3. Sankaranarayanan R, Ramadas K, Thomas G, et al. Effect of screening on oral cancer mortality in Kerala, India: a cluster-randomised controlled trial. *Lancet*. 2005;365(9475):1927-33. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Effect+of+screening+on+oral+cancer+mortality+in+Kerala%2C+India%3A+a+cluster-randomised+controlled+trial+Sankaranarayanan+2005)
+4. Brocklehurst P, Kujan O, O'Malley LA, et al. Screening programmes for the early detection and prevention of oral cancer. *Cochrane Database Syst Rev*. 2013;(11):CD004150. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+programmes+for+the+early+detection+and+prevention+of+oral+cancer+Brocklehurst+2013)
+5. Walsh T, Warnakulasuriya S, Lingen MW, et al. Clinical assessment for the detection of oral cavity cancer and oral potentially malignant disorders in apparently healthy adults. *Cochrane Database Syst Rev*. 2021;(12):CD010173. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+assessment+for+the+detection+of+oral+cavity+cancer+and+oral+potentially+malignant+disorders+in+apparently+healthy+adults+Walsh+2021)
+6. Walsh T, Macey R, Kerr AR, et al. Diagnostic tests for oral cancer and potentially malignant disorders in patients presenting with clinically evident lesions. *Cochrane Database Syst Rev*. 2021;(7):CD010276. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+tests+for+oral+cancer+and+potentially+malignant+disorders+in+patients+presenting+with+clinically+evident+lesions+Walsh+2021)
 7. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). London: NICE; 2015, updated.
 8. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
 9. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. Elsevier; 2023.
 10. Glick M, ed. *Burket's Oral Medicine*. 13th ed. Wiley Blackwell; 2021.
-11. Cancer Research UK. Head and neck cancer statistics (current edition).
+11. Cancer Research UK. Head and neck cancer statistics (current edition). [Document](https://www.cancerresearchuk.org/health-professional/cancer-statistics/statistics-by-cancer-type/head-and-neck-cancers)
 
 *Sources reviewed in December 2026.*

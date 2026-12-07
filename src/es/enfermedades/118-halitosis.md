@@ -14,7 +14,7 @@ rel: sintomas/mal-aliento, higiene-bucodental/limpieza-de-la-lengua, higiene-buc
 - **Cuánto afecta:** Un metaanálisis de **Silva y colaboradores** (*Clinical Oral Investigations*, 2018) estimó una prevalencia mundial de **en torno al 30 %**, con enormes diferencias entre estudios según cómo se mida. En **alrededor de 8 de cada 10 casos** el origen está en la **boca**. No hay estudios poblacionales españoles con medición objetiva.
 - **Síntomas o cómo se detecta:** Lo suelen advertir otras personas; se confirma con la **prueba organoléptica** (un profesional huele el aliento a distancia y lo puntúa) y, a veces, con aparatos que miden los gases de azufre.
 - **Tratamiento y seguimiento:** **Limpiar la lengua** a diario, higiene interdental, **tratar la gingivitis, la periodontitis y la caries**, limpiar bien las prótesis, mantener la boca húmeda y, como apoyo, colutorios con eficacia probada. Si la boca está sana y el olor persiste, se buscan causas de nariz, garganta o de todo el organismo.
-- **Cuándo consultar o ir a urgencias:** Consulta al **dentista** si el mal aliento dura más de unas semanas pese a una buena higiene, y al **médico** si se acompaña de fiebre, pérdida de peso, dolor de garganta persistente, secreción nasal de un lado o un olor peculiar (a fruta, orina o pescado). Ve a **urgencias el mismo día** si el mal olor aparece con hinchazón de la cara o el cuello, fiebre alta o dificultad para tragar o respirar.
+- **Cuándo consultar o ir a urgencias:** Consulta al **dentista** si el mal aliento dura más de unas semanas pese a una buena higiene, y al **médico** si se acompaña de fiebre, pérdida de peso, dolor de garganta persistente, secreción nasal de un lado o un olor peculiar (a fruta, orina o pescado). Ve a **urgencias de inmediato** si el mal olor aparece con hinchazón de la cara o el cuello, fiebre alta o dificultad para tragar o respirar.
 
 ## Qué es
 
@@ -180,7 +180,7 @@ El médico y la enfermera de familia reciben a menudo esta consulta. Lo razonabl
 | Boca sana con olor también nasal, secreción de un lado, amigdalolitos molestos | Otorrinolaringología | Normal |
 | Tos con esputo maloliente, pérdida de peso | Estudio médico (radiografía de tórax) | Preferente |
 | Aliento afrutado con sed, poliuria, vómitos o somnolencia | **Urgencias** (posible cetoacidosis) | Inmediata |
-| Hinchazón facial, fiebre alta, dificultad para tragar o respirar | **Urgencias hospitalarias** | Mismo día |
+| Hinchazón facial, fiebre alta, dificultad para tragar o respirar | **Urgencias hospitalarias** | De inmediato |
 | Preocupación intensa sin olor detectable | Apoyo psicológico | Normal |
 
 ### Papel del higienista dental y de enfermería
@@ -224,14 +224,14 @@ La halitosis de origen oral **mejora en pocas semanas** cuando se limpian la len
 
 ## Fuentes
 
-1. Silva MF, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22(1):47-55.
-2. Quirynen M, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36(11):970-5.
-3. Seemann R, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8(1):017101.
-4. Kumbargere Nagraj S, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213.
-5. Outhouse TL, et al. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;(2):CD005519.
-6. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis: clinical perspectives. *J Can Dent Assoc*. 2000;66(5):257-61.
-7. Rosenberg M, McCulloch CA. Measurement of oral malodor: current methods and future prospects. *J Periodontol*. 1992;63(9):776-82.
-8. Tangerman A, Winkel EG. Extra-oral halitosis: an overview. *J Breath Res*. 2010;4(1):017003.
+1. Silva MF, et al. Estimated prevalence of halitosis: a systematic review and meta-regression analysis. *Clin Oral Investig*. 2018;22(1):47-55. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Estimated+prevalence+of+halitosis%3A+a+systematic+review+and+meta-regression+analysis+Silva+2018)
+2. Quirynen M, et al. Characteristics of 2000 patients who visited a halitosis clinic. *J Clin Periodontol*. 2009;36(11):970-5. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Characteristics+of+2000+patients+who+visited+a+halitosis+clinic+Quirynen+2009)
+3. Seemann R, et al. Halitosis management by the general dental practitioner: results of an international consensus workshop. *J Breath Res*. 2014;8(1):017101. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Halitosis+management+by+the+general+dental+practitioner%3A+results+of+an+international+consensus+workshop+Seemann+2014)
+4. Kumbargere Nagraj S, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+halitosis+Kumbargere+2019)
+5. Outhouse TL, et al. Tongue scraping for treating halitosis. *Cochrane Database Syst Rev*. 2006;(2):CD005519. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Tongue+scraping+for+treating+halitosis+Outhouse+2006)
+6. Yaegaki K, Coil JM. Examination, classification, and treatment of halitosis: clinical perspectives. *J Can Dent Assoc*. 2000;66(5):257-61. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Examination%2C+classification%2C+and+treatment+of+halitosis%3A+clinical+perspectives+Yaegaki+2000)
+7. Rosenberg M, McCulloch CA. Measurement of oral malodor: current methods and future prospects. *J Periodontol*. 1992;63(9):776-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Measurement+of+oral+malodor%3A+current+methods+and+future+prospects+Rosenberg+1992)
+8. Tangerman A, Winkel EG. Extra-oral halitosis: an overview. *J Breath Res*. 2010;4(1):017003. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Extra-oral+halitosis%3A+an+overview+Tangerman+2010)
 9. Consejo General de Dentistas de España. [Encuesta de Salud Oral en España 2020](https://consejodentistas.es/). Madrid; 2020.
 10. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 

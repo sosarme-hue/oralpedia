@@ -107,11 +107,11 @@ GPs and practice nurses see transplant recipients often: they examine the mouth 
 | Mild thrush or herpes | Primary care or transplant team; check interactions before treating |
 | Ulcer, white or red patch, lip crust or lump that has not healed in 3 weeks | Dentist, dermatology or oral and maxillofacial surgery to consider biopsy |
 | Oral GVHD lesions | Haematology and oral medicine: soon |
-| Dental abscess, fever, spreading swelling, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) the same day |
+| Dental abscess, fever, spreading swelling, difficulty swallowing or opening the mouth | Hospital emergency department (A&E) immediately |
 
 The **dental hygienist** keeps the mouth free of plaque and helps control gingival overgrowth; **transplant nurses** include the mouth in discharge education.
 
-**Act immediately** and seek same-day emergency care if you have swelling of the face or neck, fever with toothache, difficulty swallowing, breathing or opening the mouth, or bleeding that does not stop with pressure. Remember that steroids can hide a fever. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and seek emergency care if you have swelling of the face or neck, fever with toothache, difficulty swallowing, breathing or opening the mouth, or bleeding that does not stop with pressure. Remember that steroids can hide a fever. In an emergency, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## What not to do
 
@@ -138,15 +138,15 @@ The **dental hygienist** keeps the mouth free of plaque and helps control gingiv
 ## Sources
 
 1. Organización Nacional de Trasplantes. [Donation and transplantation activity reports](https://www.ont.es/).
-2. Guggenheimer J, et al. Dental management of the (solid) organ transplant patient. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2003;95:383-9.
+2. Guggenheimer J, et al. Dental management of the (solid) organ transplant patient. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2003;95:383-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+management+of+the+%28solid%29+organ+transplant+patient+Guggenheimer+2003)
 3. Little JW, Miller CS, Rhodus NL. *Little and Falace's Dental Management of the Medically Compromised Patient*. 10th ed. Elsevier; 2023.
-4. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78.
-5. Jagasia MH, et al. National Institutes of Health consensus development project on criteria for clinical trials in chronic graft-versus-host disease: I. The 2014 Diagnosis and Staging Working Group report. *Biol Blood Marrow Transplant*. 2015;21:389-401.
-6. Elad S, et al. MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy. *Cancer*. 2020;126:4423-31.
-7. Seymour RA, Thomason JM, Ellis JS. The pathogenesis of drug-induced gingival overgrowth. *J Clin Periodontol*. 1996;23:165-75.
+4. Wilson WR, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-78. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+5. Jagasia MH, et al. National Institutes of Health consensus development project on criteria for clinical trials in chronic graft-versus-host disease: I. The 2014 Diagnosis and Staging Working Group report. *Biol Blood Marrow Transplant*. 2015;21:389-401. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=National+Institutes+of+Health+consensus+development+project+on+criteria+for+clinical+trials+in+chronic+graft-versus-host+disease%3A+I.+The+2014+Diagnosis+and+Staging+Working+Group+report+Jagasia+2015)
+6. Elad S, et al. MASCC/ISOO clinical practice guidelines for the management of mucositis secondary to cancer therapy. *Cancer*. 2020;126:4423-31. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=MASCC%2FISOO+clinical+practice+guidelines+for+the+management+of+mucositis+secondary+to+cancer+therapy+Elad+2020)
+7. Seymour RA, Thomason JM, Ellis JS. The pathogenesis of drug-induced gingival overgrowth. *J Clin Periodontol*. 1996;23:165-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+pathogenesis+of+drug-induced+gingival+overgrowth+Seymour+1996)
 8. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13th ed. Wiley-Blackwell; 2021.
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics for tacrolimus, ciclosporin and everolimus](https://cima.aemps.es/).
-10. Scottish Dental Clinical Effectiveness Programme. [Antibiotic prophylaxis against infective endocarditis: implementation advice](https://www.sdcep.org.uk/).
-11. NHS Blood and Transplant. [Annual activity report](https://www.nhsbt.nhs.uk/).
+10. Scottish Dental Clinical Effectiveness Programme. [Antibiotic Prophylaxis Against Infective Endocarditis: implementation advice. 2nd ed.](https://www.antibioticprophylaxis.sdcep.org.uk/) Dundee: SDCEP; 24 March 2026 (support tools, June 2026; adjustments, August 2026). Replaces the first edition of 2018.
+11. NHS Blood and Transplant. [Annual activity report](https://www.odt.nhs.uk/statistics-and-reports/annual-activity-report/).
 
 *Sources reviewed in December 2026.*

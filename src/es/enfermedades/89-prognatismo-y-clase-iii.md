@@ -173,15 +173,15 @@ La clase III esquelética **no se puede prevenir**, porque depende sobre todo de
 
 ## Fuentes
 
-1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
+1. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
 2. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6.ª ed. Elsevier; 2019.
-3. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451.
-4. Mandall N, DiBiase A, Littlewood S, et al. Is early Class III protraction facemask treatment effective? A multicentre, randomized, controlled trial: 15-month follow-up. *J Orthod*. 2010;37:149-161.
-5. Mandall N, Cousley R, DiBiase A, et al. Early class III protraction facemask treatment reduces the need for orthognathic surgery: a multi-centre, two-arm parallel randomized, controlled trial. *J Orthod*. 2016;43(3):164-175.
-6. De Clerck H, Cevidanes L, Baccetti T. Dentofacial effects of bone-anchored maxillary protraction: a controlled study of consecutively treated Class III patients. *Am J Orthod Dentofacial Orthop*. 2010;138:577-581.
-7. Vilas R, Ceballos FC, Al-Soufi L, et al. Is the «Habsburg jaw» related to inbreeding? *Ann Hum Biol*. 2019;46(7):553-561.
-8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-320.
-9. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357.
+3. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+lower+front+teeth+%28Class+III+malocclusion%29+in+children+Watkinson+2013)
+4. Mandall N, DiBiase A, Littlewood S, et al. Is early Class III protraction facemask treatment effective? A multicentre, randomized, controlled trial: 15-month follow-up. *J Orthod*. 2010;37:149-161. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Is+early+Class+III+protraction+facemask+treatment+effective%3F+A+multicentre%2C+randomized%2C+controlled+trial%3A+15-month+follow-up+Mandall+2010)
+5. Mandall N, Cousley R, DiBiase A, et al. Early class III protraction facemask treatment reduces the need for orthognathic surgery: a multi-centre, two-arm parallel randomized, controlled trial. *J Orthod*. 2016;43(3):164-175. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Early+class+III+protraction+facemask+treatment+reduces+the+need+for+orthognathic+surgery%3A+a+multi-centre%2C+two-arm+parallel+randomized%2C+controlled+trial+Mandall+2016)
+6. De Clerck H, Cevidanes L, Baccetti T. Dentofacial effects of bone-anchored maxillary protraction: a controlled study of consecutively treated Class III patients. *Am J Orthod Dentofacial Orthop*. 2010;138:577-581. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dentofacial+effects+of+bone-anchored+maxillary+protraction%3A+a+controlled+study+of+consecutively+treated+Class+III+patients+De+2010)
+7. Vilas R, Ceballos FC, Al-Soufi L, et al. Is the «Habsburg jaw» related to inbreeding? *Ann Hum Biol*. 2019;46(7):553-561. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Is+the+%C2%ABHabsburg+jaw%C2%BB+related+to+inbreeding+Vilas+2019)
+8. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
+9. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+of+malocclusion+Angle+1899)
 10. Sociedad Española de Ortodoncia (SEDO). [Información para pacientes](https://www.sedo.es/).
 11. Sociedad Española de Cirugía Oral y Maxilofacial y de Cabeza y Cuello (SECOM CyC). [Información para pacientes](https://www.secomcyc.org/).
 12. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).

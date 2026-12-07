@@ -179,16 +179,16 @@ Most dental malocclusions have a **good outlook** with treatment. **Skeletal Cla
 
 ## Sources
 
-1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357.
-2. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10.
+1. Angle EH. Classification of malocclusion. *Dental Cosmos*. 1899;41:248-264, 350-357. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Classification+of+malocclusion+Angle+1899)
+2. Alhammadi MS, Halboub E, Fayed MS, Labib A, El-Saaidi C. Global distribution of malocclusion traits: a systematic review. *Dental Press J Orthod*. 2018;23(6):40.e1-40.e10. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Global+distribution+of+malocclusion+traits%3A+a+systematic+review+Alhammadi+2018)
 3. Proffit WR, Fields HW, Larson BE, Sarver DM. *Contemporary Orthodontics*. 6th ed. Elsevier; 2019.
-4. Ackerman JL, Proffit WR. The characteristics of malocclusion: a modern approach to classification and diagnosis. *Am J Orthod*. 1969;56:443-454.
-5. Andrews LF. The six keys to normal occlusion. *Am J Orthod*. 1972;62:296-309.
+4. Ackerman JL, Proffit WR. The characteristics of malocclusion: a modern approach to classification and diagnosis. *Am J Orthod*. 1969;56:443-454. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+characteristics+of+malocclusion%3A+a+modern+approach+to+classification+and+diagnosis+Ackerman+1969)
+5. Andrews LF. The six keys to normal occlusion. *Am J Orthod*. 1972;62:296-309. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+six+keys+to+normal+occlusion+Andrews+1972)
 6. British Standards Institute. *British Standard Glossary of Dental Terms* (BS 4492). London: BSI; 1983.
-7. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-320.
-8. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;(3):CD003452.
-9. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451.
-10. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21:503-515.
+7. Brook PH, Shaw WC. The development of an index of orthodontic treatment priority. *Eur J Orthod*. 1989;11:309-320. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+development+of+an+index+of+orthodontic+treatment+priority+Brook+1989)
+8. Batista KB, Thiruvenkatachari B, Harrison JE, O'Brien KD. Orthodontic treatment for prominent upper front teeth (Class II malocclusion) in children and adolescents. *Cochrane Database Syst Rev*. 2018;(3):CD003452. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+upper+front+teeth+%28Class+II+malocclusion%29+in+children+and+adolescents+Batista+2018)
+9. Watkinson S, Harrison JE, Furness S, Worthington HV. Orthodontic treatment for prominent lower front teeth (Class III malocclusion) in children. *Cochrane Database Syst Rev*. 2013;(9):CD003451. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Orthodontic+treatment+for+prominent+lower+front+teeth+%28Class+III+malocclusion%29+in+children+Watkinson+2013)
+10. Nguyen QV, Bezemer PD, Habets L, Prahl-Andersen B. A systematic review of the relationship between overjet size and traumatic dental injuries. *Eur J Orthod*. 1999;21:503-515. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+relationship+between+overjet+size+and+traumatic+dental+injuries+Nguyen+1999)
 11. Spanish Orthodontic Society (SEDO). [Patient information](https://www.sedo.es/).
 12. NHS. [Orthodontics](https://www.nhs.uk/conditions/orthodontics/).
 

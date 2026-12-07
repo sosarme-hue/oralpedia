@@ -63,11 +63,11 @@ For patients and primary care professionals it is worth remembering that **no ma
 
 ## Sources
 
-1. Bowen RL. Dental filling material comprising vinyl silane treated fused silica and a binder consisting of the reaction product of bis phenol and glycidyl acrylate. US Patent 3,066,112; 1962.
-2. Bowen RL. Properties of a silica-reinforced polymer for dental restorations. *J Am Dent Assoc*. 1963;66:57-64.
-3. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853.
-4. Rueggeberg FA. From vulcanite to vinyl, a history of resins in restorative dentistry. *J Prosthet Dent*. 2002;87(4):364-379.
-5. Ferracane JL. Resin composite: state of the art. *Dent Mater*. 2011;27(1):29-38.
-6. Opdam NJ, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93(10):943-949.
-7. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 on mercury. *Official Journal of the European Union*; 2024.
+1. Bowen RL. Dental filling material comprising vinyl silane treated fused silica and a binder consisting of the reaction product of bis phenol and glycidyl acrylate. US Patent 3,066,112; 1962. [Document](https://patents.google.com/patent/US3066112A/en)
+2. Bowen RL. Properties of a silica-reinforced polymer for dental restorations. *J Am Dent Assoc*. 1963;66:57-64. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Properties+of+a+silica-reinforced+polymer+for+dental+restorations+Bowen+1963)
+3. Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. *J Dent Res*. 1955;34(6):849-853. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+simple+method+of+increasing+the+adhesion+of+acrylic+filling+materials+to+enamel+surfaces+Buonocore+1955)
+4. Rueggeberg FA. From vulcanite to vinyl, a history of resins in restorative dentistry. *J Prosthet Dent*. 2002;87(4):364-379. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=From+vulcanite+to+vinyl%2C+a+history+of+resins+in+restorative+dentistry+Rueggeberg+2002)
+5. Ferracane JL. Resin composite: state of the art. *Dent Mater*. 2011;27(1):29-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Resin+composite%3A+state+of+the+art+Ferracane+2011)
+6. Opdam NJ, van de Sande FH, Bronkhorst E, et al. Longevity of posterior composite restorations: a systematic review and meta-analysis. *J Dent Res*. 2014;93(10):943-949. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Longevity+of+posterior+composite+restorations%3A+a+systematic+review+and+meta-analysis+Opdam+2014)
+7. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 on mercury. *Official Journal of the European Union*; 2024. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 8. Herman Ostrow School of Dentistry of USC. [Ostrow Hall of Famer Rafael Bowen DDS ’53 dies at 94](https://dentistry.usc.edu/ostrow-hall-of-famer-rafael-bowen-dds-53-dies/). 2020.

@@ -147,13 +147,13 @@ GPs and practice nurses often see "earache" with a normal otoscopy, temporal hea
 
 ## Sources
 
-1. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27.
-2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221.
+1. Schiffman E, et al. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications. *J Oral Facial Pain Headache*. 2014;28:6-27. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnostic+Criteria+for+Temporomandibular+Disorders+%28DC%2FTMD%29+for+clinical+and+research+applications+Schiffman+2014)
+2. International Classification of Orofacial Pain, 1st edition (ICOP). *Cephalalgia*. 2020;40:129-221. [doi](https://doi.org/10.1177/0333102419893823)
 3. Zieliński G, Pająk-Zielińska B, Ginszt M. A meta-analysis of the global prevalence of temporomandibular disorders. *J Clin Med*. 2024;13:1365. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10931584/).
-4. Slade GD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92.
+4. Slade GD, et al. Painful temporomandibular disorder: decade of discovery from OPPERA studies. *J Dent Res*. 2016;95:1084-92. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Painful+temporomandibular+disorder%3A+decade+of+discovery+from+OPPERA+studies+Slade+2016)
 5. Okeson JP. *Management of Temporomandibular Disorders and Occlusion*. 8th ed. Elsevier; 2020.
-6. Manfredini D, et al. Dental occlusion, body posture and temporomandibular disorders: where we are now and where we are heading for. *J Oral Rehabil*. 2012;39:463-71.
+6. Manfredini D, et al. Dental occlusion, body posture and temporomandibular disorders: where we are now and where we are heading for. *J Oral Rehabil*. 2012;39:463-71. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+occlusion%2C+body+posture+and+temporomandibular+disorders%3A+where+we+are+now+and+where+we+are+heading+for+Manfredini+2012)
 7. National Institute of Dental and Craniofacial Research (NIDCR). [TMD (temporomandibular disorders)](https://www.nidcr.nih.gov/health-info/tmd).
-8. Busse JW, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227.
+8. Busse JW, et al. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. *BMJ*. 2023;383:e076227. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Management+of+chronic+pain+associated+with+temporomandibular+disorders%3A+a+clinical+practice+guideline+Busse+2023)
 
 *Sources reviewed in December 2026.*

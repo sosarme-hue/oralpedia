@@ -25,7 +25,7 @@ rel: enfermedades/absceso-dental, enfermedades/infecciones-odontogenas-y-celulit
 6. **Drink fluids** and rest. If you have diabetes, check your glucose more often: infections upset control.
 7. **If you take anticoagulants, antiresorptives, immunosuppressants or steroids**, tell the dental team from the first call.
 
-**Act immediately** and seek same-day emergency care if the swelling **closes the eye**, spreads down into the **neck** or lifts the **floor of the mouth** and tongue; if you **cannot swallow your saliva**, are drooling, have a muffled voice or **find it hard to breathe**; if you **cannot open your mouth**; or if there is **high fever**, shivering, drowsiness or confusion. Call **112/999**. More in [dental infection with difficulty swallowing or breathing](../infeccion-dental-con-dificultad-para-tragar-o-respirar/).
+**Act immediately** and seek emergency care if the swelling **closes the eye**, spreads down into the **neck** or lifts the **floor of the mouth** and tongue; if you **cannot swallow your saliva**, are drooling, have a muffled voice or **find it hard to breathe**; if you **cannot open your mouth**; or if there is **high fever**, shivering, drowsiness or confusion. Call **112/999**. More in [dental infection with difficulty swallowing or breathing](../infeccion-dental-con-dificultad-para-tragar-o-respirar/).
 
 ## What it is
 
@@ -183,13 +183,13 @@ With drainage and treatment of the tooth, most dental abscesses improve within *
 
 ## Sources
 
-1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21.
-2. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136.
-3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/). 3rd ed. Dundee: SDCEP; 2016 (updated web version; bacterial infections section revised in 2026).
+1. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150(11):906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+2. Cope AL, et al. Systemic antibiotics for symptomatic apical periodontitis and acute apical abscess in adults. *Cochrane Database Syst Rev*. 2018;9:CD010136. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Systemic+antibiotics+for+symptomatic+apical+periodontitis+and+acute+apical+abscess+in+adults+Cope+2018)
+3. Scottish Dental Clinical Effectiveness Programme (SDCEP). [Drug Prescribing for Dentistry](https://www.sdcep.org.uk/published-guidance/drug-prescribing/). 3rd ed. Dundee: SDCEP; 2016 (updated web version; bacterial infections section revised in 2026).
 4. NICE Clinical Knowledge Summaries. [Dental abscess](https://cks.nice.org.uk/topics/dental-abscess/).
 5. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-6. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-7. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103.
+6. Bravo Pérez M, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+7. Flynn TR, et al. Severe odontogenic infections, part 1: prospective report. *J Oral Maxillofac Surg*. 2006;64(7):1093-103. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Severe+odontogenic+infections%2C+part+1%3A+prospective+report+Flynn+2006)
 8. Agencia Española de Medicamentos y Productos Sanitarios. [Plan Nacional frente a la Resistencia a los Antibióticos (PRAN)](https://resistenciaantibioticos.es/).
 9. Hupp JR, Ellis E, Tucker MR. *Contemporary Oral and Maxillofacial Surgery*. 7th ed. Elsevier; 2019.
 

@@ -145,16 +145,16 @@ La [cartera común de servicios de salud bucodental](../../guias/cartera-de-serv
 
 1. World Health Organization. [Global oral health status report: towards universal health coverage for oral health by 2030](https://www.who.int/publications/i/item/9789240061484). Ginebra: OMS; 2022.
 2. National Institute for Health and Care Excellence. [Dental checks: intervals between oral health reviews (CG19)](https://www.nice.org.uk/guidance/cg19). Londres: NICE; 2004.
-3. Fee PA, Riley P, Worthington HV, et al. Recall intervals for oral health in primary care patients. *Cochrane Database Syst Rev*. 2020;(10):CD004346.
+3. Fee PA, Riley P, Worthington HV, et al. Recall intervals for oral health in primary care patients. *Cochrane Database Syst Rev*. 2020;(10):CD004346. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Recall+intervals+for+oral+health+in+primary+care+patients+Fee+2020)
 4. Faculty of General Dental Practice (UK). *Clinical Examination and Record-Keeping: Good Practice Guidelines*. 3.ª ed. Londres: FGDP; 2016.
-5. Faculty of General Dental Practice (UK). *Selection Criteria for Dental Radiography*. 3.ª ed. Londres: FGDP; 2018.
-6. Comisión Europea. *Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxemburgo; 2012.
-7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021;(6):CD014546.
-8. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8.
-9. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente.
-10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978.
-11. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. *Boletín Oficial del Estado*. 2002;274.
-12. Ministerio de Sanidad. [Cartera común de servicios del Sistema Nacional de Salud: salud bucodental](https://www.sanidad.gob.es/). Edición vigente.
-13. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
+5. Faculty of General Dental Practice (UK). *Selection Criteria for Dental Radiography*. 3.ª ed. Londres: FGDP; 2018. [Documento](https://cgdent.uk/selection-criteria-for-dental-radiography/)
+6. Comisión Europea. *Radiation Protection 172: Cone beam CT for dental and maxillofacial radiology. Evidence-based guidelines*. Luxemburgo; 2012. [Documento](https://energy.ec.europa.eu/system/files/2014-11/172_1.pdf)
+7. Macey R, Walsh T, Riley P, et al. Visual or visual-tactile examination to detect and inform the diagnosis of enamel caries. *Cochrane Database Syst Rev*. 2021;(6):CD014546. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Visual+or+visual-tactile+examination+to+detect+and+inform+the+diagnosis+of+enamel+caries+Macey+2021)
+8. Ismail AI, Sohn W, Tellez M, et al. The International Caries Detection and Assessment System (ICDAS): an integrated system for measuring dental caries. *Community Dent Oral Epidemiol*. 2007;35(3):170-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+International+Caries+Detection+and+Assessment+System+%28ICDAS%29%3A+an+integrated+system+for+measuring+dental+caries+Ismail+2007)
+9. American Academy of Pediatric Dentistry. Periodicity of examination, preventive dental services, anticipatory guidance/counseling, and oral treatment for infants, children, and adolescents. *The Reference Manual of Pediatric Dentistry*. Chicago: AAPD; edición vigente. [Documento](https://www.aapd.org/research/oral-health-policies--recommendations/periodicity-of-examination-preventive-dental-services-anticipatory-guidance-counseling-and-oral-treatment-for-infants-children-and-adolescents/)
+10. Wilson WR, Gewitz M, Lockhart PB, et al. Prevention of viridans group streptococcal infective endocarditis: a scientific statement from the American Heart Association. *Circulation*. 2021;143:e963-e978. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevention+of+viridans+group+streptococcal+infective+endocarditis%3A+a+scientific+statement+from+the+American+Heart+Association+Wilson+2021)
+11. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. *Boletín Oficial del Estado*. 2002;274. [Documento](https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188)
+12. Ministerio de Sanidad. [Cartera común de servicios del Sistema Nacional de Salud: salud bucodental](https://www.boe.es/eli/es/rd/2006/09/15/1030/con). Edición vigente.
+13. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
 
 *Fuentes revisadas en diciembre de 2026.*

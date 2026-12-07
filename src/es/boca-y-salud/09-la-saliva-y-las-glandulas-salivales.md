@@ -13,7 +13,7 @@ rel: enfermedades/xerostomia-e-hiposalivacion, sintomas/boca-seca, enfermedades/
 - **Qué es:** La saliva es un líquido formado en un 99 % por agua, con sales, proteínas, enzimas y anticuerpos. La fabrican tres pares de glándulas mayores (parótidas, submandibulares y sublinguales) y entre 600 y 1.000 glándulas menores repartidas por la mucosa; un adulto produce aproximadamente entre medio litro y litro y medio al día.
 - **Por qué importa:** Lubrica, protege la mucosa, neutraliza los ácidos de la placa, repara las primeras fases de la caries gracias al calcio, el fosfato y el flúor que transporta, controla los microbios y permite saborear, masticar, tragar y hablar. Sin saliva aumentan la caries, las infecciones y el malestar.
 - **Qué recomiendan las guías:** Revisar los fármacos que secan la boca, beber agua con frecuencia, estimular la saliva con chicle sin azúcar, usar dentífrico fluorado y, si hay hiposalivación, reforzar la prevención con flúor y revisiones más frecuentes (WWOM 2015-2016; Delivering Better Oral Health, 2021).
-- **Cuándo consultar:** Si notas la boca seca de forma persistente, dificultad para tragar alimentos secos, caries nuevas en poco tiempo, ojos secos a la vez, o una glándula hinchada. Ve el mismo día si la hinchazón se acompaña de fiebre, pus, dificultad para tragar o abrir la boca, o si aparece un bulto duro con parálisis de la cara.
+- **Cuándo consultar:** Si notas la boca seca de forma persistente, dificultad para tragar alimentos secos, caries nuevas en poco tiempo, ojos secos a la vez, o una glándula hinchada. Ve el mismo día si la hinchazón se acompaña de fiebre o pus, o si aparece un bulto duro con parálisis de la cara; a urgencias de inmediato si cuesta tragar o abrir la boca.
 
 ## Qué es la saliva
 
@@ -149,14 +149,14 @@ El médico o la enfermera de familia **revisan todos los fármacos**, preguntan 
 
 ## Fuentes
 
-1. Dawes C, Pedersen AM, Villa A, et al. The functions of human saliva: a review sponsored by the World Workshop on Oral Medicine VI. *Arch Oral Biol*. 2015;60:863-74.
-2. Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. *J Prosthet Dent*. 2001;85:162-9.
-3. Pedersen AML, Sørensen CE, Proctor GB, et al. Salivary secretion in health and disease. *J Oral Rehabil*. 2018;45:730-46.
-4. Agostini BA, Cericato GO, Silveira ERD, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29:606-18.
-5. Villa A, Wolff A, Narayana N, et al. World Workshop on Oral Medicine VI: a systematic review of medication-induced salivary gland dysfunction. *Oral Dis*. 2016;22:365-82.
-6. Navazesh M. Methods for collecting saliva. *Ann N Y Acad Sci*. 1993;694:72-7.
-7. Thomson WM, Chalmers JM, Spencer AJ, Williams SM. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16:12-7.
-8. Shiboski CH, Shiboski SC, Seror R, et al. 2016 ACR/EULAR classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16.
+1. Dawes C, Pedersen AM, Villa A, et al. The functions of human saliva: a review sponsored by the World Workshop on Oral Medicine VI. *Arch Oral Biol*. 2015;60:863-74. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+functions+of+human+saliva%3A+a+review+sponsored+by+the+World+Workshop+on+Oral+Medicine+VI+Dawes+2015)
+2. Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. *J Prosthet Dent*. 2001;85:162-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+review+of+saliva%3A+normal+composition%2C+flow%2C+and+function+Humphrey+2001)
+3. Pedersen AML, Sørensen CE, Proctor GB, et al. Salivary secretion in health and disease. *J Oral Rehabil*. 2018;45:730-46. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Salivary+secretion+in+health+and+disease+Pedersen+2018)
+4. Agostini BA, Cericato GO, Silveira ERD, et al. How common is dry mouth? Systematic review and meta-regression analysis of prevalence estimates. *Braz Dent J*. 2018;29:606-18. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=How+common+is+dry+mouth%3F+Systematic+review+and+meta-regression+analysis+of+prevalence+estimates+Agostini+2018)
+5. Villa A, Wolff A, Narayana N, et al. World Workshop on Oral Medicine VI: a systematic review of medication-induced salivary gland dysfunction. *Oral Dis*. 2016;22:365-82. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=World+Workshop+on+Oral+Medicine+VI%3A+a+systematic+review+of+medication-induced+salivary+gland+dysfunction+Villa+2016)
+6. Navazesh M. Methods for collecting saliva. *Ann N Y Acad Sci*. 1993;694:72-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Methods+for+collecting+saliva+Navazesh+1993)
+7. Thomson WM, Chalmers JM, Spencer AJ, Williams SM. The Xerostomia Inventory: a multi-item approach to measuring dry mouth. *Community Dent Health*. 1999;16:12-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+Xerostomia+Inventory%3A+a+multi-item+approach+to+measuring+dry+mouth+Thomson+1999)
+8. Shiboski CH, Shiboski SC, Seror R, et al. 2016 ACR/EULAR classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76:9-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=2016+ACR%2FEULAR+classification+criteria+for+primary+Sj%C3%B6gren%27s+syndrome+Shiboski+2017)
 9. WHO Classification of Tumours Editorial Board. *Head and neck tumours*. 5.ª ed. Lyon: IARC; 2022.
 10. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021 (con actualizaciones posteriores).
 11. National Institute of Dental and Craniofacial Research (NIDCR). [Dry mouth](https://www.nidcr.nih.gov/health-info/dry-mouth).

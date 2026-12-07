@@ -13,7 +13,7 @@ rel: boca-y-salud-general/demencia-y-cuidado-de-la-boca, boca-y-salud-general/sa
 - **What it is:** Mouth care for people who cannot manage it themselves (advanced age, dementia, stroke, Parkinson's disease, disability, serious illness or the end of life): assisted brushing with fluoride toothpaste, denture cleaning, moisturising and checking for problems.
 - **Why it matters:** A neglected mouth leads to decay, gum disease, pain, thrush, poor nutrition and, when swallowing is impaired, **aspiration pneumonia**. Some care-home trials (Yoneyama, 2002) found fewer pneumonias with good mouth care, although the 2022 Cochrane review rates the evidence as low certainty.
 - **What the guidelines recommend:** An oral health assessment at the start, a **written mouth care plan**, brushing twice a day with **1,450 ppm** toothpaste (or stronger if the dentist prescribes it), dentures out and cleaned at night, and training for carers (NICE NG48, 2016; *Delivering Better Oral Health*, 2021).
-- **When to get help:** If the person refuses food, touches their face or mouth, has persistent bad breath, bleeding or swollen gums, a denture that hurts, an ulcer or patch that has not healed in **3 weeks**, or fever with facial or neck swelling (in that case, **the same day**).
+- **When to get help:** If the person refuses food, touches their face or mouth, has persistent bad breath, bleeding or swollen gums, a denture that hurts, an ulcer or patch that has not healed in **3 weeks**, or fever with facial or neck swelling (in that case, go to A&E **immediately**).
 
 ## Why the mouth matters so much in dependency
 
@@ -133,9 +133,9 @@ Resistance usually has a reason: fear, confusion, pain or a feeling of intrusion
 | Toothache, broken or loose tooth, new refusal to eat | Dentist, **urgent** appointment |
 | Ulcer, white or red patch or lump not healed in **3 weeks** | Dentist or GP to consider biopsy (suspected [oral cancer](../../enfermedades/cancer-oral/) pathway) |
 | White patches or redness with burning | GP or dentist |
-| Facial or neck swelling, fever, difficulty swallowing or breathing | **Emergency care the same day** ([dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)) |
+| Facial or neck swelling, fever, difficulty swallowing or breathing | **Emergency care immediately** ([dental abscess and facial swelling](../../urgencias/flemon-e-hinchazon-facial/)) |
 
-**Act immediately** the same day if there is swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, high fever with feeling very unwell, or oral bleeding that does not stop with pressure. Call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** if there is swelling spreading to the eye, neck or floor of the mouth, difficulty swallowing, breathing or opening the mouth, high fever with feeling very unwell, or oral bleeding that does not stop with pressure. Call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## Myths and facts
 
@@ -148,14 +148,14 @@ Resistance usually has a reason: fear, confusion, pain or a feeling of intrusion
 
 1. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). London: NICE; 2016. And quality standard QS151 (2017).
 2. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4th ed. 2021, with updates.
-3. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3.
-4. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30.
-5. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416.
-6. Chalmers JM, King PL, Spencer AJ, et al. The oral health assessment tool: validity and reliability. *Aust Dent J*. 2005;50:191-9.
+3. Yoneyama T, Yoshida M, Ohrui T, et al. Oral care reduces pneumonia in older patients in nursing homes. *J Am Geriatr Soc*. 2002;50:430-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+care+reduces+pneumonia+in+older+patients+in+nursing+homes+Yoneyama+2002)
+4. Sjögren P, Nilsson E, Forsell M, et al. A systematic review of the preventive effect of oral hygiene on pneumonia and respiratory tract infection in elderly people in hospitals and nursing homes. *J Am Geriatr Soc*. 2008;56:2124-30. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+systematic+review+of+the+preventive+effect+of+oral+hygiene+on+pneumonia+and+respiratory+tract+infection+in+elderly+people+in+hospitals+and+nursing+homes+Sj%C3%B6gren+2008)
+5. Cao Y, Liu C, Lin J, et al. Oral care measures for preventing nursing home-acquired pneumonia. *Cochrane Database Syst Rev*. 2022;(11):CD012416. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+care+measures+for+preventing+nursing+home-acquired+pneumonia+Cao+2022)
+6. Chalmers JM, King PL, Spencer AJ, et al. The oral health assessment tool: validity and reliability. *Aust Dent J*. 2005;50:191-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+oral+health+assessment+tool%3A+validity+and+reliability+Chalmers+2005)
 7. Care Quality Commission. [Smiling matters: oral health care in care homes](https://www.cqc.org.uk/publications/major-report/smiling-matters-oral-health-care-care-homes). 2019.
 8. World Health Organization. [Global oral health status report](https://www.who.int/publications/i/item/9789240061484). Geneva: WHO; 2022.
-9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4).
-10. Zimmerman S, Sloane PD, Cohen LW, Barrick AL. Changing the culture of mouth care: Mouth Care Without a Battle. *Gerontologist*. 2014;54(Suppl 1):S25-34.
+9. Consejo General de Dentistas de España. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Consejo+2020)
+10. Zimmerman S, Sloane PD, Cohen LW, Barrick AL. Changing the culture of mouth care: Mouth Care Without a Battle. *Gerontologist*. 2014;54(Suppl 1):S25-34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Changing+the+culture+of+mouth+care%3A+Mouth+Care+Without+a+Battle+Zimmerman+2014)
 11. Sociedad Española de Gerodontología (SEGER). [Resources for professionals and carers](https://www.seger.es/).
 
 *Sources reviewed in December 2026.*

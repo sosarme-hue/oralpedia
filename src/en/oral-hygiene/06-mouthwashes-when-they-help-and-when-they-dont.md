@@ -95,7 +95,7 @@ In **primary care**, GPs often see people using mouthwash for persistent bad bre
 |---|---|
 | Persistently bleeding gums, chronic bad breath | Dentist (routine) |
 | Ulcer, patch or lump for more than three weeks | Dentist or oral and maxillofacial surgery (urgent suspected cancer pathway) |
-| Facial swelling, fever, difficulty swallowing or breathing | A&E the same day; **999/112** if there is difficulty breathing |
+| Facial swelling, fever, difficulty swallowing or breathing | A&E immediately; **999/112** if there is difficulty breathing |
 
 ## Myths and facts
 
@@ -112,15 +112,15 @@ In **primary care**, GPs often see people using mouthwash for persistent bad bre
 
 ## Sources
 
-1. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284.
-2. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676.
-3. Serrano J, Escribano M, Roldán S, Martín C, Herrera D. Efficacy of adjunctive anti-plaque chemical agents in managing gingivitis: a systematic review and meta-analysis. *J Clin Periodontol*. 2015;42(Suppl 16):S106-38.
-4. Figuero E, Herrera D, Tobías A, et al. Efficacy of adjunctive anti-plaque chemical agents in managing gingivitis: a systematic review and network meta-analyses. *J Clin Periodontol*. 2019;46:723-39.
-5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60.
-6. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213.
-7. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th edn. London; 2021.
-8. World Health Organization. Global oral health status report. Geneva: WHO; 2022.
-9. U.S. Food and Drug Administration. Drug Safety Communication: rare but serious allergic reactions with chlorhexidine gluconate antiseptics. 2017.
-10. Kapil V, Haydar SMA, Pearl V, et al. Physiological role for nitrate-reducing oral bacteria in blood pressure control. *Free Radic Biol Med*. 2013;55:93-100.
+1. Marinho VCC, Chong LY, Worthington HV, Walsh T. Fluoride mouthrinses for preventing dental caries in children and adolescents. *Cochrane Database Syst Rev*. 2016;7:CD002284. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Fluoride+mouthrinses+for+preventing+dental+caries+in+children+and+adolescents+Marinho+2016)
+2. James P, Worthington HV, Parnell C, et al. Chlorhexidine mouthrinse as an adjunctive treatment for gingival health. *Cochrane Database Syst Rev*. 2017;3:CD008676. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Chlorhexidine+mouthrinse+as+an+adjunctive+treatment+for+gingival+health+James+2017)
+3. Serrano J, Escribano M, Roldán S, Martín C, Herrera D. Efficacy of adjunctive anti-plaque chemical agents in managing gingivitis: a systematic review and meta-analysis. *J Clin Periodontol*. 2015;42(Suppl 16):S106-38. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+adjunctive+anti-plaque+chemical+agents+in+managing+gingivitis%3A+a+systematic+review+and+meta-analysis+Serrano+2015)
+4. Figuero E, Herrera D, Tobías A, et al. Efficacy of adjunctive anti-plaque chemical agents in managing gingivitis: a systematic review and network meta-analyses. *J Clin Periodontol*. 2019;46:723-39. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Efficacy+of+adjunctive+anti-plaque+chemical+agents+in+managing+gingivitis%3A+a+systematic+review+and+network+meta-analyses+Figuero+2019)
+5. Sanz M, Herrera D, Kebschull M, et al. Treatment of stage I-III periodontitis: the EFP S3 level clinical practice guideline. *J Clin Periodontol*. 2020;47(Suppl 22):4-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Treatment+of+stage+I-III+periodontitis%3A+the+EFP+S3+level+clinical+practice+guideline+Sanz+2020)
+6. Kumbargere Nagraj S, Eachempati P, Uma E, et al. Interventions for managing halitosis. *Cochrane Database Syst Rev*. 2019;12:CD012213. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Interventions+for+managing+halitosis+Kumbargere+2019)
+7. Office for Health Improvement and Disparities. Delivering better oral health: an evidence-based toolkit for prevention. 4th edn. London; 2021. [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+8. World Health Organization. Global oral health status report. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+9. U.S. Food and Drug Administration. Drug Safety Communication: rare but serious allergic reactions with chlorhexidine gluconate antiseptics. 2017. [Document](https://www.fda.gov/drugs/drugsafety/ucm530975.htm)
+10. Kapil V, Haydar SMA, Pearl V, et al. Physiological role for nitrate-reducing oral bacteria in blood pressure control. *Free Radic Biol Med*. 2013;55:93-100. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Physiological+role+for+nitrate-reducing+oral+bacteria+in+blood+pressure+control+Kapil+2013)
 
 *Sources reviewed in December 2026.*

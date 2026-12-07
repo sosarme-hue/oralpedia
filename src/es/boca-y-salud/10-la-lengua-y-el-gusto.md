@@ -152,11 +152,11 @@ El **higienista dental** enseña la [limpieza de la lengua](../../higiene-bucode
 
 ## Fuentes
 
-1. Roper SD, Chaudhari N. Taste buds: cells, signals and synapses. *Nat Rev Neurosci*. 2017;18:485-97.
-2. Chandrashekar J, Hoon MA, Ryba NJP, Zuker CS. The receptors and cells for mammalian taste. *Nature*. 2006;444:288-94.
-3. Teng B, Wilson CE, Tu YH, et al. Cellular and neural responses to sour stimuli require the proton channel Otop1. *Curr Biol*. 2019;29:3647-56.
-4. Liu G, Zong G, Doty RL, Sun Q. Prevalence and risk factors of taste and smell impairment in a nationwide representative sample of the US population: a cross-sectional study. *BMJ Open*. 2016;6:e013246.
-5. Hannum ME, Ramirez VA, Lipson SJ, et al. Objective sensory testing methods reveal a higher prevalence of olfactory loss in COVID-19-positive patients compared to subjective methods: a systematic review and meta-analysis. *Chem Senses*. 2020;45:865-74.
+1. Roper SD, Chaudhari N. Taste buds: cells, signals and synapses. *Nat Rev Neurosci*. 2017;18:485-97. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Taste+buds%3A+cells%2C+signals+and+synapses+Roper+2017)
+2. Chandrashekar J, Hoon MA, Ryba NJP, Zuker CS. The receptors and cells for mammalian taste. *Nature*. 2006;444:288-94. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=The+receptors+and+cells+for+mammalian+taste+Chandrashekar+2006)
+3. Teng B, Wilson CE, Tu YH, et al. Cellular and neural responses to sour stimuli require the proton channel Otop1. *Curr Biol*. 2019;29:3647-56. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Cellular+and+neural+responses+to+sour+stimuli+require+the+proton+channel+Otop1+Teng+2019)
+4. Liu G, Zong G, Doty RL, Sun Q. Prevalence and risk factors of taste and smell impairment in a nationwide representative sample of the US population: a cross-sectional study. *BMJ Open*. 2016;6:e013246. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+risk+factors+of+taste+and+smell+impairment+in+a+nationwide+representative+sample+of+the+US+population%3A+a+cross-sectional+study+Liu+2016)
+5. Hannum ME, Ramirez VA, Lipson SJ, et al. Objective sensory testing methods reveal a higher prevalence of olfactory loss in COVID-19-positive patients compared to subjective methods: a systematic review and meta-analysis. *Chem Senses*. 2020;45:865-74. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Objective+sensory+testing+methods+reveal+a+higher+prevalence+of+olfactory+loss+in+COVID-19-positive+patients+compared+to+subjective+methods%3A+a+systematic+review+and+meta-analysis+Hannum+2020)
 6. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5.ª ed. St. Louis: Elsevier; 2023.
 7. Glick M, Greenberg MS, Lockhart PB, Challacombe SJ (eds.). *Burket's Oral Medicine*. 13.ª ed. Hoboken: Wiley-Blackwell; 2021.
 8. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Última actualización vigente.

@@ -101,9 +101,9 @@ GPs and practice nurses see older people often and can make the mouth part of th
 | Ulcer, white or red patch or lump not healed in 3 weeks | Urgent referral to oral and maxillofacial surgery for possible biopsy |
 | Exposed bone in the mouth in someone treated with bisphosphonates or denosumab | Urgent referral to oral and maxillofacial surgery |
 | Dysphagia, choking, weight loss | GP; speech and language therapy, dietetics, gastroenterology or ENT as needed |
-| Facial or neck swelling with fever, difficulty swallowing or breathing | **Hospital A&E the same day** |
+| Facial or neck swelling with fever, difficulty swallowing or breathing | **Hospital A&E immediately** |
 
-**Warning signs**: go to A&E the same day if **swelling** spreads to the eye, the neck or the floor of the mouth, if there is **fever** with feeling very unwell or confusion, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** after an extraction that does not stop after 20 minutes of firm pressure on a gauze pad. In an older person, a dental infection may show only as confusion, falls or stopping eating.
+**Warning signs**: go to A&E immediately if **swelling** spreads to the eye, the neck or the floor of the mouth, if there is **fever** with feeling very unwell or confusion, **difficulty swallowing, breathing or opening the mouth**, or **bleeding** after an extraction that does not stop after 20 minutes of firm pressure on a gauze pad. In an older person, a dental infection may show only as confusion, falls or stopping eating.
 
 ## Prevention and home care
 
@@ -139,16 +139,16 @@ GPs and practice nurses see older people often and can make the mouth part of th
 
 ## Sources
 
-1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022.
-2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024.
-3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69.
-4. Tonetti MS, Bottenberg P, Conrads G, et al. Dental caries and periodontal diseases in the ageing population: call to action to protect and enhance oral health and well-being as an essential component of healthy ageing. *J Clin Periodontol*. 2017;44 Suppl 18:S135-44.
-5. Müller F, Shimazaki Y, Kahabuka F, Schimmel M. Oral health for an ageing population: the importance of a natural dentition in older adults. *Int Dent J*. 2017;67 Suppl 2:7-13.
-6. Peres MA, Macpherson LMD, Weyant RJ, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60.
-7. Steele JG, Treasure ET, O'Sullivan I, et al. *Adult Dental Health Survey 2009: transformations in British oral health 1968-2009*. Health and Social Care Information Centre; 2011.
-8. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates).
-9. National Institute for Health and Care Excellence. *Oral health for adults in care homes* (NG48). London: NICE; 2016.
+1. World Health Organization. *Global oral health status report: towards universal health coverage for oral health by 2030*. Geneva: WHO; 2022. [Document](https://www.who.int/publications/i/item/9789240061484)
+2. World Health Organization. *Global strategy and action plan on oral health 2023-2030*. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+3. Bravo Pérez M, Almerich Silla JM, Canorea Díaz E, et al. Encuesta de Salud Oral en España 2020. *RCOE*. 2020;25(4):12-69. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Encuesta+de+Salud+Oral+en+Espa%C3%B1a+2020+Bravo+2020)
+4. Tonetti MS, Bottenberg P, Conrads G, et al. Dental caries and periodontal diseases in the ageing population: call to action to protect and enhance oral health and well-being as an essential component of healthy ageing. *J Clin Periodontol*. 2017;44 Suppl 18:S135-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+caries+and+periodontal+diseases+in+the+ageing+population%3A+call+to+action+to+protect+and+enhance+oral+health+and+well-being+as+an+essential+component+of+healthy+ageing+Tonetti+2017)
+5. Müller F, Shimazaki Y, Kahabuka F, Schimmel M. Oral health for an ageing population: the importance of a natural dentition in older adults. *Int Dent J*. 2017;67 Suppl 2:7-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+health+for+an+ageing+population%3A+the+importance+of+a+natural+dentition+in+older+adults+M%C3%BCller+2017)
+6. Peres MA, Macpherson LMD, Weyant RJ, et al. Oral diseases: a global public health challenge. *Lancet*. 2019;394:249-60. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Oral+diseases%3A+a+global+public+health+challenge+Peres+2019)
+7. Steele JG, Treasure ET, O'Sullivan I, et al. *Adult Dental Health Survey 2009: transformations in British oral health 1968-2009*. Health and Social Care Information Centre; 2011. [Document](https://digital.nhs.uk/data-and-information/publications/statistical/adult-dental-health-survey/adult-dental-health-survey-2009-summary-report-and-thematic-series)
+8. Office for Health Improvement and Disparities. *Delivering better oral health: an evidence-based toolkit for prevention*. 4th ed. London; 2021 (with later updates). [Document](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention)
+9. National Institute for Health and Care Excellence. *Oral health for adults in care homes* (NG48). London: NICE; 2016. [Document](https://www.nice.org.uk/guidance/ng48)
 10. Instituto Nacional de Estadística. *Estadística continua de población*. Madrid: INE; 2024.
-11. Kossioni AE, Hajto-Bryk J, Maggi S, et al. An expert opinion from the European College of Gerodontology and the European Geriatric Medicine Society: European policy recommendations on oral health in older adults. *J Am Geriatr Soc*. 2018;66:609-13.
+11. Kossioni AE, Hajto-Bryk J, Maggi S, et al. An expert opinion from the European College of Gerodontology and the European Geriatric Medicine Society: European policy recommendations on oral health in older adults. *J Am Geriatr Soc*. 2018;66:609-13. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+expert+opinion+from+the+European+College+of+Gerodontology+and+the+European+Geriatric+Medicine+Society%3A+European+policy+recommendations+on+oral+health+in+older+adults+Kossioni+2018)
 
 *Sources reviewed in December 2026.*

@@ -176,13 +176,13 @@ Most pigmented lesions are **benign and stable** and only need a check with a ph
 
 ## Sources
 
-1. Meleti M, et al. Pigmented lesions of the oral mucosa and perioral tissues: a flow-chart for the diagnosis and some recommendations for the management. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2008;105:606-16.
-2. Kauzman A, Pavone M, Blanas N, Bradley G. Pigmented lesions of the oral cavity: review, differential diagnosis, and case presentations. *J Can Dent Assoc*. 2004;70:682-3.
-3. Mallone S, et al. Descriptive epidemiology of malignant mucosal and uveal melanomas and adnexal skin carcinomas in Europe. *Eur J Cancer*. 2012;48:1167-75.
+1. Meleti M, et al. Pigmented lesions of the oral mucosa and perioral tissues: a flow-chart for the diagnosis and some recommendations for the management. *Oral Surg Oral Med Oral Pathol Oral Radiol Endod*. 2008;105:606-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pigmented+lesions+of+the+oral+mucosa+and+perioral+tissues%3A+a+flow-chart+for+the+diagnosis+and+some+recommendations+for+the+management+Meleti+2008)
+2. Kauzman A, Pavone M, Blanas N, Bradley G. Pigmented lesions of the oral cavity: review, differential diagnosis, and case presentations. *J Can Dent Assoc*. 2004;70:682-3. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Pigmented+lesions+of+the+oral+cavity%3A+review%2C+differential+diagnosis%2C+and+case+presentations+Kauzman+2004)
+3. Mallone S, et al. Descriptive epidemiology of malignant mucosal and uveal melanomas and adnexal skin carcinomas in Europe. *Eur J Cancer*. 2012;48:1167-75. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Descriptive+epidemiology+of+malignant+mucosal+and+uveal+melanomas+and+adnexal+skin+carcinomas+in+Europe+Mallone+2012)
 4. Amin MB, et al., eds. *AJCC Cancer Staging Manual*. 8th ed. New York: Springer; 2017.
-5. van Leerdam ME, et al. Endoscopic management of polyposis syndromes: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2019;51:877-95.
-6. Bornstein SR, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab*. 2016;101:364-89.
-7. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 on mercury.
+5. van Leerdam ME, et al. Endoscopic management of polyposis syndromes: European Society of Gastrointestinal Endoscopy (ESGE) Guideline. *Endoscopy*. 2019;51:877-95. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Endoscopic+management+of+polyposis+syndromes%3A+European+Society+of+Gastrointestinal+Endoscopy+%28ESGE%29+Guideline+van+2019)
+6. Bornstein SR, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. *J Clin Endocrinol Metab*. 2016;101:364-89. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Diagnosis+and+treatment+of+primary+adrenal+insufficiency%3A+an+Endocrine+Society+clinical+practice+guideline+Bornstein+2016)
+7. Regulation (EU) 2024/1849 of the European Parliament and of the Council of 13 June 2024 amending Regulation (EU) 2017/852 on mercury. [Document](https://eur-lex.europa.eu/eli/reg/2024/1849/oj)
 8. World Health Organization. *WHO Classification of Tumours: Head and Neck Tumours*. 5th ed. Lyon: IARC; 2024.
 9. Glick M, ed. *Burket's Oral Medicine*. 13th ed. Hoboken: Wiley-Blackwell; 2021.
 10. Neville BW, Damm DD, Allen CM, Chi AC. *Oral and Maxillofacial Pathology*. 5th ed. St. Louis: Elsevier; 2023.

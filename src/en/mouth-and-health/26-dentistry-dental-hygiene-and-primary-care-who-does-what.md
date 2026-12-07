@@ -13,7 +13,7 @@ rel: higiene-bucodental/la-higienista-dental-profesion-y-competencias, boca-y-sa
 - **What it is:** A map of the professions that care for the mouth. The **dentist** diagnoses and treats teeth, gums and oral mucosa; the **dental hygienist** focuses on prevention and maintenance; the **dental technician** makes dentures and appliances; the **oral and maxillofacial surgeon** is a medical specialist in surgery of the mouth, jaws and face; and the **GP, paediatrician and practice or community nurse** detect problems, manage risk factors and refer.
 - **Why it matters:** Knowing whom to see saves time, avoids useless treatment (such as antibiotics without treating the cause) and allows serious infections or oral cancer to be picked up early. Many general conditions (diabetes, anticoagulation, antiresorptive drugs, cancer) need coordination between dental and medical care.
 - **What the guidelines recommend:** The WHO calls for oral health to be integrated into primary care, using the whole team, including hygienists and nurses (action plan 2023-2030). In Spain, roles are set by Law 10/1986 and Royal Decree 1594/1994; in the UK, by the General Dental Council.
-- **When to get help:** See a dentist for check-ups, pain, decay or bleeding gums; your GP if you have fever or feel unwell or take medicines that affect the mouth; and go to A&E the same day if swelling spreads or it is hard to swallow or breathe.
+- **When to get help:** See a dentist for check-ups, pain, decay or bleeding gums; your GP if you have fever or feel unwell or take medicines that affect the mouth; and go to A&E immediately if swelling spreads or it is hard to swallow or breathe.
 
 ## Why a map is needed
 
@@ -73,7 +73,7 @@ Many Spanish health centres have **public dentists and hygienists**. They deal w
 | Knocked-out tooth | Emergency dentist within the hour | A&E if there is facial injury or loss of consciousness |
 | Before radiotherapy, antiresorptives or transplant | Dentist, at the doctor's request | Hospital team |
 
-**Act immediately** and go to A&E the same day if swelling reaches the eye, the neck or the floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, a high fever and feel very unwell, bleeding that does not stop with pressure, a knocked-out permanent tooth, or a blow to the face with a bite that no longer fits or loss of consciousness. If breathing is difficult, call 112 in Europe, 999 in the UK, or your local emergency number.
+**Act immediately** and go to A&E if swelling reaches the eye, the neck or the floor of the mouth, if you have difficulty swallowing, breathing or opening your mouth, a high fever and feel very unwell, bleeding that does not stop with pressure, a knocked-out permanent tooth, or a blow to the face with a bite that no longer fits or loss of consciousness. If breathing is difficult, call 112 in Europe, 999 in the UK, or your local emergency number.
 
 ## How they should work together
 
@@ -99,15 +99,15 @@ Many Spanish health centres have **public dentists and hygienists**. They deal w
 
 ## Sources
 
-1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*.
-2. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *BOE*.
-3. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *BOE*.
+1. Ley 10/1986, de 17 de marzo, sobre odontólogos y otros profesionales relacionados con la salud dental. *BOE*. [Document](https://www.boe.es/eli/es/l/1986/03/17/10)
+2. Real Decreto 1594/1994, de 15 de julio, por el que se desarrolla lo previsto en la Ley 10/1986. *BOE*. [Document](https://www.boe.es/eli/es/rd/1994/07/15/1594)
+3. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *BOE*. [Document](https://www.boe.es/buscar/act.php?id=BOE-A-2003-21340)
 4. Instituto Nacional de Estadística. Estadística de Profesionales Sanitarios Colegiados 2024. Madrid: INE; 2025.
-5. General Dental Council. Scope of practice guidance. London: GDC; 2025.
-6. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024.
-7. Glick M, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7.
-8. Sanz M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49.
-9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21.
-10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8.
+5. General Dental Council. Scope of practice guidance. London: GDC; 2025. [Document](https://www.gdc-uk.org/docs/default-source/information-standards-and-guidance/scope-of-practice/scope-of-practice-guidance-2025-(1).pdf)
+6. World Health Organization. Global strategy and action plan on oral health 2023-2030. Geneva: WHO; 2024. [Document](https://www.who.int/publications/i/item/9789240090538)
+7. Glick M, et al. A new definition for oral health developed by the FDI World Dental Federation opens the door to a universal definition of oral health. *J Am Dent Assoc*. 2016;147:915-7. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=A+new+definition+for+oral+health+developed+by+the+FDI+World+Dental+Federation+opens+the+door+to+a+universal+definition+of+oral+health+Glick+2016)
+8. Sanz M, et al. Scientific evidence on the links between periodontal diseases and diabetes: consensus report and guidelines of the joint workshop on periodontal diseases and diabetes by the IDF and the EFP. *J Clin Periodontol*. 2018;45:138-49. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Scientific+evidence+on+the+links+between+periodontal+diseases+and+diabetes%3A+consensus+report+and+guidelines+of+the+joint+workshop+on+periodontal+diseases+and+diabetes+by+the+IDF+and+the+EFP+Sanz+2018)
+9. Lockhart PB, et al. Evidence-based clinical practice guideline on antibiotic use for the urgent management of pulpal- and periapical-related dental pain and intraoral swelling. *J Am Dent Assoc*. 2019;150:906-21. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Evidence-based+clinical+practice+guideline+on+antibiotic+use+for+the+urgent+management+of+pulpal-+and+periapical-related+dental+pain+and+intraoral+swelling+Lockhart+2019)
+10. US Preventive Services Task Force. Screening and interventions to prevent dental caries in children younger than 5 years. *JAMA*. 2021;326:2172-8. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Screening+and+interventions+to+prevent+dental+caries+in+children+younger+than+5+years+US+2021)
 11. National Institute for Health and Care Excellence. [Oral health for adults in care homes (NG48)](https://www.nice.org.uk/guidance/ng48). London: NICE; 2016.
-12. Spanish Ministry of Health. Plan de ampliación de la cartera común de servicios de salud bucodental. 2022.
+12. Spanish Ministry of Health. Plan de ampliación de la cartera común de servicios de salud bucodental. 2022. [Document](https://www.sanidad.gob.es/organizacion/consejoInterterri/docs/1489.pdf)

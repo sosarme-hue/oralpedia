@@ -160,16 +160,16 @@ La fluorosis dental leve **no indica** daño en otros órganos. La **fluorosis e
 
 ## Fuentes
 
-1. Iheozor-Ejiofor Z, Worthington HV, Walsh T, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2015;(6):CD010856 (actualizada en 2024).
-2. Beltrán-Aguilar ED, Barker L, Dye BA. Prevalence and severity of dental fluorosis in the United States, 1999-2004. *NCHS Data Brief*. 2010;(53).
-3. Wiener RC, Shen C, Findley P, Tan X, Sambamoorthi U. Dental fluorosis over time: a comparison of National Health and Nutrition Examination Survey data from 2001-2002 and 2011-2012. *J Dent Hyg*. 2018;92:23-9.
+1. Iheozor-Ejiofor Z, Worthington HV, Walsh T, et al. Water fluoridation for the prevention of dental caries. *Cochrane Database Syst Rev*. 2015;(6):CD010856 (actualizada en 2024). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Water+fluoridation+for+the+prevention+of+dental+caries+Iheozor-Ejiofor+2015)
+2. Beltrán-Aguilar ED, Barker L, Dye BA. Prevalence and severity of dental fluorosis in the United States, 1999-2004. *NCHS Data Brief*. 2010;(53). [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Prevalence+and+severity+of+dental+fluorosis+in+the+United+States%2C+1999-2004+Beltr%C3%A1n-Aguilar+2010)
+3. Wiener RC, Shen C, Findley P, Tan X, Sambamoorthi U. Dental fluorosis over time: a comparison of National Health and Nutrition Examination Survey data from 2001-2002 and 2011-2012. *J Dent Hyg*. 2018;92:23-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Dental+fluorosis+over+time%3A+a+comparison+of+National+Health+and+Nutrition+Examination+Survey+data+from+2001-2002+and+2011-2012+Wiener+2018)
 4. Dean HT. The investigation of physiological effects by the epidemiological method. En: Moulton FR, ed. *Fluorine and Dental Health*. Washington: AAAS; 1942. p. 23-31.
-5. Thylstrup A, Fejerskov O. Clinical appearance of dental fluorosis in permanent teeth in relation to histologic changes. *Community Dent Oral Epidemiol*. 1978;6:315-28.
-6. Evans RW, Stamm JW. An epidemiologic estimate of the critical period during which human maxillary central incisors are most susceptible to fluorosis. *J Public Health Dent*. 1991;51:251-9.
-7. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16.
+5. Thylstrup A, Fejerskov O. Clinical appearance of dental fluorosis in permanent teeth in relation to histologic changes. *Community Dent Oral Epidemiol*. 1978;6:315-28. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Clinical+appearance+of+dental+fluorosis+in+permanent+teeth+in+relation+to+histologic+changes+Thylstrup+1978)
+6. Evans RW, Stamm JW. An epidemiologic estimate of the critical period during which human maxillary central incisors are most susceptible to fluorosis. *J Public Health Dent*. 1991;51:251-9. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=An+epidemiologic+estimate+of+the+critical+period+during+which+human+maxillary+central+incisors+are+most+susceptible+to+fluorosis+Evans+1991)
+7. Toumba KJ, Twetman S, Splieth C, Parnell C, van Loveren C, Lygidakis NA. Guidelines on the use of fluoride for caries prevention in children: an updated EAPD policy document. *Eur Arch Paediatr Dent*. 2019;20:507-16. [PubMed](https://pubmed.ncbi.nlm.nih.gov/?term=Guidelines+on+the+use+of+fluoride+for+caries+prevention+in+children%3A+an+updated+EAPD+policy+document+Toumba+2019)
 8. Office for Health Improvement and Disparities. [Delivering better oral health: an evidence-based toolkit for prevention](https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention). 4.ª ed. 2021, con actualizaciones.
-9. World Health Organization. *Guidelines for drinking-water quality*. 4.ª ed. con primera y segunda adenda. Ginebra: OMS; 2022.
-10. National Toxicology Program. NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review. Research Triangle Park: NTP; 2024.
+9. World Health Organization. *Guidelines for drinking-water quality*. 4.ª ed. con primera y segunda adenda. Ginebra: OMS; 2022. [Documento](https://www.who.int/publications/i/item/9789240045064)
+10. National Toxicology Program. NTP monograph on the state of the science concerning fluoride exposure and neurodevelopment and cognition: a systematic review. Research Triangle Park: NTP; 2024. [Documento](https://ntp.niehs.nih.gov/go/mgraph08)
 11. Fejerskov O, Nyvad B, Kidd E, eds. *Dental Caries: The Disease and its Clinical Management*. 3.ª ed. Oxford: Wiley Blackwell; 2015.
 
 *Fuentes revisadas en diciembre de 2026.*

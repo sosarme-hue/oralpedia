@@ -600,19 +600,19 @@ q: In a patient at high risk of endocarditis who is allergic to penicillin, whic
 - Clarithromycin
 x: The AHA 2021 and ESC 2023 no longer recommend clindamycin because of its adverse effects; alternatives in allergic patients are a cephalosporin if the allergy was not severe, azithromycin or clarithromycin, or doxycycline. Continuing to use clindamycin is listed among common errors.
 
-@guias-historia|est|guias/profilaxis-de-endocarditis-aha-esc-y-nice/|no recomendada de forma rutinaria
-Q: ¿Cuál es la postura de la guía NICE CG64 del Reino Unido sobre la profilaxis antibiótica de endocarditis antes del tratamiento dental?
-= Profilaxis no recomendada de forma rutinaria, con decisión individual en alto riesgo según el SDCEP
-- Profilaxis recomendada en todos los pacientes con cualquier soplo cardiaco
-- Profilaxis obligatoria en todas las cardiopatías de riesgo intermedio
-- Profilaxis de varios días tras cualquier procedimiento con anestesia local
-X: NICE no recomienda la profilaxis de forma rutinaria desde la actualización de 2016, y el SDCEP (2018) aclaró que en alto riesgo cabe una decisión compartida caso a caso. Dar profilaxis a todo el que tiene un soplo es un error frecuente.
-q: What is the position of the UK NICE CG64 guideline on antibiotic prophylaxis against endocarditis before dental treatment?
-= Prophylaxis not recommended routinely, with an individual decision in high-risk patients according to SDCEP
-- Prophylaxis recommended in all patients with any heart murmur
-- Prophylaxis mandatory in all intermediate-risk heart conditions
-- Several days of prophylaxis after any procedure under local anaesthesia
-x: Since its 2016 update NICE has not recommended prophylaxis routinely, and SDCEP (2018) clarified that a shared, case-by-case decision is possible in high-risk patients. Giving prophylaxis to everyone with a murmur is a common error.
+@guias-historia|est|guias/profilaxis-de-endocarditis-aha-esc-y-nice/|remite al SDCEP
+Q: En el Reino Unido, NICE CG64 remite al SDCEP para la profilaxis de endocarditis antes del tratamiento dental. ¿Qué recomienda la 2.ª edición del SDCEP (2026)?
+= Ofrecer profilaxis a todas las personas de alto riesgo antes de extracciones y cirugía oral, con una decisión informada y compartida
+- Dar profilaxis a todos los pacientes con cualquier soplo cardiaco
+- Dar profilaxis obligatoria en todas las cardiopatías de riesgo intermedio
+- Dar varios días de antibiótico tras cualquier procedimiento con anestesia local
+X: NICE sigue calificando la profilaxis de no rutinaria, pero remite al SDCEP, cuya 2.ª edición (2026) recomienda ofrecerla a todas las personas de alto riesgo antes de extracciones y cirugía oral y valorarla en otros procedimientos que manipulan la encía o el periápice. En el riesgo moderado no es necesaria salvo que la indique cardiología, y dar profilaxis a todo el que tiene un soplo es un error frecuente.
+q: In the UK, NICE CG64 points to SDCEP for endocarditis prophylaxis before dental treatment. What does the second edition of the SDCEP advice (2026) recommend?
+= Offer prophylaxis to everyone at high risk before extractions and oral surgery, as an informed, shared decision
+- Give prophylaxis to all patients with any heart murmur
+- Give mandatory prophylaxis in all intermediate-risk heart conditions
+- Give several days of antibiotics after any procedure under local anaesthesia
+x: NICE still describes prophylaxis as not routine, but points to SDCEP, whose second edition (2026) recommends offering it to everyone at high risk before extractions and oral surgery and considering it for other procedures that manipulate the gingiva or the periapical region. For moderate risk it is not needed unless the cardiology team advises it, and giving prophylaxis to everyone with a murmur is a common error.
 
 @guias-historia|est|historia/la-odontologia-en-la-antiguedad/|brocas de sílex
 Q: ¿Qué se encontró en el cementerio neolítico de Mehrgarh (actual Pakistán), de hace 7.500-9.000 años?
