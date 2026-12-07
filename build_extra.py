@@ -243,7 +243,7 @@ def home(lang, g, allsec):
             f'<form class="search" id="hero-search" role="search"><label class="olabel" for="hero-q">{L("¿Qué quieres comprender?", "What would you like to understand?")}</label>'
             f'<div class="osearch"><input id="hero-q" type="search" placeholder="{L("Caries, periodontitis, implantes, dolor…", "Caries, periodontitis, implants, pain…")}" autocomplete="off"><button type="submit">{L("Buscar", "Search")}</button></div></form>'
             f'<div class="ochips">{chips_h}</div>'
-            f'<p class="oactions"><a class="obtn primary" href="#catalogo">{L("Explorar la enciclopedia", "Explore the encyclopedia")}</a><a class="obtn" href="#guias">{L("Consultar guías", "Browse guidelines")}</a></p>'
+            f'<p class="oactions"><a class="obtn primary" href="#catalogo">{L("Explorar la enciclopedia", "Explore the encyclopedia")}</a><a class="obtn" href="{sec_url("guias")}">{L("Consultar guías", "Browse guidelines")}</a></p>'
             f'<div class="oa11y" role="group" aria-label="{L("Lectura accesible", "Accessible reading")}"><span class="oa11y-t"><b aria-hidden="true">Aa</b> {L("Lectura accesible", "Accessible reading")}</span>'
             f'<button type="button" data-a11y="fs-" aria-label="{L("Reducir el texto", "Smaller text")}">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+" aria-label="{L("Aumentar el texto", "Larger text")}">A+</button>'
             f'<button type="button" data-a11y="hc" aria-pressed="false">{L("Alto contraste", "High contrast")}</button></div>'
@@ -540,8 +540,8 @@ def home(lang, g, allsec):
                  f'<p><a href="{P0}/">{L("Quién está detrás →", "About →")}</a> · <a href="{P2}/">{L("Fuentes →", "Sources →")}</a></p></div>'
                  f'<a class="obtn" href="{P1}/">{L("Ver el enfoque editorial", "Read the editorial approach")}</a></aside></div></section>')
 
-    body = ('<div class="och">' + hero + band + clinical + sintomas + higiene + mapa + mapa_js + biblio + odonto + odonto_js + general + etapas + decisiones
-            + aprender + estudiar + nov + bl + faq + red + editorial + '</div>')
+    body = ('<div class="och">' + hero + band + clinical + sintomas + higiene + mapa + mapa_js + aprender + odonto + odonto_js + general + etapas + decisiones
+            + estudiar + nov + bl + faq + red + editorial + '</div>')
     title = L("Oralpedia · Conocer la boca. Cuidar la salud: odontología y salud oral", "Oralpedia · Understand the mouth. Care for your health: dentistry and oral health")
     desc = L("Conocer la boca. Cuidar la salud. Enciclopedia de odontología y salud oral en español y en inglés: higiene bucodental, síntomas, enfermedades de dientes, encías y mucosa, la boca y la salud general, urgencias dentales, pruebas, tratamientos y fármacos, con fuentes científicas actuales.",
              "Understand the mouth. Care for your health. An encyclopedia of dentistry and oral health in English and Spanish: oral hygiene, symptoms, diseases of the teeth, gums and mucosa, the mouth and general health, dental emergencies, tests, treatments and medicines, with up-to-date scientific sources.")
