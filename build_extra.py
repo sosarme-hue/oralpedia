@@ -219,19 +219,20 @@ def home(lang, g, allsec):
              ("Conducto radicular", "Root canal", "Root Canal", "boca-y-salud/la-pulpa-dental"),
              ("Ligamento periodontal", "Periodontal ligament", "", "boca-y-salud/el-periodonto-encia-ligamento-y-hueso-alveolar"),
              ("Cemento", "Cementum", "", "boca-y-salud/esmalte-dentina-y-cemento")]
-    legend = "".join(f'<li>{alink(ref, L(a, b))}' + (f' <span lang="en">«{c}»</span>' if (es and c) else "") + '</li>' for a, b, c, ref in PARTS)
-    img_alt = L("Ilustración anatómica de un molar en corte dentro del hueso: esmalte, dentina, pulpa con nervios y vasos, conductos radiculares, encía y hueso alveolar. Los rótulos de la ilustración están en inglés.",
+    legend = "".join(f'<li>{alink(ref, L(a, b))}' + '</li>' for a, b, c, ref in PARTS)
+    dimg = "diente-anatomia-es.webp" if es else "diente-anatomia.webp"
+    img_alt = L("Ilustración anatómica de un molar en corte dentro del hueso: esmalte, dentina, pulpa con nervios y vasos, conductos radiculares, encía y hueso alveolar.",
                 "Anatomical illustration of a molar in cross-section within the bone: enamel, dentine, pulp with nerves and blood vessels, root canals, gums and alveolar bone.")
     credit = (f'<p class="ocredit">{L("Ilustración", "Illustration")}: <a href="https://commons.wikimedia.org/wiki/File:Blausen_0863_ToothAnatomy_02.png" target="_blank" rel="noopener">BruceBlaus / Blausen Medical</a> · '
-              f'<a href="https://creativecommons.org/licenses/by/3.0/{"deed.es" if es else ""}" target="_blank" rel="license noopener">CC BY 3.0</a>{L(" · reescalada y convertida a WebP", " · resized and converted to WebP")}</p>')
-    fig = (f'<figure class="otooth" aria-labelledby="otooth-t"><div class="otooth-img"><img src="{r}assets/img/diente-anatomia.webp" width="1200" height="1200" alt="{E(img_alt)}" fetchpriority="high" decoding="async">'
-           f'<button type="button" class="ozoombtn" data-zoom="{r}assets/img/diente-anatomia.webp">{L("Ampliar anatomía", "Enlarge anatomy")}</button></div>'
-           f'<div class="otooth-legend"><p class="olegh">{L("Partes del diente · la ilustración las rotula en inglés", "Parts of the tooth")}</p><ol>{legend}</ol></div>'
+              f'<a href="https://creativecommons.org/licenses/by/3.0/{"deed.es" if es else ""}" target="_blank" rel="license noopener">CC BY 3.0</a>{L(" · reescalada, convertida a WebP y con rótulos traducidos al español", " · resized and converted to WebP")}</p>')
+    fig = (f'<figure class="otooth" aria-labelledby="otooth-t"><div class="otooth-img"><img src="{r}assets/img/{dimg}" width="1200" height="1200" alt="{E(img_alt)}" fetchpriority="high" decoding="async">'
+           f'<button type="button" class="ozoombtn" data-zoom="{r}assets/img/{dimg}">{L("Ampliar anatomía", "Enlarge anatomy")}</button></div>'
+           f'<div class="otooth-legend"><p class="olegh">{L("Partes del diente", "Parts of the tooth")}</p><ol>{legend}</ol></div>'
            f'<figcaption><span class="eyebrow" id="otooth-t">{L("Dentro del diente", "Inside the tooth")}</span><strong>{L("Una estructura viva. Mucho más que esmalte.", "A living structure. More than enamel.")}</strong>'
            f'<p>{L("El esmalte recubre la corona; la dentina rodea la pulpa, con nervios y vasos. El cemento, el ligamento periodontal y el hueso alveolar sostienen el diente.", "Enamel covers the crown; dentine surrounds the pulp, which contains nerves and blood vessels. Cementum, the periodontal ligament and alveolar bone hold the tooth in place.")}</p>'
            f'<p>{alink("boca-y-salud/anatomia-del-diente", L("Ver la anatomía del diente →", "Explore tooth anatomy →"))}</p>{credit}</figcaption></figure>'
            f'<dialog class="ozoom" id="ozoom-dlg" aria-label="{L("Anatomía del diente ampliada", "Enlarged tooth anatomy")}"><div class="ozoom-bar"><span>{L("Anatomía del diente", "Tooth anatomy")}</span>'
-           f'<a href="{r}assets/img/diente-anatomia.webp" target="_blank" rel="noopener">{L("Abrir en pestaña nueva", "Open in a new tab")}</a><button type="button" data-close>{L("Cerrar ✕", "Close ✕")}</button></div>'
+           f'<a href="{r}assets/img/{dimg}" target="_blank" rel="noopener">{L("Abrir en pestaña nueva", "Open in a new tab")}</a><button type="button" data-close>{L("Cerrar ✕", "Close ✕")}</button></div>'
            f'<img src="" width="1200" height="1200" alt="{E(img_alt)}">{credit}</dialog>')
     stats = [(str(len(groups)), L("áreas temáticas en el mapa", "thematic areas on the map")), (str(n_all), L("temas organizados en 14 secciones", "topics in 14 sections")),
              ("ES / EN", L("dos idiomas, una estructura", "two languages, one structure")), (str(len(SOURCES)), L("accesos directos a fuentes originales", "gateways to original sources"))]
