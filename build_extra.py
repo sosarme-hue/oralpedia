@@ -540,8 +540,8 @@ def home(lang, g, allsec):
                  f'<p><a href="{P0}/">{L("Quién está detrás →", "About →")}</a> · <a href="{P2}/">{L("Fuentes →", "Sources →")}</a></p></div>'
                  f'<a class="obtn" href="{P1}/">{L("Ver el enfoque editorial", "Read the editorial approach")}</a></aside></div></section>')
 
-    body = ('<div class="och">' + hero + band + clinical + sintomas + higiene + mapa + mapa_js + aprender + odonto + odonto_js + general + etapas + decisiones
-            + estudiar + nov + bl + faq + red + editorial + '</div>')
+    body = ('<div class="och">' + hero + band + clinical + sintomas + higiene + mapa + mapa_js + aprender + bl + odonto + odonto_js + general + etapas + decisiones
+            + estudiar + nov + faq + red + editorial + '</div>')
     title = L("Oralpedia · Conocer la boca. Cuidar la salud: odontología y salud oral", "Oralpedia · Understand the mouth. Care for your health: dentistry and oral health")
     desc = L("Conocer la boca. Cuidar la salud. Enciclopedia de odontología y salud oral en español y en inglés: higiene bucodental, síntomas, enfermedades de dientes, encías y mucosa, la boca y la salud general, urgencias dentales, pruebas, tratamientos y fármacos, con fuentes científicas actuales.",
              "Understand the mouth. Care for your health. An encyclopedia of dentistry and oral health in English and Spanish: oral hygiene, symptoms, diseases of the teeth, gums and mucosa, the mouth and general health, dental emergencies, tests, treatments and medicines, with up-to-date scientific sources.")
@@ -561,7 +561,7 @@ def blog_posts(lang, g):
             continue
         meta, body = g["read_md"](os.path.join(d, fn))
         meta.update(date=m.group(1), slug=m.group(2), body=body)
-        if meta.get("date") <= g["TODAY"] or os.environ.get("BLOG_FUTURO") == "1":
+        if meta.get("date") <= max(g["TODAY"], __import__("datetime").date.today().isoformat()) or os.environ.get("BLOG_FUTURO") == "1":
             out.append(meta)
     return out
 
