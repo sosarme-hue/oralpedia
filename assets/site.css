@@ -1015,3 +1015,21 @@ html.a-rm *,html.a-rm *::before,html.a-rm *::after{animation:none!important;tran
 @media(max-width:1380px){.a11yt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.a11yb{padding:6px 10px}}
 .och .ohero-grid{align-items:start}
 .scope-note{margin:14px 0 0;padding:12px 16px;border-left:4px solid var(--gold);background:var(--goldsoft);border-radius:6px;font-size:15px;line-height:1.5;color:var(--ink);max-width:820px}
+
+/* Móvil: nada más ancho que la pantalla; tablas como fichas apiladas */
+.och .ohero-grid>*{min-width:0}
+img,video,iframe,svg{max-width:100%}
+@media(max-width:640px){
+ .table-scroll{overflow-x:visible}
+ table.tcards,table.tcards tbody,table.tcards tr,table.tcards td{display:block;width:100%}
+ table.tcards thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ table.tcards tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px;background:var(--card)}
+ table.tcards td{border:0;padding:5px 0;text-align:left}
+ table.tcards td+td{border-top:1px dashed var(--line)}
+ table.tcards td[data-label]::before{content:attr(data-label);display:block;font:700 11.5px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+ table.tcards td:first-child{font-weight:600}
+ .prose,.prose p,.prose li,.prose td{overflow-wrap:anywhere}
+}
+header.top .wrap>.burger,header.top .wrap>.a11yb,header.top .wrap>.srch-btn,header.top .wrap>.lang{flex-shrink:0}
+header.top .srch-btn svg{flex:0 0 16px}
+@media(max-width:420px){header.top .brand{font-size:18px;gap:6px;min-width:0}header.top .brand .sym{width:32px;height:32px;flex-basis:32px}header.top .brand .sym img{width:32px!important;height:32px!important}header.top .a11yb{margin-right:0;padding:6px 9px}header.top .burger{padding-left:10px;padding-right:10px}}

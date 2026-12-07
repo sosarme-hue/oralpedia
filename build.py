@@ -459,12 +459,29 @@ def esquemas(text):
     return re.sub(r"^:::(esquema|escalones)[ \t]+(.*?)\n(.*?)^:::[ \t]*$", flow, text, flags=re.M | re.S)
 
 
+def _tabla_movil(m):
+    """Añade data-label a cada celda con el encabezado de su columna (en el móvil la tabla se muestra como fichas)."""
+    t = m.group(0)
+    hs = [re.sub(r"<[^>]+>", "", x).strip() for x in re.findall(r"<th[^>]*>(.*?)</th>", t.split("</thead>")[0], re.S)] if "</thead>" in t else []
+    if not hs:
+        return t
+    head, body = t.split("</thead>", 1)
+    def fila(r):
+        i = [0]
+        def celda(c):
+            k = i[0]; i[0] += 1
+            lab = hs[k] if k < len(hs) else ""
+            return f'<td{c.group(1)} data-label="{lab.replace(chr(34), "&quot;")}">' if lab else c.group(0)
+        return re.sub(r"<td([^>]*)>", celda, r.group(0))
+    return head + "</thead>" + re.sub(r"<tr>.*?</tr>", fila, body, flags=re.S)
+
 def md(text, lang):
     text = esquemas(figs(text, lang))
     h = markdown.markdown(text, extensions=["tables", "attr_list", "sane_lists", "toc"], extension_configs={"toc": {"slugify": lambda s, sep: __import__("build_extra").slugify(s)}})
     ref = T[lang]["refs"]
     h = re.sub(rf'(<h2[^>]*>{ref}</h2>\s*)<ol>', r'\1<ol class="refs">', h)
-    h = re.sub(r"<table>", '<div class="table-scroll"><table>', h).replace("</table>", "</table></div>")
+    h = re.sub(r"<table>.*?</table>", _tabla_movil, h, flags=re.S)
+    h = re.sub(r"<table>", '<div class="table-scroll"><table class="tcards">', h).replace("</table>", "</table></div>")
     h = re.sub(r'<a href="(https?://[^"]+)">', r'<a href="\1" rel="noopener">', h)
     # cajas: párrafos que empiezan por «Importante:» o «Acude a urgencias»
     h = re.sub(r'<p><strong>(Señales de alarma|Acude a urgencias|Actúa inmediatamente|Importante|Warning signs|Act immediately|Important)([^<]*)</strong>', r'<p class="disclaim alarm"><strong>\1\2</strong>', h)
