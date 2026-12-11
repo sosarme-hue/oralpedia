@@ -131,6 +131,7 @@ https://oralpedia.org/blog/dolor-de-muelas-por-que-el-antibiotico-no-es-la-soluc
 https://oralpedia.org/blog/dulces-de-navidad-y-dientes-lo-que-importa-es-cuantas-veces/
 https://oralpedia.org/blog/encias-que-sangran-la-senal-que-no-conviene-ignorar/
 https://oralpedia.org/blog/fluor-lo-que-dice-la-ciencia-frente-a-los-bulos/
+https://oralpedia.org/blog/regalar-un-cepillo-electrico-lo-que-dice-la-evidencia/
 https://oralpedia.org/boca-y-salud-general/
 https://oralpedia.org/boca-y-salud-general/ansiedad-y-fobia-dental/
 https://oralpedia.org/boca-y-salud-general/anticoagulantes-antiagregantes-y-tratamiento-dental/
@@ -207,6 +208,7 @@ https://oralpedia.org/en/blog/bleeding-gums-the-warning-sign-not-to-ignore/
 https://oralpedia.org/en/blog/christmas-sweets-and-teeth-how-often-matters-most/
 https://oralpedia.org/en/blog/diabetes-and-gums-treating-the-mouth-also-helps-control-blood-sugar/
 https://oralpedia.org/en/blog/fluoride-what-the-science-says-versus-the-myths/
+https://oralpedia.org/en/blog/giving-an-electric-toothbrush-what-the-evidence-says-en/
 https://oralpedia.org/en/blog/toothache-why-antibiotics-are-not-the-answer/
 https://oralpedia.org/en/conditions/
 https://oralpedia.org/en/conditions/allergies-in-dentistry-latex-metals-and-materials/
@@ -1016,6 +1018,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC10931584/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11278015/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4306319/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5939962
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6619286/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8898304
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8988449
 https://pnsd.sanidad.gob.es/profesionales/sistemasInformacion/sistemaInformacion/pdf/2024_Informe_EDADES.pdf
@@ -2601,6 +2604,7 @@ https://www.cdc.gov/mumps/hcp/clinical-overview/index.html
 https://www.cdc.gov/oral-health/
 https://www.cdc.gov/oral-health/prevention/dental-sealants.html
 https://www.cochranelibrary.com/
+https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD002281.pub3
 https://www.consejodentistas.es/
 https://www.cqc.org.uk/publications/major-report/smiling-matters-oral-health-care-care-homes
 https://www.crane-database.org.uk/
@@ -2681,6 +2685,7 @@ https://www.legislation.gov.uk/uksi/2025/310/made
 https://www.mercuryconvention.org/
 https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/false-teeth
 https://www.mouthhealthy.org/
+https://www.mouthhealthy.org/all-topics-a-z/toothbrushes
 https://www.ncbi.nlm.nih.gov/books/NBK285538/
 https://www.ncbi.nlm.nih.gov/books/NBK536929/
 https://www.nhs.uk/
