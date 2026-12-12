@@ -1,0 +1,90 @@
+sintomas/dolor-de-muelas dolor-de-muela
+sintomas/sensibilidad-dental-al-frio-o-al-calor sensibilidad-dental
+sintomas/encias-que-sangran gingivitis
+sintomas/encias-inflamadas-o-retraidas gingivitis recesion-gingival
+sintomas/llagas-en-la-boca afta
+sintomas/lengua-blanca-negra-o-depapilada lengua-negra-vellosa lengua-geografica
+sintomas/labios-agrietados-y-boqueras queilitis-angular
+sintomas/rechinar-de-dientes bruxismo
+sintomas/ardor-o-quemazon-en-la-boca sindrome-de-boca-ardiente
+sintomas/dolor-o-chasquido-en-la-mandibula trastorno-de-la-articulacion-temporomaxilar
+enfermedades/caries-dental caries
+enfermedades/caries-de-la-primera-infancia caries
+enfermedades/caries-radicular caries
+enfermedades/lesiones-de-mancha-blanca-y-caries-incipiente caries
+enfermedades/caries-secundaria-y-restauraciones-defectuosas caries
+enfermedades/hipersensibilidad-dentinaria sensibilidad-dental
+enfermedades/erosion-dental erosion-acida
+enfermedades/desgaste-dental-atricion-abrasion-y-abfraccion abrasion bruxismo
+enfermedades/fluorosis-dental fluorosis-dental
+enfermedades/amelogenesis-imperfecta amelogenesis-imperfecta
+enfermedades/dentinogenesis-imperfecta dentinogenesis-imperfecta dentin-dysplasia
+enfermedades/periodontitis-apical quiste-periapical
+enfermedades/absceso-dental absceso-dental
+enfermedades/quiste-radicular quiste-periapical
+enfermedades/gingivitis gingivitis
+enfermedades/periodontitis periodontitis enfermedad-periodontal
+enfermedades/periodontitis-estadios-y-grados periodontitis
+enfermedades/periodontitis-en-jovenes periodontitis
+enfermedades/enfermedades-periodontales-necrosantes enfermedad-periodontal
+enfermedades/absceso-periodontal absceso-dental periodontitis
+enfermedades/recesion-gingival recesion-gingival
+enfermedades/agrandamiento-gingival-y-farmacos gingival-overgrowth
+enfermedades/gingivitis-del-embarazo-y-epulis gingivitis granuloma-piogenico
+enfermedades/periodontitis-y-diabetes periodontitis
+enfermedades/periodontitis-y-enfermedad-cardiovascular periodontitis enfermedad-cardiovascular
+enfermedades/tabaco-y-periodontitis periodontitis
+enfermedades/aftas-y-estomatitis-aftosa-recurrente afta estomatitis
+enfermedades/herpes-labial-y-gingivoestomatitis-herpetica herpes-labial estomatitis-herpetica
+enfermedades/candidiasis-oral candidiasis-oral
+enfermedades/liquen-plano-oral liquen-plano
+enfermedades/leucoplasia-oral leucoplasia-oral
+enfermedades/eritroplasia eritroplasia
+enfermedades/penfigo-vulgar-y-penfigoide-de-mucosas penfigo-vulgar
+enfermedades/eritema-multiforme-oral eritema-multiforme
+enfermedades/lengua-geografica lengua-geografica
+enfermedades/lengua-vellosa-negra lengua-negra-vellosa
+enfermedades/queilitis-angular-y-otras-queilitis queilitis-angular
+enfermedades/mucocele-y-ranula mucocele-oral ranula
+enfermedades/fibroma-por-irritacion-y-otras-lesiones-reactivas fibroma granuloma-piogenico
+enfermedades/papiloma-y-lesiones-orales-por-vph papiloma virus-del-papiloma-humano
+enfermedades/enfermedad-de-sjogren sindrome-de-sjogren
+enfermedades/calculos-salivales sialolitiasis
+enfermedades/sialoadenitis-y-parotiditis parotiditis
+enfermedades/tumores-de-las-glandulas-salivales neoplasia-de-las-glandulas-salivales adenoma-pleomorfico
+enfermedades/cancer-oral cancer-de-boca
+enfermedades/trastornos-orales-potencialmente-malignos leucoplasia-oral eritroplasia
+enfermedades/cancer-de-orofaringe-y-vph cancer-de-orofaringe virus-del-papiloma-humano
+enfermedades/cancer-de-labio cancer-de-boca
+enfermedades/quistes-odontogenicos quiste-periapical odontogenic-keratocyst
+enfermedades/tumores-odontogenicos-ameloblastoma-y-otros ameloblastoma odontoma
+enfermedades/osteonecrosis-de-los-maxilares-por-medicamentos osteonecrosis
+enfermedades/mucositis-oral-por-tratamiento-oncologico mucositis
+enfermedades/osteomielitis-de-los-maxilares osteomielitis
+enfermedades/muelas-del-juicio-incluidas impacted-tooth
+enfermedades/pericoronaritis pericoronaritis
+enfermedades/alveolitis-seca osteitis-alveolar
+enfermedades/infecciones-odontogenas-y-celulitis-facial absceso-dental celulitis
+enfermedades/comunicacion-oroantral-y-sinusitis-odontogena sinusitis
+enfermedades/fracturas-de-mandibula-y-del-tercio-medio-facial fractura-mandibular
+enfermedades/fisura-labiopalatina fisuras-labiopalatinas labio-leporino fisura-palatina
+enfermedades/frenillos-y-anquiloglosia anquiloglosia
+enfermedades/maloclusiones-clases-de-angle mala-oclusion
+enfermedades/prognatismo-y-clase-iii prognatismo
+enfermedades/caninos-incluidos-y-dientes-retenidos impacted-tooth
+enfermedades/agenesias-dentales hipodoncia
+enfermedades/dientes-supernumerarios hiperdoncia
+enfermedades/estomatitis-protesica estomatitis candidiasis-oral
+enfermedades/trastornos-temporomandibulares trastorno-de-la-articulacion-temporomaxilar
+enfermedades/luxacion-y-bloqueo-mandibular luxacion-de-la-mandibula
+enfermedades/bruxismo bruxismo
+enfermedades/neuralgia-del-trigemino neuralgia-del-trigemino
+enfermedades/sindrome-de-boca-ardiente sindrome-de-boca-ardiente
+enfermedades/ronquido-y-apnea-del-sueno-papel-del-dentista apnea-obstructiva-del-sueno
+enfermedades/alergias-en-odontologia-latex-metales-y-materiales alergia-al-latex alergia-al-niquel
+urgencias/dolor-de-muelas-intenso-que-hacer dolor-de-muela
+urgencias/flemon-e-hinchazon-facial absceso-dental
+urgencias/angina-de-ludwig angina-de-ludwig
+urgencias/mandibula-desencajada luxacion-de-la-mandibula
+urgencias/traumatismo-facial-fracturas fractura-mandibular
+urgencias/cuerpo-extrano-tragado-o-aspirado-en-el-dentista cuerpo-extrano-en-el-esofago neumonia-por-aspiracion
