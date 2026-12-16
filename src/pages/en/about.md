@@ -25,4 +25,4 @@ Oralpedia is an educational encyclopedia. **It does not diagnose and does not re
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

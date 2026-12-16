@@ -7,7 +7,7 @@ eyebrow: Project
 
 ## Owner
 
-Alejandro Rosàs Navarro · Spanish tax ID (NIF) 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona, Spain) · [partenopides@gmail.com](mailto:partenopides@gmail.com)
+Alejandro Rosàs Navarro · Spanish tax ID (NIF) 35056148P · Calle Blaumar 19, bajos 1.ª, Sant Pere de Ribes (Barcelona, Spain) · [info@medpedia.net](mailto:info@medpedia.net)
 
 Family physician, specialist in Preventive Medicine and Public Health, with over 38 years of experience in primary care. Registered with the Barcelona College of Physicians under number 28574.
 
